@@ -60,22 +60,48 @@ ROLE_PATTERNS = {
     "Lifecycle": r"lifecycle|life cycle|retention|loyalty|journey|early life|onboarding market|engagement market|customer market|\bcrm\b",
     "Growth": r"growth market|growth manager|acquisition market|performance market|user acquisition|digital market",
     "Email": r"e-?mail|sms|messaging|marketing automation",
-    "Field": r"field\b.*market|regional market|event market|experiential|channel market|partner market",
+    "Field": r"field\b.*marketing|regional marketing|event marketing|experiential marketing|channel marketing|partner marketing",
     "Demand Gen": r"demand gen|demand generation|lead gen|pipeline market|\babm\b|account[- ]based",
 }
 
 # Titles containing any of these are dropped even if they match above.
 EXCLUDE_TITLES = (
     r"intern\b|internship|co-op|engineer|developer|data scien|scientist|sales rep|"
-    r"recruit|sourcing|trade lifecycle|payment lifecycle|product manager(?!.*market)|"
-    r"technical market|medical|clinical|pharmac|nurse"
+    r"recruit|sourcing|trade lifecycle|payment lifecycle|product lifecycle|product manager(?!.*market)|"
+    r"technical market|medical|clinical|pharmac|nurse|counsel|attorney|legal|paralegal|"
+    r"leadless|cardiac|rhythm|market insight|administrator|architect|"
+    r"visual merchandis|experiential design|accountant|auditor"
 )
 
-REMOTE_WORDS = r"\bremote\b|work from home|work at home|work-from-home|virtual|telecommut|0 days / week in-office"
-HYBRID_WORDS = r"hybrid|days? (?:a|per|/) ?week in[- ]office|in-office|flex"
-ONSITE_WORDS = r"on-site|onsite|fully on-site|in office 5"
+# Remote wording. Short fields (location, "remote type", title) can just say "Remote".
+# Job descriptions must say it clearly - a passing mention like "remote monitoring"
+# or "remote work options for some roles" is not enough.
+REMOTE_WORDS = r"\bremote\b|work from home|work at home|work-from-home|\bvirtual\b|telecommut|home[- ]based|0 days / week in-office"
+REMOTE_STRONG = (
+    r"fully remote|100% remote|remote[- ]first|remote (?:role|position|opportunity|job|eligible|employee|worker)|"
+    r"(?:role|position|job) is (?:fully )?remote|(?:work|working|be performed|be based|be worked) remotely|"
+    r"work from home|work-from-home|work at home|telecommut|location:? ?remote|"
+    r"remote[,)\s-]+(?:us|usa|u\.s\.|united states)\b|(?:us|usa|united states)[\s,-]+remote|"
+    r"0 days / week in-office|virtual (?:role|position)"
+)
+HYBRID_WORDS = (r"\bhybrid\b|days? (?:a|per|/|each) ?week (?:in|at) (?:the |our |an )?office|in-office|"
+                r"flex for your day|days? (?:a|per) week on-?site")
+ONSITE_WORDS = r"on-site|onsite|fully on-site|in office 5|five days (?:a|per) week in"
 US_WORDS = r"united states|\bus\b|\busa\b|u\.s\.|, (?:al|ak|az|ar|ca|co|ct|de|fl|ga|hi|id|il|in|ia|ks|ky|la|me|md|ma|mi|mn|ms|mo|mt|ne|nv|nh|nj|nm|ny|nc|nd|oh|ok|or|pa|ri|sc|sd|tn|tx|ut|vt|va|wa|wv|wi|wy|dc)\b|^[a-z]{2} - |remote"
-NON_US_WORDS = r"india|bengaluru|bangalore|hyderabad|philippines|manila|ireland|united kingdom|england|\buk\b|canada|toronto|mississauga|quebec|(?<!new )mexico|brazil|taiwan|singapore|japan|china|germany|poland|costa rica|argentina|australia|dubai|uae|israel"
+NON_US_WORDS = (
+    r"india|bengaluru|bangalore|hyderabad|pune|chennai|mumbai|gurgaon|gurugram|noida|philippines|manila|cebu|"
+    r"ireland|united kingdom|england|scotland|\buk\b|london, (?!ky|oh|on\b)|canada|toronto|mississauga|vancouver|"
+    r"montreal|calgary|ottawa|quebec|(?<!new )mexico|guadalajara|monterrey|brazil|s[aã]o paulo|taiwan|singapore|"
+    r"japan|tokyo|china|shanghai|beijing|hong kong|germany|munich|poland|krakow|costa rica|"
+    r"argentina|buenos aires|colombia|bogot|chile|peru|australia|sydney|dubai|uae|"
+    r"israel|bulgaria|sofia|romania|bucharest|spain|barcelona|france|netherlands|amsterdam|"
+    r"italy|portugal|egypt|south africa|korea|seoul|malaysia|kuala lumpur|thailand|"
+    r"vietnam|indonesia|switzerland|zurich|belgium|sweden|denmark|norway|finland|czech|prague|hungary|"
+    r"budapest|slovakia|greece|saudi|guatemala|dominican|jamaica|new zealand|pakistan|kenya|nigeria|morocco|"
+    r"\b(?:can|bgr|mex|gbr|ind|phl|bra|arg|col|cri|pol|deu|fra|esp|irl|nld|chn|jpn|sgp|aus|rou|egy|zaf|kor|"
+    r"twn|mys|tha|vnm|idn|prt|ita|che|bel|swe|dnk|nor|fin|cze|hun|svk|grc|isr|are|sau|chl|per|ury|gtm|dom|"
+    r"nzl|pak|ken|nga|mar)\s*-\s*[a-z]"
+)
 
 REQUEST_PAUSE = 0.4  # seconds between requests, to be polite to each site
 
@@ -175,10 +201,22 @@ def role_category(title):
 
 
 def work_setup(*texts):
-    """Return Remote / Hybrid / On-site / Unclear from any text we have."""
-    blob = " ".join(t for t in texts if t).lower()
-    if re.search(REMOTE_WORDS, blob) and not re.search(r"not (?:a )?remote", blob):
-        if re.search(HYBRID_WORDS, blob) and not re.search(r"remote or hybrid|fully remote|100% remote", blob):
+    """Return Remote / Hybrid / On-site / Unclear from any text we have.
+
+    Short texts (location, remote-type field, title) may simply say "Remote".
+    Longer texts (sentences from the job description) need clear wording.
+    """
+    texts = [t for t in texts if t]
+    blob = " ".join(texts).lower()
+    def is_field(t):  # a location / remote-type / title value, not a sentence
+        if ";" in t and ". " not in t:
+            return True
+        return len(t) <= 120 and len(t.split()) <= 12 and not t.rstrip().endswith(".")
+    short = " ".join(t for t in texts if is_field(t)).lower()
+    says_remote = (re.search(REMOTE_WORDS, short) or re.search(REMOTE_STRONG, blob)) \
+        and not re.search(r"not (?:a )?remote|remote work is not|no remote", blob)
+    if says_remote:
+        if re.search(HYBRID_WORDS, blob) and not re.search(r"remote or hybrid|fully remote|100% remote|\b0 days", blob):
             return "Hybrid (remote option mentioned)"
         return "Remote"
     if re.search(HYBRID_WORDS, blob):
@@ -214,7 +252,7 @@ def keep(job):
     return False
 
 
-def snippet(text, words=REMOTE_WORDS + "|" + HYBRID_WORDS + "|" + ONSITE_WORDS, width=90):
+def snippet(text, words=REMOTE_STRONG + "|" + HYBRID_WORDS + "|" + ONSITE_WORDS, width=90):
     m = re.search(rf".{{0,{width}}}(?:{words}).{{0,{width}}}", text or "", re.I)
     return m.group(0).strip() if m else ""
 

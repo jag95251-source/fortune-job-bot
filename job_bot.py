@@ -1,0 +1,825 @@
+"""
+Daily Fortune 500 remote marketing job scanner.
+
+Searches each company's OWN careers system (see companies.py) for Growth,
+Lifecycle, Email, Field and Demand Generation marketing roles and keeps:
+  - fully remote US roles, and
+  - hybrid roles based in San Francisco, Dublin, Pleasanton, Modesto or Stockton, CA
+Then builds an Excel file and emails it to you.
+
+Settings come from environment variables (GitHub Secrets):
+  EMAIL_ADDRESS       Gmail address that sends the email
+  EMAIL_APP_PASSWORD  16-character Gmail "app password" (not your normal password)
+  EMAIL_TO            where to send it (defaults to EMAIL_ADDRESS)
+  SEND_IF_NOTHING_NEW "true" (default) to email every day, "false" to email
+                      only when there are new matches
+"""
+
+import datetime as dt
+import html
+import json
+import os
+import re
+import smtplib
+import sys
+import threading
+import time
+import traceback
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from email.message import EmailMessage
+from pathlib import Path
+from urllib.parse import quote, urljoin
+
+import requests
+from bs4 import BeautifulSoup
+from openpyxl import Workbook
+from openpyxl.styles import Alignment, Font, PatternFill
+from openpyxl.utils import get_column_letter
+
+from companies import COMPANIES, NOT_YET_AUTOMATED, CAREERS_URL_OVERRIDES
+from f500_list import load_f500
+import discover as disc
+
+# ---------------------------------------------------------------------------
+# 1. What to look for  (edit these to change the search)
+# ---------------------------------------------------------------------------
+
+# Words sent to each careers site's search box.
+SEARCH_TERMS = [
+    "lifecycle marketing",
+    "growth marketing",
+    "email marketing",
+    "field marketing",
+    "demand generation",
+    "CRM marketing",
+    "marketing",
+]
+
+# A job title must match one of these to be kept.
+ROLE_PATTERNS = {
+    "Lifecycle": r"lifecycle|life cycle|retention|loyalty|journey|early life|onboarding market|engagement market|customer market|\bcrm\b",
+    "Growth": r"growth market|growth manager|acquisition market|performance market|user acquisition|digital market",
+    "Email": r"e-?mail|sms|messaging|marketing automation",
+    "Field": r"field\b.*market|regional market|event market|experiential|channel market|partner market",
+    "Demand Gen": r"demand gen|demand generation|lead gen|pipeline market|\babm\b|account[- ]based",
+}
+
+# Titles containing any of these are dropped even if they match above.
+EXCLUDE_TITLES = (
+    r"intern\b|internship|co-op|engineer|developer|data scien|scientist|sales rep|"
+    r"recruit|sourcing|trade lifecycle|payment lifecycle|product manager(?!.*market)|"
+    r"technical market|medical|clinical|pharmac|nurse"
+)
+
+REMOTE_WORDS = r"\bremote\b|work from home|work at home|work-from-home|virtual|telecommut|0 days / week in-office"
+HYBRID_WORDS = r"hybrid|days? (?:a|per|/) ?week in[- ]office|in-office|flex"
+ONSITE_WORDS = r"on-site|onsite|fully on-site|in office 5"
+US_WORDS = r"united states|\bus\b|\busa\b|u\.s\.|, (?:al|ak|az|ar|ca|co|ct|de|fl|ga|hi|id|il|in|ia|ks|ky|la|me|md|ma|mi|mn|ms|mo|mt|ne|nv|nh|nj|nm|ny|nc|nd|oh|ok|or|pa|ri|sc|sd|tn|tx|ut|vt|va|wa|wv|wi|wy|dc)\b|^[a-z]{2} - |remote"
+NON_US_WORDS = r"india|bengaluru|bangalore|hyderabad|philippines|manila|ireland|united kingdom|england|\buk\b|canada|toronto|mississauga|quebec|(?<!new )mexico|brazil|taiwan|singapore|japan|china|germany|poland|costa rica|argentina|australia|dubai|uae|israel"
+
+REQUEST_PAUSE = 0.4  # seconds between requests, to be polite to each site
+
+# ---------------------------------------------------------------------------
+# Spreadsheet columns  (EDIT THIS LIST to choose what goes in your Excel file)
+# Add, remove, or reorder names. Pick from:
+#   "company"      Company name
+#   "rank"         Fortune 500 rank
+#   "title"        Job title
+#   "role_type"    Lifecycle / Growth / Email / Field / Demand Gen
+#   "work_setup"   Remote / Hybrid
+#   "location"     Location(s) listed on the posting
+#   "pay"          Pay range, when the posting lists one
+#   "posted"       Date the company posted it
+#   "first_seen"   Date this script first found it
+#   "link"         Clickable link to the posting on the company's site
+#   "notes"        The sentence from the posting about remote/hybrid work
+#   "description"  First part of the job description
+#   "your_status"  Empty column with a dropdown (Interested / Applied / ...)
+#   "your_notes"   Empty column for your own notes
+# ---------------------------------------------------------------------------
+EXCEL_COLUMNS = [
+    "company", "title", "role_type", "work_setup", "location", "pay",
+    "posted", "first_seen", "link", "notes", "your_status", "your_notes",
+]
+
+# Hybrid roles are kept ONLY if one of their locations is one of these cities.
+# (Remote roles are always kept. On-site roles are never kept.)
+# Each entry: city name pattern, and whether it must also say CA/California
+# (needed for cities that share a name with places elsewhere, e.g. Dublin, OH / Ireland).
+HYBRID_OK_CITIES = [
+    (r"san francisco", False),
+    (r"dublin", True),
+    (r"pleasanton", False),
+    (r"modesto", False),
+    (r"stockton", True),
+]
+TIMEOUT = 25
+HEADERS = {
+    "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                   "(KHTML, like Gecko) Chrome/126.0 Safari/537.36"),
+    "Accept": "application/json, text/html;q=0.9",
+    "Accept-Language": "en-US,en;q=0.9",
+}
+PARALLEL_COMPANIES = 12   # how many companies to scan at the same time
+REDISCOVER_DAYS = 14      # how often to re-check where each company's job system lives
+
+HERE = Path(__file__).resolve().parent
+SEEN_FILE = HERE / "seen_jobs.json"
+DISCOVERED_FILE = HERE / "discovered.json"
+OUTPUT_DIR = HERE / "output"
+
+
+# ---------------------------------------------------------------------------
+# 2. Helpers
+# ---------------------------------------------------------------------------
+
+_local = threading.local()
+
+
+def _session():
+    if not hasattr(_local, "s"):
+        _local.s = requests.Session()
+        _local.s.headers.update(HEADERS)
+    return _local.s
+
+
+def get(url, **kw):
+    time.sleep(REQUEST_PAUSE)
+    r = _session().get(url, timeout=TIMEOUT, **kw)
+    r.raise_for_status()
+    return r
+
+
+def post(url, payload):
+    time.sleep(REQUEST_PAUSE)
+    r = _session().post(url, json=payload, timeout=TIMEOUT,
+                        headers={"Content-Type": "application/json", "Accept": "application/json"})
+    r.raise_for_status()
+    return r
+
+
+def strip_html(text):
+    if not text:
+        return ""
+    return re.sub(r"\s+", " ", BeautifulSoup(text, "html.parser").get_text(" ")).strip()
+
+
+def role_category(title):
+    t = title.lower()
+    if re.search(EXCLUDE_TITLES, t):
+        return None
+    for cat, pat in ROLE_PATTERNS.items():
+        if re.search(pat, t):
+            return cat
+    return None
+
+
+def work_setup(*texts):
+    """Return Remote / Hybrid / On-site / Unclear from any text we have."""
+    blob = " ".join(t for t in texts if t).lower()
+    if re.search(REMOTE_WORDS, blob) and not re.search(r"not (?:a )?remote", blob):
+        if re.search(HYBRID_WORDS, blob) and not re.search(r"remote or hybrid|fully remote|100% remote", blob):
+            return "Hybrid (remote option mentioned)"
+        return "Remote"
+    if re.search(HYBRID_WORDS, blob):
+        return "Hybrid"
+    if re.search(ONSITE_WORDS, blob):
+        return "On-site"
+    return "Unclear - check posting"
+
+
+def is_us(location):
+    loc = (location or "").lower()
+    if re.search(NON_US_WORDS, loc):
+        return False
+    return True  # most of these sites are US-heavy; keep unless clearly abroad
+
+
+def hybrid_ok_city(location):
+    """True if any one of the job's locations is a hybrid-OK California city."""
+    for part in re.split(r";|\|", (location or "").lower()):
+        for city, needs_ca in HYBRID_OK_CITIES:
+            if re.search(city, part) and (not needs_ca or re.search(r"\bca\b|california", part)):
+                return True
+    return False
+
+
+def keep(job):
+    """Your rule: remote anywhere in the US, or hybrid in one of your CA cities."""
+    setup = job["work_setup"]
+    if setup.startswith("Remote"):
+        return True
+    if setup.startswith("Hybrid") or setup.startswith("Unclear"):
+        return hybrid_ok_city(job["location"])
+    return False
+
+
+def snippet(text, words=REMOTE_WORDS + "|" + HYBRID_WORDS + "|" + ONSITE_WORDS, width=90):
+    m = re.search(rf".{{0,{width}}}(?:{words}).{{0,{width}}}", text or "", re.I)
+    return m.group(0).strip() if m else ""
+
+
+PAY_RE = re.compile(
+    r"\$\s?\d{1,3}(?:,\d{3})+(?:\.\d{2})?\s*(?:k\b)?\s*(?:-|–|—|to)\s*\$?\s?\d{1,3}(?:,\d{3})+(?:\.\d{2})?"
+    r"|\$\s?\d{2,3}(?:\.\d)?\s?k\s*(?:-|–|—|to)\s*\$?\s?\d{2,3}(?:\.\d)?\s?k", re.I)
+
+
+def pay_range(text):
+    m = PAY_RE.search(text or "")
+    return re.sub(r"\s+", " ", m.group(0)) if m else ""
+
+
+def make_job(company, title, location, url, setup, posted="", note="", description=""):
+    return {
+        "company": company["name"],
+        "rank": company["rank"],
+        "title": title.strip(),
+        "category": role_category(title) or "",
+        "pay": pay_range(description or note),
+        "description": (description or "")[:2000],
+        "location": (location or "").strip(),
+        "work_setup": setup,
+        "posted": posted,
+        "url": url,
+        "note": note,
+    }
+
+
+# ---------------------------------------------------------------------------
+# 3. One reader per kind of careers system
+# ---------------------------------------------------------------------------
+
+def scan_workday(c):
+    api = f"{c['host']}/wday/cxs/{c['tenant']}/{c['site']}"
+    found = {}
+    for term in SEARCH_TERMS:
+        for offset in (0, 20, 40):
+            data = post(f"{api}/jobs", {"appliedFacets": {}, "limit": 20,
+                                        "offset": offset, "searchText": term}).json()
+            posts = data.get("jobPostings") or []
+            for p in posts:
+                if p.get("title") and role_category(p["title"]):
+                    found[p["externalPath"]] = p
+            if len(posts) < 20:
+                break
+    jobs = []
+    for path, p in found.items():
+        info = {}
+        try:
+            info = get(f"{api}{path}").json().get("jobPostingInfo", {})
+        except Exception:
+            pass
+        desc = strip_html(info.get("jobDescription", ""))
+        locs = [info.get("location") or p.get("locationsText", "")] + (info.get("additionalLocations") or [])
+        location = "; ".join(l for l in locs if l)
+        setup = work_setup(info.get("remoteType", ""), p.get("locationsText", ""), location, snippet(desc))
+        if not is_us(location):
+            continue
+        jobs.append(make_job(c, p["title"], location, f"{c.get('public_base', c['host'] + '/' + c['site'])}{path}",
+                             setup, info.get("startDate", "") or p.get("postedOn", ""), snippet(desc), desc))
+    return jobs
+
+
+def scan_oracle(c):
+    found = {}
+    for term in SEARCH_TERMS:
+        url = (f"{c['host']}/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
+               f"?onlyData=true&expand=requisitionList.secondaryLocations"
+               f"&finder=findReqs;siteNumber={c['site_number']},keyword={quote(term)},limit=100,sortBy=POSTING_DATES_DESC")
+        items = get(url).json().get("items") or [{}]
+        for r in items[0].get("requisitionList") or []:
+            if role_category(r.get("Title", "")):
+                found[r["Id"]] = r
+    jobs = []
+    for rid, r in found.items():
+        location = r.get("PrimaryLocation", "")
+        if r.get("PrimaryLocationCountry") not in (None, "", "US") or not is_us(location):
+            continue
+        desc = strip_html((r.get("ShortDescriptionStr") or "") + " " + (r.get("ExternalResponsibilitiesStr") or ""))
+        setup = work_setup(r.get("WorkplaceType", ""), location, snippet(desc))
+        if setup.startswith("Unclear") and r.get("WorkplaceType") in (None, ""):
+            setup = "Unclear - check posting"
+        jobs.append(make_job(c, r["Title"], location,
+                             f"{c['host']}/hcmUI/CandidateExperience/en/sites/{c['site_path']}/job/{rid}",
+                             setup, r.get("PostedDate", ""), snippet(desc), desc))
+    return jobs
+
+
+def scan_microsoft(c):
+    base = "https://apply.careers.microsoft.com"
+    found = {}
+    for term in SEARCH_TERMS:
+        for start in (0, 10, 20):
+            data = get(f"{base}/api/pcsx/search?domain=microsoft.com&query={quote(term)}"
+                       f"&location=United%20States&start={start}").json()
+            positions = (data.get("data") or {}).get("positions") or []
+            for p in positions:
+                if role_category(p.get("name", "")):
+                    found[p["id"]] = p
+            if len(positions) < 10:
+                break
+    jobs = []
+    for pid, p in found.items():
+        d = (get(f"{base}/api/pcsx/position_details?position_id={pid}&domain=microsoft.com&hl=en").json()
+             .get("data") or {})
+        worksite = d.get("efcustomTextWorkSite", "")
+        location = "; ".join((d.get("locations") or p.get("locations") or [])[:4])
+        setup = "Remote" if "remote" in worksite.lower() else work_setup(worksite)
+        posted = dt.datetime.utcfromtimestamp(p["postedTs"]).date().isoformat() if p.get("postedTs") else ""
+        jobs.append(make_job(c, p["name"], location, base + p.get("positionUrl", ""), setup, posted, worksite,
+                             strip_html(d.get("jobDescription", ""))))
+    return jobs
+
+
+def scan_amazon(c):
+    found = {}
+    for term in SEARCH_TERMS:
+        data = get(f"https://www.amazon.jobs/en/search.json?base_query={quote(term)}"
+                   f"&country=USA&result_limit=100&sort=recent").json()
+        for j in data.get("jobs") or []:
+            if role_category(j.get("title", "")):
+                found[j.get("id_icims") or j.get("job_path")] = j
+    jobs = []
+    for j in found.values():
+        location = j.get("normalized_location") or j.get("location", "")
+        setup = work_setup(location, j.get("city", ""), snippet(strip_html(j.get("description", ""))))
+        if setup.startswith("Unclear"):
+            setup = "On-site (office location listed)"
+        jobs.append(make_job(c, j["title"], location, "https://www.amazon.jobs" + j.get("job_path", ""),
+                             setup, j.get("posted_date", ""),
+                             description=strip_html(j.get("description", "") + " " + j.get("preferred_qualifications", ""))))
+    return jobs
+
+
+def scan_google(c):
+    """Google Careers with its own 'remote eligible' filter switched on."""
+    found = {}
+    for term in SEARCH_TERMS:
+        url = ("https://www.google.com/about/careers/applications/jobs/results"
+               f"?q={quote(term)}&location=United%20States&has_remote=true")
+        soup = BeautifulSoup(get(url, headers={"Accept": "text/html"}).text, "html.parser")
+        for li in soup.select("li"):
+            h3 = li.find("h3")
+            a = li.find("a", href=re.compile(r"jobs/results/\d+"))
+            if not (h3 and a):
+                continue
+            title = h3.get_text(strip=True)
+            if not role_category(title):
+                continue
+            href = a["href"].split("?")[0]
+            link = "https://www.google.com/about/careers/applications/" + href.lstrip("./")
+            loc_el = li.find(string=re.compile(r"[A-Z][a-z]+, [A-Z]{2}|United States"))
+            found[link] = (title, str(loc_el or "United States (remote eligible)"))
+    return [make_job(c, t, loc, link, "Remote eligible (Google filter)") for link, (t, loc) in found.items()]
+
+
+def scan_talentbrew(c):
+    found = {}
+    for term in SEARCH_TERMS:
+        for page in (1, 2):
+            url = f"{c['host']}{c['lang_prefix']}/search-jobs/{quote(term)}/{c['org_id']}/{page}"
+            soup = BeautifulSoup(get(url, headers={"Accept": "text/html"}).text, "html.parser")
+            links = soup.select('a[href*="/job/"]')
+            for a in links:
+                title_el = a.find(["h2", "h3"])
+                title = (title_el.get_text(" ", strip=True) if title_el else a.get_text(" ", strip=True))
+                if not role_category(title):
+                    continue
+                loc_el = a.find(class_=re.compile("location", re.I))
+                date_el = a.find(class_=re.compile("date", re.I))
+                href = a["href"]
+                found[href] = (title, loc_el.get_text(" ", strip=True) if loc_el else "",
+                               date_el.get_text(" ", strip=True) if date_el else "")
+            if len(links) < 15:
+                break
+    jobs = []
+    for href, (title, loc, posted) in found.items():
+        if not is_us(loc):
+            continue
+        setup = work_setup(title, loc)
+        jobs.append(make_job(c, title, loc, c["host"] + href if href.startswith("/") else href, setup, posted))
+    return jobs
+
+
+def scan_phenom(c):
+    """Careers sites built on Phenom (common for large companies)."""
+    found = {}
+    for term in SEARCH_TERMS:
+        payload = {"lang": "en_us", "deviceType": "desktop", "country": "us", "pageName": "search-results",
+                   "ddoKey": "refineSearch", "sortBy": "", "subsearch": "", "from": 0, "jobs": True,
+                   "counts": False, "all_fields": [], "size": 50, "clearAll": False, "jdsource": "facets",
+                   "isSliderEnable": False, "pageId": "page20", "siteType": "external", "keywords": term,
+                   "global": True, "selected_fields": {}, "locationData": {}, "refNum": c["ref_num"]}
+        data = post(f"{c['host']}/widgets", payload).json()
+        for j in ((data.get("refineSearch") or {}).get("data") or {}).get("jobs") or []:
+            if role_category(j.get("title", "")):
+                found[j.get("jobId") or j.get("jobSeqNo")] = j
+    jobs = []
+    for jid, j in list(found.items())[:40]:
+        locs = j.get("multi_location_array") or []
+        locs = [x.get("location", x) if isinstance(x, dict) else x for x in locs]
+        location = "; ".join(locs) if locs else (j.get("location") or j.get("cityStateCountry") or "")
+        if not is_us(location + " " + str(j.get("country", ""))):
+            continue
+        url = f"{c['host']}{c.get('lang_path', '/us/en')}/job/{jid}" if jid else j.get("applyUrl", "")
+        desc = strip_html(j.get("descriptionTeaser", ""))
+        remote_flag = ""
+        try:  # open the posting to read its remote flag, description and pay
+            raw = get(url, headers={"Accept": "text/html"}).text
+            m = re.search(r'\\?"description\\?"\s*:\s*\\?"((?:[^"\\]|\\.){200,})', raw)
+            if m:
+                body = m.group(1)
+                for _ in range(2):  # undo one or two layers of escaping
+                    body = body.replace("\\\\", "\\").replace('\\"', '"').replace("\\/", "/")
+                body = re.sub(r"\\u([0-9a-fA-F]{4})", lambda x: chr(int(x.group(1), 16)), body)
+                desc = strip_html(html.unescape(html.unescape(body)))[:20000]
+            fm = re.search(r'\\?"remote\\?"\s*:\s*\\?"(\w+)', raw)
+            remote_flag = fm.group(1).lower() if fm else ""
+            if not PAY_RE.search(desc):
+                pm = PAY_RE.search(raw)
+                if pm:
+                    desc += " " + pm.group(0)
+        except Exception:
+            pass
+        if remote_flag in ("yes", "true", "remote", "fully"):
+            setup = "Remote"
+        else:
+            setup = work_setup(j.get("title", ""), location, snippet(desc))
+            if remote_flag in ("no", "false") and setup == "Remote":
+                setup = "Unclear - check posting"
+        jobs.append(make_job(c, j["title"], location, url, setup, str(j.get("postedDate", ""))[:10],
+                             snippet(desc), desc))
+    return jobs
+
+
+def scan_icims(c):
+    found = {}
+    for term in SEARCH_TERMS:
+        url = (f"{c['host']}/jobs/search?ss=1&searchKeyword={quote(term)}"
+               f"&searchRelation=keyword_all&in_iframe=1")
+        soup = BeautifulSoup(get(url, headers={"Accept": "text/html"}).text, "html.parser")
+        for a in soup.select('a[href*="/jobs/"]'):
+            href = a.get("href", "")
+            if not re.search(r"/jobs/\d+/", href):
+                continue
+            title = a.get_text(" ", strip=True)
+            title = re.sub(r"^\s*Title\s*", "", title)
+            if not role_category(title):
+                continue
+            row = a.find_parent(class_=re.compile("row|iCIMS_JobsTable", re.I)) or a.parent
+            text = row.get_text(" ", strip=True) if row else ""
+            loc = re.search(r"(?:Location|Job Locations)\s*:?\s*(.{0,80}?)(?:\s{2,}|Posted|Category|ID|$)", text)
+            found[href.split("?")[0]] = (title, loc.group(1) if loc else "", text)
+    jobs = []
+    for href, (title, loc, text) in found.items():
+        if not is_us(loc):
+            continue
+        jobs.append(make_job(c, title, loc, href, work_setup(title, loc, text)))
+    return jobs
+
+
+def scan_rmk(c):
+    """SAP SuccessFactors career sites (address ends in /search/?q=...)."""
+    found = {}
+    for term in SEARCH_TERMS:
+        html_text = get(f"{c['host']}/search/?q={quote(term)}&sortColumn=referencedate&sortDirection=desc",
+                        headers={"Accept": "text/html"}).text
+        soup = BeautifulSoup(html_text, "html.parser")
+        for row in soup.select("tr.data-row"):
+            a = row.select_one("a.jobTitle-link")
+            if not a or not role_category(a.get_text(strip=True)):
+                continue
+            loc = row.select_one(".jobLocation")
+            date = row.select_one(".jobDate")
+            found[a["href"]] = (a.get_text(strip=True), loc.get_text(" ", strip=True) if loc else "",
+                                date.get_text(strip=True) if date else "")
+    jobs = []
+    for href, (title, loc, posted) in found.items():
+        if not is_us(loc):
+            continue
+        jobs.append(make_job(c, title, loc, urljoin(c["host"], href), work_setup(title, loc), posted))
+    return jobs
+
+
+def scan_eightfold(c):
+    found = {}
+    for term in SEARCH_TERMS:
+        data = get(f"{c['host']}/api/apply/v2/jobs?domain={c['domain']}&query={quote(term)}"
+                   f"&location=United%20States&start=0&num=50").json()
+        for p in data.get("positions") or []:
+            if role_category(p.get("name", "")):
+                found[p["id"]] = p
+    jobs = []
+    for pid, p in found.items():
+        location = "; ".join(p.get("locations") or [p.get("location", "")])
+        option = str(p.get("work_location_option", ""))
+        setup = "Remote" if option.lower() == "remote" else work_setup(option, location)
+        url = p.get("canonicalPositionUrl") or f"{c['host']}/careers?pid={pid}"
+        posted = dt.datetime.utcfromtimestamp(p["t_create"]).date().isoformat() if p.get("t_create") else ""
+        jobs.append(make_job(c, p["name"], location, url, setup, posted, option))
+    return jobs
+
+
+def scan_greenhouse(c):
+    """Company job pages hosted on Greenhouse (the company's own listings)."""
+    data = get(f"https://boards-api.greenhouse.io/v1/boards/{c['token']}/jobs?content=true").json()
+    jobs = []
+    for j in data.get("jobs") or []:
+        title = j.get("title", "")
+        if not role_category(title):
+            continue
+        loc = (j.get("location") or {}).get("name", "")
+        if not is_us(loc):
+            continue
+        desc = strip_html(html.unescape(j.get("content", "")))
+        jobs.append(make_job(c, title, loc, j.get("absolute_url", ""), work_setup(loc, snippet(desc)),
+                             j.get("updated_at", "")[:10], snippet(desc), desc))
+    return jobs
+
+
+def scan_lever(c):
+    data = get(f"https://api.lever.co/v0/postings/{c['company']}?mode=json").json()
+    jobs = []
+    for j in data or []:
+        title = j.get("text", "")
+        if not role_category(title):
+            continue
+        cats = j.get("categories") or {}
+        loc = cats.get("location", "")
+        if not is_us(loc):
+            continue
+        desc = (j.get("descriptionPlain") or "") + " " + (j.get("additionalPlain") or "")
+        setup = "Remote" if j.get("workplaceType") == "remote" else work_setup(
+            str(j.get("workplaceType", "")), loc, snippet(desc))
+        posted = dt.datetime.utcfromtimestamp(j["createdAt"] / 1000).date().isoformat() if j.get("createdAt") else ""
+        jobs.append(make_job(c, title, loc, j.get("hostedUrl", ""), setup, posted, snippet(desc), desc))
+    return jobs
+
+
+def scan_apple(c):
+    found = {}
+    for term in SEARCH_TERMS:
+        soup = BeautifulSoup(get(f"https://jobs.apple.com/en-us/search?search={quote(term)}"
+                                 f"&location=united-states-USA", headers={"Accept": "text/html"}).text, "html.parser")
+        for a in soup.select('a[href*="/details/"]'):
+            title = a.get_text(" ", strip=True)
+            if not role_category(title):
+                continue
+            box = a.find_parent(["li", "tr", "div"])
+            text = box.get_text(" ", strip=True) if box else ""
+            found[a["href"].split("?")[0]] = (title, text)
+    return [make_job(c, t, text[:120], urljoin("https://jobs.apple.com", href), work_setup(text))
+            for href, (t, text) in found.items()]
+
+
+SCANNERS = {
+    "workday": scan_workday,
+    "oracle": scan_oracle,
+    "microsoft": scan_microsoft,
+    "amazon": scan_amazon,
+    "google": scan_google,
+    "talentbrew": scan_talentbrew,
+    "phenom": scan_phenom,
+    "icims": scan_icims,
+    "rmk": scan_rmk,
+    "eightfold": scan_eightfold,
+    "greenhouse": scan_greenhouse,
+    "lever": scan_lever,
+    "apple": scan_apple,
+}
+
+
+# ---------------------------------------------------------------------------
+# 4. Remember what you've already been sent
+# ---------------------------------------------------------------------------
+
+def load_seen():
+    if SEEN_FILE.exists():
+        return json.loads(SEEN_FILE.read_text())
+    return {}
+
+
+def save_seen(seen):
+    SEEN_FILE.write_text(json.dumps(seen, indent=1, sort_keys=True))
+
+
+# ---------------------------------------------------------------------------
+# 5. Excel file
+# ---------------------------------------------------------------------------
+
+COLUMN_DEFS = {
+    # key: (header, width, how to get the value)
+    "company": ("Company", 26, lambda j, s: j["company"]),
+    "rank": ("F500 Rank", 9, lambda j, s: j["rank"]),
+    "title": ("Job title", 46, lambda j, s: j["title"]),
+    "role_type": ("Role type", 12, lambda j, s: j["category"]),
+    "work_setup": ("Work setup", 20, lambda j, s: j["work_setup"]),
+    "location": ("Location", 34, lambda j, s: j["location"]),
+    "pay": ("Pay range", 22, lambda j, s: j.get("pay", "")),
+    "posted": ("Posted", 13, lambda j, s: str(j["posted"])[:10]),
+    "first_seen": ("First seen", 12, lambda j, s: s.get(j["url"], "")),
+    "link": ("Job link (company site)", 18, lambda j, s: "Open posting"),
+    "notes": ("Work-setup note from posting", 50, lambda j, s: j["note"][:300]),
+    "description": ("Description (start)", 70, lambda j, s: j.get("description", "")[:1500]),
+    "your_status": ("Your status", 16, lambda j, s: ""),
+    "your_notes": ("Your notes", 34, lambda j, s: ""),
+}
+
+
+def write_sheet(ws, jobs, seen):
+    from openpyxl.worksheet.datavalidation import DataValidation
+    cols = [k for k in EXCEL_COLUMNS if k in COLUMN_DEFS] or list(COLUMN_DEFS)
+    hdr_font = Font(name="Arial", bold=True, color="FFFFFF")
+    hdr_fill = PatternFill("solid", start_color="1F3864")
+    yours_fill = PatternFill("solid", start_color="FFF2CC")
+    body = Font(name="Arial", size=10)
+    link_font = Font(name="Arial", size=10, color="0563C1", underline="single")
+    for i, key in enumerate(cols, 1):
+        header, width, _ = COLUMN_DEFS[key]
+        cell = ws.cell(row=1, column=i, value=header)
+        cell.font, cell.fill = hdr_font, hdr_fill
+        cell.alignment = Alignment(wrap_text=True, vertical="center")
+        ws.column_dimensions[get_column_letter(i)].width = width
+    ws.freeze_panes = "A2"
+    for r, j in enumerate(jobs, 2):
+        for col, key in enumerate(cols, 1):
+            cell = ws.cell(row=r, column=col, value=COLUMN_DEFS[key][2](j, seen))
+            cell.font = body
+            cell.alignment = Alignment(wrap_text=True, vertical="top")
+            if key == "link":
+                cell.hyperlink, cell.font = j["url"], link_font
+            if key in ("your_status", "your_notes"):
+                cell.fill = yours_fill
+    if "your_status" in cols and jobs:
+        dv = DataValidation(type="list", formula1='"Interested,Applied,Interviewing,Not a fit"', allow_blank=True)
+        ws.add_data_validation(dv)
+        letter = get_column_letter(cols.index("your_status") + 1)
+        dv.add(f"{letter}2:{letter}{len(jobs) + 1}")
+    if jobs:
+        ws.auto_filter.ref = f"A1:{get_column_letter(len(cols))}{len(jobs) + 1}"
+
+
+def build_excel(new_jobs, all_kept, log, seen, today):
+    wb = Workbook()
+    ws = wb.active
+    ws.title = "New today"
+    write_sheet(ws, new_jobs, seen)
+    write_sheet(wb.create_sheet("All current matches"), all_kept, seen)
+
+    wl = wb.create_sheet("Companies scanned")
+    for i, (h, w) in enumerate([("Company", 28), ("F500 Rank", 10), ("Status", 22),
+                                ("Matches kept", 13), ("Role matches (any setup)", 14),
+                                ("Job system", 30), ("Details / careers page", 70)], 1):
+        cell = wl.cell(row=1, column=i, value=h)
+        cell.font = Font(name="Arial", bold=True, color="FFFFFF")
+        cell.fill = PatternFill("solid", start_color="1F3864")
+        wl.column_dimensions[get_column_letter(i)].width = w
+    for r, row in enumerate(log, 2):
+        for col, v in enumerate(row, 1):
+            wl.cell(row=r, column=col, value=v).font = Font(name="Arial", size=10)
+    OUTPUT_DIR.mkdir(exist_ok=True)
+    path = OUTPUT_DIR / f"remote_marketing_jobs_{today}.xlsx"
+    wb.save(path)
+    return path
+
+
+# ---------------------------------------------------------------------------
+# 6. Email
+# ---------------------------------------------------------------------------
+
+def send_email(path, new_jobs, all_kept, failed, today, ok=0, total=0):
+    sender = os.environ.get("EMAIL_ADDRESS")
+    password = os.environ.get("EMAIL_APP_PASSWORD")
+    to = os.environ.get("EMAIL_TO") or sender
+    if not (sender and password):
+        print("Email settings missing - skipping email (the Excel file is still saved).")
+        return False
+    msg = EmailMessage()
+    msg["Subject"] = f"{len(new_jobs)} new marketing roles (remote / hybrid in your CA cities) - {today}"
+    msg["From"], msg["To"] = sender, to
+    lines = [f"New matches today: {len(new_jobs)}",
+             f"All open matches: {len(all_kept)}", ""]
+    for j in new_jobs[:25]:
+        lines.append(f"- {j['company']}: {j['title']} ({j['work_setup']}; {j['location'][:60]})\n  {j['url']}")
+    if total:
+        lines += ["", f"Companies searched today: {ok} of {total}. "
+                      f"{len(failed)} couldn't be read or their job system wasn't recognized "
+                      f"(see the 'Companies scanned' tab)."]
+    lines += ["", "Full list attached."]
+    msg.set_content("\n".join(lines))
+    msg.add_attachment(path.read_bytes(), maintype="application",
+                       subtype="vnd.openxmlformats-officedocument.spreadsheetml.sheet", filename=path.name)
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
+        s.login(sender, password)
+        s.send_message(msg)
+    print(f"Emailed {to}")
+    return True
+
+
+# ---------------------------------------------------------------------------
+# 7. Run
+# ---------------------------------------------------------------------------
+
+def build_company_list():
+    """All Fortune 500 companies, using hand-checked settings where we have them."""
+    explicit = {c["rank"]: c for c in COMPANIES}
+    skip = {rank: why for _, rank, why in NOT_YET_AUTOMATED}
+    out = []
+    for f in load_f500():
+        if f["rank"] in skip:
+            out.append({**f, "type": "skip", "why": skip[f["rank"]]})
+        elif f["rank"] in explicit:
+            out.append({**f, **explicit[f["rank"]], "source": "hand-checked"})
+        else:
+            out.append({**f, "type": "auto", "careers_url": CAREERS_URL_OVERRIDES.get(f["rank"], "")})
+    return out
+
+
+def resolve(c, cache, today):
+    """Turn an 'auto' company into scanner settings (using the cache when fresh)."""
+    key = f"{c['rank']}|{c['name']}"
+    hit = cache.get(key)
+    if hit and hit.get("config") and not hit.get("failed"):
+        age = (dt.date.fromisoformat(today) - dt.date.fromisoformat(hit["date"])).days
+        if age < REDISCOVER_DAYS:
+            return {**c, **hit["config"], "source": "auto (cached)"}, hit.get("careers_url", ""), ""
+    config, careers_url, reason = disc.discover(c, get)
+    cache[key] = {"config": config, "careers_url": careers_url, "reason": reason, "date": today, "failed": False}
+    if not config:
+        return None, careers_url, reason
+    return {**c, **config, "source": "auto (" + reason + ")"}, careers_url, ""
+
+
+def process(c, cache, today):
+    """Scan one company. Returns (log_row, kept_jobs, failed_flag)."""
+    if c["type"] == "skip":
+        return [c["name"], c["rank"], "Skipped", "", "", "", c["why"]], [], False
+    careers_url = ""
+    if c["type"] == "auto":
+        cfg, careers_url, reason = resolve(c, cache, today)
+        if not cfg:
+            return [c["name"], c["rank"], "Job system not recognized", "", "", "",
+                    f"{reason} {careers_url}".strip()], [], True
+        c = cfg
+    try:
+        jobs = SCANNERS[c["type"]](c)
+        kept = [j for j in jobs if keep(j)]
+        return [c["name"], c["rank"], "OK", len(kept), len(jobs), f"{c['type']} - {c.get('source', '')}",
+                careers_url], kept, False
+    except Exception as e:
+        key = f"{c['rank']}|{c['name']}"
+        if key in cache:
+            cache[key]["failed"] = True   # try to re-discover next time
+        return [c["name"], c["rank"], "Couldn't read", 0, 0, c["type"],
+                f"{type(e).__name__}: {e}"[:300]], [], True
+
+
+def run(companies=None, send=True):
+    today = dt.date.today().isoformat()
+    companies = companies if companies is not None else build_company_list()
+    seen = load_seen()
+    cache = disc.load_cache(DISCOVERED_FILE)
+    all_jobs, log, failed = [], [], []
+    started = time.time()
+
+    with ThreadPoolExecutor(max_workers=PARALLEL_COMPANIES) as pool:
+        futures = {pool.submit(process, c, cache, today): c for c in companies}
+        for n, fut in enumerate(as_completed(futures), 1):
+            c = futures[fut]
+            try:
+                row, kept, bad = fut.result()
+            except Exception as e:  # should not happen, but never let one company stop the run
+                row, kept, bad = [c["name"], c["rank"], "Error", 0, 0, "", str(e)[:300]], [], True
+            log.append(row)
+            all_jobs += kept
+            if bad:
+                failed.append(c["name"])
+            print(f"[{n}/{len(companies)}] {row[0]}: {row[2]} ({row[3]} kept)", flush=True)
+
+    disc.save_cache(DISCOVERED_FILE, cache)
+    log.sort(key=lambda r: r[1])
+
+    # de-duplicate (same posting can appear under several search terms)
+    unique = {j["url"]: j for j in all_jobs}
+    kept = sorted(unique.values(), key=lambda j: (j["rank"], j["title"]))
+    new_jobs = [j for j in kept if j["url"] not in seen]
+    for j in kept:
+        seen.setdefault(j["url"], today)
+    save_seen(seen)
+
+    minutes = (time.time() - started) / 60
+    path = build_excel(new_jobs, kept, log, seen, today)
+    ok = sum(1 for r in log if r[2] == "OK")
+    print(f"Saved {path} | companies searched OK: {ok}/{len(companies)} | new: {len(new_jobs)} | "
+          f"all kept: {len(kept)} | took {minutes:.1f} min")
+
+    send_if_nothing = os.environ.get("SEND_IF_NOTHING_NEW", "true").lower() == "true"
+    if send and (new_jobs or send_if_nothing):
+        send_email(path, new_jobs, kept, failed, today, ok, len(companies))
+    if ok == 0:
+        sys.exit(1)  # nothing worked at all - something is badly wrong
+    return path
+
+
+if __name__ == "__main__":
+    run()

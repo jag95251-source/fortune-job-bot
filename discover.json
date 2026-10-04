@@ -1,0 +1,98 @@
+[
+ {
+  "rank": 2,
+  "name": "Walmart",
+  "domain": "careers.walmart.com",
+  "config": null,
+  "careers_url": "https://careers.walmart.com/us/en/home",
+  "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "hosts": [
+   "careers.walmart.com",
+   "cm.everesttech.net",
+   "cms.careers.walmart.com",
+   "i5.walmartimages.com"
+  ]
+ },
+ {
+  "rank": 17,
+  "name": "Meta Platforms",
+  "domain": "metacareers.com",
+  "config": null,
+  "careers_url": "https://www.metacareers.com/jobsearch/",
+  "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "hosts": [
+   "lookaside.fbsbx.com",
+   "www.metacareers.com"
+  ]
+ },
+ {
+  "rank": 30,
+  "name": "Marathon Petroleum",
+  "domain": "marathonpetroleum.com",
+  "config": null,
+  "careers_url": "",
+  "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "hosts": []
+ },
+ {
+  "rank": 31,
+  "name": "StoneX Group",
+  "domain": "stonex.com",
+  "config": null,
+  "careers_url": "",
+  "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "hosts": []
+ },
+ {
+  "rank": 35,
+  "name": "Goldman Sachs",
+  "domain": "goldmansachs.com",
+  "config": {
+   "type": "oracle",
+   "host": "https://hdpc.fa.us2.oraclecloud.com",
+   "site_number": "CX_3002",
+   "site_path": "LateralHiring"
+  },
+  "careers_url": "https://higher.gs.com/results?&page=1&sort=RELEVANCE",
+  "reason": "found by opening the careers page in a browser (1 click)",
+  "hosts": [
+   "api-higher.gs.com",
+   "cdn.gs.com",
+   "dataplane.rum.us-east-1.amazonaws.com",
+   "graphql.contentful.com",
+   "higher.gs.com",
+   "images.ctfassets.net"
+  ],
+  "scan": {
+   "role_matches": 1,
+   "kept": 0
+  }
+ },
+ {
+  "rank": 37,
+  "name": "Wells Fargo",
+  "domain": "wellsfargo.com",
+  "config": null,
+  "careers_url": "https://www.wellsfargojobs.com/en/",
+  "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "hosts": [
+   "cdnjs.cloudflare.com",
+   "d.adroll.com",
+   "dsum-sec.casalemedia.com",
+   "eb2.3lift.com",
+   "ib.adnxs.com",
+   "idsync.rlcdn.com",
+   "image2.pubmatic.com",
+   "jotrack.s3.amazonaws.com",
+   "ml314.com",
+   "pippio.com",
+   "pixel.rubiconproject.com",
+   "pixel.tapad.com",
+   "ps.eyeota.net",
+   "s.adroll.com",
+   "us-u.openx.net",
+   "www.wellsfargojobs.com",
+   "x.bidswitch.net"
+  ]
+ }
+]

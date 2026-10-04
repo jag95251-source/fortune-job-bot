@@ -475,7 +475,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1041|6sense": {
   "careers_url": "",
@@ -519,7 +519,7 @@
   "date": "2026-10-04",
   "failed": true,
   "reason": "found 1 click in",
-  "v": 5
+  "v": 6
  },
  "1045|Seismic": {
   "careers_url": "https://www.seismic.com/careers/",
@@ -530,7 +530,7 @@
   "date": "2026-10-04",
   "failed": true,
   "reason": "found 1 click in",
-  "v": 5
+  "v": 6
  },
  "1046|Calendly": {
   "careers_url": "https://calendly.com/careers",
@@ -616,7 +616,7 @@
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 5
+  "v": 6
  },
  "1053|Duolingo": {
   "careers_url": "https://careers.duolingo.com/",
@@ -657,7 +657,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1057|Instacart": {
   "careers_url": "https://www.instacart.careers/",
@@ -755,7 +755,7 @@
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 5
+  "v": 6
  },
  "1065|Zillow": {
   "careers_url": "",
@@ -763,7 +763,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.zillow.com: ConnectionError; https://jobs.zillow.com: ConnectionError; https://www.zillow.com/careers: HTTPError)",
-  "v": 5
+  "v": 6
  },
  "1066|Redfin": {
   "careers_url": "",
@@ -771,7 +771,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.redfin.com: HTTPError; https://jobs.redfin.com: HTTPError; https://www.redfin.com/careers: HTTPError)",
-  "v": 5
+  "v": 6
  },
  "1067|Opendoor": {
   "careers_url": "https://www.opendoor.com/careers",
@@ -875,7 +875,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.chime.com: HTTPError; https://jobs.chime.com: ConnectionError; https://www.chime.com/careers: HTTPError)",
-  "v": 5
+  "v": 6
  },
  "1076|SoFi": {
   "careers_url": "https://www.sofi.com/careers/",
@@ -963,7 +963,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1083|Deel": {
   "careers_url": "https://jobs.deel.com/",
@@ -971,7 +971,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1084|Remote": {
   "careers_url": "https://remote.com/careers",
@@ -979,7 +979,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1085|Justworks": {
   "careers_url": "https://www.justworks.com/careers",
@@ -998,7 +998,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1087|Paylocity": {
   "careers_url": "https://www.paylocity.com/careers/",
@@ -1006,7 +1006,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1088|Toast": {
   "careers_url": "https://careers.toasttab.com/",
@@ -1056,7 +1056,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1092|Expensify": {
   "careers_url": "",
@@ -1108,7 +1108,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1097|Smartsheet": {
   "careers_url": "https://www.smartsheet.com/careers",
@@ -1173,7 +1173,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1101|Samsara": {
   "careers_url": "https://www.samsara.com/company/careers",
@@ -1395,7 +1395,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "111|Dow": {
   "browser": true,
@@ -1518,7 +1518,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "112|US Foods": {
   "careers_url": "https://careers.usfoods.com/us/en",
@@ -1595,7 +1595,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.fanatics.com: ConnectionError; https://jobs.fanatics.com: ConnectionError; https://www.fanatics.com/careers: HTTPError)",
-  "v": 5
+  "v": 6
  },
  "1136|StubHub": {
   "careers_url": "https://job-boards.greenhouse.io/stubhubinc",
@@ -1614,7 +1614,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1138|Vimeo": {
   "careers_url": "https://vimeo.com/careers",
@@ -1622,7 +1622,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1139|Wistia": {
   "careers_url": "https://careers.wistia.com/session/new",
@@ -1661,7 +1661,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1142|1Password": {
   "careers_url": "https://careers.1password.com/",
@@ -1704,7 +1704,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1146|Tenable": {
   "careers_url": "https://www.tenable.com/careers?source=careers",
@@ -1723,7 +1723,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1148|KnowBe4": {
   "careers_url": "https://www.knowbe4.com/careers",
@@ -1816,7 +1816,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1156|Sumo Logic": {
   "careers_url": "https://careers.sumologic.com/",
@@ -1846,7 +1846,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1159|Amplitude": {
   "careers_url": "https://www.amplitude.com/careers",
@@ -2023,7 +2023,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1173|Dialpad": {
   "careers_url": "https://www.dialpad.com/careers/",
@@ -2077,7 +2077,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1178|Genesys": {
   "careers_url": "https://www.genesys.com/company/careers",
@@ -2103,7 +2103,7 @@
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 5
+  "v": 6
  },
  "117|Warner Bros. Discovery": {
   "careers_url": "https://careers.wbd.com/global/en",
@@ -2126,7 +2126,7 @@
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 5
+  "v": 6
  },
  "1181|Clari": {
   "careers_url": "https://www.salesloft.com/company/careers",
@@ -2134,7 +2134,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1182|Chili Piper": {
   "careers_url": "https://jobs.chilipiper.com/",
@@ -2165,9 +2165,9 @@
    "type": "ashby"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 5
+  "v": 6
  },
  "1185|Writer": {
   "careers_url": "https://writer.com/company/careers/",
@@ -2275,7 +2275,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1194|Vidyard": {
   "careers_url": "https://www.vidyard.com:443/careers/",
@@ -2283,7 +2283,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1195|ON24": {
   "careers_url": "",
@@ -2516,7 +2516,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "v": 6
  },
  "1215|Linear": {
   "careers_url": "https://linear.app/careers",
@@ -3984,9 +3984,10 @@
    "tenant": "bdx",
    "type": "workday"
   },
-  "date": "2026-10-02",
-  "failed": true,
-  "reason": "found on careers page"
+  "date": "2026-10-04",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
  },
  "201|Carrier Global": {
   "careers_url": "https://jobs.carrier.com/en",

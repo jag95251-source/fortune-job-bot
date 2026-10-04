@@ -94,11 +94,11 @@
   {
    "company": "Microsoft",
    "rank": 11,
-   "status": "Couldn't read",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "microsoft",
-   "details": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+   "status": "OK",
+   "kept": 3,
+   "role_matches": 4,
+   "job_system": "microsoft - hand-checked",
+   "details": ""
   },
   {
    "company": "JPMorgan Chase",
@@ -178,7 +178,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "workday - auto (found on careers page)",
+   "job_system": "workday - auto (cached)",
    "details": "https://careers.bankofamerica.com/en-us"
   },
   {
@@ -241,7 +241,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "oracle - auto (found on careers page)",
+   "job_system": "oracle - auto (cached)",
    "details": "https://www.krogerfamilycareers.com/en/sites/CX_2001"
   },
   {
@@ -403,7 +403,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://www.pepsicojobs.com/main/"
   },
   {
@@ -493,7 +493,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 3,
-   "job_system": "oracle - auto (found on careers page)",
+   "job_system": "oracle - auto (cached)",
    "details": "https://careers.americanexpress.com/en/sites/CX_1"
   },
   {
@@ -535,11 +535,11 @@
   {
    "company": "Lockheed Martin",
    "rank": 60,
-   "status": "Couldn't read",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "pcsx https://lockheedmartin.eightfold.ai",
-   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://lockheedmartin.eightfold.ai/api/apply/v2/jobs?domain=eightfold.ai&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+   "job_system": "pcsx - auto (found on careers page)",
+   "details": "https://www.lockheedmartin.com/en-us/careers/index.html"
   },
   {
    "company": "Capital One",
@@ -652,11 +652,11 @@
   {
    "company": "AbbVie",
    "rank": 73,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://careers.abbvie.com/"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.abbvie.com/"
   },
   {
    "company": "Prudential Financial",
@@ -700,7 +700,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "oracle - auto (found on careers page)",
+   "job_system": "oracle - auto (cached)",
    "details": "https://careers.oracle.com/en/sites/jobsearch"
   },
   {
@@ -845,7 +845,7 @@
    "kept": 0,
    "role_matches": 0,
    "job_system": "pcsx https://careers.deere.com",
-   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://careers.deere.com/api/apply/v2/jobs?domain=deere.com&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://careers.deere.com/api/pcsx/search?domain=deere.com&query=marketing&location=United%20States&start=0"
   },
   {
    "company": "Plains GP Holdings",
@@ -872,7 +872,7 @@
    "kept": 0,
    "role_matches": 0,
    "job_system": "pcsx https://explore.jobs.netflix.net",
-   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.net&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://explore.jobs.netflix.net/api/pcsx/search?domain=netflix.net&query=marketing&location=United%20States&start=0"
   },
   {
    "company": "Thermo Fisher Scientific",
@@ -926,7 +926,7 @@
    "kept": 0,
    "role_matches": 0,
    "job_system": "pcsx https://jobs.northropgrumman.com",
-   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://jobs.northropgrumman.com/api/apply/v2/jobs?domain=northropgrumman.com&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://jobs.northropgrumman.com/api/pcsx/search?domain=northropgrumman.com&query=marketing&location=United%20States&start=0"
   },
   {
    "company": "Best Buy",
@@ -961,7 +961,7 @@
    "status": "OK",
    "kept": 1,
    "role_matches": 5,
-   "job_system": "oracle - auto (found on careers page)",
+   "job_system": "oracle - auto (cached)",
    "details": "https://careers.honeywell.com/en/sites/Honeywell"
   },
   {
@@ -1057,11 +1057,11 @@
   {
    "company": "Starbucks",
    "rank": 118,
-   "status": "Couldn't read",
+   "status": "OK",
    "kept": 0,
-   "role_matches": 0,
-   "job_system": "pcsx https://starbucks.eightfold.ai",
-   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://starbucks.eightfold.ai/api/apply/v2/jobs?domain=eightfold.ai&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+   "role_matches": 1,
+   "job_system": "pcsx - auto (found on careers page)",
+   "details": "https://careers.starbucks.com/"
   },
   {
    "company": "World Kinect",
@@ -1087,7 +1087,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 4,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://careers.amd.com/careers-home/jobs"
   },
   {
@@ -1156,11 +1156,11 @@
   {
    "company": "PayPal",
    "rank": 129,
-   "status": "Couldn't read",
+   "status": "OK",
    "kept": 0,
-   "role_matches": 0,
-   "job_system": "pcsx https://paypal.eightfold.ai",
-   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://paypal.eightfold.ai/api/apply/v2/jobs?domain=eightfold.ai&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+   "role_matches": 1,
+   "job_system": "pcsx - auto (found on careers page)",
+   "details": "https://careers.pypl.com/home/"
   },
   {
    "company": "Mastercard",
@@ -1219,11 +1219,11 @@
   {
    "company": "Ferguson Enterprises",
    "rank": 136,
-   "status": "OK",
+   "status": "Couldn't read",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "workday - auto (cached)",
-   "details": "https://www.ferguson.com/content/corporate-information/careers/"
+   "job_system": "workday https://ferguson.wd1.myworkdayjobs.com",
+   "details": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "company": "Arrow Electronics",
@@ -1392,7 +1392,7 @@
    "rank": 155,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "phenom - auto (cached)",
    "details": "https://careers.autonation.com/us/en"
   },
@@ -1501,7 +1501,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://jobs.constellationenergy.com/careers-home"
   },
   {
@@ -1600,7 +1600,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://careers.exeloncorp.com/exelon-corporate/"
   },
   {
@@ -1624,11 +1624,11 @@
   {
    "company": "Adobe",
    "rank": 181,
-   "status": "Couldn't read",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "phenom https://careers.adobe.com",
-   "details": "HTTPError: 502 Server Error: Bad Gateway for url: https://careers.adobe.com/widgets"
+   "status": "OK",
+   "kept": 4,
+   "role_matches": 5,
+   "job_system": "phenom - auto (found on careers page)",
+   "details": "https://careers.adobe.com/us/en"
   },
   {
    "company": "Reinsurance Group of America",
@@ -1762,7 +1762,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "talentbrew - auto (found 1 click in)",
+   "job_system": "talentbrew - auto (cached)",
    "details": "https://careers.halliburton.com/"
   },
   {
@@ -1921,11 +1921,11 @@
   {
    "company": "Kimberly-Clark",
    "rank": 214,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://careers.kimberly-clark.com/"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.kimberly-clark.com/"
   },
   {
    "company": "General Mills",
@@ -1993,11 +1993,11 @@
   {
    "company": "Aramark",
    "rank": 222,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://careers.aramark.com/"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.aramark.com/"
   },
   {
    "company": "Corebridge Financial",
@@ -2065,11 +2065,11 @@
   {
    "company": "Asbury Automotive Group",
    "rank": 230,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "no careers page reachable (https://careers.asburyauto.com: ConnectionError; https://jobs.asburyauto.com: ConnectionError; https://www.asburyauto.com/careers: HTTPError)"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": ""
   },
   {
    "company": "ManpowerGroup",
@@ -2113,17 +2113,17 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "oracle - auto (found on careers page)",
+   "job_system": "oracle - auto (cached)",
    "details": "https://careers.ti.com/en/sites/CX"
   },
   {
    "company": "MGM Resorts International",
    "rank": 236,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://careers.mgmresorts.com/"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.mgmresorts.com/"
   },
   {
    "company": "Corteva",
@@ -2131,7 +2131,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 2,
-   "job_system": "pcsx - auto (found on careers page)",
+   "job_system": "pcsx - auto (cached)",
    "details": "https://careers.corteva.com/"
   },
   {
@@ -2140,7 +2140,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://jobs.uhs.com/careers/"
   },
   {
@@ -2155,11 +2155,11 @@
   {
    "company": "Omnicom Group",
    "rank": 240,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://www.omc.com/"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://www.omc.com/"
   },
   {
    "company": "Dick's Sporting Goods",
@@ -2239,7 +2239,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://careers.kindermorgan.com/careers-home/"
   },
   {
@@ -2258,7 +2258,7 @@
    "kept": 0,
    "role_matches": 0,
    "job_system": "pcsx https://apply.keurigdrpepper.com",
-   "details": "HTTPError: 403 Client Error: FORBIDDEN for url: https://apply.keurigdrpepper.com/api/apply/v2/jobs?domain=keurigdrpepper.com&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+   "details": "HTTPError: 403 Client Error: FORBIDDEN for url: https://apply.keurigdrpepper.com/api/pcsx/search?domain=keurigdrpepper.com&query=marketing&location=United%20States&start=0"
   },
   {
    "company": "Republic Services",
@@ -2410,7 +2410,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://careers.principal.com/careers-home"
   },
   {
@@ -2590,7 +2590,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://jobs.firstcitizens.com/"
   },
   {
@@ -2680,7 +2680,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 3,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://careers.mastec.com/corporate/jobs"
   },
   {
@@ -2743,7 +2743,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://jobs.ajg.com/ajg-home"
   },
   {
@@ -2794,11 +2794,11 @@
   {
    "company": "ServiceNow",
    "rank": 311,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://careers.servicenow.com/"
+   "status": "OK",
+   "kept": 3,
+   "role_matches": 10,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.servicenow.com/"
   },
   {
    "company": "M&T Bank",
@@ -2965,11 +2965,11 @@
   {
    "company": "Wayfair",
    "rank": 330,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "no careers page reachable (https://careers.wayfair.com: ConnectionError; https://jobs.wayfair.com: ConnectionError; https://www.wayfair.com/careers: HTTPError)"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": ""
   },
   {
    "company": "Lumen Technologies",
@@ -2986,7 +2986,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 1,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://careers.ulta.com/careers"
   },
   {
@@ -3175,7 +3175,7 @@
    "status": "OK",
    "kept": 1,
    "role_matches": 1,
-   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "job_system": "greenhouse - auto (cached)",
    "details": "https://oscarhealth.com/careers"
   },
   {
@@ -3280,11 +3280,11 @@
   {
    "company": "Wabtec",
    "rank": 365,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://careers.wabtec.com"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found on careers page)",
+   "details": "https://careers.wabtec.com"
   },
   {
    "company": "Molson Coors Beverage",
@@ -3307,20 +3307,20 @@
   {
    "company": "eBay",
    "rank": 368,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://careers.ebayinc.com/"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.ebayinc.com/"
   },
   {
    "company": "Expeditors International",
    "rank": 369,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://www.expeditors.com/careers"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://www.expeditors.com/careers"
   },
   {
    "company": "Quest Diagnostics",
@@ -3532,11 +3532,11 @@
   {
    "company": "Intuitive Surgical",
    "rank": 393,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://careers.intuitive.com/en/"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.intuitive.com/en/"
   },
   {
    "company": "Dana",
@@ -3559,11 +3559,11 @@
   {
    "company": "News Corp",
    "rank": 396,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://careers.newscorp.com/"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.newscorp.com/"
   },
   {
    "company": "Concentrix",
@@ -3640,11 +3640,11 @@
   {
    "company": "Celanese",
    "rank": 405,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://www.celanese.com/careers"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://www.celanese.com/careers"
   },
   {
    "company": "Western Digital",
@@ -3742,7 +3742,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://careers.pplweb.com/jobs"
   },
   {
@@ -3757,11 +3757,11 @@
   {
    "company": "Arista Networks",
    "rank": 418,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "no careers page reachable (https://careers.arista.com: ConnectionError; https://jobs.arista.com: HTTPError; https://www.arista.com/careers: HTTPError)"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": ""
   },
   {
    "company": "Packaging Corp. of America",
@@ -3793,11 +3793,11 @@
   {
    "company": "Avery Dennison",
    "rank": 422,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://averydennison.jobs/jobs/"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://averydennison.jobs/jobs/"
   },
   {
    "company": "TransDigm Group",
@@ -3814,7 +3814,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://jobs.sprouts.com/jobs"
   },
   {
@@ -3886,7 +3886,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 1,
-   "job_system": "pcsx - auto (found 1 click in)",
+   "job_system": "pcsx - auto (cached)",
    "details": "https://careers.caci.com/"
   },
   {
@@ -4004,7 +4004,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://login.microsoftonline.com/6c637512-c417-4e78-9d62-b61258e4b619/saml2?SAMLRequest=fVLBctowFLzzFR7fbcuKEViD6dCQtsxQ8ATaQy8ZRX4GzdiSqyen7d%2FXckqTHIIuGj3t7nu70gJF23R81buzvoefPaCbBMHvttHIx6si7K3mRqBCrkULyJ3kh9XXLacx4Z01zkjThG9I1zkCEaxTRnvSZl2E%2B93ddv95s3tgtJ5NaUXTGwlZVuezjJCMkZoRklakJlU%2BzwUjuSd%2BB4uDRhEOkv4cBKU1T6oCuxs6FuGdOp1dbZpq7ILYw0ajE9oNDEJZlJKIZMeUcTrnNP%2FhUevBvNLCjbJn5zrkSdKYk9Jxq6Q1aGpndKM0xNK0CZPsZjZNaSSzdBZlMJtHecVo9MhSOp1DNux54uOgXrz8l9RHpSulT9cjenwGIf9yPJZRuT8cvcTqEtyt0di3YA9gn5SEb%2Ffbl3mVRu88hov%2FWKgE0TyI4Yk%2FCInFBTF4CJdjcgs%2FJR9DsstrQovkNfKF23Ef%2BmZdmkbJP2Pdr0%2FGtsK9bzWN07GiqqgeobzX2IFUtYIq%2FC%2Bzahrz69aCcMO7OttDGCTLyeR5mLd%2Fd%2FkX&RelayState=https%3A%2F%2Fcareers.insight.com%2Fhome"
+   "details": "careers page found, but its job system wasn't recognized https://login.microsoftonline.com/6c637512-c417-4e78-9d62-b61258e4b619/saml2?SAMLRequest=fVLLbtswELz7KwTd9SCjh0XYLtw4bQ24thC7PfQSUNTKJiCRKpdK27%2BvqNRNc6h5Ibicmd0ZcoG8a3u2HuxFPcL3AdDOPO9n1ypk09XSH4ximqNEpngHyKxgx%2FXnHaNhzHqjrRa69d%2BQbnM4IhgrtXKk7WbpH%2FYPu8PH7f4poXnVFPOYkzTNaZrVTQVNNU%2FoHckymhRQ8JzwFBzxKxgcNZb%2BKOnOnlca%2FSxrMPux49J%2FkOeLbXRbT10QB9gqtFzZkRHTLCBxECcnkrGUsjj75lCb0bxU3E6yF2t7ZFHU6rNUYSeF0agbq1UrFYRCd1Emsrs8JTQQCcmDBPJ5UNQZDaqM0HQOybgXkYuDOvHyT1LvpaqlOt%2BOqHoBIft0OpVBeTienMT6Gty9Vjh0YI5gnqWAL4%2B713mlQuc8hKv%2FkMsIUT%2Fx8YnfcYHLK2L04K%2Bm5BZuSjaFZFa3hBbRv8hXbs9c6NtNqVspfk11tz5o03H7f6skJFNF1kEzQdmgsAchGwm1%2F1dm3bb6x70Bbsd3tWYA34tWs9nLMG%2F%2F7uo3&RelayState=https%3A%2F%2Fcareers.insight.com%2Fhome"
   },
   {
    "company": "Zimmer Biomet",
@@ -4066,7 +4066,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "icims - auto (found on careers page)",
+   "job_system": "icims - auto (cached)",
    "details": "https://jobs.postholdings.com/careers-home"
   },
   {
@@ -4126,11 +4126,11 @@
   {
    "company": "APi Group",
    "rank": 459,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "no careers page reachable (https://careers.apigroupinc.com: HTTPError; https://jobs.apigroupinc.com: ConnectionError; https://www.apigroupinc.com/careers: HTTPError)"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": ""
   },
   {
    "company": "Roper Technologies",

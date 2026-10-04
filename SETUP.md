@@ -1,8 +1,8 @@
-# Fortune 500 Remote Marketing Job Bot — Setup Guide
+# Fortune 1000 Remote Marketing Job Bot — Setup Guide
 
-Every morning (about 8 AM Pacific) this bot:
+Every day at about 1 PM Pacific this bot:
 
-1. Searches the **own careers site** of every Fortune 500 company for Growth,
+1. Searches the **own careers site** of every Fortune 1000 company (plus a list of remote-friendly companies) for Growth,
    Lifecycle, Email, Field, and Demand Generation marketing roles. It never uses
    job boards.
 2. Keeps only:
@@ -34,8 +34,9 @@ Some companies have unusual careers sites the bot won't recognize. Those show
 up as **"Job system not recognized"** on the "Companies scanned" tab, with the
 careers page address. They aren't skipped silently.
 
-**The company list** (`f500_list.py`) comes from us500.com's 2026 Fortune 500
-list, which publishes 471 companies. Fortune's own complete list is behind its
+**The company list** (`f500_list.py` and `f1000_list.py`) comes from us500.com's
+2026 Fortune 1000 list, which publishes 954 public companies. Turn ranks 501-1000
+off with `INCLUDE_FORTUNE_1000 = False` in `job_bot.py`. Fortune's own complete list is behind its
 paywall. Berkshire Hathaway is left out on purpose: it's a holding company with
 no corporate hiring.
 
@@ -143,15 +144,21 @@ and click the pencil icon.
 | Search words sent to each careers site | `job_bot.py` → `SEARCH_TERMS` |
 | Which job titles count as a match | `job_bot.py` → `ROLE_PATTERNS` and `EXCLUDE_TITLES` |
 | Cities where hybrid roles are OK | `job_bot.py` → `HYBRID_OK_CITIES` |
-| When it runs | Twice a day (about 8 AM and 3 PM Pacific). The afternoon run only emails when there's something new. Change the `cron` lines in `.github/workflows/daily.yml` (times are UTC) |
+| When it runs | Once a day at about 1 PM Pacific. Change the `cron` lines and the 1 PM check in `.github/workflows/daily.yml` (times there are UTC) |
 | **Fit score** (your job levels, $120k minimum, favorite role types, keywords) | `job_bot.py` → the "Fit score" settings near the top |
 | Add or remove remote-friendly companies | `remote_companies.py` → one line per company: `Company|website` |
 | Fix a company the bot couldn't find | `companies.py` → add its careers page address to `CAREERS_URL_OVERRIDES` |
-| Add companies outside the Fortune 500 | `f500_list.py` → add a line `rank|Company|website` |
+| Add other companies | `remote_companies.py` → add a line `Company|website` |
 
-**Run time and daylight saving.** The schedule is set in UTC, so it runs at
-8:17 AM Pacific in summer and 7:17 AM in winter. GitHub sometimes starts
-scheduled runs a few minutes late.
+**Run time and daylight saving.** GitHub schedules are in UTC, so the workflow has
+two entries (20:03 and 21:03 UTC) and only the one that lands at 1 PM Pacific does
+any work; the other stops after a few seconds. GitHub sometimes starts scheduled
+runs a few minutes late.
+
+**Browser step.** Careers pages that only show their job system after the page's
+scripts run are opened in a real (headless) Chrome browser. This adds up to 20
+minutes on days with companies to retry (`BROWSER_MINUTES` in `job_bot.py`), and
+`USE_BROWSER = False` turns it off.
 
 **Hand-checked companies.** 21 companies have settings I confirmed by hand, so
 the bot doesn't need to discover them: CVS, Cigna, Cardinal Health, Nvidia,

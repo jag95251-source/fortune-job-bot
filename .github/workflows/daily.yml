@@ -2,11 +2,11 @@ name: Daily Job Scanner
 
 on:
   schedule:
-    # Morning run: 15:17 UTC = 8:17 AM Pacific (daylight time) / 7:17 AM (standard time). Always emails.
-    - cron: "17 15 * * *"
-    # Afternoon run: 22:17 UTC = 3:17 PM Pacific (daylight time) / 2:17 PM (standard time).
-    # Emails only when it finds something new.
-    - cron: "17 22 * * *"
+    # Once a day at about 1 PM Pacific. GitHub schedules use UTC and ignore daylight saving,
+    # so there are two entries (1 PM PDT = 20:00 UTC, 1 PM PST = 21:00 UTC) and the run
+    # below only continues for the one that lands at 1 PM Pacific.
+    - cron: "3 20 * * *"
+    - cron: "3 21 * * *"
   workflow_dispatch: # lets you run it any time from the Actions tab
 
 # never let two runs overlap (the second waits for the first to finish)
@@ -22,30 +22,48 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
+      - name: Only run at 1 PM Pacific
+        id: when
+        run: |
+          offset=$(TZ=America/Los_Angeles date +%z)   # -0700 in summer (PDT), -0800 in winter (PST)
+          sched="${{ github.event.schedule }}"
+          if [ "${{ github.event_name }}" != "schedule" ] \
+             || { [ "$sched" = "3 20 * * *" ] && [ "$offset" = "-0700" ]; } \
+             || { [ "$sched" = "3 21 * * *" ] && [ "$offset" = "-0800" ]; }; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=false" >> "$GITHUB_OUTPUT"; echo "This is the other half of the daylight-saving pair - skipping."
+          fi
+
       - name: Get the code
+        if: steps.when.outputs.go == 'true'
         uses: actions/checkout@v4
 
       - name: Set up Python
+        if: steps.when.outputs.go == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
       - name: Install dependencies
+        if: steps.when.outputs.go == 'true'
         run: pip install -r requirements.txt
 
       - name: Install the browser (used to read careers pages that need one)
+        if: steps.when.outputs.go == 'true'
         run: python -m playwright install --with-deps chromium
 
       - name: Run the scanner
+        if: steps.when.outputs.go == 'true'
         env:
           EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
           EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
-          SEND_IF_NOTHING_NEW: ${{ github.event.schedule == '17 22 * * *' && 'false' || 'true' }}
+          SEND_IF_NOTHING_NEW: "true"
         run: python job_bot.py
 
       - name: Save what the bot learned (jobs already sent, where each company's job system is)
-        if: always()
+        if: always() && steps.when.outputs.go == 'true'
         run: |
           git config user.name "job-bot"
           git config user.email "job-bot@users.noreply.github.com"
@@ -55,7 +73,7 @@ jobs:
           git push
 
       - name: Keep a copy of today's spreadsheet
-        if: always()
+        if: always() && steps.when.outputs.go == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: job-spreadsheet

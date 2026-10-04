@@ -1,5 +1,5 @@
 """
-Daily Fortune 500 remote marketing job scanner.
+Daily Fortune 1000 remote marketing job scanner.
 
 Searches each company's OWN careers system (see companies.py) for Growth,
 Lifecycle, Email, Field and Demand Generation marketing roles and keeps:
@@ -38,6 +38,7 @@ from openpyxl.utils import get_column_letter
 
 from companies import COMPANIES, NOT_YET_AUTOMATED, CAREERS_URL_OVERRIDES
 from f500_list import load_f500
+from f1000_list import load_f1000_rest
 from remote_companies import load_remote_companies
 import discover as disc
 
@@ -137,7 +138,7 @@ MINUS_KEYWORDS = ["commission only", "commission-only", "door-to-door", "1099", 
 #   "fit"          Fit score 1-10 (see the Fit score settings above)
 #   "fit_why"      Short reasons for the fit score
 #   "company"      Company name
-#   "rank"         Fortune 500 rank ("Remote list" for the remote-friendly companies)
+#   "rank"         Fortune rank ("Remote list" for the remote-friendly companies)
 #   "title"        Job title
 #   "role_type"    Lifecycle / Growth / Email / Field / Demand Gen
 #   "work_setup"   Remote / Hybrid
@@ -177,7 +178,10 @@ HEADERS = {
 PARALLEL_COMPANIES = 12   # how many companies to scan at the same time
 REDISCOVER_DAYS = 14      # how often to re-check where each company's job system lives
 RETRY_UNKNOWN_DAYS = 3    # how often to retry companies whose job system wasn't found
-DISCOVERY_VERSION = 5     # bump when discovery improves, so unknown companies are retried at once
+INCLUDE_FORTUNE_1000 = True   # also search Fortune ranks 501-1000 (set False for just the Fortune 500)
+USE_BROWSER = True        # open hard careers pages in a real browser to find their job system
+BROWSER_MINUTES = 20      # time limit for the browser step each run (the rest wait for the next run)
+DISCOVERY_VERSION = 6     # bump when discovery improves, so unknown companies are retried at once
 
 HERE = Path(__file__).resolve().parent
 SEEN_FILE = HERE / "seen_jobs.json"
@@ -927,7 +931,7 @@ COLUMN_DEFS = {
     "fit": ("Fit (1-10)", 9, lambda j, s: j.get("fit", "")),
     "fit_why": ("Why this fit score", 40, lambda j, s: j.get("fit_why", "")),
     "company": ("Company", 26, lambda j, s: j["company"]),
-    "rank": ("F500 Rank", 10, lambda j, s: rank_label(j["rank"])),
+    "rank": ("Fortune Rank", 10, lambda j, s: rank_label(j["rank"])),
     "title": ("Job title", 46, lambda j, s: j["title"]),
     "role_type": ("Role type", 12, lambda j, s: j["category"]),
     "work_setup": ("Work setup", 20, lambda j, s: j["work_setup"]),
@@ -984,7 +988,7 @@ def build_excel(new_jobs, all_kept, log, seen, today):
     write_sheet(wb.create_sheet("All current matches"), all_kept, seen)
 
     wl = wb.create_sheet("Companies scanned")
-    for i, (h, w) in enumerate([("Company", 28), ("F500 Rank", 10), ("Status", 22),
+    for i, (h, w) in enumerate([("Company", 28), ("Fortune Rank", 10), ("Status", 22),
                                 ("Matches kept", 13), ("Role matches (any setup)", 14),
                                 ("Job system", 30), ("Details / careers page", 70)], 1):
         cell = wl.cell(row=1, column=i, value=h)
@@ -1059,11 +1063,11 @@ def send_email(path, new_jobs, all_kept, failed, today, ok=0, total=0):
 # ---------------------------------------------------------------------------
 
 def build_company_list():
-    """All Fortune 500 companies, using hand-checked settings where we have them."""
+    """All Fortune 1000 companies plus the remote-friendly list, using hand-checked settings where we have them."""
     explicit = {c["rank"]: c for c in COMPANIES}
     skip = {rank: why for _, rank, why in NOT_YET_AUTOMATED}
     out = []
-    f500 = load_f500()
+    f500 = load_f500() + (load_f1000_rest() if INCLUDE_FORTUNE_1000 else [])
     known = {f["domain"].lower().removeprefix("www.") for f in f500}
     extra = [r for r in load_remote_companies() if r["domain"].lower() not in known]
     for f in f500 + extra:
@@ -1120,6 +1124,41 @@ def process(c, cache, today):
                 f"{type(e).__name__}: {e}"[:300]], [], True
 
 
+def browser_pass(companies, cache, today, log, failed):
+    """Retry companies discovered today without success, using a real browser. Returns kept jobs."""
+    import browser_discover as bd
+    if not bd.available():
+        print("(browser discovery skipped: playwright isn't installed)")
+        return []
+    by_key = {f"{c['rank']}|{c['name']}": c for c in companies if c["type"] == "auto"}
+    todo = []
+    for key, c in by_key.items():
+        hit = cache.get(key) or {}
+        if not hit.get("config") and hit.get("date") == today and not hit.get("browser"):
+            todo.append((c, hit.get("careers_url", "")))
+    if not todo:
+        return []
+    print(f"Opening {len(todo)} careers pages in a browser...", flush=True)
+    rows = {(r[1], r[0]): i for i, r in enumerate(log)}
+    kept_jobs = []
+    for c, cfg, url, reason in bd.discover_many(todo, get, minutes=BROWSER_MINUTES):
+        key = f"{c['rank']}|{c['name']}"
+        cache[key].update({"browser": True, "careers_url": url or cache[key].get("careers_url", "")})
+        if not cfg:
+            cache[key]["reason"] = reason
+            continue
+        cache[key].update({"config": cfg, "reason": reason, "failed": False})
+        row, kept, bad = process(c, cache, today)
+        i = rows.get((c["rank"], c["name"]))
+        if i is not None:
+            log[i] = row
+        if not bad and c["name"] in failed:
+            failed.remove(c["name"])
+        kept_jobs += kept
+        print(f"  {c['name']}: {row[2]} ({row[3]} kept)", flush=True)
+    return kept_jobs
+
+
 def run(companies=None, send=True):
     today = dt.date.today().isoformat()
     companies = companies if companies is not None else build_company_list()
@@ -1141,6 +1180,10 @@ def run(companies=None, send=True):
             if bad:
                 failed.append(c["name"])
             print(f"[{n}/{len(companies)}] {row[0]}: {row[2]} ({row[3]} kept)", flush=True)
+
+    # Second chance: open careers pages whose job system wasn't found in a real browser
+    if USE_BROWSER:
+        all_jobs += browser_pass(companies, cache, today, log, failed)
 
     disc.save_cache(DISCOVERED_FILE, cache)
     log.sort(key=lambda r: r[1])

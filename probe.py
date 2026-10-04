@@ -33,7 +33,7 @@ def do_discover(names):
     items = [(c, (cache.get(f"{c['rank']}|{c['name']}") or {}).get("careers_url") or c.get("careers_url", ""))
              for c in todo]
     results, started = [], time.time()
-    for c, cfg, url, reason in bd.discover_many(items, jb.get):
+    for c, cfg, url, reason in bd.discover_many(items, jb.get, minutes=45):
         row = {"rank": c["rank"], "name": c["name"], "domain": c["domain"], "config": cfg, "careers_url": url,
                "reason": reason, "hosts": bd.last_hosts.get(c["name"], [])[:40]}
         if cfg:

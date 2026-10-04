@@ -11,6 +11,7 @@ cached, so it adds a few minutes to a run at most.
 """
 
 import re
+import time
 from urllib.parse import urlparse
 
 import discover as disc
@@ -127,18 +128,35 @@ def discover_one(ctx, company, careers_url, get):
             pass
 
 
-def discover_many(items, get, log=print):
-    """items: list of (company, careers_url). Yields (company, settings, careers_url, reason)."""
+def _worker(items, get, deadline, log, out):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--disable-blink-features=AutomationControlled"])
         ctx = browser.new_context(user_agent=UA, locale="en-US", viewport={"width": 1366, "height": 900})
         ctx.set_default_timeout(PAGE_TIMEOUT_MS)
-        for n, (company, careers_url) in enumerate(items, 1):
+        for company, careers_url in items:
+            if time.time() > deadline:
+                break   # out of time this run; these companies are tried again next run
             try:
                 cfg, url, reason = discover_one(ctx, company, careers_url, get)
             except Exception as e:
                 cfg, url, reason = None, careers_url, f"browser error: {type(e).__name__}"
-            log(f"  browser [{n}/{len(items)}] {company['name']}: {cfg['type'] if cfg else 'not found'}")
-            yield company, cfg, url, reason
+            log(f"  browser: {company['name']}: {cfg['type'] if cfg else 'not found'}")
+            out.append((company, cfg, url, reason))
         browser.close()
+
+
+def discover_many(items, get, workers=4, minutes=20, log=print):
+    """items: list of (company, careers_url). Returns [(company, settings, careers_url, reason)].
+    Runs a few browsers side by side, and stops starting new companies after `minutes`."""
+    from concurrent.futures import ThreadPoolExecutor
+    deadline = time.time() + minutes * 60
+    out = []
+    chunks = [items[i::workers] for i in range(workers)]
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for f in [pool.submit(_worker, ch, get, deadline, log, out) for ch in chunks if ch]:
+            try:
+                f.result()
+            except Exception as e:
+                log(f"  browser worker stopped: {type(e).__name__}: {e}")
+    return out

@@ -45,7 +45,7 @@
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "104|Best Buy": {
   "careers_url": "https://careers.bestbuy.com/bby",
@@ -53,7 +53,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "105|Salesforce": {
   "careers_url": "https://www.salesforce.com/company/careers/?bc=OTH",
@@ -83,16 +83,16 @@
  "107|Honeywell": {
   "careers_url": "https://careers.honeywell.com/en/sites/Honeywell",
   "config": {
-   "host": "https://careers.honeywell.com",
+   "host": "https://ibqbjb.fa.ocs.oraclecloud.com",
    "public_job_base": "https://careers.honeywell.com/en/sites/Honeywell/job/",
    "site_number": "CX_1",
    "site_path": "Honeywell",
    "type": "oracle"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "108|Philip Morris International": {
   "careers_url": "https://www.pmi.com/careers/overview",
@@ -100,7 +100,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "109|CBRE Group": {
   "careers_url": "https://careers.cbre.com/",
@@ -108,7 +108,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "10|Cencora": {
   "careers_url": "https://careers.cencora.com/us/en",
@@ -140,7 +140,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.dow.com: ConnectionError; https://jobs.dow.com: SSLError; https://www.dow.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "112|US Foods": {
   "careers_url": "https://careers.usfoods.com/us/en",
@@ -156,15 +156,11 @@
  },
  "113|Mondelez International": {
   "careers_url": "https://www.mondelezinternational.com:443/careers/",
-  "config": {
-   "domain": "mondelezinternational.com:443",
-   "host": "https://www.mondelezinternational.com:443",
-   "type": "pcsx"
-  },
+  "config": null,
   "date": "2026-10-04",
-  "failed": true,
-  "reason": "found on careers page",
-  "v": 2
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 3
  },
  "114|Lithia Motors": {
   "careers_url": "",
@@ -172,7 +168,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.lithia.com: ConnectionError; https://jobs.lithia.com: ConnectionError; https://www.lithia.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "115|GE Vernova": {
   "careers_url": "https://careers.gevernova.com/",
@@ -213,14 +209,14 @@
  "118|Starbucks": {
   "careers_url": "https://careers.starbucks.com/",
   "config": {
-   "domain": "starbucks.com",
-   "host": "https://careers.starbucks.com",
+   "domain": "eightfold.ai",
+   "host": "https://starbucks.eightfold.ai",
    "type": "pcsx"
   },
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "119|World Kinect": {
   "careers_url": "https://www.worldfuel.com/careers/",
@@ -253,9 +249,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "122|Coupang": {
   "careers_url": "",
@@ -286,7 +282,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "125|Lennar": {
   "careers_url": "https://careers.lennar.com/",
@@ -294,7 +290,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "126|PNC Financial Services": {
   "careers_url": "https://careers.pnc.com/global/en",
@@ -314,7 +310,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "128|Oneok": {
   "careers_url": "https://www.oneok.com/careers",
@@ -331,14 +327,14 @@
  "129|PayPal": {
   "careers_url": "https://careers.pypl.com/home/",
   "config": {
-   "domain": "pypl.com",
-   "host": "https://careers.pypl.com",
+   "domain": "eightfold.ai",
+   "host": "https://paypal.eightfold.ai",
    "type": "pcsx"
   },
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "130|Mastercard": {
   "careers_url": "https://careers.mastercard.com/us/en/",
@@ -380,7 +376,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.penskeautomotive.com: ConnectionError; https://jobs.penskeautomotive.com: ConnectionError; https://www.penskeautomotive.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "134|Duke Energy": {
   "careers_url": "https://www.duke-energy.com/our-company/careers",
@@ -400,7 +396,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "136|Ferguson Enterprises": {
   "careers_url": "https://www.ferguson.com/content/corporate-information/careers/",
@@ -428,14 +424,11 @@
  },
  "138|NRG Energy": {
   "careers_url": "https://www.nrg.com/en/about/careers",
-  "config": {
-   "host": "https://career4.successfactors.com",
-   "type": "rmk"
-  },
+  "config": null,
   "date": "2026-10-04",
-  "failed": true,
-  "reason": "found 2 click in",
-  "v": 2
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 3
  },
  "139|Truist Financial": {
   "careers_url": "https://careers.truist.com/us/en",
@@ -537,7 +530,7 @@
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "147|Paccar": {
   "careers_url": "https://jobs.paccar.com/",
@@ -673,7 +666,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "159|McDonald's": {
   "careers_url": "https://jobs.mcdonalds.com/",
@@ -772,9 +765,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "168|Waste Management": {
   "careers_url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers",
@@ -843,7 +836,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "174|PG&E": {
   "careers_url": "https://careers.pge.com/",
@@ -873,7 +866,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "177|Genuine Parts": {
   "careers_url": "https://jobs.genpt.com/",
@@ -895,9 +888,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "179|BlackRock": {
   "careers_url": "https://careers.blackrock.com/",
@@ -905,7 +898,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "17|Meta Platforms": {
   "careers_url": "",
@@ -913,7 +906,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://www.metacareers.com/jobs: HTTPError; https://metacareers.com: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "180|Block": {
   "careers_url": "https://block.xyz/careers/jobs",
@@ -935,7 +928,7 @@
    "type": "phenom"
   },
   "date": "2026-10-02",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page"
  },
  "182|Reinsurance Group of America": {
@@ -968,7 +961,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.wesco.com: ConnectionError; https://jobs.wesco.com: ConnectionError; https://www.wesco.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "185|Lear": {
   "careers_url": "https://jobs.lear.com/",
@@ -986,7 +979,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "187|Amphenol": {
   "careers_url": "",
@@ -994,7 +987,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.amphenol.com: ConnectionError; https://jobs.amphenol.com: ConnectionError; https://www.amphenol.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "188|Ross Stores": {
   "careers_url": "https://careers.rossstores.com/",
@@ -1024,7 +1017,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "191|State Street": {
   "careers_url": "https://careers.statestreet.com/global/en",
@@ -1056,7 +1049,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.group1auto.com: ConnectionError; https://jobs.group1auto.com: ConnectionError; https://www.group1auto.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "194|CDW": {
   "careers_url": "https://www.cdw.com/",
@@ -1087,13 +1080,15 @@
  "196|Halliburton": {
   "careers_url": "https://careers.halliburton.com/",
   "config": {
-   "host": "https://career4.successfactors.com",
-   "type": "rmk"
+   "host": "https://careers.halliburton.com",
+   "lang_prefix": "",
+   "org_id": "543",
+   "type": "talentbrew"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found 1 click in",
-  "v": 2
+  "v": 3
  },
  "197|Super Micro Computer": {
   "careers_url": "https://jobs.supermicro.com/",
@@ -1123,7 +1118,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "200|Becton Dickinson": {
   "careers_url": "https://jobs.bd.com/en",
@@ -1192,7 +1187,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "206|GE HealthCare": {
   "careers_url": "https://careers.gehealthcare.com/global/en",
@@ -1212,7 +1207,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "208|Colgate-Palmolive": {
   "careers_url": "",
@@ -1220,7 +1215,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.colgatepalmolive.com: ConnectionError; https://jobs.colgatepalmolive.com: ConnectionError; https://www.colgatepalmolive.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "209|Carvana": {
   "careers_url": "https://www.carvana.com/careers",
@@ -1237,14 +1232,14 @@
   "careers_url": "https://careers.bankofamerica.com/en-us",
   "config": {
    "host": "https://ghr.wd1.myworkdayjobs.com",
-   "site": "en-us",
+   "site": "lateral-us",
    "tenant": "ghr",
    "type": "workday"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "210|Altria Group": {
   "careers_url": "https://careers.altria.com/",
@@ -1284,7 +1279,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.parker.com: ConnectionError; https://jobs.parker.com: ConnectionError; https://www.parker.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "214|Kimberly-Clark": {
   "careers_url": "https://careers.kimberly-clark.com/",
@@ -1292,7 +1287,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "215|General Mills": {
   "careers_url": "https://www.careers.generalmills.com/",
@@ -1308,14 +1303,11 @@
  },
  "216|Edison International": {
   "careers_url": "https://www.edisoncareers.com",
-  "config": {
-   "host": "https://career8.successfactors.com",
-   "type": "rmk"
-  },
+  "config": null,
   "date": "2026-10-04",
-  "failed": true,
-  "reason": "found 1 click in",
-  "v": 2
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 3
  },
  "217|AutoZone": {
   "careers_url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1",
@@ -1360,7 +1352,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "221|Global Partners": {
   "careers_url": "https://careers.globalp.com/",
@@ -1380,7 +1372,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "223|Corebridge Financial": {
   "careers_url": "https://www.corebridgefinancial.com/careers",
@@ -1449,7 +1441,7 @@
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "229|Emerson Electric": {
   "careers_url": "https://www.emerson.com/en/corporate/careers",
@@ -1481,7 +1473,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.asburyauto.com: ConnectionError; https://jobs.asburyauto.com: ConnectionError; https://www.asburyauto.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "231|ManpowerGroup": {
   "careers_url": "https://www.manpowergroup.com/careers",
@@ -1489,7 +1481,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "232|W.W. Grainger": {
   "careers_url": "https://jobs.grainger.com/",
@@ -1528,16 +1520,16 @@
  "235|Texas Instruments": {
   "careers_url": "https://careers.ti.com/en/sites/CX",
   "config": {
-   "host": "https://careers.ti.com",
+   "host": "https://edbz.fa.us2.oraclecloud.com",
    "public_job_base": "https://careers.ti.com/en/sites/CX/job/",
-   "site_number": "CX_1",
+   "site_number": "CX",
    "site_path": "CX",
    "type": "oracle"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "236|MGM Resorts International": {
   "careers_url": "https://careers.mgmresorts.com/",
@@ -1545,19 +1537,19 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "237|Corteva": {
   "careers_url": "https://careers.corteva.com/",
   "config": {
    "domain": "corteva.com",
-   "host": "https://careers.corteva.com",
+   "host": "https://apply.corteva.com",
    "type": "pcsx"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "238|Universal Health Services": {
   "careers_url": "https://jobs.uhs.com/careers/",
@@ -1566,9 +1558,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "239|PulteGroup": {
   "careers_url": "https://pultegroupinc.com/careers/opportunities/default.aspx",
@@ -1588,7 +1580,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "241|Dick's Sporting Goods": {
   "careers_url": "https://www.dickssportinggoods.jobs",
@@ -1644,7 +1636,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.targaresources.com: ConnectionError; https://jobs.targaresources.com: ConnectionError; https://www.targaresources.com/careers: ReadTimeout)",
-  "v": 2
+  "v": 3
  },
  "246|Murphy USA": {
   "careers_url": "https://jobs.murphyusa.com/murphyusa/jobs",
@@ -1652,7 +1644,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "247|LPL Financial": {
   "careers_url": "https://career.lpl.com/",
@@ -1675,7 +1667,7 @@
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "249|Kinder Morgan": {
   "careers_url": "https://careers.kindermorgan.com/careers-home/",
@@ -1684,9 +1676,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "24|Citigroup": {
   "careers_url": "https://jobs.citi.com/",
@@ -1706,19 +1698,19 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "251|Keurig Dr Pepper": {
   "careers_url": "https://careers.keurigdrpepper.com/en",
   "config": {
    "domain": "keurigdrpepper.com",
-   "host": "https://careers.keurigdrpepper.com",
+   "host": "https://apply.keurigdrpepper.com",
    "type": "pcsx"
   },
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "252|Republic Services": {
   "careers_url": "https://jobs.republicservices.com/us/en",
@@ -1784,7 +1776,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "258|C.H. Robinson": {
   "careers_url": "https://www.chrobinson.com/en-us/about-us/careers/",
@@ -1850,7 +1842,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.caseys.com: ConnectionError; https://jobs.caseys.com: ConnectionError; https://www.caseys.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "264|Raymond James Financial": {
   "careers_url": "",
@@ -1893,7 +1885,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.corning.com: ConnectionError; https://jobs.corning.com: HTTPError; https://www.corning.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "268|Principal Financial": {
   "careers_url": "https://careers.principal.com/careers-home",
@@ -1902,9 +1894,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "269|Kohl's": {
   "careers_url": "https://careers.kohls.com/",
@@ -1924,7 +1916,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.tractorsupply.com: ConnectionError; https://jobs.tractorsupply.com: ConnectionError; https://www.tractorsupply.com/careers: ReadTimeout)",
-  "v": 2
+  "v": 3
  },
  "271|Whirlpool": {
   "careers_url": "https://www.whirlpoolcorp.com/",
@@ -1932,7 +1924,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "272|Fluor": {
   "careers_url": "https://careers.fluor.com/careers",
@@ -2009,7 +2001,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.stanleyblackanddecker.com: ConnectionError; https://jobs.stanleyblackanddecker.com: ConnectionError; https://www.stanleyblackanddecker.com/careers: ReadTimeout)",
-  "v": 2
+  "v": 3
  },
  "279|Kenvue": {
   "careers_url": "https://jobs.kenvue.com/",
@@ -2026,16 +2018,16 @@
  "27|Kroger": {
   "careers_url": "https://www.krogerfamilycareers.com/en/sites/CX_2001",
   "config": {
-   "host": "https://www.krogerfamilycareers.com",
+   "host": "https://eluq.fa.us2.oraclecloud.com",
    "public_job_base": "https://www.krogerfamilycareers.com/en/sites/CX_2001/job/",
    "site_number": "CX_2001",
    "site_path": "CX_2001",
    "type": "oracle"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "280|Kyndryl": {
   "careers_url": "https://www.kyndryl.com/us/en/careers",
@@ -2055,7 +2047,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.diamondbackenergy.com: ConnectionError; https://jobs.diamondbackenergy.com: ConnectionError; https://www.diamondbackenergy.com/careers: ReadTimeout)",
-  "v": 2
+  "v": 3
  },
  "282|EchoStar": {
   "careers_url": "https://jobs.echostar.com/jobs",
@@ -2075,7 +2067,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "284|Expedia Group": {
   "careers_url": "https://careers.expediagroup.com/",
@@ -2098,7 +2090,7 @@
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "286|Xcel Energy": {
   "careers_url": "https://jobs.xcelenergy.com/",
@@ -2118,7 +2110,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "288|First Citizens BancShares": {
   "careers_url": "https://jobs.firstcitizens.com/",
@@ -2127,9 +2119,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "289|Blackstone": {
   "careers_url": "https://www.blackstone.com/careers/careers-blackstone/",
@@ -2161,7 +2153,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.otis.com: ConnectionError; https://jobs.otis.com: ConnectionError; https://www.otis.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "292|Amentum": {
   "careers_url": "https://www.amentumcareers.com/",
@@ -2244,9 +2236,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "299|Reliance": {
   "careers_url": "https://careers.reliance.com/",
@@ -2275,7 +2267,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "300|Alaska Air Group": {
   "careers_url": "https://careers.alaskaair.com/",
@@ -2294,7 +2286,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "302|CSX": {
   "careers_url": "https://www.csx.com/index.cfm/working-at-csx/",
@@ -2339,9 +2331,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "306|Venture Global": {
   "careers_url": "https://ventureglobal.com",
@@ -2349,7 +2341,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "307|DoorDash": {
   "careers_url": "",
@@ -2357,7 +2349,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.doordash.com: HTTPError; https://jobs.doordash.com: ConnectionError; https://www.doordash.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "308|Sempra": {
   "careers_url": "https://sempra.com/careers",
@@ -2365,7 +2357,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "309|DaVita": {
   "careers_url": "https://careers.davita.com/",
@@ -2385,7 +2377,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.marathonpetroleum.com: ConnectionError; https://jobs.marathonpetroleum.com: HTTPError; https://www.marathonpetroleum.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "310|Eversource Energy": {
   "careers_url": "https://jobs.eversource.com/",
@@ -2393,7 +2385,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "311|ServiceNow": {
   "careers_url": "https://careers.servicenow.com/",
@@ -2401,7 +2393,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "312|M&T Bank": {
   "careers_url": "https://www.mtb.com/careers",
@@ -2488,7 +2480,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "31|StoneX Group": {
   "careers_url": "",
@@ -2496,7 +2488,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.stonex.com: ConnectionError; https://jobs.stonex.com: ConnectionError; https://www.stonex.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "320|DXC Technology": {
   "careers_url": "https://careers.dxc.com/",
@@ -2564,7 +2556,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "326|Chewy": {
   "careers_url": "https://careers.chewy.com/us/en",
@@ -2584,7 +2576,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "328|Huntington Bancshares": {
   "careers_url": "https://huntington-careers.com/",
@@ -2592,7 +2584,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "329|Huntington Ingalls Industries": {
   "careers_url": "https://www.hii.com/careers",
@@ -2600,7 +2592,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "330|Wayfair": {
   "careers_url": "",
@@ -2608,7 +2600,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.wayfair.com: ConnectionError; https://jobs.wayfair.com: ConnectionError; https://www.wayfair.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "331|Lumen Technologies": {
   "careers_url": "https://careers.lumen.com/careers",
@@ -2629,9 +2621,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "333|Crown Holdings": {
   "careers_url": "https://www.crowncork.com/careers",
@@ -2662,7 +2654,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "336|Norfolk Southern": {
   "careers_url": "https://www.norfolksouthern.com/careers",
@@ -2725,7 +2717,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "342|Citizens Financial Group": {
   "careers_url": "https://jobs.citizensbank.com/",
@@ -2780,7 +2772,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "347|Vertex Pharmaceuticals": {
   "careers_url": "",
@@ -2788,7 +2780,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.vrtx.com: HTTPError; https://jobs.vrtx.com: ConnectTimeout; https://www.vrtx.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "348|J.B. Hunt Transport Services": {
   "careers_url": "https://careers.jbhunt.com/",
@@ -2857,19 +2849,18 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "353|Oscar Health": {
   "careers_url": "https://oscarhealth.com/careers",
   "config": {
-   "domain": "oscarhealth.com",
-   "host": "https://oscarhealth.com",
-   "type": "pcsx"
+   "token": "oscar",
+   "type": "greenhouse"
   },
   "date": "2026-10-04",
-  "failed": true,
-  "reason": "found 1 click in",
-  "v": 2
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 3
  },
  "354|Hershey": {
   "careers_url": "https://careers.thehersheycompany.com/",
@@ -2899,7 +2890,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "357|Avis Budget Group": {
   "careers_url": "https://careers.avisbudgetgroup.com/home",
@@ -2907,7 +2898,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "358|Conagra Brands": {
   "careers_url": "https://careers.conagrabrands.com/us/en",
@@ -2939,7 +2930,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "360|Burlington Stores": {
   "careers_url": "https://www.burlington.com/careers",
@@ -3006,7 +2997,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "366|Molson Coors Beverage": {
   "careers_url": "https://careers.molsoncoors.com/us/en",
@@ -3037,7 +3028,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "369|Expeditors International": {
   "careers_url": "https://www.expeditors.com/careers",
@@ -3045,7 +3036,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "370|Quest Diagnostics": {
   "careers_url": "https://careers.questdiagnostics.com/",
@@ -3090,7 +3081,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "374|Toll Brothers": {
   "careers_url": "https://www.tollbrothers.com/",
@@ -3098,7 +3089,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "375|International Flavors & Fragrances": {
   "careers_url": "",
@@ -3117,7 +3108,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "377|Jefferies Financial Group": {
   "careers_url": "https://www.jefferies.com/careers/",
@@ -3125,7 +3116,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "378|Autoliv": {
   "careers_url": "https://www.autoliv.com/careers",
@@ -3133,7 +3124,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "379|Mohawk Industries": {
   "careers_url": "https://careers.mohawkind.com/",
@@ -3151,7 +3142,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "380|Delek US Holdings": {
   "careers_url": "https://jobs.delekus.com/",
@@ -3193,7 +3184,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "384|NVR": {
   "careers_url": "https://www.nvrinc.com/",
@@ -3201,7 +3192,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "385|Interactive Brokers Group": {
   "careers_url": "https://www.interactivebrokers.com/en/general/about/careers-splash.php",
@@ -3209,7 +3200,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "386|Oshkosh": {
   "careers_url": "https://careers.oshkoshcorp.com/us/en",
@@ -3263,7 +3254,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "390|Global Payments": {
   "careers_url": "",
@@ -3271,7 +3262,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.globalpayments.com: ConnectionError; https://jobs.globalpayments.com: HTTPError; https://www.globalpayments.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "391|Constellation Brands": {
   "careers_url": "https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers",
@@ -3301,7 +3292,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "394|Dana": {
   "careers_url": "https://jobs.dana.com/",
@@ -3331,7 +3322,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "397|Concentrix": {
   "careers_url": "https://jobs.concentrix.com/",
@@ -3373,7 +3364,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "3|UnitedHealth Group": {
   "careers_url": "https://careers.unitedhealthgroup.com/search-jobs",
@@ -3393,7 +3384,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.seaboardcorp.com: ConnectionError; https://jobs.seaboardcorp.com: ConnectionError; https://www.seaboardcorp.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "401|Icahn Enterprises": {
   "careers_url": "",
@@ -3401,7 +3392,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.ielp.com: ConnectionError; https://jobs.ielp.com: ConnectionError; https://www.ielp.com/careers: ReadTimeout)",
-  "v": 2
+  "v": 3
  },
  "402|Regions Financial": {
   "careers_url": "https://careers.regions.com/us/en",
@@ -3421,7 +3412,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "404|Workday": {
   "careers_url": "https://www.workday.com/en-us/company/careers/overview.html",
@@ -3441,7 +3432,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "406|Western Digital": {
   "careers_url": "https://www.westerndigital.com/careers",
@@ -3531,7 +3522,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "414|Comfort Systems USA": {
   "careers_url": "https://comfortsystemsusa.com/careers/",
@@ -3562,9 +3553,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "417|Xylem": {
   "careers_url": "https://www.xylem.com/en-us/careers/",
@@ -3584,7 +3575,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.arista.com: ConnectionError; https://jobs.arista.com: HTTPError; https://www.arista.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "419|Packaging Corp. of America": {
   "careers_url": "https://careers.packagingcorp.com/",
@@ -3592,7 +3583,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "420|PVH": {
   "careers_url": "https://careers.pvh.com/us/en",
@@ -3624,7 +3615,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "423|TransDigm Group": {
   "careers_url": "https://www.transdigm.com/",
@@ -3632,7 +3623,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "424|Sprouts Farmers Market": {
   "careers_url": "https://jobs.sprouts.com/jobs",
@@ -3641,9 +3632,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "425|Prologis": {
   "careers_url": "https://www.prologis.com/about/careers",
@@ -3663,7 +3654,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "427|Eastman Chemical": {
   "careers_url": "https://jobs.eastman.com/",
@@ -3681,7 +3672,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.abm.com: ConnectionError; https://jobs.abm.com: ConnectionError; https://www.abm.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "429|NOV": {
   "careers_url": "https://www.nov.com/careers",
@@ -3701,7 +3692,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.tesla.com: ConnectionError; https://jobs.tesla.com: ConnectionError; https://www.tesla.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "430|J.M. Smucker": {
   "careers_url": "https://www.jmsmucker.com/careers",
@@ -3729,13 +3720,13 @@
   "careers_url": "https://careers.caci.com/",
   "config": {
    "domain": "caci.com",
-   "host": "https://careers.caci.com",
+   "host": "https://searchcareers.caci.com",
    "type": "pcsx"
   },
   "date": "2026-10-04",
-  "failed": true,
-  "reason": "found on careers page",
-  "v": 2
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 3
  },
  "433|Graphic Packaging": {
   "careers_url": "https://careers.graphicpkg.com/",
@@ -3743,7 +3734,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "434|Advance Auto Parts": {
   "careers_url": "https://jobs.advanceautoparts.com/us/en",
@@ -3763,7 +3754,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "436|Sirius XM Holdings": {
   "careers_url": "https://careers.siriusxm.com/careers/",
@@ -3793,7 +3784,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "439|Ameren": {
   "careers_url": "https://www.ameren.com/career",
@@ -3850,7 +3841,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.monsterbevcorp.com: ConnectionError; https://jobs.monsterbevcorp.com: ConnectionError; https://www.monsterbevcorp.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "443|Nasdaq": {
   "careers_url": "https://www.nasdaq.com/about/careers",
@@ -3877,12 +3868,12 @@
   "reason": "found on careers page"
  },
  "445|Insight Enterprises": {
-  "careers_url": "https://login.microsoftonline.com/6c637512-c417-4e78-9d62-b61258e4b619/saml2?SAMLRequest=fVJNc9sgFLz7V2h01wcIyTZjuePESesZ19bETg69ZAhCNjMIVB5K239fodRNc6i5MDx2971dWABrVUdXvTvrB%2FG9F%2BAmQfCzVRroeFWGvdXUMJBANWsFUMfpYfV1S3Gc0s4aZ7hR4QfSdQ4DENZJoz1psy7D%2Fe5uu%2F%2B82T1jghgpCoKbtGnyps5yhFhWpAjjZoamZJblPEOEe%2BKTsDBolOEg6c9BUFnzKmthd0PHMryTp7NrjKrHLgC92GhwTLuBkeIiQmmUkiMqaDqnKP3mUevBvNTMjbJn5zqgSaLMSeq4ldwaMI0zWkktYm7apOBFNs0RjjhB04iI6Sya1wWOXgqE85kgwz5PfBzYi1d%2FkrqRupb6dD2ilzcQ0C%2FHYxVV%2B8PRS6wuwd0aDX0r7EHYV8nF48P2fV6pwTuPxcV%2FzGQCYJ7Z8MSfGIfyghg8hMsxuYWfko4h2eU1oUXyL%2FKd21Ef%2BmZdGSX5r7Hu172xLXP%2Ft4piNFZkHTUjlPYaOsFlI0Ud%2FpVZKWV%2B3FrB3PCuzvYiDJLlZPI2zMe%2Fu%2FwN&RelayState=https%3A%2F%2Fcareers.insight.com%2Fhome",
+  "careers_url": "https://login.microsoftonline.com/6c637512-c417-4e78-9d62-b61258e4b619/saml2?SAMLRequest=fVLBctowFLzzFR7fbcuKEViD6dCQtsxQ8ATaQy8ZRX4GzdiSqyen7d%2FXckqTHIIuGj3t7nu70gJF23R81buzvoefPaCbBMHvttHIx6si7K3mRqBCrkULyJ3kh9XXLacx4Z01zkjThG9I1zkCEaxTRnvSZl2E%2B93ddv95s3tgtJ5NaUXTGwlZVuezjJCMkZoRklakJlU%2BzwUjuSd%2BB4uDRhEOkv4cBKU1T6oCuxs6FuGdOp1dbZpq7ILYw0ajE9oNDEJZlJKIZMeUcTrnNP%2FhUevBvNLCjbJn5zrkSdKYk9Jxq6Q1aGpndKM0xNK0CZPsZjZNaSSzdBZlMJtHecVo9MhSOp1DNux54uOgXrz8l9RHpSulT9cjenwGIf9yPJZRuT8cvcTqEtyt0di3YA9gn5SEb%2Ffbl3mVRu88hov%2FWKgE0TyI4Yk%2FCInFBTF4CJdjcgs%2FJR9DsstrQovkNfKF23Ef%2BmZdmkbJP2Pdr0%2FGtsK9bzWN07GiqqgeobzX2IFUtYIq%2FC%2Bzahrz69aCcMO7OttDGCTLyeR5mLd%2Fd%2FkX&RelayState=https%3A%2F%2Fcareers.insight.com%2Fhome",
   "config": null,
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "446|Zimmer Biomet": {
   "careers_url": "https://careers.zimmerbiomet.com/us/en",
@@ -3902,7 +3893,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "448|Fastenal": {
   "careers_url": "https://careers.fastenal.com/",
@@ -3910,7 +3901,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "449|Marvell Technology": {
   "careers_url": "https://www.marvell.com/company/careers.html",
@@ -3954,7 +3945,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.afginc.com: ConnectionError; https://jobs.afginc.com: ConnectionError; https://www.afginc.com/careers: ReadTimeout)",
-  "v": 2
+  "v": 3
  },
  "452|Post Holdings": {
   "careers_url": "https://jobs.postholdings.com/careers-home",
@@ -3963,9 +3954,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "453|XPO": {
   "careers_url": "https://jobs.xpo.com/",
@@ -3995,7 +3986,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "456|Taylor Morrison Home": {
   "careers_url": "https://careers.taylormorrison.com/",
@@ -4039,7 +4030,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.apigroupinc.com: HTTPError; https://jobs.apigroupinc.com: ConnectionError; https://www.apigroupinc.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "45|PepsiCo": {
   "careers_url": "https://www.pepsicojobs.com/main/",
@@ -4048,9 +4039,9 @@
    "type": "icims"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "460|Roper Technologies": {
   "careers_url": "",
@@ -4058,7 +4049,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.ropertech.com: ConnectionError; https://jobs.ropertech.com: ConnectionError; https://www.ropertech.com/careers: ReadTimeout)",
-  "v": 2
+  "v": 3
  },
  "461|KBR": {
   "careers_url": "https://careers.kbr.com/us/en",
@@ -4184,7 +4175,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "471|Resideo Technologies": {
   "careers_url": "https://www.careers.resideo.com/",
@@ -4204,7 +4195,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "48|RTX": {
   "careers_url": "https://careers.rtx.com/global/en",
@@ -4224,7 +4215,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "50|Progressive": {
   "careers_url": "https://www.progressive.com/",
@@ -4232,7 +4223,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "51|Lowe's": {
   "careers_url": "https://talent.lowes.com/us/en",
@@ -4252,7 +4243,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "53|Procter & Gamble": {
   "careers_url": "https://pg.dejobs.org/",
@@ -4260,7 +4251,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "54|Sysco": {
   "careers_url": "https://careers.sysco.com/en",
@@ -4278,16 +4269,16 @@
  "55|American Express": {
   "careers_url": "https://careers.americanexpress.com/en/sites/CX_1",
   "config": {
-   "host": "https://careers.americanexpress.com",
+   "host": "https://egug.fa.us2.oraclecloud.com",
    "public_job_base": "https://careers.americanexpress.com/en/sites/CX_1/job/",
    "site_number": "CX_1",
    "site_path": "CX_1",
    "type": "oracle"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "56|Albertsons": {
   "careers_url": "",
@@ -4295,7 +4286,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.albertsonscompanies.com: ConnectionError; https://jobs.albertsonscompanies.com: HTTPError; https://www.albertsonscompanies.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "57|Archer Daniels Midland": {
   "careers_url": "https://www.e-adm.com/",
@@ -4325,19 +4316,19 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "60|Lockheed Martin": {
   "careers_url": "https://www.lockheedmartin.com/en-us/careers/index.html",
   "config": {
-   "domain": "lockheedmartin.com",
-   "host": "https://www.lockheedmartin.com",
+   "domain": "eightfold.ai",
+   "host": "https://lockheedmartin.eightfold.ai",
    "type": "pcsx"
   },
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "61|Capital One": {
   "careers_url": "https://www.capitalone.com/",
@@ -4368,7 +4359,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "64|IBM": {
   "careers_url": "https://careers.ibm.com/en_US/careers",
@@ -4376,7 +4367,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "65|Eli Lilly": {
   "careers_url": "",
@@ -4384,7 +4375,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.lilly.com: HTTPError; https://jobs.lilly.com: ConnectTimeout; https://www.lilly.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "66|Merck": {
   "careers_url": "https://jobs.merck.com/us/en",
@@ -4404,7 +4395,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "68|Delta Air Lines": {
   "careers_url": "https://www.delta.com/us/en/careers/overview",
@@ -4412,7 +4403,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "69|Pfizer": {
   "careers_url": "",
@@ -4461,7 +4452,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "74|Prudential Financial": {
   "careers_url": "https://jobs.prudential.com/",
@@ -4493,7 +4484,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "77|United Airlines": {
   "careers_url": "https://careers.united.com/us/en",
@@ -4510,16 +4501,16 @@
  "78|Oracle": {
   "careers_url": "https://careers.oracle.com/en/sites/jobsearch",
   "config": {
-   "host": "https://careers.oracle.com",
+   "host": "https://eeho.fa.us2.oraclecloud.com",
    "public_job_base": "https://careers.oracle.com/en/sites/jobsearch/job/",
    "site_number": "CX_45001",
    "site_path": "jobsearch",
    "type": "oracle"
   },
   "date": "2026-10-04",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "79|Cisco Systems": {
   "careers_url": "https://careers.cisco.com/global/en",
@@ -4562,7 +4553,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "no careers page reachable (https://careers.aa.com: ConnectionError; https://jobs.aa.com: HTTPError; https://www.aa.com/careers: HTTPError)",
-  "v": 2
+  "v": 3
  },
  "83|Tyson Foods": {
   "careers_url": "https://www.tysonfoods.com/careers",
@@ -4595,7 +4586,7 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
-  "v": 2
+  "v": 3
  },
  "86|Ingram Micro": {
   "careers_url": "https://careers.ingrammicro.com/en/",
@@ -4702,7 +4693,7 @@
   "date": "2026-10-04",
   "failed": true,
   "reason": "found on careers page",
-  "v": 2
+  "v": 3
  },
  "95|Plains GP Holdings": {
   "careers_url": "https://www.plains.com/careers",
@@ -4738,7 +4729,7 @@
   "date": "2026-10-04",
   "failed": true,
   "reason": "found 1 click in",
-  "v": 2
+  "v": 3
  },
  "98|Thermo Fisher Scientific": {
   "careers_url": "https://jobs.thermofisher.com/global/en",

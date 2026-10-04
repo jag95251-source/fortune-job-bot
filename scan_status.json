@@ -6,63 +6,4239 @@
    "rank": 1,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
-   "job_system": "amazon - ",
+   "role_matches": 39,
+   "job_system": "amazon - hand-checked",
    "details": ""
   },
   {
-   "company": "Google",
-   "rank": 5,
+   "company": "Walmart",
+   "rank": 2,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.walmart.com/us/en/home"
+  },
+  {
+   "company": "UnitedHealth Group",
+   "rank": 3,
    "status": "OK",
    "kept": 1,
-   "role_matches": 1,
-   "job_system": "google - ",
+   "role_matches": 3,
+   "job_system": "talentbrew - auto (cached)",
+   "details": "https://careers.unitedhealthgroup.com/search-jobs"
+  },
+  {
+   "company": "Apple",
+   "rank": 4,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "apple - hand-checked",
    "details": ""
   },
   {
-   "company": "TB Co",
-   "rank": 8,
+   "company": "Alphabet (Google)",
+   "rank": 5,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "google - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "CVS Health",
+   "rank": 6,
    "status": "OK",
    "kept": 1,
    "role_matches": 2,
-   "job_system": "talentbrew - ",
+   "job_system": "workday - hand-checked",
    "details": ""
   },
   {
-   "company": "WD Co",
+   "company": "Berkshire Hathaway",
+   "rank": 7,
+   "status": "Skipped",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "Holding company with no corporate hiring; its subsidiaries hire separately"
+  },
+  {
+   "company": "McKesson",
+   "rank": 8,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 4,
+   "job_system": "talentbrew - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "ExxonMobil",
+   "rank": 9,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.exxonmobil.com/"
+  },
+  {
+   "company": "Cencora",
    "rank": 10,
    "status": "OK",
-   "kept": 3,
-   "role_matches": 5,
-   "job_system": "workday - ",
-   "details": ""
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.cencora.com/us/en"
   },
   {
    "company": "Microsoft",
    "rank": 11,
-   "status": "OK",
-   "kept": 1,
-   "role_matches": 2,
-   "job_system": "microsoft - ",
-   "details": ""
-  },
-  {
-   "company": "Oracle Co",
-   "rank": 12,
-   "status": "OK",
-   "kept": 2,
-   "role_matches": 3,
-   "job_system": "oracle - ",
-   "details": ""
-  },
-  {
-   "company": "Broken Co",
-   "rank": 99,
    "status": "Couldn't read",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "workday https://b",
-   "details": "ConnectionError: site down"
+   "job_system": "microsoft",
+   "details": "HTTPError: 403 Client Error: Forbidden for url: https://apply.careers.microsoft.com/api/apply/v2/jobs?domain=microsoft.com&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+  },
+  {
+   "company": "JPMorgan Chase",
+   "rank": 12,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 7,
+   "job_system": "oracle - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Costco Wholesale",
+   "rank": 13,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "jibe - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "The Cigna Group",
+   "rank": 14,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Cardinal Health",
+   "rank": 15,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Nvidia",
+   "rank": 16,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Meta Platforms",
+   "rank": 17,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://www.metacareers.com/jobs: HTTPError; https://metacareers.com: HTTPError)"
+  },
+  {
+   "company": "Elevance Health",
+   "rank": 18,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Centene",
+   "rank": 19,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Bank of America",
+   "rank": 20,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://careers.bankofamerica.com/en-us"
+  },
+  {
+   "company": "Chevron",
+   "rank": 21,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Ford Motor",
+   "rank": 22,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "pcsx - auto (cached)",
+   "details": "https://www.careers.ford.com"
+  },
+  {
+   "company": "General Motors",
+   "rank": 23,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Citigroup",
+   "rank": 24,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 6,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.citi.com/"
+  },
+  {
+   "company": "Home Depot",
+   "rank": 25,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Fannie Mae",
+   "rank": 26,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Kroger",
+   "rank": 27,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (found on careers page)",
+   "details": "https://www.krogerfamilycareers.com/en/sites/CX_2001"
+  },
+  {
+   "company": "Verizon",
+   "rank": 28,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Phillips 66",
+   "rank": 29,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.phillips66.com/"
+  },
+  {
+   "company": "Marathon Petroleum",
+   "rank": 30,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.marathonpetroleum.com: ConnectionError; https://jobs.marathonpetroleum.com: HTTPError; https://www.marathonpetroleum.com/careers: HTTPError)"
+  },
+  {
+   "company": "StoneX Group",
+   "rank": 31,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.stonex.com: ConnectionError; https://jobs.stonex.com: ConnectionError; https://www.stonex.com/careers: HTTPError)"
+  },
+  {
+   "company": "Freddie Mac",
+   "rank": 32,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Humana",
+   "rank": 33,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "AT&T",
+   "rank": 34,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.att.jobs/"
+  },
+  {
+   "company": "Goldman Sachs",
+   "rank": 35,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://higher.gs.com/results"
+  },
+  {
+   "company": "Comcast",
+   "rank": 36,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "talentbrew - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Wells Fargo",
+   "rank": 37,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.wellsfargojobs.com/en/"
+  },
+  {
+   "company": "Morgan Stanley",
+   "rank": 38,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.morganstanley.com/people"
+  },
+  {
+   "company": "Valero Energy",
+   "rank": 39,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.valero.com/careers"
+  },
+  {
+   "company": "Dell Technologies",
+   "rank": 40,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Target",
+   "rank": 41,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Tesla",
+   "rank": 42,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.tesla.com: ConnectionError; https://jobs.tesla.com: ConnectionError; https://www.tesla.com/careers: HTTPError)"
+  },
+  {
+   "company": "Walt Disney",
+   "rank": 43,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "talentbrew - auto (cached)",
+   "details": "https://www.disneycareers.com/en"
+  },
+  {
+   "company": "Johnson & Johnson",
+   "rank": 44,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.careers.jnj.com/en/"
+  },
+  {
+   "company": "PepsiCo",
+   "rank": 45,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://www.pepsicojobs.com/main/"
+  },
+  {
+   "company": "Boeing",
+   "rank": 46,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.boeing.com/"
+  },
+  {
+   "company": "UPS",
+   "rank": 47,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.ups.com/careers"
+  },
+  {
+   "company": "RTX",
+   "rank": 48,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.rtx.com/global/en"
+  },
+  {
+   "company": "FedEx",
+   "rank": 49,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.fedex.com/"
+  },
+  {
+   "company": "Progressive",
+   "rank": 50,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.progressive.com/"
+  },
+  {
+   "company": "Lowe's",
+   "rank": 51,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 3,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://talent.lowes.com/us/en"
+  },
+  {
+   "company": "Energy Transfer",
+   "rank": 52,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.energytransfer.com/careers"
+  },
+  {
+   "company": "Procter & Gamble",
+   "rank": 53,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://pg.dejobs.org/"
+  },
+  {
+   "company": "Sysco",
+   "rank": 54,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.sysco.com/en"
+  },
+  {
+   "company": "American Express",
+   "rank": 55,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 3,
+   "job_system": "oracle - auto (found on careers page)",
+   "details": "https://careers.americanexpress.com/en/sites/CX_1"
+  },
+  {
+   "company": "Albertsons",
+   "rank": 56,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.albertsonscompanies.com: ConnectionError; https://jobs.albertsonscompanies.com: HTTPError; https://www.albertsonscompanies.com/careers: HTTPError)"
+  },
+  {
+   "company": "Archer Daniels Midland",
+   "rank": 57,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": "https://www.e-adm.com/"
+  },
+  {
+   "company": "MetLife",
+   "rank": 58,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "avature - auto (cached)",
+   "details": "https://www.metlifecareers.com/en_US/ml"
+  },
+  {
+   "company": "HCA Healthcare",
+   "rank": 59,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.hcahealthcare.com/"
+  },
+  {
+   "company": "Lockheed Martin",
+   "rank": 60,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "pcsx https://lockheedmartin.eightfold.ai",
+   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://lockheedmartin.eightfold.ai/api/apply/v2/jobs?domain=eightfold.ai&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+  },
+  {
+   "company": "Capital One",
+   "rank": 61,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (cached)",
+   "details": "https://www.capitalone.com/"
+  },
+  {
+   "company": "Allstate",
+   "rank": 62,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.allstatecorporation.com/careers.aspx"
+  },
+  {
+   "company": "Caterpillar",
+   "rank": 63,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.caterpillar.com/en/"
+  },
+  {
+   "company": "IBM",
+   "rank": 64,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.ibm.com/en_US/careers"
+  },
+  {
+   "company": "Eli Lilly",
+   "rank": 65,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.lilly.com: HTTPError; https://jobs.lilly.com: ConnectTimeout; https://www.lilly.com/careers: HTTPError)"
+  },
+  {
+   "company": "Merck",
+   "rank": 66,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.merck.com/us/en"
+  },
+  {
+   "company": "Broadcom",
+   "rank": 67,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.broadcom.com/company/careers"
+  },
+  {
+   "company": "Delta Air Lines",
+   "rank": 68,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.delta.com/us/en/careers/overview"
+  },
+  {
+   "company": "Pfizer",
+   "rank": 69,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "TD Synnex",
+   "rank": 70,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.tdsynnex.com/us/en"
+  },
+  {
+   "company": "ConocoPhillips",
+   "rank": 71,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.conocophillips.com/"
+  },
+  {
+   "company": "Galaxy Digital",
+   "rank": 72,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": "https://www.galaxy.com/careers"
+  },
+  {
+   "company": "AbbVie",
+   "rank": 73,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.abbvie.com/"
+  },
+  {
+   "company": "Prudential Financial",
+   "rank": 74,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.prudential.com/"
+  },
+  {
+   "company": "TJX",
+   "rank": 75,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://jobs.tjx.com/global/en"
+  },
+  {
+   "company": "Performance Food Group",
+   "rank": 76,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.pfgc.com/careers"
+  },
+  {
+   "company": "United Airlines",
+   "rank": 77,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.united.com/us/en"
+  },
+  {
+   "company": "Oracle",
+   "rank": 78,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (found on careers page)",
+   "details": "https://careers.oracle.com/en/sites/jobsearch"
+  },
+  {
+   "company": "Cisco Systems",
+   "rank": 79,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.cisco.com/global/en"
+  },
+  {
+   "company": "HP",
+   "rank": 80,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 7,
+   "job_system": "pcsx - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Charter Communications",
+   "rank": 81,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": "https://jobs.spectrum.com/"
+  },
+  {
+   "company": "American Airlines",
+   "rank": 82,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.aa.com: ConnectionError; https://jobs.aa.com: HTTPError; https://www.aa.com/careers: HTTPError)"
+  },
+  {
+   "company": "Tyson Foods",
+   "rank": 83,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.tysonfoods.com/careers"
+  },
+  {
+   "company": "Intel",
+   "rank": 84,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": ""
+  },
+  {
+   "company": "Enterprise Products Partners",
+   "rank": 85,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.enterpriseproducts.com/careers/"
+  },
+  {
+   "company": "Ingram Micro",
+   "rank": 86,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.ingrammicro.com/en/"
+  },
+  {
+   "company": "General Dynamics",
+   "rank": 87,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": "https://www.gd.com/careers"
+  },
+  {
+   "company": "Uber Technologies",
+   "rank": 88,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://jobs.uber.com/en/"
+  },
+  {
+   "company": "Travelers",
+   "rank": 89,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.travelers.com/"
+  },
+  {
+   "company": "Bristol-Myers Squibb",
+   "rank": 90,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.bms.com/"
+  },
+  {
+   "company": "Coca-Cola",
+   "rank": 91,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers"
+  },
+  {
+   "company": "Nike",
+   "rank": 92,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.nike.com/"
+  },
+  {
+   "company": "GE Aerospace",
+   "rank": 93,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.geaerospace.com/global/en"
+  },
+  {
+   "company": "Deere",
+   "rank": 94,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "pcsx https://careers.deere.com",
+   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://careers.deere.com/api/apply/v2/jobs?domain=deere.com&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+  },
+  {
+   "company": "Plains GP Holdings",
+   "rank": 95,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.plains.com/careers"
+  },
+  {
+   "company": "Molina Healthcare",
+   "rank": 96,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://careers.molinahealthcare.com/"
+  },
+  {
+   "company": "Netflix",
+   "rank": 97,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "pcsx https://explore.jobs.netflix.net",
+   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.net&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+  },
+  {
+   "company": "Thermo Fisher Scientific",
+   "rank": 98,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://jobs.thermofisher.com/global/en"
+  },
+  {
+   "company": "Abbott Laboratories",
+   "rank": 99,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 7,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.jobs.abbott/us/en"
+  },
+  {
+   "company": "Qualcomm",
+   "rank": 100,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "pcsx - auto (cached)",
+   "details": "https://careers.qualcomm.com/careers"
+  },
+  {
+   "company": "U.S. Bancorp",
+   "rank": 101,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.usbank.com/global/en"
+  },
+  {
+   "company": "Dollar General",
+   "rank": 102,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://careers.dollargeneral.com/"
+  },
+  {
+   "company": "Northrop Grumman",
+   "rank": 103,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "pcsx https://jobs.northropgrumman.com",
+   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://jobs.northropgrumman.com/api/apply/v2/jobs?domain=northropgrumman.com&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+  },
+  {
+   "company": "Best Buy",
+   "rank": 104,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.bestbuy.com/bby"
+  },
+  {
+   "company": "Salesforce",
+   "rank": 105,
+   "status": "OK",
+   "kept": 3,
+   "role_matches": 3,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.salesforce.com/company/careers/?bc=OTH"
+  },
+  {
+   "company": "BNY",
+   "rank": 106,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://www.bny.com/corporate/global/en/about-us/careers/work-with-us.html"
+  },
+  {
+   "company": "Honeywell",
+   "rank": 107,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 5,
+   "job_system": "oracle - auto (found on careers page)",
+   "details": "https://careers.honeywell.com/en/sites/Honeywell"
+  },
+  {
+   "company": "Philip Morris International",
+   "rank": 108,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.pmi.com/careers/overview"
+  },
+  {
+   "company": "CBRE Group",
+   "rank": 109,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.cbre.com/"
+  },
+  {
+   "company": "Visa",
+   "rank": 110,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 4,
+   "job_system": "workday - auto (cached)",
+   "details": "https://corporate.visa.com/en/careers.html"
+  },
+  {
+   "company": "Dow",
+   "rank": 111,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.dow.com: ConnectionError; https://jobs.dow.com: SSLError; https://www.dow.com/careers: HTTPError)"
+  },
+  {
+   "company": "US Foods",
+   "rank": 112,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.usfoods.com/us/en"
+  },
+  {
+   "company": "Mondelez International",
+   "rank": 113,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.mondelezinternational.com:443/careers/"
+  },
+  {
+   "company": "Lithia Motors",
+   "rank": 114,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.lithia.com: ConnectionError; https://jobs.lithia.com: ConnectionError; https://www.lithia.com/careers: HTTPError)"
+  },
+  {
+   "company": "GE Vernova",
+   "rank": 115,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.gevernova.com/"
+  },
+  {
+   "company": "Micron Technology",
+   "rank": 116,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.micron.com/careers"
+  },
+  {
+   "company": "Warner Bros. Discovery",
+   "rank": 117,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.wbd.com/global/en"
+  },
+  {
+   "company": "Starbucks",
+   "rank": 118,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "pcsx https://starbucks.eightfold.ai",
+   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://starbucks.eightfold.ai/api/apply/v2/jobs?domain=eightfold.ai&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+  },
+  {
+   "company": "World Kinect",
+   "rank": 119,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.worldfuel.com/careers/"
+  },
+  {
+   "company": "Amgen",
+   "rank": 120,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.amgen.com/en"
+  },
+  {
+   "company": "AMD",
+   "rank": 121,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 4,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://careers.amd.com/careers-home/jobs"
+  },
+  {
+   "company": "Coupang",
+   "rank": 122,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": ""
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "rank": 123,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.hpe.com/us/en"
+  },
+  {
+   "company": "D.R. Horton",
+   "rank": 124,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.drhorton.com/careers"
+  },
+  {
+   "company": "Lennar",
+   "rank": 125,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.lennar.com/"
+  },
+  {
+   "company": "PNC Financial Services",
+   "rank": 126,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.pnc.com/global/en"
+  },
+  {
+   "company": "Cummins",
+   "rank": 127,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.cummins.com/en-na/careers"
+  },
+  {
+   "company": "Oneok",
+   "rank": 128,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.oneok.com/careers"
+  },
+  {
+   "company": "PayPal",
+   "rank": 129,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "pcsx https://paypal.eightfold.ai",
+   "details": "HTTPError: 404 Client Error: NOT FOUND for url: https://paypal.eightfold.ai/api/apply/v2/jobs?domain=eightfold.ai&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+  },
+  {
+   "company": "Mastercard",
+   "rank": 130,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.mastercard.com/us/en/"
+  },
+  {
+   "company": "Nucor",
+   "rank": 131,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.nucor.com/"
+  },
+  {
+   "company": "Apollo Global Management",
+   "rank": 132,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.apollo.com/careers"
+  },
+  {
+   "company": "Penske Automotive Group",
+   "rank": 133,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.penskeautomotive.com: ConnectionError; https://jobs.penskeautomotive.com: ConnectionError; https://www.penskeautomotive.com/careers: HTTPError)"
+  },
+  {
+   "company": "Duke Energy",
+   "rank": 134,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.duke-energy.com/our-company/careers"
+  },
+  {
+   "company": "United Natural Foods",
+   "rank": 135,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://jobs.unfi.com/"
+  },
+  {
+   "company": "Ferguson Enterprises",
+   "rank": 136,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.ferguson.com/content/corporate-information/careers/"
+  },
+  {
+   "company": "Arrow Electronics",
+   "rank": 137,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.arrow.com/us/en"
+  },
+  {
+   "company": "NRG Energy",
+   "rank": 138,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.nrg.com/en/about/careers"
+  },
+  {
+   "company": "Truist Financial",
+   "rank": 139,
+   "status": "OK",
+   "kept": 3,
+   "role_matches": 3,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.truist.com/us/en"
+  },
+  {
+   "company": "Jabil",
+   "rank": 140,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.jabil.com/"
+  },
+  {
+   "company": "Southern Company",
+   "rank": 141,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://southerncompany.jobs/"
+  },
+  {
+   "company": "Gilead Sciences",
+   "rank": 142,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 2,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.gilead.com/careers"
+  },
+  {
+   "company": "PBF Energy",
+   "rank": 143,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.pbfenergy.com/careers/"
+  },
+  {
+   "company": "Paramount Skydance",
+   "rank": 144,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.paramount.com/"
+  },
+  {
+   "company": "KKR",
+   "rank": 145,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": "https://www.kkr.com/careers"
+  },
+  {
+   "company": "Quanta Services",
+   "rank": 146,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims https://careers-quanta.icims.com",
+   "details": "RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-quanta.icims.com/jobs/sea)"
+  },
+  {
+   "company": "Paccar",
+   "rank": 147,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.paccar.com/"
+  },
+  {
+   "company": "Medline",
+   "rank": 148,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": ""
+  },
+  {
+   "company": "Applied Materials",
+   "rank": 149,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "pcsx - auto (cached)",
+   "details": "https://careers.appliedmaterials.com/careers"
+  },
+  {
+   "company": "Hartford Insurance Group",
+   "rank": 150,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.thehartford.com/careers"
+  },
+  {
+   "company": "CarMax",
+   "rank": 151,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.carmax.com/"
+  },
+  {
+   "company": "Southwest Airlines",
+   "rank": 152,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.southwestair.com/us/en/"
+  },
+  {
+   "company": "Baker Hughes",
+   "rank": 153,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.bakerhughes.com/global/en"
+  },
+  {
+   "company": "Charles Schwab",
+   "rank": 154,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": "https://www.schwab.com/"
+  },
+  {
+   "company": "AutoNation",
+   "rank": 155,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.autonation.com/us/en"
+  },
+  {
+   "company": "NextEra Energy",
+   "rank": 156,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.nexteraenergy.com/"
+  },
+  {
+   "company": "Marsh McLennan",
+   "rank": 157,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.marsh.com/global/en"
+  },
+  {
+   "company": "Booking Holdings",
+   "rank": 158,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.bookingholdings.com/"
+  },
+  {
+   "company": "McDonald's",
+   "rank": 159,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.mcdonalds.com/"
+  },
+  {
+   "company": "HF Sinclair",
+   "rank": 160,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.hfsinclair.com/"
+  },
+  {
+   "company": "AIG",
+   "rank": 161,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.aig.com/careers"
+  },
+  {
+   "company": "Occidental Petroleum",
+   "rank": 162,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.oxy.com/careers"
+  },
+  {
+   "company": "Marriott International",
+   "rank": 163,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://careers.marriott.com/"
+  },
+  {
+   "company": "JLL",
+   "rank": 164,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.jll.com/en-us/careers"
+  },
+  {
+   "company": "International Paper",
+   "rank": 165,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://iazbqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1"
+  },
+  {
+   "company": "Freeport-McMoRan",
+   "rank": 166,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.fcx.com/"
+  },
+  {
+   "company": "Constellation Energy",
+   "rank": 167,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://jobs.constellationenergy.com/careers-home"
+  },
+  {
+   "company": "Waste Management",
+   "rank": 168,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers"
+  },
+  {
+   "company": "Live Nation Entertainment",
+   "rank": 169,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 5,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.livenationentertainment.com/careers"
+  },
+  {
+   "company": "Stryker",
+   "rank": 170,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.stryker.com/"
+  },
+  {
+   "company": "Dollar Tree",
+   "rank": 171,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.dollartree.com/us/en"
+  },
+  {
+   "company": "3M",
+   "rank": 172,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": ""
+  },
+  {
+   "company": "Kraft Heinz",
+   "rank": 173,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.kraftheinzcompany.com/"
+  },
+  {
+   "company": "PG&E",
+   "rank": 174,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.pge.com/"
+  },
+  {
+   "company": "Danaher",
+   "rank": 175,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 3,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://jobs.danaher.com/global/en"
+  },
+  {
+   "company": "Union Pacific",
+   "rank": 176,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.up.com/careers"
+  },
+  {
+   "company": "Genuine Parts",
+   "rank": 177,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.genpt.com/"
+  },
+  {
+   "company": "Exelon",
+   "rank": 178,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://careers.exeloncorp.com/exelon-corporate/"
+  },
+  {
+   "company": "BlackRock",
+   "rank": 179,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.blackrock.com/"
+  },
+  {
+   "company": "Block",
+   "rank": 180,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (cached)",
+   "details": "https://block.xyz/careers/jobs"
+  },
+  {
+   "company": "Adobe",
+   "rank": 181,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom https://careers.adobe.com",
+   "details": "HTTPError: 502 Server Error: Bad Gateway for url: https://careers.adobe.com/widgets"
+  },
+  {
+   "company": "Reinsurance Group of America",
+   "rank": 182,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://www.rgarecareers.com/us/en"
+  },
+  {
+   "company": "Sherwin-Williams",
+   "rank": 183,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://careers.sherwin-williams.com/us/en/home.html"
+  },
+  {
+   "company": "WESCO International",
+   "rank": 184,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.wesco.com: ConnectionError; https://jobs.wesco.com: ConnectionError; https://www.wesco.com/careers: HTTPError)"
+  },
+  {
+   "company": "Lear",
+   "rank": 185,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.lear.com/"
+  },
+  {
+   "company": "Synchrony",
+   "rank": 186,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.synchrony.com/"
+  },
+  {
+   "company": "Amphenol",
+   "rank": 187,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.amphenol.com: ConnectionError; https://jobs.amphenol.com: ConnectionError; https://www.amphenol.com/careers: HTTPError)"
+  },
+  {
+   "company": "Ross Stores",
+   "rank": 188,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.rossstores.com/"
+  },
+  {
+   "company": "Newmont",
+   "rank": 189,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://jobs.newmont.com/us/en"
+  },
+  {
+   "company": "EOG Resources",
+   "rank": 190,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.eogresources.com/process_jobsearch.asp"
+  },
+  {
+   "company": "State Street",
+   "rank": 191,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.statestreet.com/global/en"
+  },
+  {
+   "company": "Macy's",
+   "rank": 192,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 3,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://www.macysinc.com:443/work-with-us/careers/default.aspx"
+  },
+  {
+   "company": "Group 1 Automotive",
+   "rank": 193,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.group1auto.com: ConnectionError; https://jobs.group1auto.com: ConnectionError; https://www.group1auto.com/careers: HTTPError)"
+  },
+  {
+   "company": "CDW",
+   "rank": 194,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.cdw.com/"
+  },
+  {
+   "company": "Avnet",
+   "rank": 195,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.avnet.com/careers"
+  },
+  {
+   "company": "Halliburton",
+   "rank": 196,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "talentbrew - auto (found 1 click in)",
+   "details": "https://careers.halliburton.com/"
+  },
+  {
+   "company": "Super Micro Computer",
+   "rank": 197,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.supermicro.com/"
+  },
+  {
+   "company": "American Electric Power",
+   "rank": 198,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.aep.com/careers/"
+  },
+  {
+   "company": "L3Harris Technologies",
+   "rank": 199,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.l3harris.com/en"
+  },
+  {
+   "company": "Becton Dickinson",
+   "rank": 200,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 3,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.bd.com/en"
+  },
+  {
+   "company": "Carrier Global",
+   "rank": 201,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.carrier.com/en"
+  },
+  {
+   "company": "BJ's Wholesale Club",
+   "rank": 202,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.bjs.com/"
+  },
+  {
+   "company": "Tenet Healthcare",
+   "rank": 203,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://jobs.tenethealth.com/"
+  },
+  {
+   "company": "Fiserv",
+   "rank": 204,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.fiserv.com/us/en"
+  },
+  {
+   "company": "Cognizant",
+   "rank": 205,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.cognizant.com/us-en/"
+  },
+  {
+   "company": "GE HealthCare",
+   "rank": 206,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.gehealthcare.com/global/en"
+  },
+  {
+   "company": "ADP",
+   "rank": 207,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://jobs.adp.com/en/"
+  },
+  {
+   "company": "Colgate-Palmolive",
+   "rank": 208,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.colgatepalmolive.com: ConnectionError; https://jobs.colgatepalmolive.com: ConnectionError; https://www.colgatepalmolive.com/careers: HTTPError)"
+  },
+  {
+   "company": "Carvana",
+   "rank": 209,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": "https://www.carvana.com/careers"
+  },
+  {
+   "company": "Altria Group",
+   "rank": 210,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.altria.com/"
+  },
+  {
+   "company": "Boston Scientific",
+   "rank": 211,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.bostonscientific.com/"
+  },
+  {
+   "company": "Cheniere Energy",
+   "rank": 212,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://www.cheniere.com/careers"
+  },
+  {
+   "company": "Parker-Hannifin",
+   "rank": 213,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.parker.com: ConnectionError; https://jobs.parker.com: ConnectionError; https://www.parker.com/careers: HTTPError)"
+  },
+  {
+   "company": "Kimberly-Clark",
+   "rank": 214,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.kimberly-clark.com/"
+  },
+  {
+   "company": "General Mills",
+   "rank": 215,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.careers.generalmills.com/"
+  },
+  {
+   "company": "Edison International",
+   "rank": 216,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.edisoncareers.com"
+  },
+  {
+   "company": "AutoZone",
+   "rank": 217,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1"
+  },
+  {
+   "company": "Ameriprise Financial",
+   "rank": 218,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.ameriprise.com/careers"
+  },
+  {
+   "company": "Intuit",
+   "rank": 219,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 5,
+   "job_system": "talentbrew - hand-checked",
+   "details": ""
+  },
+  {
+   "company": "Cleveland-Cliffs",
+   "rank": 220,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.clevelandcliffs.com/"
+  },
+  {
+   "company": "Global Partners",
+   "rank": 221,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.globalp.com/"
+  },
+  {
+   "company": "Aramark",
+   "rank": 222,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.aramark.com/"
+  },
+  {
+   "company": "Corebridge Financial",
+   "rank": 223,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.corebridgefinancial.com/careers"
+  },
+  {
+   "company": "Loews",
+   "rank": 224,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.loews.com/careers/"
+  },
+  {
+   "company": "Lam Research",
+   "rank": 225,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "pcsx - auto (cached)",
+   "details": "https://careers.lamresearch.com/careers"
+  },
+  {
+   "company": "Goodyear Tire & Rubber",
+   "rank": 226,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://corporate.goodyear.com/us/en/company/working-at-goodyear.html"
+  },
+  {
+   "company": "Lincoln Financial",
+   "rank": 227,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.lincolnfinancial.com/"
+  },
+  {
+   "company": "Steel Dynamics",
+   "rank": 228,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims https://careers-vulcan.icims.com",
+   "details": "RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-vulcan.icims.com/jobs/sea)"
+  },
+  {
+   "company": "Emerson Electric",
+   "rank": 229,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://www.emerson.com/en/corporate/careers"
+  },
+  {
+   "company": "Asbury Automotive Group",
+   "rank": 230,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.asburyauto.com: ConnectionError; https://jobs.asburyauto.com: ConnectionError; https://www.asburyauto.com/careers: HTTPError)"
+  },
+  {
+   "company": "ManpowerGroup",
+   "rank": 231,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.manpowergroup.com/careers"
+  },
+  {
+   "company": "W.W. Grainger",
+   "rank": 232,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.grainger.com/"
+  },
+  {
+   "company": "O'Reilly Automotive",
+   "rank": 233,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.oreillyauto.com/us/en"
+  },
+  {
+   "company": "Vistra",
+   "rank": 234,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://vistracorp.com/careers/"
+  },
+  {
+   "company": "Texas Instruments",
+   "rank": 235,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (found on careers page)",
+   "details": "https://careers.ti.com/en/sites/CX"
+  },
+  {
+   "company": "MGM Resorts International",
+   "rank": 236,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.mgmresorts.com/"
+  },
+  {
+   "company": "Corteva",
+   "rank": 237,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "pcsx - auto (found on careers page)",
+   "details": "https://careers.corteva.com/"
+  },
+  {
+   "company": "Universal Health Services",
+   "rank": 238,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://jobs.uhs.com/careers/"
+  },
+  {
+   "company": "PulteGroup",
+   "rank": 239,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://pultegroupinc.com/careers/opportunities/default.aspx"
+  },
+  {
+   "company": "Omnicom Group",
+   "rank": 240,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.omc.com/"
+  },
+  {
+   "company": "Dick's Sporting Goods",
+   "rank": 241,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.dickssportinggoods.jobs"
+  },
+  {
+   "company": "Devon Energy",
+   "rank": 242,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.devonenergy.com/careers"
+  },
+  {
+   "company": "Leidos",
+   "rank": 243,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.leidos.com/"
+  },
+  {
+   "company": "Aflac",
+   "rank": 244,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.aflac.com/"
+  },
+  {
+   "company": "Targa Resources",
+   "rank": 245,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.targaresources.com: ConnectionError; https://jobs.targaresources.com: ConnectionError; https://www.targaresources.com/careers: ReadTimeout)"
+  },
+  {
+   "company": "Murphy USA",
+   "rank": 246,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://jobs.murphyusa.com/murphyusa/jobs"
+  },
+  {
+   "company": "LPL Financial",
+   "rank": 247,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://career.lpl.com/"
+  },
+  {
+   "company": "EMCOR Group",
+   "rank": 248,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims https://careers-emcorgroup.icims.com",
+   "details": "RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-emcorgroup.icims.com/jobs)"
+  },
+  {
+   "company": "Kinder Morgan",
+   "rank": 249,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://careers.kindermorgan.com/careers-home/"
+  },
+  {
+   "company": "Consolidated Edison",
+   "rank": 250,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.conedison.com/en-us/careers"
+  },
+  {
+   "company": "Keurig Dr Pepper",
+   "rank": 251,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "pcsx https://apply.keurigdrpepper.com",
+   "details": "HTTPError: 403 Client Error: FORBIDDEN for url: https://apply.keurigdrpepper.com/api/apply/v2/jobs?domain=keurigdrpepper.com&query=lifecycle%20marketing&location=United%20States&start=0&num=50"
+  },
+  {
+   "company": "Republic Services",
+   "rank": 252,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://jobs.republicservices.com/us/en"
+  },
+  {
+   "company": "Markel Group",
+   "rank": 253,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.markel.com/about-us/careers"
+  },
+  {
+   "company": "Dominion Energy",
+   "rank": 254,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.dominionenergy.com/"
+  },
+  {
+   "company": "IQVIA",
+   "rank": 255,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.iqvia.com/"
+  },
+  {
+   "company": "Fox Corporation",
+   "rank": 256,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": "https://www.foxcorporation.com/"
+  },
+  {
+   "company": "AECOM",
+   "rank": 257,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://aecom.com/careers/"
+  },
+  {
+   "company": "C.H. Robinson",
+   "rank": 258,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.chrobinson.com/en-us/about-us/careers/"
+  },
+  {
+   "company": "BitGo Holdings",
+   "rank": 259,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": "https://www.bitgo.com/company/careers/"
+  },
+  {
+   "company": "United Rentals",
+   "rank": 260,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.unitedrentals.com/"
+  },
+  {
+   "company": "Ecolab",
+   "rank": 261,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://jobs.ecolab.com/global/en"
+  },
+  {
+   "company": "Illinois Tool Works",
+   "rank": 262,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.itw.com/us/en"
+  },
+  {
+   "company": "Casey's General Stores",
+   "rank": 263,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.caseys.com: ConnectionError; https://jobs.caseys.com: ConnectionError; https://www.caseys.com/careers: HTTPError)"
+  },
+  {
+   "company": "Raymond James Financial",
+   "rank": 264,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": ""
+  },
+  {
+   "company": "PPG Industries",
+   "rank": 265,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.ppg.com/us/en"
+  },
+  {
+   "company": "DTE Energy",
+   "rank": 266,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.dteenergy.com/"
+  },
+  {
+   "company": "Corning",
+   "rank": 267,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.corning.com: ConnectionError; https://jobs.corning.com: HTTPError; https://www.corning.com/careers: HTTPError)"
+  },
+  {
+   "company": "Principal Financial",
+   "rank": 268,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://careers.principal.com/careers-home"
+  },
+  {
+   "company": "Kohl's",
+   "rank": 269,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.kohls.com/"
+  },
+  {
+   "company": "Tractor Supply",
+   "rank": 270,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.tractorsupply.com: ConnectionError; https://jobs.tractorsupply.com: ConnectionError; https://www.tractorsupply.com/careers: ReadTimeout)"
+  },
+  {
+   "company": "Whirlpool",
+   "rank": 271,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.whirlpoolcorp.com/"
+  },
+  {
+   "company": "Fluor",
+   "rank": 272,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.fluor.com/careers"
+  },
+  {
+   "company": "Gap",
+   "rank": 273,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.gapinc.com/en-us/careers"
+  },
+  {
+   "company": "S&P Global",
+   "rank": 274,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.spglobal.com/jobs"
+  },
+  {
+   "company": "Ally Financial",
+   "rank": 275,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.ally.com/about/careers/"
+  },
+  {
+   "company": "Builders FirstSource",
+   "rank": 276,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "jibe - auto (cached)",
+   "details": "https://careers.bldr.com/"
+  },
+  {
+   "company": "Sonic Automotive",
+   "rank": 277,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": "https://jobs.sonicautomotive.com/"
+  },
+  {
+   "company": "Stanley Black & Decker",
+   "rank": 278,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.stanleyblackanddecker.com: ConnectionError; https://jobs.stanleyblackanddecker.com: ConnectionError; https://www.stanleyblackanddecker.com/careers: ReadTimeout)"
+  },
+  {
+   "company": "Kenvue",
+   "rank": 279,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.kenvue.com/"
+  },
+  {
+   "company": "Kyndryl",
+   "rank": 280,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.kyndryl.com/us/en/careers"
+  },
+  {
+   "company": "Diamondback Energy",
+   "rank": 281,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.diamondbackenergy.com: ConnectionError; https://jobs.diamondbackenergy.com: ConnectionError; https://www.diamondbackenergy.com/careers: ReadTimeout)"
+  },
+  {
+   "company": "EchoStar",
+   "rank": 282,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://jobs.echostar.com/jobs"
+  },
+  {
+   "company": "Textron",
+   "rank": 283,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.textron.com/"
+  },
+  {
+   "company": "Expedia Group",
+   "rank": 284,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 3,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.expediagroup.com/"
+  },
+  {
+   "company": "W.R. Berkley",
+   "rank": 285,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims https://careers-berkley.icims.com",
+   "details": "RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-berkley.icims.com/jobs/se)"
+  },
+  {
+   "company": "Xcel Energy",
+   "rank": 286,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.xcelenergy.com/"
+  },
+  {
+   "company": "FirstEnergy",
+   "rank": 287,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.firstenergycorp.com/"
+  },
+  {
+   "company": "First Citizens BancShares",
+   "rank": 288,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://jobs.firstcitizens.com/"
+  },
+  {
+   "company": "Blackstone",
+   "rank": 289,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.blackstone.com/careers/careers-blackstone/"
+  },
+  {
+   "company": "Fidelity National Financial",
+   "rank": 290,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.fnf.com/careers"
+  },
+  {
+   "company": "Otis Worldwide",
+   "rank": 291,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.otis.com: ConnectionError; https://jobs.otis.com: ConnectionError; https://www.otis.com/careers: HTTPError)"
+  },
+  {
+   "company": "Amentum",
+   "rank": 292,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.amentumcareers.com/"
+  },
+  {
+   "company": "Regeneron Pharmaceuticals",
+   "rank": 293,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.regeneron.com/en/"
+  },
+  {
+   "company": "Estee Lauder",
+   "rank": 294,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 4,
+   "job_system": "pcsx - auto (cached)",
+   "details": "https://careers.elcompanies.com/careers"
+  },
+  {
+   "company": "BorgWarner",
+   "rank": 295,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.borgwarner.com/careers"
+  },
+  {
+   "company": "Northern Trust",
+   "rank": 296,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://ntrs.wd1.myworkdayjobs.com/northerntrust"
+  },
+  {
+   "company": "Viatris",
+   "rank": 297,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.viatris.com/en/careers"
+  },
+  {
+   "company": "MasTec",
+   "rank": 298,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 3,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://careers.mastec.com/corporate/jobs"
+  },
+  {
+   "company": "Reliance",
+   "rank": 299,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "jibe - auto (cached)",
+   "details": "https://careers.reliance.com/"
+  },
+  {
+   "company": "Alaska Air Group",
+   "rank": 300,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "jibe - auto (cached)",
+   "details": "https://careers.alaskaair.com/"
+  },
+  {
+   "company": "BrightSpring Health Services",
+   "rank": 301,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.brightspringhealth.com/"
+  },
+  {
+   "company": "CSX",
+   "rank": 302,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://www.csx.com/index.cfm/working-at-csx/"
+  },
+  {
+   "company": "LKQ",
+   "rank": 303,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.jobs.lkqcorp.com/"
+  },
+  {
+   "company": "Labcorp",
+   "rank": 304,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.labcorp.com/global/en"
+  },
+  {
+   "company": "Arthur J. Gallagher",
+   "rank": 305,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://jobs.ajg.com/ajg-home"
+  },
+  {
+   "company": "Venture Global",
+   "rank": 306,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://ventureglobal.com"
+  },
+  {
+   "company": "DoorDash",
+   "rank": 307,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.doordash.com: HTTPError; https://jobs.doordash.com: ConnectionError; https://www.doordash.com/careers: HTTPError)"
+  },
+  {
+   "company": "Sempra",
+   "rank": 308,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://sempra.com/careers"
+  },
+  {
+   "company": "DaVita",
+   "rank": 309,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.davita.com/"
+  },
+  {
+   "company": "Eversource Energy",
+   "rank": 310,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://jobs.eversource.com/"
+  },
+  {
+   "company": "ServiceNow",
+   "rank": 311,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.servicenow.com/"
+  },
+  {
+   "company": "M&T Bank",
+   "rank": 312,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.mtb.com/careers"
+  },
+  {
+   "company": "Henry Schein",
+   "rank": 313,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.henryschein.com/us-en/Corporate/Career/Default.aspx"
+  },
+  {
+   "company": "GXO Logistics",
+   "rank": 314,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.gxo.com/"
+  },
+  {
+   "company": "Ball",
+   "rank": 315,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.ball.com"
+  },
+  {
+   "company": "Unum Group",
+   "rank": 316,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.unumgroup.com/careers"
+  },
+  {
+   "company": "Las Vegas Sands",
+   "rank": 317,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": ""
+  },
+  {
+   "company": "Entergy",
+   "rank": 318,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.entergy.com/"
+  },
+  {
+   "company": "Fifth Third Bancorp",
+   "rank": 319,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.53.com/careers"
+  },
+  {
+   "company": "DXC Technology",
+   "rank": 320,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.dxc.com/"
+  },
+  {
+   "company": "Alcoa",
+   "rank": 321,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.alcoa.com/careers/en"
+  },
+  {
+   "company": "Assurant",
+   "rank": 322,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.assurant.com/en/"
+  },
+  {
+   "company": "Ryder System",
+   "rank": 323,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.ryder.com/jobs/"
+  },
+  {
+   "company": "Intercontinental Exchange",
+   "rank": 324,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "jibe - auto (cached)",
+   "details": "https://careers.ice.com/jobs"
+  },
+  {
+   "company": "Cincinnati Financial",
+   "rank": 325,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.cinfin.com/cincinnati-insurance-careers"
+  },
+  {
+   "company": "Chewy",
+   "rank": 326,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.chewy.com/us/en"
+  },
+  {
+   "company": "Community Health Systems",
+   "rank": 327,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.chs.net/careers/"
+  },
+  {
+   "company": "Huntington Bancshares",
+   "rank": 328,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://huntington-careers.com/"
+  },
+  {
+   "company": "Huntington Ingalls Industries",
+   "rank": 329,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.hii.com/careers"
+  },
+  {
+   "company": "Wayfair",
+   "rank": 330,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.wayfair.com: ConnectionError; https://jobs.wayfair.com: ConnectionError; https://www.wayfair.com/careers: HTTPError)"
+  },
+  {
+   "company": "Lumen Technologies",
+   "rank": 331,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "pcsx - auto (cached)",
+   "details": "https://careers.lumen.com/careers"
+  },
+  {
+   "company": "Ulta Beauty",
+   "rank": 332,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://careers.ulta.com/careers"
+  },
+  {
+   "company": "Crown Holdings",
+   "rank": 333,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.crowncork.com/careers"
+  },
+  {
+   "company": "Airbnb",
+   "rank": 334,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": "https://careers.airbnb.com/"
+  },
+  {
+   "company": "AES",
+   "rank": 335,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.aes.com/about-us/careers"
+  },
+  {
+   "company": "Norfolk Southern",
+   "rank": 336,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://www.norfolksouthern.com/careers"
+  },
+  {
+   "company": "PSEG",
+   "rank": 337,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.pseg.com/"
+  },
+  {
+   "company": "KLA",
+   "rank": 338,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.kla.com/careers"
+  },
+  {
+   "company": "Expand Energy",
+   "rank": 339,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.expandenergy.com/"
+  },
+  {
+   "company": "Hormel Foods",
+   "rank": 340,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://www.hormelfoods.com/careers/"
+  },
+  {
+   "company": "Darden Restaurants",
+   "rank": 341,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.darden.com/careers/"
+  },
+  {
+   "company": "Citizens Financial Group",
+   "rank": 342,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://jobs.citizensbank.com/"
+  },
+  {
+   "company": "Mosaic",
+   "rank": 343,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://mosaicco.com/careers"
+  },
+  {
+   "company": "Hilton Worldwide",
+   "rank": 344,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://jobs.hilton.com/"
+  },
+  {
+   "company": "Air Products & Chemicals",
+   "rank": 345,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": ""
+  },
+  {
+   "company": "Jacobs Solutions",
+   "rank": 346,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.jacobs.com/"
+  },
+  {
+   "company": "Vertex Pharmaceuticals",
+   "rank": 347,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.vrtx.com: HTTPError; https://jobs.vrtx.com: ConnectTimeout; https://www.vrtx.com/careers: HTTPError)"
+  },
+  {
+   "company": "J.B. Hunt Transport Services",
+   "rank": 348,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.jbhunt.com/"
+  },
+  {
+   "company": "Booz Allen Hamilton",
+   "rank": 349,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.boozallen.com/careers.html"
+  },
+  {
+   "company": "Williams",
+   "rank": 350,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.williams.com/careers/"
+  },
+  {
+   "company": "Chipotle Mexican Grill",
+   "rank": 351,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.chipotle.com/"
+  },
+  {
+   "company": "Yum China Holdings",
+   "rank": 352,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.yumchina.com/careers"
+  },
+  {
+   "company": "Oscar Health",
+   "rank": 353,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://oscarhealth.com/careers"
+  },
+  {
+   "company": "Hershey",
+   "rank": 354,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.thehersheycompany.com/"
+  },
+  {
+   "company": "Motorola Solutions",
+   "rank": 355,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 2,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.motorolasolutions.com/en_us/about/careers.html"
+  },
+  {
+   "company": "Equitable Holdings",
+   "rank": 356,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://equitable.com/careers-at-equitable"
+  },
+  {
+   "company": "Avis Budget Group",
+   "rank": 357,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.avisbudgetgroup.com/home"
+  },
+  {
+   "company": "Conagra Brands",
+   "rank": 358,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.conagrabrands.com/us/en"
+  },
+  {
+   "company": "Baxter International",
+   "rank": 359,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.baxter.com/en"
+  },
+  {
+   "company": "Burlington Stores",
+   "rank": 360,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.burlington.com/careers"
+  },
+  {
+   "company": "Caesars Entertainment",
+   "rank": 361,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 4,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://www.caesars.com/careers"
+  },
+  {
+   "company": "Owens Corning",
+   "rank": 362,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.owenscorning.com/"
+  },
+  {
+   "company": "KeyCorp",
+   "rank": 363,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site"
+  },
+  {
+   "company": "Westlake",
+   "rank": 364,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.westlaketalent.com:443/"
+  },
+  {
+   "company": "Wabtec",
+   "rank": 365,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.wabtec.com"
+  },
+  {
+   "company": "Molson Coors Beverage",
+   "rank": 366,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 3,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.molsoncoors.com/us/en"
+  },
+  {
+   "company": "Lululemon Athletica",
+   "rank": 367,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "avature - auto (cached)",
+   "details": "https://careers.lululemon.com/en_US/careers"
+  },
+  {
+   "company": "eBay",
+   "rank": 368,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.ebayinc.com/"
+  },
+  {
+   "company": "Expeditors International",
+   "rank": 369,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.expeditors.com/careers"
+  },
+  {
+   "company": "Quest Diagnostics",
+   "rank": 370,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://careers.questdiagnostics.com/"
+  },
+  {
+   "company": "Analog Devices",
+   "rank": 371,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": ""
+  },
+  {
+   "company": "Andersons",
+   "rank": 372,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.andersonsinc.com/careers/"
+  },
+  {
+   "company": "Gold.com",
+   "rank": 373,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.gold.com/careers/"
+  },
+  {
+   "company": "Toll Brothers",
+   "rank": 374,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.tollbrothers.com/"
+  },
+  {
+   "company": "International Flavors & Fragrances",
+   "rank": 375,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": ""
+  },
+  {
+   "company": "Welltower",
+   "rank": 376,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized http://welltower.com/careers/"
+  },
+  {
+   "company": "Jefferies Financial Group",
+   "rank": 377,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.jefferies.com/careers/"
+  },
+  {
+   "company": "Autoliv",
+   "rank": 378,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.autoliv.com/careers"
+  },
+  {
+   "company": "Mohawk Industries",
+   "rank": 379,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.mohawkind.com/"
+  },
+  {
+   "company": "Delek US Holdings",
+   "rank": 380,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.delekus.com/"
+  },
+  {
+   "company": "FIS",
+   "rank": 381,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.fisglobal.com/us/en"
+  },
+  {
+   "company": "Accendra Health",
+   "rank": 382,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.accendrahealth.com/careers"
+  },
+  {
+   "company": "American Tower",
+   "rank": 383,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.americantower.com/"
+  },
+  {
+   "company": "NVR",
+   "rank": 384,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.nvrinc.com/"
+  },
+  {
+   "company": "Interactive Brokers Group",
+   "rank": 385,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.interactivebrokers.com/en/general/about/careers-splash.php"
+  },
+  {
+   "company": "Oshkosh",
+   "rank": 386,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.oshkoshcorp.com/us/en"
+  },
+  {
+   "company": "Cintas",
+   "rank": 387,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.cintas.com/"
+  },
+  {
+   "company": "Campbell's",
+   "rank": 388,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.thecampbellscompany.com/"
+  },
+  {
+   "company": "Vertiv Holdings",
+   "rank": 389,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://www.vertiv.com/en-us/about/career-center/?utm_source=careers+launch&utm_campaign=careers&utm_medium=print"
+  },
+  {
+   "company": "Global Payments",
+   "rank": 390,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.globalpayments.com: ConnectionError; https://jobs.globalpayments.com: HTTPError; https://www.globalpayments.com/careers: HTTPError)"
+  },
+  {
+   "company": "Constellation Brands",
+   "rank": 391,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers"
+  },
+  {
+   "company": "AGCO",
+   "rank": 392,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.agcocorp.com/"
+  },
+  {
+   "company": "Intuitive Surgical",
+   "rank": 393,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.intuitive.com/en/"
+  },
+  {
+   "company": "Dana",
+   "rank": 394,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.dana.com/"
+  },
+  {
+   "company": "Biogen",
+   "rank": 395,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 3,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.biogen.com/careers.html"
+  },
+  {
+   "company": "News Corp",
+   "rank": 396,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.newscorp.com/"
+  },
+  {
+   "company": "Concentrix",
+   "rank": 397,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 6,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.concentrix.com/"
+  },
+  {
+   "company": "WEC Energy Group",
+   "rank": 398,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.wecenergygroup.com/"
+  },
+  {
+   "company": "VF Corporation",
+   "rank": 399,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.vfc.com/careers"
+  },
+  {
+   "company": "Seaboard",
+   "rank": 400,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.seaboardcorp.com: ConnectionError; https://jobs.seaboardcorp.com: ConnectionError; https://www.seaboardcorp.com/careers: HTTPError)"
+  },
+  {
+   "company": "Icahn Enterprises",
+   "rank": 401,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.ielp.com: ConnectionError; https://jobs.ielp.com: ConnectionError; https://www.ielp.com/careers: ReadTimeout)"
+  },
+  {
+   "company": "Regions Financial",
+   "rank": 402,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.regions.com/us/en"
+  },
+  {
+   "company": "Thor Industries",
+   "rank": 403,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.thorindustries.com/careers"
+  },
+  {
+   "company": "Workday",
+   "rank": 404,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.workday.com/en-us/company/careers/overview.html"
+  },
+  {
+   "company": "Celanese",
+   "rank": 405,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.celanese.com/careers"
+  },
+  {
+   "company": "Western Digital",
+   "rank": 406,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.westerndigital.com/careers"
+  },
+  {
+   "company": "QVC Group",
+   "rank": 407,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.qvcgrp.com/"
+  },
+  {
+   "company": "Zoetis",
+   "rank": 408,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.zoetis.com/join-us"
+  },
+  {
+   "company": "CenterPoint Energy",
+   "rank": 409,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.centerpointenergy.com/"
+  },
+  {
+   "company": "Equinix",
+   "rank": 410,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.equinix.com/"
+  },
+  {
+   "company": "Palo Alto Networks",
+   "rank": 411,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 6,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.paloaltonetworks.com/en"
+  },
+  {
+   "company": "APA",
+   "rank": 412,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://apacorp.com/careers/"
+  },
+  {
+   "company": "Old Republic International",
+   "rank": 413,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://oldrepublic.com/about/careers"
+  },
+  {
+   "company": "Comfort Systems USA",
+   "rank": 414,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "workday - auto (cached)",
+   "details": "https://comfortsystemsusa.com/careers/"
+  },
+  {
+   "company": "JetBlue Airways",
+   "rank": 415,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.jetblue.com/"
+  },
+  {
+   "company": "PPL",
+   "rank": 416,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://careers.pplweb.com/jobs"
+  },
+  {
+   "company": "Xylem",
+   "rank": 417,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.xylem.com/en-us/careers/"
+  },
+  {
+   "company": "Arista Networks",
+   "rank": 418,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.arista.com: ConnectionError; https://jobs.arista.com: HTTPError; https://www.arista.com/careers: HTTPError)"
+  },
+  {
+   "company": "Packaging Corp. of America",
+   "rank": 419,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.packagingcorp.com/"
+  },
+  {
+   "company": "PVH",
+   "rank": 420,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.pvh.com/us/en"
+  },
+  {
+   "company": "Ovintiv",
+   "rank": 421,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.ovintiv.com/careers/"
+  },
+  {
+   "company": "Avery Dennison",
+   "rank": 422,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://averydennison.jobs/jobs/"
+  },
+  {
+   "company": "TransDigm Group",
+   "rank": 423,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.transdigm.com/"
+  },
+  {
+   "company": "Sprouts Farmers Market",
+   "rank": 424,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://jobs.sprouts.com/jobs"
+  },
+  {
+   "company": "Prologis",
+   "rank": 425,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.prologis.com/about/careers"
+  },
+  {
+   "company": "Franklin Resources",
+   "rank": 426,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.franklintempleton.com/corporate/careers"
+  },
+  {
+   "company": "Eastman Chemical",
+   "rank": 427,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.eastman.com/"
+  },
+  {
+   "company": "ABM Industries",
+   "rank": 428,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.abm.com: ConnectionError; https://jobs.abm.com: ConnectionError; https://www.abm.com/careers: HTTPError)"
+  },
+  {
+   "company": "NOV",
+   "rank": 429,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://www.nov.com/careers"
+  },
+  {
+   "company": "J.M. Smucker",
+   "rank": 430,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.jmsmucker.com/careers"
+  },
+  {
+   "company": "EQT",
+   "rank": 431,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (cached)",
+   "details": "https://www.eqt.com/careers"
+  },
+  {
+   "company": "CACI International",
+   "rank": 432,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "pcsx - auto (found 1 click in)",
+   "details": "https://careers.caci.com/"
+  },
+  {
+   "company": "Graphic Packaging",
+   "rank": 433,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.graphicpkg.com/"
+  },
+  {
+   "company": "Advance Auto Parts",
+   "rank": 434,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://jobs.advanceautoparts.com/us/en"
+  },
+  {
+   "company": "Optimum Communications",
+   "rank": 435,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.sap.com/products/hcm/recruiting-software.html"
+  },
+  {
+   "company": "Sirius XM Holdings",
+   "rank": 436,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "jibe - auto (cached)",
+   "details": "https://careers.siriusxm.com/careers/"
+  },
+  {
+   "company": "CMS Energy",
+   "rank": 437,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://www.cmsenergy.com/careers/"
+  },
+  {
+   "company": "Hertz Global Holdings",
+   "rank": 438,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.hertz.com/careers/"
+  },
+  {
+   "company": "Ameren",
+   "rank": 439,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.ameren.com/career"
+  },
+  {
+   "company": "Rockwell Automation",
+   "rank": 440,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation"
+  },
+  {
+   "company": "Solventum",
+   "rank": 441,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.solventum.com/en-us/home/"
+  },
+  {
+   "company": "Monster Beverage",
+   "rank": 442,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.monsterbevcorp.com: ConnectionError; https://jobs.monsterbevcorp.com: ConnectionError; https://www.monsterbevcorp.com/careers: HTTPError)"
+  },
+  {
+   "company": "Nasdaq",
+   "rank": 443,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.nasdaq.com/about/careers"
+  },
+  {
+   "company": "Howmet Aerospace",
+   "rank": 444,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://www.howmet.com/joinus/"
+  },
+  {
+   "company": "Insight Enterprises",
+   "rank": 445,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://login.microsoftonline.com/6c637512-c417-4e78-9d62-b61258e4b619/saml2?SAMLRequest=fVLBctowFLzzFR7fbcuKEViD6dCQtsxQ8ATaQy8ZRX4GzdiSqyen7d%2FXckqTHIIuGj3t7nu70gJF23R81buzvoefPaCbBMHvttHIx6si7K3mRqBCrkULyJ3kh9XXLacx4Z01zkjThG9I1zkCEaxTRnvSZl2E%2B93ddv95s3tgtJ5NaUXTGwlZVuezjJCMkZoRklakJlU%2BzwUjuSd%2BB4uDRhEOkv4cBKU1T6oCuxs6FuGdOp1dbZpq7ILYw0ajE9oNDEJZlJKIZMeUcTrnNP%2FhUevBvNLCjbJn5zrkSdKYk9Jxq6Q1aGpndKM0xNK0CZPsZjZNaSSzdBZlMJtHecVo9MhSOp1DNux54uOgXrz8l9RHpSulT9cjenwGIf9yPJZRuT8cvcTqEtyt0di3YA9gn5SEb%2Ffbl3mVRu88hov%2FWKgE0TyI4Yk%2FCInFBTF4CJdjcgs%2FJR9DsstrQovkNfKF23Ef%2BmZdmkbJP2Pdr0%2FGtsK9bzWN07GiqqgeobzX2IFUtYIq%2FC%2Bzahrz69aCcMO7OttDGCTLyeR5mLd%2Fd%2FkX&RelayState=https%3A%2F%2Fcareers.insight.com%2Fhome"
+  },
+  {
+   "company": "Zimmer Biomet",
+   "rank": 446,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.zimmerbiomet.com/us/en"
+  },
+  {
+   "company": "Yum Brands",
+   "rank": 447,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://jobs.yum.com/"
+  },
+  {
+   "company": "Fastenal",
+   "rank": 448,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.fastenal.com/"
+  },
+  {
+   "company": "Marvell Technology",
+   "rank": 449,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.marvell.com/company/careers.html"
+  },
+  {
+   "company": "Voya Financial",
+   "rank": 450,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.voya.com/about-us/find-career-voya"
+  },
+  {
+   "company": "American Financial Group",
+   "rank": 451,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.afginc.com: ConnectionError; https://jobs.afginc.com: ConnectionError; https://www.afginc.com/careers: ReadTimeout)"
+  },
+  {
+   "company": "Post Holdings",
+   "rank": 452,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://jobs.postholdings.com/careers-home"
+  },
+  {
+   "company": "XPO",
+   "rank": 453,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.xpo.com/"
+  },
+  {
+   "company": "DuPont",
+   "rank": 454,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.dupont.com/us/en"
+  },
+  {
+   "company": "Sanmina",
+   "rank": 455,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.sanmina.com/careers/"
+  },
+  {
+   "company": "Taylor Morrison Home",
+   "rank": 456,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.taylormorrison.com/"
+  },
+  {
+   "company": "Dover",
+   "rank": 457,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://dover.wd103.myworkdayjobs.com/Dover"
+  },
+  {
+   "company": "Vulcan Materials",
+   "rank": 458,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://careers.vulcanmaterials.com/hcmUI/CandidateExperience/en/sites/careers/jobs"
+  },
+  {
+   "company": "APi Group",
+   "rank": 459,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.apigroupinc.com: HTTPError; https://jobs.apigroupinc.com: ConnectionError; https://www.apigroupinc.com/careers: HTTPError)"
+  },
+  {
+   "company": "Roper Technologies",
+   "rank": 460,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.ropertech.com: ConnectionError; https://jobs.ropertech.com: ConnectionError; https://www.ropertech.com/careers: ReadTimeout)"
+  },
+  {
+   "company": "KBR",
+   "rank": 461,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://careers.kbr.com/us/en"
+  },
+  {
+   "company": "Sonoco Products",
+   "rank": 462,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.sonoco.com/careers"
+  },
+  {
+   "company": "Williams-Sonoma",
+   "rank": 463,
+   "status": "OK",
+   "kept": 3,
+   "role_matches": 3,
+   "job_system": "oracle - auto (cached)",
+   "details": "http://www.williams-sonomainc.com/"
+  },
+  {
+   "company": "Commercial Metals",
+   "rank": 464,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://jobs.cmc.com/"
+  },
+  {
+   "company": "Moody's",
+   "rank": 465,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "talentbrew - auto (cached)",
+   "details": "https://careers.moodys.com/en"
+  },
+  {
+   "company": "Ingersoll Rand",
+   "rank": 466,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 3,
+   "job_system": "rmk - auto (cached)",
+   "details": "https://careers.irco.com/"
+  },
+  {
+   "company": "Core & Main",
+   "rank": 467,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (cached)",
+   "details": "https://jobs.coreandmain.com/p/coreandmain/home"
+  },
+  {
+   "company": "Primoris Services",
+   "rank": 468,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (cached)",
+   "details": "https://www.prim.com/careers"
+  },
+  {
+   "company": "Masco",
+   "rank": 469,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "phenom - auto (cached)",
+   "details": "https://jobs.masco.com/us/en"
+  },
+  {
+   "company": "Somnigroup International",
+   "rank": 470,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://somnigroup.com/overview/default.aspx"
+  },
+  {
+   "company": "Resideo Technologies",
+   "rank": 471,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (cached)",
+   "details": "https://www.careers.resideo.com/"
   }
  ]
 }

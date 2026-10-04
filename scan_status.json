@@ -17,7 +17,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.walmart.com/us/en/home"
+   "details": "careers page found, but its job system wasn't recognized https://careers.walmart.com/us/en/home"
   },
   {
    "company": "UnitedHealth Group",
@@ -152,7 +152,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://www.metacareers.com/jobs: HTTPError; https://metacareers.com: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://www.metacareers.com/jobs: HTTPError; https://metacareers.com: HTTPError)"
   },
   {
    "company": "Elevance Health",
@@ -269,7 +269,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.marathonpetroleum.com: ConnectionError; https://jobs.marathonpetroleum.com: HTTPError; https://www.marathonpetroleum.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.marathonpetroleum.com: ConnectionError; https://jobs.marathonpetroleum.com: HTTPError; https://www.marathonpetroleum.com/careers: HTTPError)"
   },
   {
    "company": "StoneX Group",
@@ -278,7 +278,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.stonex.com: ConnectionError; https://jobs.stonex.com: ConnectionError; https://www.stonex.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.stonex.com: ConnectionError; https://jobs.stonex.com: ConnectionError; https://www.stonex.com/careers: HTTPError)"
   },
   {
    "company": "Freddie Mac",
@@ -314,7 +314,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://higher.gs.com/results"
+   "details": "careers page found, but its job system wasn't recognized https://higher.gs.com/results"
   },
   {
    "company": "Comcast",
@@ -332,7 +332,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.wellsfargojobs.com/en/"
+   "details": "careers page found, but its job system wasn't recognized https://www.wellsfargojobs.com/en/"
   },
   {
    "company": "Morgan Stanley",
@@ -341,7 +341,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.morganstanley.com/people"
+   "details": "careers page found, but its job system wasn't recognized https://www.morganstanley.com/people"
   },
   {
    "company": "Valero Energy",
@@ -350,7 +350,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.valero.com/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.valero.com/careers"
   },
   {
    "company": "Dell Technologies",
@@ -377,7 +377,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.tesla.com: ConnectionError; https://jobs.tesla.com: ConnectionError; https://www.tesla.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.tesla.com: ConnectionError; https://jobs.tesla.com: ConnectionError; https://www.tesla.com/careers: HTTPError)"
   },
   {
    "company": "Walt Disney",
@@ -422,7 +422,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.ups.com/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.ups.com/careers"
   },
   {
    "company": "RTX",
@@ -440,7 +440,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.fedex.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.fedex.com/"
   },
   {
    "company": "Progressive",
@@ -449,7 +449,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.progressive.com/"
+   "details": "careers page found, but its job system wasn't recognized https://www.progressive.com/"
   },
   {
    "company": "Lowe's",
@@ -467,7 +467,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.energytransfer.com/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.energytransfer.com/careers"
   },
   {
    "company": "Procter & Gamble",
@@ -476,7 +476,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://pg.dejobs.org/"
+   "details": "careers page found, but its job system wasn't recognized https://pg.dejobs.org/"
   },
   {
    "company": "Sysco",
@@ -503,7 +503,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.albertsonscompanies.com: ConnectionError; https://jobs.albertsonscompanies.com: HTTPError; https://www.albertsonscompanies.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.albertsonscompanies.com: ConnectionError; https://jobs.albertsonscompanies.com: HTTPError; https://www.albertsonscompanies.com/careers: HTTPError)"
   },
   {
    "company": "Archer Daniels Midland",
@@ -530,7 +530,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.hcahealthcare.com/"
+   "details": "careers page found, but its job system wasn't recognized https://www.hcahealthcare.com/"
   },
   {
    "company": "Lockheed Martin",
@@ -566,7 +566,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.caterpillar.com/en/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.caterpillar.com/en/"
   },
   {
    "company": "IBM",
@@ -575,7 +575,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.ibm.com/en_US/careers"
+   "details": "careers page found, but its job system wasn't recognized https://careers.ibm.com/en_US/careers"
   },
   {
    "company": "Eli Lilly",
@@ -584,7 +584,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.lilly.com: HTTPError; https://jobs.lilly.com: ConnectTimeout; https://www.lilly.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.lilly.com: HTTPError; https://jobs.lilly.com: ConnectTimeout; https://www.lilly.com/careers: HTTPError)"
   },
   {
    "company": "Merck",
@@ -602,7 +602,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.broadcom.com/company/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.broadcom.com/company/careers"
   },
   {
    "company": "Delta Air Lines",
@@ -611,7 +611,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.delta.com/us/en/careers/overview"
+   "details": "careers page found, but its job system wasn't recognized https://www.delta.com/us/en/careers/overview"
   },
   {
    "company": "Pfizer",
@@ -655,7 +655,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 2,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": "https://careers.abbvie.com/"
   },
   {
@@ -683,7 +683,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.pfgc.com/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.pfgc.com/careers"
   },
   {
    "company": "United Airlines",
@@ -737,7 +737,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.aa.com: ConnectionError; https://jobs.aa.com: HTTPError; https://www.aa.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.aa.com: ConnectionError; https://jobs.aa.com: HTTPError; https://www.aa.com/careers: HTTPError)"
   },
   {
    "company": "Tyson Foods",
@@ -764,7 +764,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.enterpriseproducts.com/careers/"
+   "details": "careers page found, but its job system wasn't recognized https://www.enterpriseproducts.com/careers/"
   },
   {
    "company": "Ingram Micro",
@@ -935,7 +935,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.bestbuy.com/bby"
+   "details": "careers page found, but its job system wasn't recognized https://careers.bestbuy.com/bby"
   },
   {
    "company": "Salesforce",
@@ -971,7 +971,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.pmi.com/careers/overview"
+   "details": "careers page found, but its job system wasn't recognized https://www.pmi.com/careers/overview"
   },
   {
    "company": "CBRE Group",
@@ -980,7 +980,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.cbre.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.cbre.com/"
   },
   {
    "company": "Visa",
@@ -998,7 +998,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.dow.com: ConnectionError; https://jobs.dow.com: SSLError; https://www.dow.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.dow.com: ConnectionError; https://jobs.dow.com: SSLError; https://www.dow.com/careers: HTTPError)"
   },
   {
    "company": "US Foods",
@@ -1016,7 +1016,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.mondelezinternational.com:443/careers/"
+   "details": "careers page found, but its job system wasn't recognized https://www.mondelezinternational.com:443/careers/"
   },
   {
    "company": "Lithia Motors",
@@ -1025,7 +1025,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.lithia.com: ConnectionError; https://jobs.lithia.com: ConnectionError; https://www.lithia.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.lithia.com: ConnectionError; https://jobs.lithia.com: ConnectionError; https://www.lithia.com/careers: HTTPError)"
   },
   {
    "company": "GE Vernova",
@@ -1096,7 +1096,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "job_system": "greenhouse - auto (cached)",
    "details": ""
   },
   {
@@ -1115,7 +1115,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.drhorton.com/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.drhorton.com/careers"
   },
   {
    "company": "Lennar",
@@ -1124,7 +1124,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.lennar.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.lennar.com/"
   },
   {
    "company": "PNC Financial Services",
@@ -1142,7 +1142,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.cummins.com/en-na/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.cummins.com/en-na/careers"
   },
   {
    "company": "Oneok",
@@ -1196,7 +1196,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.penskeautomotive.com: ConnectionError; https://jobs.penskeautomotive.com: ConnectionError; https://www.penskeautomotive.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.penskeautomotive.com: ConnectionError; https://jobs.penskeautomotive.com: ConnectionError; https://www.penskeautomotive.com/careers: HTTPError)"
   },
   {
    "company": "Duke Energy",
@@ -1214,7 +1214,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://jobs.unfi.com/"
+   "details": "careers page found, but its job system wasn't recognized https://jobs.unfi.com/"
   },
   {
    "company": "Ferguson Enterprises",
@@ -1222,7 +1222,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "workday - auto (found on careers page)",
+   "job_system": "workday - auto (cached)",
    "details": "https://www.ferguson.com/content/corporate-information/careers/"
   },
   {
@@ -1241,7 +1241,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.nrg.com/en/about/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.nrg.com/en/about/careers"
   },
   {
    "company": "Truist Financial",
@@ -1392,7 +1392,7 @@
    "rank": 155,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "phenom - auto (cached)",
    "details": "https://careers.autonation.com/us/en"
   },
@@ -1421,7 +1421,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.bookingholdings.com/"
+   "details": "careers page found, but its job system wasn't recognized https://www.bookingholdings.com/"
   },
   {
    "company": "McDonald's",
@@ -1556,7 +1556,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.kraftheinzcompany.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.kraftheinzcompany.com/"
   },
   {
    "company": "PG&E",
@@ -1583,7 +1583,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.up.com/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.up.com/careers"
   },
   {
    "company": "Genuine Parts",
@@ -1610,7 +1610,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.blackrock.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.blackrock.com/"
   },
   {
    "company": "Block",
@@ -1618,7 +1618,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 1,
-   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "job_system": "greenhouse - auto (cached)",
    "details": "https://block.xyz/careers/jobs"
   },
   {
@@ -1655,7 +1655,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.wesco.com: ConnectionError; https://jobs.wesco.com: ConnectionError; https://www.wesco.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.wesco.com: ConnectionError; https://jobs.wesco.com: ConnectionError; https://www.wesco.com/careers: HTTPError)"
   },
   {
    "company": "Lear",
@@ -1673,7 +1673,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.synchrony.com/"
+   "details": "careers page found, but its job system wasn't recognized https://www.synchrony.com/"
   },
   {
    "company": "Amphenol",
@@ -1682,7 +1682,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.amphenol.com: ConnectionError; https://jobs.amphenol.com: ConnectionError; https://www.amphenol.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.amphenol.com: ConnectionError; https://jobs.amphenol.com: ConnectionError; https://www.amphenol.com/careers: HTTPError)"
   },
   {
    "company": "Ross Stores",
@@ -1709,7 +1709,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.eogresources.com/process_jobsearch.asp"
+   "details": "careers page found, but its job system wasn't recognized https://careers.eogresources.com/process_jobsearch.asp"
   },
   {
    "company": "State Street",
@@ -1736,7 +1736,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.group1auto.com: ConnectionError; https://jobs.group1auto.com: ConnectionError; https://www.group1auto.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.group1auto.com: ConnectionError; https://jobs.group1auto.com: ConnectionError; https://www.group1auto.com/careers: HTTPError)"
   },
   {
    "company": "CDW",
@@ -1790,7 +1790,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.l3harris.com/en"
+   "details": "careers page found, but its job system wasn't recognized https://careers.l3harris.com/en"
   },
   {
    "company": "Becton Dickinson",
@@ -1844,7 +1844,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.cognizant.com/us-en/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.cognizant.com/us-en/"
   },
   {
    "company": "GE HealthCare",
@@ -1862,7 +1862,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://jobs.adp.com/en/"
+   "details": "careers page found, but its job system wasn't recognized https://jobs.adp.com/en/"
   },
   {
    "company": "Colgate-Palmolive",
@@ -1871,7 +1871,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.colgatepalmolive.com: ConnectionError; https://jobs.colgatepalmolive.com: ConnectionError; https://www.colgatepalmolive.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.colgatepalmolive.com: ConnectionError; https://jobs.colgatepalmolive.com: ConnectionError; https://www.colgatepalmolive.com/careers: HTTPError)"
   },
   {
    "company": "Carvana",
@@ -1879,7 +1879,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "job_system": "greenhouse - auto (cached)",
    "details": "https://www.carvana.com/careers"
   },
   {
@@ -1912,11 +1912,11 @@
   {
    "company": "Parker-Hannifin",
    "rank": 213,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "no careers page reachable (https://careers.parker.com: ConnectionError; https://jobs.parker.com: ConnectionError; https://www.parker.com/careers: HTTPError) (will retry)"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": ""
   },
   {
    "company": "Kimberly-Clark",
@@ -1924,7 +1924,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": "https://careers.kimberly-clark.com/"
   },
   {
@@ -1943,7 +1943,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.edisoncareers.com"
+   "details": "careers page found, but its job system wasn't recognized https://www.edisoncareers.com"
   },
   {
    "company": "AutoZone",
@@ -1979,7 +1979,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.clevelandcliffs.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.clevelandcliffs.com/"
   },
   {
    "company": "Global Partners",
@@ -1996,7 +1996,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": "https://careers.aramark.com/"
   },
   {
@@ -2068,7 +2068,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": ""
   },
   {
@@ -2078,7 +2078,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.manpowergroup.com/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.manpowergroup.com/careers"
   },
   {
    "company": "W.W. Grainger",
@@ -2122,7 +2122,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": "https://careers.mgmresorts.com/"
   },
   {
@@ -2158,7 +2158,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": "https://www.omc.com/"
   },
   {
@@ -2204,7 +2204,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.targaresources.com: ConnectionError; https://jobs.targaresources.com: ConnectionError; https://www.targaresources.com/careers: ReadTimeout) (will retry)"
+   "details": "no careers page reachable (https://careers.targaresources.com: ConnectionError; https://jobs.targaresources.com: ConnectionError; https://www.targaresources.com/careers: ReadTimeout)"
   },
   {
    "company": "Murphy USA",
@@ -2213,7 +2213,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://jobs.murphyusa.com/murphyusa/jobs"
+   "details": "careers page found, but its job system wasn't recognized https://jobs.murphyusa.com/murphyusa/jobs"
   },
   {
    "company": "LPL Financial",
@@ -2249,7 +2249,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.conedison.com/en-us/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.conedison.com/en-us/careers"
   },
   {
    "company": "Keurig Dr Pepper",
@@ -2312,7 +2312,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://aecom.com/careers/"
+   "details": "careers page found, but its job system wasn't recognized https://aecom.com/careers/"
   },
   {
    "company": "C.H. Robinson",
@@ -2366,7 +2366,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.caseys.com: ConnectionError; https://jobs.caseys.com: ConnectionError; https://www.caseys.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.caseys.com: ConnectionError; https://jobs.caseys.com: ConnectionError; https://www.caseys.com/careers: HTTPError)"
   },
   {
    "company": "Raymond James Financial",
@@ -2402,7 +2402,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.corning.com: ConnectionError; https://jobs.corning.com: HTTPError; https://www.corning.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.corning.com: ConnectionError; https://jobs.corning.com: HTTPError; https://www.corning.com/careers: HTTPError)"
   },
   {
    "company": "Principal Financial",
@@ -2429,7 +2429,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.tractorsupply.com: ConnectionError; https://jobs.tractorsupply.com: ConnectionError; https://www.tractorsupply.com/careers: ReadTimeout) (will retry)"
+   "details": "no careers page reachable (https://careers.tractorsupply.com: ConnectionError; https://jobs.tractorsupply.com: ConnectionError; https://www.tractorsupply.com/careers: ReadTimeout)"
   },
   {
    "company": "Whirlpool",
@@ -2438,7 +2438,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.whirlpoolcorp.com/"
+   "details": "careers page found, but its job system wasn't recognized https://www.whirlpoolcorp.com/"
   },
   {
    "company": "Fluor",
@@ -2491,7 +2491,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": "https://jobs.sonicautomotive.com/"
   },
   {
@@ -2501,7 +2501,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.stanleyblackanddecker.com: ConnectionError; https://jobs.stanleyblackanddecker.com: ConnectionError; https://www.stanleyblackanddecker.com/careers: ReadTimeout) (will retry)"
+   "details": "no careers page reachable (https://careers.stanleyblackanddecker.com: ConnectionError; https://jobs.stanleyblackanddecker.com: ConnectionError; https://www.stanleyblackanddecker.com/careers: ReadTimeout)"
   },
   {
    "company": "Kenvue",
@@ -2528,7 +2528,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.diamondbackenergy.com: ConnectionError; https://jobs.diamondbackenergy.com: ConnectionError; https://www.diamondbackenergy.com/careers: ReadTimeout) (will retry)"
+   "details": "no careers page reachable (https://careers.diamondbackenergy.com: ConnectionError; https://jobs.diamondbackenergy.com: ConnectionError; https://www.diamondbackenergy.com/careers: ReadTimeout)"
   },
   {
    "company": "EchoStar",
@@ -2546,7 +2546,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.textron.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.textron.com/"
   },
   {
    "company": "Expedia Group",
@@ -2582,7 +2582,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.firstenergycorp.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.firstenergycorp.com/"
   },
   {
    "company": "First Citizens BancShares",
@@ -2618,7 +2618,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.otis.com: ConnectionError; https://jobs.otis.com: ConnectionError; https://www.otis.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.otis.com: ConnectionError; https://jobs.otis.com: ConnectionError; https://www.otis.com/careers: HTTPError)"
   },
   {
    "company": "Amentum",
@@ -2708,7 +2708,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.brightspringhealth.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.brightspringhealth.com/"
   },
   {
    "company": "CSX",
@@ -2753,7 +2753,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://ventureglobal.com"
+   "details": "careers page found, but its job system wasn't recognized https://ventureglobal.com"
   },
   {
    "company": "DoorDash",
@@ -2762,7 +2762,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.doordash.com: HTTPError; https://jobs.doordash.com: ConnectionError; https://www.doordash.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.doordash.com: HTTPError; https://jobs.doordash.com: ConnectionError; https://www.doordash.com/careers: HTTPError)"
   },
   {
    "company": "Sempra",
@@ -2771,7 +2771,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://sempra.com/careers"
+   "details": "careers page found, but its job system wasn't recognized https://sempra.com/careers"
   },
   {
    "company": "DaVita",
@@ -2789,7 +2789,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://jobs.eversource.com/"
+   "details": "careers page found, but its job system wasn't recognized https://jobs.eversource.com/"
   },
   {
    "company": "ServiceNow",
@@ -2797,7 +2797,7 @@
    "status": "OK",
    "kept": 3,
    "role_matches": 10,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": "https://careers.servicenow.com/"
   },
   {
@@ -2870,7 +2870,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.53.com/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.53.com/careers"
   },
   {
    "company": "DXC Technology",
@@ -2924,7 +2924,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.cinfin.com/cincinnati-insurance-careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.cinfin.com/cincinnati-insurance-careers"
   },
   {
    "company": "Chewy",
@@ -2942,7 +2942,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.chs.net/careers/"
+   "details": "careers page found, but its job system wasn't recognized https://www.chs.net/careers/"
   },
   {
    "company": "Huntington Bancshares",
@@ -2951,7 +2951,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://huntington-careers.com/"
+   "details": "careers page found, but its job system wasn't recognized https://huntington-careers.com/"
   },
   {
    "company": "Huntington Ingalls Industries",
@@ -2960,7 +2960,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.hii.com/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.hii.com/careers"
   },
   {
    "company": "Wayfair",
@@ -2968,7 +2968,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": ""
   },
   {
@@ -3004,7 +3004,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "job_system": "greenhouse - auto (cached)",
    "details": "https://careers.airbnb.com/"
   },
   {
@@ -3014,16 +3014,16 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.aes.com/about-us/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.aes.com/about-us/careers"
   },
   {
    "company": "Norfolk Southern",
    "rank": 336,
-   "status": "Couldn't read",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "rmk https://jobs.nscorp.com",
-   "details": "ConnectionError: HTTPSConnectionPool(host='jobs.nscorp.com', port=443): Max retries exceeded with url: /search/?q=lifecycle%20marketing&sortColumn=referencedate&sortDirection=desc (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.nscorp.com', port=443): Failed to resolve 'jobs.nscorp.com' ("
+   "job_system": "rmk - auto (found 1 click in)",
+   "details": "https://www.norfolksouthern.com/careers"
   },
   {
    "company": "PSEG",
@@ -3068,7 +3068,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.darden.com/careers/"
+   "details": "careers page found, but its job system wasn't recognized https://www.darden.com/careers/"
   },
   {
    "company": "Citizens Financial Group",
@@ -3104,7 +3104,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.airproducts.com: ConnectionError; https://jobs.airproducts.com: ConnectTimeout; https://www.airproducts.com/careers: HTTPError)"
+   "details": "careers page found, but its job system wasn't recognized https://www.airproducts.com/careers"
   },
   {
    "company": "Jacobs Solutions",
@@ -3113,7 +3113,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.jacobs.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.jacobs.com/"
   },
   {
    "company": "Vertex Pharmaceuticals",
@@ -3122,7 +3122,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.vrtx.com: HTTPError; https://jobs.vrtx.com: ConnectTimeout; https://www.vrtx.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.vrtx.com: HTTPError; https://jobs.vrtx.com: ConnectTimeout; https://www.vrtx.com/careers: HTTPError)"
   },
   {
    "company": "J.B. Hunt Transport Services",
@@ -3167,7 +3167,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.yumchina.com/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.yumchina.com/careers"
   },
   {
    "company": "Oscar Health",
@@ -3175,7 +3175,7 @@
    "status": "OK",
    "kept": 1,
    "role_matches": 1,
-   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "job_system": "greenhouse - auto (cached)",
    "details": "https://oscarhealth.com/careers"
   },
   {
@@ -3203,7 +3203,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://equitable.com/careers-at-equitable"
+   "details": "careers page found, but its job system wasn't recognized https://equitable.com/careers-at-equitable"
   },
   {
    "company": "Avis Budget Group",
@@ -3212,7 +3212,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.avisbudgetgroup.com/home"
+   "details": "careers page found, but its job system wasn't recognized https://careers.avisbudgetgroup.com/home"
   },
   {
    "company": "Conagra Brands",
@@ -3319,7 +3319,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": "https://www.expeditors.com/careers"
   },
   {
@@ -3356,7 +3356,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.gold.com/careers/"
+   "details": "careers page found, but its job system wasn't recognized https://www.gold.com/careers/"
   },
   {
    "company": "Toll Brothers",
@@ -3365,7 +3365,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.tollbrothers.com/"
+   "details": "careers page found, but its job system wasn't recognized https://www.tollbrothers.com/"
   },
   {
    "company": "International Flavors & Fragrances",
@@ -3373,7 +3373,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "workday - auto (found by trying likely job-system addresses)",
+   "job_system": "workday - auto (cached)",
    "details": ""
   },
   {
@@ -3383,7 +3383,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) http://welltower.com/careers/"
+   "details": "careers page found, but its job system wasn't recognized http://welltower.com/careers/"
   },
   {
    "company": "Jefferies Financial Group",
@@ -3392,7 +3392,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.jefferies.com/careers/"
+   "details": "careers page found, but its job system wasn't recognized https://www.jefferies.com/careers/"
   },
   {
    "company": "Autoliv",
@@ -3401,7 +3401,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.autoliv.com/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.autoliv.com/careers"
   },
   {
    "company": "Mohawk Industries",
@@ -3446,7 +3446,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.americantower.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.americantower.com/"
   },
   {
    "company": "NVR",
@@ -3455,7 +3455,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.nvrinc.com/"
+   "details": "careers page found, but its job system wasn't recognized https://www.nvrinc.com/"
   },
   {
    "company": "Interactive Brokers Group",
@@ -3464,7 +3464,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.interactivebrokers.com/en/general/about/careers-splash.php"
+   "details": "careers page found, but its job system wasn't recognized https://www.interactivebrokers.com/en/general/about/careers-splash.php"
   },
   {
    "company": "Oshkosh",
@@ -3509,7 +3509,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.globalpayments.com: ConnectionError; https://jobs.globalpayments.com: HTTPError; https://www.globalpayments.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.globalpayments.com: ConnectionError; https://jobs.globalpayments.com: HTTPError; https://www.globalpayments.com/careers: HTTPError)"
   },
   {
    "company": "Constellation Brands",
@@ -3562,7 +3562,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": "https://careers.newscorp.com/"
   },
   {
@@ -3599,7 +3599,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.seaboardcorp.com: ConnectionError; https://jobs.seaboardcorp.com: ConnectionError; https://www.seaboardcorp.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.seaboardcorp.com: ConnectionError; https://jobs.seaboardcorp.com: ConnectionError; https://www.seaboardcorp.com/careers: HTTPError)"
   },
   {
    "company": "Icahn Enterprises",
@@ -3608,7 +3608,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.ielp.com: ConnectionError; https://jobs.ielp.com: ConnectionError; https://www.ielp.com/careers: ReadTimeout) (will retry)"
+   "details": "no careers page reachable (https://careers.ielp.com: ConnectionError; https://jobs.ielp.com: ConnectionError; https://www.ielp.com/careers: ReadTimeout)"
   },
   {
    "company": "Regions Financial",
@@ -3626,7 +3626,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.thorindustries.com/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.thorindustries.com/careers"
   },
   {
    "company": "Workday",
@@ -3643,7 +3643,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": "https://www.celanese.com/careers"
   },
   {
@@ -3716,7 +3716,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://oldrepublic.com/about/careers"
+   "details": "careers page found, but its job system wasn't recognized https://oldrepublic.com/about/careers"
   },
   {
    "company": "Comfort Systems USA",
@@ -3760,7 +3760,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": ""
   },
   {
@@ -3770,7 +3770,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.packagingcorp.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.packagingcorp.com/"
   },
   {
    "company": "PVH",
@@ -3796,7 +3796,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": "https://averydennison.jobs/jobs/"
   },
   {
@@ -3806,7 +3806,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.transdigm.com/"
+   "details": "careers page found, but its job system wasn't recognized https://www.transdigm.com/"
   },
   {
    "company": "Sprouts Farmers Market",
@@ -3833,7 +3833,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.franklintempleton.com/corporate/careers"
+   "details": "careers page found, but its job system wasn't recognized https://www.franklintempleton.com/corporate/careers"
   },
   {
    "company": "Eastman Chemical",
@@ -3851,7 +3851,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.abm.com: ConnectionError; https://jobs.abm.com: ConnectionError; https://www.abm.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.abm.com: ConnectionError; https://jobs.abm.com: ConnectionError; https://www.abm.com/careers: HTTPError)"
   },
   {
    "company": "NOV",
@@ -3896,7 +3896,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.graphicpkg.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.graphicpkg.com/"
   },
   {
    "company": "Advance Auto Parts",
@@ -3910,11 +3910,11 @@
   {
    "company": "Optimum Communications",
    "rank": 435,
-   "status": "Job system not recognized",
-   "kept": "",
-   "role_matches": "",
-   "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.sap.com/products/hcm/recruiting-software.html"
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://www.sap.com/products/hcm/recruiting-software.html"
   },
   {
    "company": "Sirius XM Holdings",
@@ -3941,7 +3941,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.hertz.com/careers/"
+   "details": "careers page found, but its job system wasn't recognized https://www.hertz.com/careers/"
   },
   {
    "company": "Ameren",
@@ -3977,7 +3977,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.monsterbevcorp.com: ConnectionError; https://jobs.monsterbevcorp.com: ConnectionError; https://www.monsterbevcorp.com/careers: HTTPError) (will retry)"
+   "details": "no careers page reachable (https://careers.monsterbevcorp.com: ConnectionError; https://jobs.monsterbevcorp.com: ConnectionError; https://www.monsterbevcorp.com/careers: HTTPError)"
   },
   {
    "company": "Nasdaq",
@@ -4004,7 +4004,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://login.microsoftonline.com/6c637512-c417-4e78-9d62-b61258e4b619/saml2?SAMLRequest=fVLLbtswELz7KwTd9SCjh0XYLtw4bQ24thC7PfQSUNTKJiCRKpdK27%2BvqNRNc6h5Ibicmd0ZcoG8a3u2HuxFPcL3AdDOPO9n1ypk09XSH4ximqNEpngHyKxgx%2FXnHaNhzHqjrRa69d%2BQbnM4IhgrtXKk7WbpH%2FYPu8PH7f4poXnVFPOYkzTNaZrVTQVNNU%2FoHckymhRQ8JzwFBzxKxgcNZb%2BKOnOnlca%2FSxrMPux49J%2FkOeLbXRbT10QB9gqtFzZkRHTLCBxECcnkrGUsjj75lCb0bxU3E6yF2t7ZFHU6rNUYSeF0agbq1UrFYRCd1Emsrs8JTQQCcmDBPJ5UNQZDaqM0HQOybgXkYuDOvHyT1LvpaqlOt%2BOqHoBIft0OpVBeTienMT6Gty9Vjh0YI5gnqWAL4%2B713mlQuc8hKv%2FkMsIUT%2Fx8YnfcYHLK2L04K%2Bm5BZuSjaFZFa3hBbRv8hXbs9c6NtNqVspfk11tz5o03H7f6skJFNF1kEzQdmgsAchGwm1%2F1dm3bb6x70Bbsd3tWYA34tWs9nLMG%2F%2F7uo3&RelayState=https%3A%2F%2Fcareers.insight.com%2Fhome"
+   "details": "careers page found, but its job system wasn't recognized https://login.microsoftonline.com/6c637512-c417-4e78-9d62-b61258e4b619/saml2?SAMLRequest=fVLLbtswELz7KwTd9RZlmbBcuHHaGnBtIXZ76CWgqJVNQCJVLpW2f19RqZvkEPNCcDkzuzPkElnX9nQ9mIt8gJ8DoJk5zu%2BulUinq8IdtKSKoUAqWQdIDafH9dcdjf2Q9loZxVXrviHd5jBE0EYoaUnbTeEe9ve7w%2Bft%2FjFPkibPwioiJGV5A6RKGkLIIo3rtIYc5kmdkrSqLPE7aBw1CneUtGfHKbV6EjXo%2FdixcO%2FF%2BWIa1dZTF8QBthINk2ZkhHHmRaEXpqdoThNCk%2BSHRW1G80IyM8lejOmRBkGrzkL6neBaoWqMkq2Q4HPVBRnPkjmJYo%2Bn0dxLYZ57izqLvSqLYpJDOu6LwMYRW%2FHyX1IfhayFPN%2BOqHoGIf1yOpVeeTierMT6Gtydkjh0oI%2BgnwSHbw%2B7l3mFROvch6t%2Fn4kAUT2y8Yk%2FMI7FFTF6cFdTcks7JZ1C0qtbQsvgNfKF21Mb%2BnZTqlbwP1Pdrk9Kd8y8bzXyo6kiaq%2BZoHSQ2AMXjYDa%2FS%2Bzblv1604DM%2BO7Gj2A6wSr2ex5mLd%2Fd%2FUX&RelayState=https%3A%2F%2Fcareers.insight.com%2Fhome"
   },
   {
    "company": "Zimmer Biomet",
@@ -4022,7 +4022,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://jobs.yum.com/"
+   "details": "careers page found, but its job system wasn't recognized https://jobs.yum.com/"
   },
   {
    "company": "Fastenal",
@@ -4031,7 +4031,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://careers.fastenal.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.fastenal.com/"
   },
   {
    "company": "Marvell Technology",
@@ -4058,7 +4058,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.afginc.com: ConnectionError; https://jobs.afginc.com: ConnectionError; https://www.afginc.com/careers: ReadTimeout) (will retry)"
+   "details": "no careers page reachable (https://careers.afginc.com: ConnectionError; https://jobs.afginc.com: ConnectionError; https://www.afginc.com/careers: ReadTimeout)"
   },
   {
    "company": "Post Holdings",
@@ -4094,7 +4094,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://www.sanmina.com/careers/"
+   "details": "careers page found, but its job system wasn't recognized https://www.sanmina.com/careers/"
   },
   {
    "company": "Taylor Morrison Home",
@@ -4129,7 +4129,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "job_system": "smartrecruiters - auto (cached)",
    "details": ""
   },
   {
@@ -4139,7 +4139,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.ropertech.com: ConnectionError; https://jobs.ropertech.com: ConnectionError; https://www.ropertech.com/careers: ReadTimeout) (will retry)"
+   "details": "no careers page reachable (https://careers.ropertech.com: ConnectionError; https://jobs.ropertech.com: ConnectionError; https://www.ropertech.com/careers: ReadTimeout)"
   },
   {
    "company": "KBR",
@@ -4229,7 +4229,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized (will retry) https://somnigroup.com/overview/default.aspx"
+   "details": "careers page found, but its job system wasn't recognized https://somnigroup.com/overview/default.aspx"
   },
   {
    "company": "Resideo Technologies",
@@ -4239,6 +4239,2391 @@
    "role_matches": 0,
    "job_system": "oracle - auto (cached)",
    "details": "https://www.careers.resideo.com/"
+  },
+  {
+   "company": "HubSpot",
+   "rank": 1001,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.hubspot.com/careers"
+  },
+  {
+   "company": "Twilio",
+   "rank": 1002,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "pcsx - auto (found on careers page)",
+   "details": "https://jobs.twilio.com/careers"
+  },
+  {
+   "company": "GitLab",
+   "rank": 1003,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found 1 click in)",
+   "details": "https://about.gitlab.com/jobs/"
+  },
+  {
+   "company": "Zapier",
+   "rank": 1004,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://zapier.com/"
+  },
+  {
+   "company": "Webflow",
+   "rank": 1005,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://webflow.com/company/careers"
+  },
+  {
+   "company": "Dropbox",
+   "rank": 1006,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.dropbox.jobs/en/"
+  },
+  {
+   "company": "Atlassian",
+   "rank": 1007,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.atlassian.com/company/careers"
+  },
+  {
+   "company": "Asana",
+   "rank": 1008,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://asana.com/jobs"
+  },
+  {
+   "company": "Okta",
+   "rank": 1009,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.okta.com/"
+  },
+  {
+   "company": "Datadog",
+   "rank": 1010,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 3,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.datadoghq.com/"
+  },
+  {
+   "company": "Cloudflare",
+   "rank": 1011,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.cloudflare.com/careers/"
+  },
+  {
+   "company": "CrowdStrike",
+   "rank": 1012,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://www.crowdstrike.com/en-us/careers/"
+  },
+  {
+   "company": "Zscaler",
+   "rank": 1013,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.zscaler.com/careers"
+  },
+  {
+   "company": "Snowflake",
+   "rank": 1014,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 3,
+   "job_system": "phenom - auto (found on careers page)",
+   "details": "https://careers.snowflake.com/us/en"
+  },
+  {
+   "company": "Databricks",
+   "rank": 1015,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 4,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.databricks.com/login"
+  },
+  {
+   "company": "MongoDB",
+   "rank": 1016,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.mongodb.com/company/careers"
+  },
+  {
+   "company": "Elastic",
+   "rank": 1017,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 4,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://jobs.elastic.co/"
+  },
+  {
+   "company": "DocuSign",
+   "rank": 1018,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://careers.docusign.com/careers-home"
+  },
+  {
+   "company": "Box",
+   "rank": 1019,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.box.com/en/"
+  },
+  {
+   "company": "Zendesk",
+   "rank": 1020,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (found 1 click in)",
+   "details": "https://www.zendesk.com/help-center-closed/?utm_source=helpcenter-closed&utm_medium=poweredbyzendesk&utm_campaign=text&utm_content=careers.zendesk.com"
+  },
+  {
+   "company": "Zoom",
+   "rank": 1021,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "workday - auto (found by trying likely job-system addresses)",
+   "details": "https://www.careers.zoom.us/"
+  },
+  {
+   "company": "Shopify",
+   "rank": 1022,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.shopify.com/careers"
+  },
+  {
+   "company": "Squarespace",
+   "rank": 1023,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 3,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.squarespace.com/about/careers"
+  },
+  {
+   "company": "GoDaddy",
+   "rank": 1024,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.godaddy/"
+  },
+  {
+   "company": "Wix",
+   "rank": 1025,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.wix.com/"
+  },
+  {
+   "company": "Automattic",
+   "rank": 1026,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://automattic.com/"
+  },
+  {
+   "company": "Klaviyo",
+   "rank": 1027,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.klaviyo.com/careers"
+  },
+  {
+   "company": "Braze",
+   "rank": 1028,
+   "status": "OK",
+   "kept": 4,
+   "role_matches": 19,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.braze.com/company/careers"
+  },
+  {
+   "company": "Iterable",
+   "rank": 1029,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://iterable.com/careers/"
+  },
+  {
+   "company": "Customer.io",
+   "rank": 1030,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://customer.io/careers"
+  },
+  {
+   "company": "Attentive",
+   "rank": 1031,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.attentive.com/careers"
+  },
+  {
+   "company": "Sprout Social",
+   "rank": 1032,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://sproutsocial.com/careers/"
+  },
+  {
+   "company": "Hootsuite",
+   "rank": 1033,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.hootsuite.com/"
+  },
+  {
+   "company": "Sprinklr",
+   "rank": 1034,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://www.sprinklr.com/careers/"
+  },
+  {
+   "company": "Qualtrics",
+   "rank": 1035,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.qualtrics.com/login"
+  },
+  {
+   "company": "Medallia",
+   "rank": 1036,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://jobs.medallia.com/"
+  },
+  {
+   "company": "Gong",
+   "rank": 1037,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://www.gong.io/careers"
+  },
+  {
+   "company": "Outreach",
+   "rank": 1038,
+   "status": "OK",
+   "kept": 3,
+   "role_matches": 3,
+   "job_system": "lever - auto (found by trying likely job-system addresses)",
+   "details": "https://www.outreach.ai/company/working-at-outreach"
+  },
+  {
+   "company": "Salesloft",
+   "rank": 1039,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.salesloft.com/company/careers"
+  },
+  {
+   "company": "ZoomInfo",
+   "rank": 1040,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.zoominfo.com/careers"
+  },
+  {
+   "company": "6sense",
+   "rank": 1041,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": ""
+  },
+  {
+   "company": "Demandbase",
+   "rank": 1042,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://www.demandbase.com/about-us/careers/job-openings/"
+  },
+  {
+   "company": "Gainsight",
+   "rank": 1043,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims - auto (found on careers page)",
+   "details": "https://careers.gainsight.com/jobs"
+  },
+  {
+   "company": "Highspot",
+   "rank": 1044,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims https://api.icims.com",
+   "details": "RuntimeError: iCIMS refused the automated search (HTTPError: 404 Client Error:  for url: https://api.icims.com/jobs/search?ss=1&searchKeyword)"
+  },
+  {
+   "company": "Seismic",
+   "rank": 1045,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "icims https://api.icims.com",
+   "details": "RuntimeError: iCIMS refused the automated search (HTTPError: 404 Client Error:  for url: https://api.icims.com/jobs/search?ss=1&searchKeyword)"
+  },
+  {
+   "company": "Calendly",
+   "rank": 1046,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://calendly.com/careers"
+  },
+  {
+   "company": "Miro",
+   "rank": 1047,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://miro.com:443/careers/"
+  },
+  {
+   "company": "Notion",
+   "rank": 1048,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://www.notion.com/careers"
+  },
+  {
+   "company": "Airtable",
+   "rank": 1049,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://airtable.com/careers"
+  },
+  {
+   "company": "Figma",
+   "rank": 1050,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.figma.com/careers/"
+  },
+  {
+   "company": "Canva",
+   "rank": 1051,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://www.lifeatcanva.com/en/"
+  },
+  {
+   "company": "Grammarly",
+   "rank": 1052,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse grammarly",
+   "details": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/grammarly/jobs?content=true"
+  },
+  {
+   "company": "Duolingo",
+   "rank": 1053,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.duolingo.com/"
+  },
+  {
+   "company": "Coursera",
+   "rank": 1054,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.coursera.com"
+  },
+  {
+   "company": "Udemy",
+   "rank": 1055,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://about.udemy.com/careers/"
+  },
+  {
+   "company": "Chegg",
+   "rank": 1056,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.chegg.com/app/auth/sign-in"
+  },
+  {
+   "company": "Instacart",
+   "rank": 1057,
+   "status": "OK",
+   "kept": 3,
+   "role_matches": 3,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.instacart.careers/"
+  },
+  {
+   "company": "Pinterest",
+   "rank": 1058,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.pinterestcareers.com/"
+  },
+  {
+   "company": "Reddit",
+   "rank": 1059,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": ""
+  },
+  {
+   "company": "Snap",
+   "rank": 1060,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.snap.com/"
+  },
+  {
+   "company": "Spotify",
+   "rank": 1061,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found by trying likely job-system addresses)",
+   "details": "https://www.spotify.com/us/careers/"
+  },
+  {
+   "company": "Roku",
+   "rank": 1062,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 3,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.roku.com/"
+  },
+  {
+   "company": "Peloton",
+   "rank": 1063,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.onepeloton.com/en/"
+  },
+  {
+   "company": "Yelp",
+   "rank": 1064,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "jibe https://www.yelp.careers",
+   "details": "HTTPError: 500 Server Error: Internal Server Error for url: https://www.yelp.careers/api/jobs?keywords=lifecycle%20marketing&page=1&limit=100"
+  },
+  {
+   "company": "Zillow",
+   "rank": 1065,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.zillow.com: ConnectionError; https://jobs.zillow.com: ConnectionError; https://www.zillow.com/careers: HTTPError)"
+  },
+  {
+   "company": "Redfin",
+   "rank": 1066,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.redfin.com: HTTPError; https://jobs.redfin.com: HTTPError; https://www.redfin.com/careers: HTTPError)"
+  },
+  {
+   "company": "Opendoor",
+   "rank": 1067,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.opendoor.com/careers"
+  },
+  {
+   "company": "Compass",
+   "rank": 1068,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.compass.com/careers/"
+  },
+  {
+   "company": "Etsy",
+   "rank": 1069,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "workday - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.etsy.com/"
+  },
+  {
+   "company": "Lyft",
+   "rank": 1070,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.lyft.com/careers"
+  },
+  {
+   "company": "Robinhood",
+   "rank": 1071,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.robinhood.com/"
+  },
+  {
+   "company": "Coinbase",
+   "rank": 1072,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 3,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.coinbase.com/careers"
+  },
+  {
+   "company": "Stripe",
+   "rank": 1073,
+   "status": "OK",
+   "kept": 5,
+   "role_matches": 9,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://stripe.com/careers"
+  },
+  {
+   "company": "Plaid",
+   "rank": 1074,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "ashby - auto (found 1 click in)",
+   "details": "https://plaid.com/careers/"
+  },
+  {
+   "company": "Chime",
+   "rank": 1075,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.chime.com: HTTPError; https://jobs.chime.com: ConnectionError; https://www.chime.com/careers: HTTPError)"
+  },
+  {
+   "company": "SoFi",
+   "rank": 1076,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.sofi.com/careers/"
+  },
+  {
+   "company": "Affirm",
+   "rank": 1077,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.affirm.com/careers"
+  },
+  {
+   "company": "Brex",
+   "rank": 1078,
+   "status": "OK",
+   "kept": 3,
+   "role_matches": 11,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.brex.com/careers"
+  },
+  {
+   "company": "Ramp",
+   "rank": 1079,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://ramp.com/careers"
+  },
+  {
+   "company": "Mercury",
+   "rank": 1080,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://mercury.com/jobs"
+  },
+  {
+   "company": "Gusto",
+   "rank": 1081,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found 1 click in)",
+   "details": "https://gusto.com/about/careers"
+  },
+  {
+   "company": "Rippling",
+   "rank": 1082,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.rippling.com/careers"
+  },
+  {
+   "company": "Deel",
+   "rank": 1083,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://jobs.deel.com/"
+  },
+  {
+   "company": "Remote",
+   "rank": 1084,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://remote.com/careers"
+  },
+  {
+   "company": "Justworks",
+   "rank": 1085,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.justworks.com/careers"
+  },
+  {
+   "company": "Paycor",
+   "rank": 1086,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.paycor.com/company/careers/"
+  },
+  {
+   "company": "Paylocity",
+   "rank": 1087,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.paylocity.com/careers/"
+  },
+  {
+   "company": "Toast",
+   "rank": 1088,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.toasttab.com/"
+  },
+  {
+   "company": "Marqeta",
+   "rank": 1089,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found 1 click in)",
+   "details": "https://www.marqeta.com/company/careers"
+  },
+  {
+   "company": "BILL",
+   "rank": 1090,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found 1 click in)",
+   "details": "https://www.bill.com/careers"
+  },
+  {
+   "company": "Navan",
+   "rank": 1091,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://navan.com/careers"
+  },
+  {
+   "company": "Expensify",
+   "rank": 1092,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": ""
+  },
+  {
+   "company": "Carta",
+   "rank": 1093,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 3,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://carta.com/careers/"
+  },
+  {
+   "company": "Pipedrive",
+   "rank": 1094,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.pipedrive.com/auth/login?return_url=https%3A%2F%2Fcareers.pipedrive.com%2F"
+  },
+  {
+   "company": "Freshworks",
+   "rank": 1095,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 4,
+   "job_system": "smartrecruiters - auto (found on careers page)",
+   "details": "https://careers.smartrecruiters.com/Freshworks"
+  },
+  {
+   "company": "monday.com",
+   "rank": 1096,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://jobs.monday.com/auth/login_monday/email_password"
+  },
+  {
+   "company": "Smartsheet",
+   "rank": 1097,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.smartsheet.com/careers"
+  },
+  {
+   "company": "ClickUp",
+   "rank": 1098,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.clickup.com/"
+  },
+  {
+   "company": "Wrike",
+   "rank": 1099,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.wrike.com/jobs/"
+  },
+  {
+   "company": "Procore",
+   "rank": 1100,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.procore.com/"
+  },
+  {
+   "company": "Samsara",
+   "rank": 1101,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.samsara.com/company/careers"
+  },
+  {
+   "company": "Motive",
+   "rank": 1102,
+   "status": "OK",
+   "kept": 3,
+   "role_matches": 6,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://gomotive.com/company/careers/"
+  },
+  {
+   "company": "Olo",
+   "rank": 1103,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found on careers page)",
+   "details": "https://www.olo.com/people-culture#careers"
+  },
+  {
+   "company": "Thumbtack",
+   "rank": 1104,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://careers.thumbtack.com/"
+  },
+  {
+   "company": "Angi",
+   "rank": 1105,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://jobs.angi.com/"
+  },
+  {
+   "company": "Nextdoor",
+   "rank": 1106,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://about.nextdoor.com/careers/"
+  },
+  {
+   "company": "Bumble",
+   "rank": 1107,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found 2 click in)",
+   "details": "https://jobs.bumble.com/"
+  },
+  {
+   "company": "Match Group",
+   "rank": 1108,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found on careers page)",
+   "details": "https://mtch.com/careers/"
+  },
+  {
+   "company": "Hinge Health",
+   "rank": 1109,
+   "status": "OK",
+   "kept": 5,
+   "role_matches": 5,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://jobs.ashbyhq.com/hinge-health"
+  },
+  {
+   "company": "Omada Health",
+   "rank": 1110,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.omadahealth.com/about-us/careers"
+  },
+  {
+   "company": "Teladoc Health",
+   "rank": 1111,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://www.teladochealth.com/careers"
+  },
+  {
+   "company": "Hims & Hers",
+   "rank": 1112,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found 1 click in)",
+   "details": "https://www.hims.com/"
+  },
+  {
+   "company": "Ro",
+   "rank": 1113,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found on careers page)",
+   "details": "https://ro.co/careers/"
+  },
+  {
+   "company": "Noom",
+   "rank": 1114,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.noom.com/careers/job-listings/"
+  },
+  {
+   "company": "Calm",
+   "rank": 1115,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://careers.calm.com/"
+  },
+  {
+   "company": "Headspace",
+   "rank": 1116,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.headspace.com/join-us"
+  },
+  {
+   "company": "Talkspace",
+   "rank": 1117,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.talkspace.com/careers"
+  },
+  {
+   "company": "Lyra Health",
+   "rank": 1118,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "talentbrew - auto (found 1 click in)",
+   "details": "https://careers.lyrahealth.com/"
+  },
+  {
+   "company": "Spring Health",
+   "rank": 1119,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.springhealth.com/"
+  },
+  {
+   "company": "Modern Health",
+   "rank": 1120,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.modernhealth.com/careers"
+  },
+  {
+   "company": "Included Health",
+   "rank": 1121,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found on careers page)",
+   "details": "https://includedhealth.com/careers/"
+  },
+  {
+   "company": "Zocdoc",
+   "rank": 1122,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": ""
+  },
+  {
+   "company": "GoodRx",
+   "rank": 1123,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found by trying likely job-system addresses)",
+   "details": ""
+  },
+  {
+   "company": "Clover Health",
+   "rank": 1124,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found 1 click in)",
+   "details": "https://www.cloverhealth.com/about-us/careers"
+  },
+  {
+   "company": "Devoted Health",
+   "rank": 1125,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://devoted.com/careers/"
+  },
+  {
+   "company": "Babylist",
+   "rank": 1126,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.babylist.com/about/careers"
+  },
+  {
+   "company": "Thrive Market",
+   "rank": 1127,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://thrivemarketjobs.com:443/"
+  },
+  {
+   "company": "Warby Parker",
+   "rank": 1128,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "oracle - auto (found on careers page)",
+   "details": "https://jobs.warbyparker.com/en/sites/WarbyParkerCareers"
+  },
+  {
+   "company": "Allbirds",
+   "rank": 1129,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.allbirds.com/pages/careers"
+  },
+  {
+   "company": "Glossier",
+   "rank": 1130,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://life.glossier.com/"
+  },
+  {
+   "company": "Rent the Runway",
+   "rank": 1131,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.renttherunway.com/about-us/careers"
+  },
+  {
+   "company": "Stitch Fix",
+   "rank": 1132,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.stitchfix.com/careers"
+  },
+  {
+   "company": "ThredUp",
+   "rank": 1133,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "phenom - auto (found on careers page)",
+   "details": "https://careers.thredup.com/us/en"
+  },
+  {
+   "company": "Faire",
+   "rank": 1134,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": ""
+  },
+  {
+   "company": "Fanatics",
+   "rank": 1135,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.fanatics.com: ConnectionError; https://jobs.fanatics.com: ConnectionError; https://www.fanatics.com/careers: HTTPError)"
+  },
+  {
+   "company": "StubHub",
+   "rank": 1136,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://job-boards.greenhouse.io/stubhubinc"
+  },
+  {
+   "company": "Eventbrite",
+   "rank": 1137,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.eventbrite.com"
+  },
+  {
+   "company": "Vimeo",
+   "rank": 1138,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://vimeo.com/careers"
+  },
+  {
+   "company": "Wistia",
+   "rank": 1139,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.wistia.com/session/new"
+  },
+  {
+   "company": "Mozilla",
+   "rank": 1140,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.mozilla.org/en-US/careers/"
+  },
+  {
+   "company": "DuckDuckGo",
+   "rank": 1141,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://duckduckgo.com/hiring"
+  },
+  {
+   "company": "1Password",
+   "rank": 1142,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.1password.com/"
+  },
+  {
+   "company": "Dashlane",
+   "rank": 1143,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.dashlane.com/about/careers"
+  },
+  {
+   "company": "Proofpoint",
+   "rank": 1144,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://www.proofpoint.com/us/company/careers"
+  },
+  {
+   "company": "Rapid7",
+   "rank": 1145,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.rapid7.com/"
+  },
+  {
+   "company": "Tenable",
+   "rank": 1146,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.tenable.com/careers?source=careers"
+  },
+  {
+   "company": "SentinelOne",
+   "rank": 1147,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.sentinelone.com/careers/"
+  },
+  {
+   "company": "KnowBe4",
+   "rank": 1148,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.knowbe4.com/careers"
+  },
+  {
+   "company": "Arctic Wolf",
+   "rank": 1149,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://arcticwolf.com/company/careers/"
+  },
+  {
+   "company": "Snyk",
+   "rank": 1150,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "ashby - auto (found 1 click in)",
+   "details": "https://snyk.io/careers/"
+  },
+  {
+   "company": "HashiCorp",
+   "rank": 1151,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.hashicorp.com: ConnectionError; https://jobs.hashicorp.com: ConnectionError; https://www.hashicorp.com/careers: HTTPError)"
+  },
+  {
+   "company": "Confluent",
+   "rank": 1152,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://www.confluent.io/"
+  },
+  {
+   "company": "PagerDuty",
+   "rank": 1153,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.pagerduty.com/"
+  },
+  {
+   "company": "New Relic",
+   "rank": 1154,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://newrelic.com/careers"
+  },
+  {
+   "company": "Dynatrace",
+   "rank": 1155,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.dynatrace.com/careers/"
+  },
+  {
+   "company": "Sumo Logic",
+   "rank": 1156,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.sumologic.com/"
+  },
+  {
+   "company": "Fivetran",
+   "rank": 1157,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.fivetran.com/careers"
+  },
+  {
+   "company": "dbt Labs",
+   "rank": 1158,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.getdbt.com/about-us/careers"
+  },
+  {
+   "company": "Amplitude",
+   "rank": 1159,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://www.amplitude.com/careers"
+  },
+  {
+   "company": "Mixpanel",
+   "rank": 1160,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://mixpanel.com/jobs/"
+  },
+  {
+   "company": "Optimizely",
+   "rank": 1161,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "rmk - auto (found on careers page)",
+   "details": "https://careers.optimizely.com/"
+  },
+  {
+   "company": "Contentful",
+   "rank": 1162,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": ""
+  },
+  {
+   "company": "Sitecore",
+   "rank": 1163,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://jobs.jobvite.com/sitecore"
+  },
+  {
+   "company": "Acquia",
+   "rank": 1164,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.acquia.com/careers"
+  },
+  {
+   "company": "Semrush",
+   "rank": 1165,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.semrush.com/"
+  },
+  {
+   "company": "Similarweb",
+   "rank": 1166,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.similarweb.com/corp/careers-prague/"
+  },
+  {
+   "company": "Yext",
+   "rank": 1167,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.yext.com/"
+  },
+  {
+   "company": "Later",
+   "rank": 1168,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://later.com/careers/"
+  },
+  {
+   "company": "Buffer",
+   "rank": 1169,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://buffer.com/journey"
+  },
+  {
+   "company": "Typeform",
+   "rank": 1170,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.typeform.com/"
+  },
+  {
+   "company": "SurveyMonkey",
+   "rank": 1171,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://www.surveymonkey.com/careers/"
+  },
+  {
+   "company": "Jotform",
+   "rank": 1172,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.jotform.com/"
+  },
+  {
+   "company": "Dialpad",
+   "rank": 1173,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found 1 click in)",
+   "details": "https://www.dialpad.com/careers/"
+  },
+  {
+   "company": "RingCentral",
+   "rank": 1174,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://www.ringcentral.com/company/careers/overview.html"
+  },
+  {
+   "company": "Aircall",
+   "rank": 1175,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://aircall.io/careers/"
+  },
+  {
+   "company": "Five9",
+   "rank": 1176,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found 1 click in)",
+   "details": "https://www.five9.com/about/careers"
+  },
+  {
+   "company": "Talkdesk",
+   "rank": 1177,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.talkdesk.com/"
+  },
+  {
+   "company": "Genesys",
+   "rank": 1178,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://www.genesys.com/company/careers"
+  },
+  {
+   "company": "UserTesting",
+   "rank": 1179,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday https://usertesting.wd12.myworkdayjobs.com",
+   "details": "HTTPError: 404 Client Error: Not Found for url: https://usertesting.wd12.myworkdayjobs.com/wday/cxs/usertesting/Auros/jobs"
+  },
+  {
+   "company": "G2",
+   "rank": 1180,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse g2crowd",
+   "details": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/g2crowd/jobs?content=true"
+  },
+  {
+   "company": "Clari",
+   "rank": 1181,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.salesloft.com/company/careers"
+  },
+  {
+   "company": "Chili Piper",
+   "rank": 1182,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://jobs.chilipiper.com/"
+  },
+  {
+   "company": "Apollo.io",
+   "rank": 1183,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.apollo.io/careers"
+  },
+  {
+   "company": "Jasper",
+   "rank": 1184,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby Jasper",
+   "details": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/Jasper?includeCompensation=true"
+  },
+  {
+   "company": "Writer",
+   "rank": 1185,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://writer.com/company/careers/"
+  },
+  {
+   "company": "OpenAI",
+   "rank": 1186,
+   "status": "OK",
+   "kept": 11,
+   "role_matches": 11,
+   "job_system": "ashby - auto (found 1 click in)",
+   "details": "https://openai.com/careers/"
+  },
+  {
+   "company": "Anthropic",
+   "rank": 1187,
+   "status": "OK",
+   "kept": 3,
+   "role_matches": 4,
+   "job_system": "greenhouse - auto (found 1 click in)",
+   "details": "https://www.anthropic.com/careers"
+  },
+  {
+   "company": "Scale AI",
+   "rank": 1188,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://scale.com/careers"
+  },
+  {
+   "company": "Glean",
+   "rank": 1189,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": "https://www.glean.com/careers"
+  },
+  {
+   "company": "Intercom",
+   "rank": 1190,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://fin.ai/careers"
+  },
+  {
+   "company": "Front",
+   "rank": 1191,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://front.com/jobs"
+  },
+  {
+   "company": "Help Scout",
+   "rank": 1192,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://www.helpscout.com/company/careers/"
+  },
+  {
+   "company": "Sendoso",
+   "rank": 1193,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.sendoso.com/sendoso-careers"
+  },
+  {
+   "company": "Vidyard",
+   "rank": 1194,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.vidyard.com:443/careers/"
+  },
+  {
+   "company": "ON24",
+   "rank": 1195,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.on24.com: ConnectionError; https://jobs.on24.com: ConnectionError; https://www.on24.com/careers: HTTPError)"
+  },
+  {
+   "company": "Cvent",
+   "rank": 1196,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "jibe - auto (found on careers page)",
+   "details": "https://careers.cvent.com/"
+  },
+  {
+   "company": "Bizzabo",
+   "rank": 1197,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.bizzabo.com/careers"
+  },
+  {
+   "company": "TechTarget",
+   "rank": 1198,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.techtarget.com/"
+  },
+  {
+   "company": "Gartner",
+   "rank": 1199,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found by trying likely job-system addresses)",
+   "details": "https://jobs.gartner.com/"
+  },
+  {
+   "company": "Forrester",
+   "rank": 1200,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://www.forrester.com/careers/"
+  },
+  {
+   "company": "Conductor",
+   "rank": 1201,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://www.conductor.com/careers/"
+  },
+  {
+   "company": "BrightEdge",
+   "rank": 1202,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found by trying likely job-system addresses)",
+   "details": "https://www.brightedge.com/careers"
+  },
+  {
+   "company": "Grafana Labs",
+   "rank": 1203,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://grafana.com/careers/"
+  },
+  {
+   "company": "Vercel",
+   "rank": 1204,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://vercel.com/careers"
+  },
+  {
+   "company": "Netlify",
+   "rank": 1205,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.netlify.com/careers/"
+  },
+  {
+   "company": "Supabase",
+   "rank": 1206,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://supabase.com/careers"
+  },
+  {
+   "company": "PostHog",
+   "rank": 1207,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://posthog.com/careers"
+  },
+  {
+   "company": "Sentry",
+   "rank": 1208,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://sentry.io/careers/"
+  },
+  {
+   "company": "Postman",
+   "rank": 1209,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.postman.com/company/careers/"
+  },
+  {
+   "company": "JFrog",
+   "rank": 1210,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://join.jfrog.com"
+  },
+  {
+   "company": "Docker",
+   "rank": 1211,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found 1 click in)",
+   "details": "https://www.docker.com/careers/"
+  },
+  {
+   "company": "CircleCI",
+   "rank": 1212,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://circleci.com/careers/"
+  },
+  {
+   "company": "LaunchDarkly",
+   "rank": 1213,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://launchdarkly.com/careers/"
+  },
+  {
+   "company": "Retool",
+   "rank": 1214,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.retool.com/"
+  },
+  {
+   "company": "Linear",
+   "rank": 1215,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://linear.app/careers"
+  },
+  {
+   "company": "Toggl",
+   "rank": 1216,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://toggl.com:443/jobs/"
+  },
+  {
+   "company": "Hotjar",
+   "rank": 1217,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found on careers page)",
+   "details": "https://contentsquare.com/careers/"
+  },
+  {
+   "company": "Close",
+   "rank": 1218,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://close.com/careers"
+  },
+  {
+   "company": "Hubstaff",
+   "rank": 1219,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://hubstaff.com/"
+  },
+  {
+   "company": "Lattice",
+   "rank": 1220,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://lattice.com/careers"
+  },
+  {
+   "company": "Culture Amp",
+   "rank": 1221,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 5,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.cultureamp.com/app/auth"
+  },
+  {
+   "company": "15Five",
+   "rank": 1222,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.15five.com/"
+  },
+  {
+   "company": "Greenhouse",
+   "rank": 1223,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.greenhouse.com/careers"
+  },
+  {
+   "company": "Ashby",
+   "rank": 1224,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.ashbyhq.com/careers"
+  },
+  {
+   "company": "Workato",
+   "rank": 1225,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.workato.com/careers"
+  },
+  {
+   "company": "Celonis",
+   "rank": 1226,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 2,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.celonis.com/"
+  },
+  {
+   "company": "UiPath",
+   "rank": 1227,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://www.uipath.com/careers/jobs/"
+  },
+  {
+   "company": "Alteryx",
+   "rank": 1228,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://www.alteryx.com/about-us/careers"
+  },
+  {
+   "company": "Domo",
+   "rank": 1229,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.domo.com/auth/index?redirectUrl=%2F"
+  },
+  {
+   "company": "ThoughtSpot",
+   "rank": 1230,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found by trying likely job-system addresses)",
+   "details": "https://www.thoughtspot.com/careers"
+  },
+  {
+   "company": "Sigma Computing",
+   "rank": 1231,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.sigmacomputing.com/company/careers"
+  },
+  {
+   "company": "Pendo",
+   "rank": 1232,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.pendo.io/careers/"
+  },
+  {
+   "company": "WalkMe",
+   "rank": 1233,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found by trying likely job-system addresses)",
+   "details": "https://www.walkme.com/careers/"
+  },
+  {
+   "company": "Appcues",
+   "rank": 1234,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.appcues.com/careers"
+  },
+  {
+   "company": "FullStory",
+   "rank": 1235,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://www.fullstory.com/careers/"
+  },
+  {
+   "company": "Quantum Metric",
+   "rank": 1236,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found on careers page)",
+   "details": "https://www.quantummetric.com/careers"
+  },
+  {
+   "company": "Contentsquare",
+   "rank": 1237,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found on careers page)",
+   "details": "https://contentsquare.com/careers/"
+  },
+  {
+   "company": "Bazaarvoice",
+   "rank": 1238,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found by trying likely job-system addresses)",
+   "details": "https://www.bazaarvoice.com/company/careers/"
+  },
+  {
+   "company": "Yotpo",
+   "rank": 1239,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found 1 click in)",
+   "details": "https://www.yotpo.com/careers/"
+  },
+  {
+   "company": "Gorgias",
+   "rank": 1240,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.gorgias.com/"
+  },
+  {
+   "company": "Recharge",
+   "rank": 1241,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://getrecharge.com/careers/"
+  },
+  {
+   "company": "BigCommerce",
+   "rank": 1242,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://www.bigcommerce.com/company/careers/"
+  },
+  {
+   "company": "Grubhub",
+   "rank": 1243,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://careers.grubhub.com/"
+  },
+  {
+   "company": "Gopuff",
+   "rank": 1244,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found by trying likely job-system addresses)",
+   "details": ""
+  },
+  {
+   "company": "Rover",
+   "rank": 1245,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "lever - auto (found by trying likely job-system addresses)",
+   "details": "https://www.rover.com/careers/"
+  },
+  {
+   "company": "Care.com",
+   "rank": 1246,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found 1 click in)",
+   "details": "https://www.care.com/careers"
+  },
+  {
+   "company": "Upwork",
+   "rank": 1247,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": ""
+  },
+  {
+   "company": "Fiverr",
+   "rank": 1248,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "smartrecruiters - auto (found by trying likely job-system addresses)",
+   "details": ""
+  },
+  {
+   "company": "Toptal",
+   "rank": 1249,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found by trying likely job-system addresses)",
+   "details": "https://www.toptal.com/careers"
+  },
+  {
+   "company": "Indeed",
+   "rank": 1250,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.indeed.com: HTTPError; https://jobs.indeed.com: ConnectionError; https://www.indeed.com/careers: HTTPError)"
+  },
+  {
+   "company": "LinkedIn",
+   "rank": 1251,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.linkedin.com/"
+  },
+  {
+   "company": "Glassdoor",
+   "rank": 1252,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "no careers page reachable (https://careers.glassdoor.com: ConnectionError; https://jobs.glassdoor.com: HTTPError; https://www.glassdoor.com/careers: HTTPError)"
+  },
+  {
+   "company": "ZipRecruiter",
+   "rank": 1253,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.ziprecruiter.com/"
+  },
+  {
+   "company": "Lemonade",
+   "rank": 1254,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://www.lemonade.com/"
+  },
+  {
+   "company": "Root Insurance",
+   "rank": 1255,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday - auto (found by trying likely job-system addresses)",
+   "details": "https://inc.joinroot.com/careers/"
+  },
+  {
+   "company": "Hippo",
+   "rank": 1256,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "greenhouse - auto (found on careers page)",
+   "details": "https://www.hippo.com/careers"
+  },
+  {
+   "company": "NerdWallet",
+   "rank": 1257,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://www.nerdwallet.com/careers"
+  },
+  {
+   "company": "LendingClub",
+   "rank": 1258,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 2,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://www.happen.com/company/careers?b=lc"
+  },
+  {
+   "company": "Upstart",
+   "rank": 1259,
+   "status": "OK",
+   "kept": 4,
+   "role_matches": 4,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.upstart.com/"
+  },
+  {
+   "company": "Betterment",
+   "rank": 1260,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "greenhouse - auto (found by trying likely job-system addresses)",
+   "details": "https://www.betterment.com/careers"
+  },
+  {
+   "company": "Wealthfront",
+   "rank": 1261,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "lever - auto (found on careers page)",
+   "details": "https://www.wealthfront.com/careers"
+  },
+  {
+   "company": "Acorns",
+   "rank": 1262,
+   "status": "OK",
+   "kept": 3,
+   "role_matches": 3,
+   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "details": "https://www.acorns.com/careers/"
+  },
+  {
+   "company": "Varo Bank",
+   "rank": 1263,
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.varomoney.com/careers/"
+  },
+  {
+   "company": "Dave",
+   "rank": 1264,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://dave.com/careers"
+  },
+  {
+   "company": "MoneyLion",
+   "rank": 1265,
+   "status": "OK",
+   "kept": 4,
+   "role_matches": 4,
+   "job_system": "ashby - auto (found on careers page)",
+   "details": "https://www.moneylion.com/careers"
   }
  ]
 }

@@ -237,6 +237,17 @@ def _slugs(company):
 
 WD_HOSTS = ("wd1", "wd5", "wd3", "wd12", "wd103", "wd501")
 
+GENERIC_WORDS = {"group", "holdings", "holding", "inc", "corp", "corporation", "company", "co", "the",
+                 "international", "and", "of", "usa", "us", "llc", "ltd", "plc", "incorporated"}
+
+
+def names_match(ours, theirs):
+    """Does another site's company name refer to the same company as ours? (strict on purpose)"""
+    def words(x):
+        return [w for w in re.findall(r"[a-z0-9]+", x.lower().split("(")[0]) if w not in GENERIC_WORDS]
+    a, b = words(ours), words(theirs)
+    return bool(a) and (set(a) == set(b) or "".join(a) == "".join(b))
+
 
 def guess(company, get, post):
     """For sites that block us: try the most likely job-system addresses directly."""
@@ -256,17 +267,27 @@ def guess(company, get, post):
         j = ok_json(lambda: get(f"{host}/api/pcsx/search?domain={bare}&query=marketing&location=United%20States&start=0"))
         if isinstance(j, dict) and isinstance(j.get("data"), dict) and "positions" in j["data"]:
             return {"type": "pcsx", "host": host, "domain": bare}
-    # Greenhouse and Lever company pages
+    # Greenhouse, SmartRecruiters and Lever company pages. A name guess can land on a
+    # different company with the same name, so only accept pages whose own company name
+    # matches (Lever pages don't show a company name, so only exact website names count).
+    def same_company(other):
+        return names_match(company["name"], other or "")
+
+    own = bare.split(".")[0]
     for slug in slugs:
-        j = ok_json(lambda: get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs"))
-        if isinstance(j, dict) and j.get("jobs"):
-            return {"type": "greenhouse", "token": slug}
-        j = ok_json(lambda: get(f"https://api.lever.co/v0/postings/{slug}?mode=json&limit=1"))
-        if isinstance(j, list) and j:
-            return {"type": "lever", "company": slug}
+        j = ok_json(lambda: get(f"https://boards-api.greenhouse.io/v1/boards/{slug}"))
+        if isinstance(j, dict) and same_company(j.get("name")):
+            jobs = ok_json(lambda: get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs"))
+            if isinstance(jobs, dict) and jobs.get("jobs"):
+                return {"type": "greenhouse", "token": slug}
         j = ok_json(lambda: get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=1"))
-        if isinstance(j, dict) and j.get("totalFound"):
+        if isinstance(j, dict) and j.get("totalFound") and same_company(
+                ((j.get("content") or [{}])[0].get("company") or {}).get("name")):
             return {"type": "smartrecruiters", "company": slug}
+        if slug == own and len(own) >= 5:
+            j = ok_json(lambda: get(f"https://api.lever.co/v0/postings/{slug}?mode=json&limit=1"))
+            if isinstance(j, list) and j:
+                return {"type": "lever", "company": slug}
     # Workday: company name x Workday data center x common site names.
     # Workday answers 422 when the company isn't on that data center, and 404 when the
     # company is there but the site name is wrong - so wrong data centers cost one request.

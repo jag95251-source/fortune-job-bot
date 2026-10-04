@@ -10,7 +10,12 @@ Only used for companies whose job system wasn't found the normal way, and the re
 cached, so it adds a few minutes to a run at most.
 """
 
+import json
+import os
 import re
+import signal
+import subprocess
+import sys
 import time
 from urllib.parse import urlparse
 
@@ -19,9 +24,9 @@ import discover as disc
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36")
 PAGE_TIMEOUT_MS = 20000
-SETTLE_MS = 2500          # time for the page's scripts to load the job system
+SETTLE_MS = int(os.environ.get("BD_SETTLE_MS", "2500"))          # time for the page's scripts to load the job system
 MAX_PAGES_PER_COMPANY = 6
-COMPANY_SECONDS = 100     # give up on a company after this long
+COMPANY_SECONDS = int(os.environ.get("BD_COMPANY_SECONDS", "100"))   # give up on a company after this long
 NOISE_HOSTS = re.compile(r"google|gstatic|doubleclick|facebook|fbcdn|linkedin|twitter|onetrust|cookielaw|"
                          r"adobedtm|demdex|omtrdc|hotjar|bing|yahoo|tiktok|pinterest|cloudflareinsights|"
                          r"newrelic|nr-data|segment|optimizely|qualtrics|youtube|vimeo|akamai|typekit|"
@@ -131,7 +136,9 @@ def discover_one(ctx, company, careers_url, get):
             pass
 
 
-def _worker(items, get, deadline, log, out):
+def _one_in_this_process(company, careers_url):
+    """Runs in a separate process: open one company's pages and print the result as JSON."""
+    import job_bot as jb
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--disable-blink-features=AutomationControlled"])
@@ -140,30 +147,60 @@ def _worker(items, get, deadline, log, out):
         # skip images, video and fonts: they aren't needed to find the job system and slow pages down
         ctx.route("**/*", lambda route: route.abort() if route.request.resource_type in ("image", "media", "font")
                   else route.continue_())
-        for company, careers_url in items:
-            if time.time() > deadline:
-                break   # out of time this run; these companies are tried again next run
-            t = time.time()
-            try:
-                cfg, url, reason = discover_one(ctx, company, careers_url, get)
-            except Exception as e:
-                cfg, url, reason = None, careers_url, f"browser error: {type(e).__name__}"
-            log(f"  browser: {company['name']}: {cfg['type'] if cfg else 'not found'} ({time.time() - t:.0f}s)")
-            out.append((company, cfg, url, reason))
-        browser.close()
+        try:
+            cfg, url, reason = discover_one(ctx, company, careers_url, jb.get)
+        except Exception as e:
+            cfg, url, reason = None, careers_url, f"browser error: {type(e).__name__}"
+        print("RESULT " + json.dumps({"config": cfg, "url": url, "reason": reason,
+                                      "hosts": last_hosts.get(company["name"], [])}), flush=True)
+        os._exit(0)   # don't wait on browser shutdown, which can hang on some sites
 
 
-def discover_many(items, get, workers=4, minutes=20, log=print):
+def _run_child(company, careers_url):
+    """Run one company in its own process, killed if it takes too long (some sites hang the browser)."""
+    proc = subprocess.Popen([sys.executable, os.path.abspath(__file__), json.dumps([company, careers_url])],
+                            stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True,
+                            cwd=os.path.dirname(os.path.abspath(__file__)), start_new_session=True)
+    try:
+        out, _ = proc.communicate(timeout=COMPANY_SECONDS + 40)
+    except subprocess.TimeoutExpired:
+        out = ""
+    finally:
+        try:
+            os.killpg(proc.pid, signal.SIGKILL)   # also ends the browser it started
+        except Exception:
+            pass
+    for line in (out or "").splitlines():
+        if line.startswith("RESULT "):
+            r = json.loads(line[7:])
+            last_hosts[company["name"]] = r.get("hosts", [])
+            return r["config"], r["url"], r["reason"]
+    return None, careers_url, "browser: timed out"
+
+
+def discover_many(items, get=None, workers=4, minutes=20, log=print):
     """items: list of (company, careers_url). Returns [(company, settings, careers_url, reason)].
-    Runs a few browsers side by side, and stops starting new companies after `minutes`."""
+    Opens a few companies side by side, each in its own process, and stops starting new ones after `minutes`."""
     from concurrent.futures import ThreadPoolExecutor
     deadline = time.time() + minutes * 60
     out = []
-    chunks = [items[i::workers] for i in range(workers)]
+
+    def task(item):
+        company, careers_url = item
+        if time.time() > deadline:
+            return None   # out of time this run; tried again next run
+        t = time.time()
+        cfg, url, reason = _run_child(company, careers_url)
+        log(f"  browser: {company['name']}: {cfg['type'] if cfg else 'not found'} ({time.time() - t:.0f}s)")
+        return company, cfg, url, reason
+
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        for f in [pool.submit(_worker, ch, get, deadline, log, out) for ch in chunks if ch]:
-            try:
-                f.result()
-            except Exception as e:
-                log(f"  browser worker stopped: {type(e).__name__}: {e}")
+        for r in pool.map(task, items):
+            if r:
+                out.append(r)
     return out
+
+
+if __name__ == "__main__":
+    _company, _url = json.loads(sys.argv[1])
+    _one_in_this_process(_company, _url)

@@ -1,0 +1,17 @@
+[
+ {
+  "url": "https://us500.com/fortune-1000-companies",
+  "plain": "HTTPError: 429 Client Error: Too Many Requests for url: https://us500.com/fortune-1000-companies",
+  "browser": "https://us500.com/fortune-1000-companies 29953"
+ },
+ {
+  "url": "https://www.50pros.com/fortune-1000",
+  "plain": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.50pros.com/fortune-1000",
+  "browser": "https://www.50pros.com/fortune-1000 31533"
+ },
+ {
+  "url": "https://us500.com/fortune-500-companies",
+  "plain": "HTTPError: 429 Client Error: Too Many Requests for url: https://us500.com/fortune-500-companies",
+  "browser": "https://us500.com/fortune-500-companies 29953"
+ }
+]

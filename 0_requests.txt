@@ -1,0 +1,4 @@
+https://us500.com/fortune-1000-companies
+https://us500.com/.well-known/vercel/security/static/challenge.v2.min.js
+https://us500.com/.well-known/vercel/security/static/challenge.v2.wasm
+https://us500.com/.well-known/vercel/security/request-challenge

@@ -37,6 +37,7 @@ function setup() {
     .forEach(t => ScriptApp.deleteTrigger(t));
   ScriptApp.newTrigger('hourly').timeBased().everyHours(1).create();
   PropertiesService.getScriptProperties().deleteProperty('lastMessageId');
+  PropertiesService.getScriptProperties().deleteProperty('appsLastScan');
   hourly();
 }
 
@@ -247,9 +248,12 @@ function markApplied() {
   const known = {};
   appRows.forEach(r => { known[r[7]] = true; });
 
-  // 1. collect confirmation emails we haven't seen yet
+  // 1. collect confirmation emails we haven't seen yet (after the first run, only recent ones)
+  const props = PropertiesService.getScriptProperties();
+  const lastScan = Number(props.getProperty('appsLastScan') || 0);
+  const query = CONFIRM_QUERY + (lastScan ? ' after:' + Math.floor(lastScan / 1000 - 2 * 86400) : '');
   for (let start = 0; start < 500; start += 100) {
-    const threads = GmailApp.search(CONFIRM_QUERY, start, 100);
+    const threads = GmailApp.search(query, start, 100);
     if (!threads.length) break;
     threads.forEach(thread => thread.getMessages().forEach(m => {
       const id = m.getId();
@@ -291,4 +295,5 @@ function markApplied() {
   if (changed) jobs.getRange(2, 1, jobRows.length, HEADERS.length).setValues(jobRows);
   appRows.sort((x, y) => new Date(y[0]) - new Date(x[0]));
   if (appRows.length) apps.getRange(2, 1, appRows.length, APP_HEADERS.length).setValues(appRows);
+  props.setProperty('appsLastScan', String(Date.now()));
 }

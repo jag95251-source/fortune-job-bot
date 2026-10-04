@@ -18,9 +18,10 @@ import discover as disc
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36")
-PAGE_TIMEOUT_MS = 25000
-SETTLE_MS = 3500          # time for the page's scripts to load the job system
+PAGE_TIMEOUT_MS = 20000
+SETTLE_MS = 2500          # time for the page's scripts to load the job system
 MAX_PAGES_PER_COMPANY = 6
+COMPANY_SECONDS = 100     # give up on a company after this long
 NOISE_HOSTS = re.compile(r"google|gstatic|doubleclick|facebook|fbcdn|linkedin|twitter|onetrust|cookielaw|"
                          r"adobedtm|demdex|omtrdc|hotjar|bing|yahoo|tiktok|pinterest|cloudflareinsights|"
                          r"newrelic|nr-data|segment|optimizely|qualtrics|youtube|vimeo|akamai|typekit|"
@@ -46,7 +47,7 @@ def _visit(page, url):
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=PAGE_TIMEOUT_MS)
         try:
-            page.wait_for_load_state("networkidle", timeout=8000)
+            page.wait_for_load_state("networkidle", timeout=6000)
         except Exception:
             pass
         page.wait_for_timeout(SETTLE_MS)
@@ -80,9 +81,11 @@ def discover_one(ctx, company, careers_url, get):
                if u not in starts]
     page = ctx.new_page()
     hosts, visited, best_page = set(), 0, ""
+    t0 = time.time()
+    out_of_time = lambda: time.time() - t0 > COMPANY_SECONDS   # noqa: E731
     try:
         for start in starts:
-            if visited >= MAX_PAGES_PER_COMPANY:
+            if visited >= MAX_PAGES_PER_COMPANY or out_of_time():
                 break
             try:
                 url, html, contacted = _visit(page, start)
@@ -102,7 +105,7 @@ def discover_one(ctx, company, careers_url, get):
                 nxt = []
                 for purl, phtml in frontier:
                     for link in disc.follow_links(purl, phtml, limit=6)[:3]:
-                        if visited >= MAX_PAGES_PER_COMPANY:
+                        if visited >= MAX_PAGES_PER_COMPANY or out_of_time():
                             break
                         found = disc.detect(link, "", get)
                         if found:
@@ -134,14 +137,18 @@ def _worker(items, get, deadline, log, out):
         browser = p.chromium.launch(args=["--disable-blink-features=AutomationControlled"])
         ctx = browser.new_context(user_agent=UA, locale="en-US", viewport={"width": 1366, "height": 900})
         ctx.set_default_timeout(PAGE_TIMEOUT_MS)
+        # skip images, video and fonts: they aren't needed to find the job system and slow pages down
+        ctx.route("**/*", lambda route: route.abort() if route.request.resource_type in ("image", "media", "font")
+                  else route.continue_())
         for company, careers_url in items:
             if time.time() > deadline:
                 break   # out of time this run; these companies are tried again next run
+            t = time.time()
             try:
                 cfg, url, reason = discover_one(ctx, company, careers_url, get)
             except Exception as e:
                 cfg, url, reason = None, careers_url, f"browser error: {type(e).__name__}"
-            log(f"  browser: {company['name']}: {cfg['type'] if cfg else 'not found'}")
+            log(f"  browser: {company['name']}: {cfg['type'] if cfg else 'not found'} ({time.time() - t:.0f}s)")
             out.append((company, cfg, url, reason))
         browser.close()
 

@@ -1,0 +1,43 @@
+name: Probe (troubleshooting)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "discover or fetch"
+        required: true
+        default: discover
+      arg:
+        description: "company names separated by ; (discover) or URLs separated by spaces (fetch)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Probe
+        run: python probe.py "${{ inputs.mode }}" "${{ inputs.arg }}"
+      - name: Save results to the probe branch
+        if: always()
+        run: |
+          mkdir -p /tmp/out && cp -r probe_out/. /tmp/out/ || true
+          git config user.name "job-bot"
+          git config user.email "job-bot@users.noreply.github.com"
+          git checkout --orphan probe-tmp
+          git rm -rq --cached . || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r /tmp/out/. .
+          git add -A
+          git commit -qm "probe results ${{ inputs.mode }}" || true
+          git push -f origin HEAD:probe

@@ -21,8 +21,12 @@ ICIMS_RE = re.compile(r"https?://([\w-]+\.icims\.com)")
 GH_RE = re.compile(r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board(?:/js)?\?for=)?([\w-]+)")
 LEVER_RE = re.compile(r"jobs\.lever\.co/([\w-]+)")
 TB_ORG_RE = re.compile(r"/search-jobs/[^\"'<>\s]*?/(\d{2,6})/\d+|data-org-id=[\"'](\d{2,6})[\"']|\"orgId\"\s*:\s*\"?(\d{2,6})")
-PHENOM_REF_RE = re.compile(r"[\"']refNum[\"']\s*:\s*[\"']([\w-]+)[\"']")
-EIGHTFOLD_DOMAIN_RE = re.compile(r"[\"']domain[\"']\s*:\s*[\"']([\w.-]+\.[a-z]{2,})[\"']")
+PHENOM_REF_RE = re.compile(r"\\?[\"']refNum\\?[\"']\s*:\s*\\?[\"']([\w-]+)")
+ORACLE_CUSTOM_RE = re.compile(r"^https?://([\w.-]+)/(?:[a-z]{2}(?:[-_][A-Za-z]{2})?/)?sites/([\w-]+)")
+AVATURE_RE = re.compile(r"^(https?://[^/]+/[a-z]{2}_[A-Z]{2}/[\w-]+)")
+JOB_SEARCH_WORDS = re.compile(r"search (?:all )?jobs|view (?:all )?jobs|see (?:all )?jobs|find (?:a )?jobs?|explore (?:all )?(?:jobs|roles|opportunities)|"
+                              r"open (?:positions|roles)|job openings|current openings|all jobs|browse jobs|job search|apply now", re.I)
+EIGHTFOLD_DOMAIN_RE = re.compile(r"\\?[\"']domain\\?[\"']\s*:\s*\\?[\"']([\w.-]+\.[a-z]{2,})")
 SITE_NUMBER_RE = re.compile(r"siteNumber[\"'=:\s]+[\"']?(CX_\d+)")
 
 BAD_WD_SITES = {"wday", "en-US", "job", "jobs", "login", "userHome"}
@@ -35,7 +39,9 @@ def candidate_urls(domain):
     bare = d[4:] if d.startswith("www.") else d
     return [f"https://careers.{bare}", f"https://jobs.{bare}", f"https://www.{bare}/careers",
             f"https://{bare}/careers", f"https://www.{bare}/en/careers", f"https://www.{bare}/about/careers",
-            f"https://www.{bare}/company/careers", f"https://www.{bare}/us/en/careers"]
+            f"https://www.{bare}/company/careers", f"https://www.{bare}/us/en/careers",
+            f"https://www.{bare}/careers/", f"https://www.{bare}/en-us/careers", f"https://www.{bare}",
+            f"https://{bare}"]
 
 
 def detect(url, html, get):
@@ -69,13 +75,30 @@ def detect(url, html, get):
             site_number = sm.group(1) if sm else "CX_1"
         return {"type": "oracle", "host": f"https://{host}", "site_number": site_number, "site_path": site}
 
-    m = ICIMS_RE.search(blob)
-    if m and not m.group(1).startswith(("www.", "cdn")):
-        return {"type": "icims", "host": f"https://{m.group(1)}"}
+    m = ORACLE_CUSTOM_RE.search(url)
+    low0 = text.lower()
+    if m and (re.fullmatch(r"CX(?:_\d+)?", m.group(2)) or "candidateexperience" in low0 or "hcmrestapi" in low0
+              or "oraclecloud" in low0):
+        host, site = m.groups()
+        sm = SITE_NUMBER_RE.search(text)
+        site_number = sm.group(1) if sm else (site if re.fullmatch(r"CX_\d+", site) else "CX_1")
+        lang = re.search(r"/([a-z]{2}(?:[-_][A-Za-z]{2})?)/sites/", url)
+        return {"type": "oracle", "host": f"https://{host}", "site_number": site_number, "site_path": site,
+                "public_job_base": f"https://{host}/{lang.group(1) if lang else 'en'}/sites/{site}/job/"}
+
+    icims = [h for h in dict.fromkeys(ICIMS_RE.findall(blob))
+             if not re.match(r"(?:www|cdn|login|internal|employee|intern|storeops|field|cdcm|uscareers-|"
+                             r"internalspanish|mobile|hourly|stores?)", h)]
+    if icims:
+        icims.sort(key=lambda h: (not h.startswith("careers-"), len(h)))
+        return {"type": "icims", "host": f"https://{icims[0]}"}
 
     p = urlparse(url)
     base = f"{p.scheme}://{p.netloc}"
     low = text.lower()
+
+    if "jibe" in low and ("/api/jobs" in low or "jibecdn" in low or "jibeapply" in low or "jibe" in p.netloc):
+        return {"type": "jibe", "host": base}
 
     if "phenompeople" in low or "phapp" in low:
         m = PHENOM_REF_RE.search(text)
@@ -93,10 +116,15 @@ def detect(url, html, get):
         lang = "/en" if re.search(r"[\"']/en/search-jobs", text) else ""
         return {"type": "talentbrew", "host": base, "org_id": org, "lang_prefix": lang}
 
-    if "eightfold" in low:
+    if "eightfold" in low or "vscdn.net" in low or "pcsx" in low:
         m = EIGHTFOLD_DOMAIN_RE.search(text)
+        domain = m.group(1) if m else ".".join(p.netloc.split(".")[-2:])
+        return {"type": "pcsx", "host": base, "domain": domain}
+
+    m = AVATURE_RE.search(url)
+    if "avature" in low or (m and re.search(r"SearchJobs|JobDetail", text)):
         if m:
-            return {"type": "eightfold", "host": base, "domain": m.group(1)}
+            return {"type": "avature", "base": m.group(1)}
 
     m = GH_RE.search(blob)
     if m and m.group(1) not in ("embed", "js"):
@@ -122,8 +150,10 @@ def follow_links(url, html, limit=8):
             continue
         netloc = urlparse(full).netloc
         same_company = netloc.split(".")[-2:] == host
-        known_ats = re.search(r"myworkday|oraclecloud|icims|greenhouse|lever\.co|eightfold|successfactors|phenom|taleo|ultipro|adp", full)
-        if (same_company or known_ats) and full not in seen:
+        known_ats = re.search(r"myworkday|oraclecloud|icims|greenhouse|lever\.co|eightfold|successfactors|phenom|taleo|ultipro|adp|avature", full)
+        clear_jobs_link = bool(JOB_SEARCH_WORDS.search(a.get_text(" ", strip=True) or ""))
+        social = re.search(r"linkedin|facebook|twitter|x\.com|instagram|youtube|glassdoor|indeed|tiktok", netloc)
+        if (same_company or known_ats or (clear_jobs_link and not social)) and full not in seen:
             seen.add(full)
             out.append(full)
         if len(out) >= limit:
@@ -131,9 +161,9 @@ def follow_links(url, html, limit=8):
     return out
 
 
-def discover(company, get):
+def discover(company, get, post=None):
     """Return (settings, careers_url, reason)."""
-    tried = []
+    tried, page_found = [], ""
     for start in ([company["careers_url"]] if company.get("careers_url") else []) + candidate_urls(company["domain"]):
         try:
             r = get(start, headers={"Accept": "text/html"})
@@ -144,21 +174,108 @@ def discover(company, get):
         found = detect(final, r.text, get)
         if found:
             return found, final, "found on careers page"
-        for link in follow_links(final, r.text):
-            # a link straight to a job system is enough
-            found = detect(link, "", get)
-            if found:
-                return found, final, "found via link"
-        for link in follow_links(final, r.text, limit=4):
-            try:
-                r2 = get(link, headers={"Accept": "text/html"})
-            except Exception:
-                continue
-            found = detect(r2.url, r2.text, get)
-            if found:
-                return found, final, "found one click in"
-        return None, final, "careers page found, but its job system wasn't recognized"
-    return None, "", "no careers page found (" + "; ".join(tried[:3]) + ")"
+        # up to two clicks deep (homepage -> careers page -> job search)
+        frontier, fetched = [(final, r.text)], 0
+        for depth in (1, 2):
+            next_frontier = []
+            for page_url, page_html in frontier:
+                links = follow_links(page_url, page_html)
+                for link in links:
+                    found = detect(link, "", get)
+                    if found:
+                        return found, final, f"found via link ({depth} click)"
+                for link in links[:4]:
+                    if fetched >= 10:
+                        break
+                    try:
+                        r2 = get(link, headers={"Accept": "text/html"})
+                        fetched += 1
+                    except Exception:
+                        continue
+                    found = detect(r2.url, r2.text, get)
+                    if found:
+                        return found, final, f"found {depth} click in"
+                    next_frontier.append((r2.url, r2.text))
+            frontier = next_frontier
+        page_found = page_found or final
+        if not re.search(r"career|job", final, re.I):
+            continue  # that was only the homepage; try the next address
+        break
+    guessed = guess(company, get, post) if post else None
+    if guessed:
+        return guessed, page_found, "found by trying likely job-system addresses"
+    if page_found:
+        return None, page_found, "careers page found, but its job system wasn't recognized"
+    return None, "", "no careers page reachable (" + "; ".join(tried[:3]) + ")"
+
+
+def _slugs(company):
+    bare = company["domain"].lower().removeprefix("www.").split("/")[0]
+    first = bare.split(".")[0]
+    for pre in ("careers", "jobs"):
+        if first == pre and len(bare.split(".")) > 2:
+            first = bare.split(".")[1]
+    name = re.sub(r"[^a-z0-9]", "", company["name"].lower().split("(")[0])
+    word = re.sub(r"[^a-z0-9]", "", company["name"].lower().split()[0])
+    return bare, list(dict.fromkeys(x for x in (first, name, word) if len(x) >= 2))
+
+
+WD_HOSTS = ("wd1", "wd5", "wd3", "wd12", "wd103", "wd501")
+
+
+def guess(company, get, post):
+    """For sites that block us: try the most likely job-system addresses directly."""
+    bare, slugs = _slugs(company)
+
+    def ok_json(fn):
+        try:
+            return fn().json()
+        except Exception:
+            return None
+
+    # Branded iCIMS (Jibe) and Eightfold sites on careers./jobs. addresses
+    for host in (f"https://careers.{bare}", f"https://jobs.{bare}"):
+        j = ok_json(lambda: get(f"{host}/api/jobs?keywords=marketing&page=1&limit=1"))
+        if isinstance(j, dict) and "jobs" in j:
+            return {"type": "jibe", "host": host}
+        j = ok_json(lambda: get(f"{host}/api/pcsx/search?domain={bare}&query=marketing&location=United%20States&start=0"))
+        if isinstance(j, dict) and isinstance(j.get("data"), dict) and "positions" in j["data"]:
+            return {"type": "pcsx", "host": host, "domain": bare}
+    # Greenhouse and Lever company pages
+    for slug in slugs:
+        j = ok_json(lambda: get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs"))
+        if isinstance(j, dict) and j.get("jobs"):
+            return {"type": "greenhouse", "token": slug}
+        j = ok_json(lambda: get(f"https://api.lever.co/v0/postings/{slug}?mode=json&limit=1"))
+        if isinstance(j, list) and j:
+            return {"type": "lever", "company": slug}
+    # Workday: company name x Workday data center x common site names.
+    # Workday answers 422 when the company isn't on that data center, and 404 when the
+    # company is there but the site name is wrong - so wrong data centers cost one request.
+    def wd_status(host, slug, site):
+        try:
+            r = post(f"{host}/wday/cxs/{slug}/{site}/jobs",
+                     {"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": ""})
+            return 200 if "jobPostings" in (r.json() or {}) else 0
+        except Exception as e:
+            return getattr(getattr(e, "response", None), "status_code", 0) or 0
+
+    for slug in slugs[:2]:
+        sites = ["External", "Careers", "External_Careers", f"{slug}careers", f"{slug.capitalize()}Careers",
+                 f"{slug.capitalize()}_Careers", "careers", "ExternalCareerSite", "External_Career_Site",
+                 "Search", slug, slug.upper(), "jobs", "en-US"]
+        for wd in WD_HOSTS:
+            host = f"https://{slug}.{wd}.myworkdayjobs.com"
+            first = wd_status(host, slug, sites[0])
+            if first == 200:
+                return {"type": "workday", "host": host, "tenant": slug, "site": sites[0]}
+            if first != 404:
+                continue  # company isn't on this Workday data center
+            for site in sites[1:]:
+                if wd_status(host, slug, site) == 200:
+                    return {"type": "workday", "host": host, "tenant": slug, "site": site}
+            break  # right data center, but none of the usual site names
+    return None
 
 
 def load_cache(path):

@@ -28,7 +28,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from email.message import EmailMessage
 from pathlib import Path
-from urllib.parse import quote, urljoin
+from urllib.parse import quote, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -148,10 +148,13 @@ HEADERS = {
 }
 PARALLEL_COMPANIES = 12   # how many companies to scan at the same time
 REDISCOVER_DAYS = 14      # how often to re-check where each company's job system lives
+RETRY_UNKNOWN_DAYS = 3    # how often to retry companies whose job system wasn't found
+DISCOVERY_VERSION = 2     # bump when discovery improves, so unknown companies are retried at once
 
 HERE = Path(__file__).resolve().parent
 SEEN_FILE = HERE / "seen_jobs.json"
 DISCOVERED_FILE = HERE / "discovered.json"
+STATUS_FILE = HERE / "scan_status.json"   # per-company result of the latest run (for fixing problems)
 OUTPUT_DIR = HERE / "output"
 
 
@@ -338,34 +341,79 @@ def scan_oracle(c):
         if setup.startswith("Unclear") and r.get("WorkplaceType") in (None, ""):
             setup = "Unclear - check posting"
         jobs.append(make_job(c, r["Title"], location,
-                             f"{c['host']}/hcmUI/CandidateExperience/en/sites/{c['site_path']}/job/{rid}",
+                             (c.get("public_job_base") or f"{c['host']}/hcmUI/CandidateExperience/en/sites/{c['site_path']}/job/") + str(rid),
                              setup, r.get("PostedDate", ""), snippet(desc), desc))
     return jobs
 
 
-def scan_microsoft(c):
-    base = "https://apply.careers.microsoft.com"
+def scan_pcsx(c):
+    """Eightfold career sites (Microsoft, Qualcomm, Applied Materials, Deere and others)."""
+    base, domain = c["host"], c["domain"]
     found = {}
-    for term in SEARCH_TERMS:
-        for start in (0, 10, 20):
-            data = get(f"{base}/api/pcsx/search?domain=microsoft.com&query={quote(term)}"
-                       f"&location=United%20States&start={start}").json()
-            positions = (data.get("data") or {}).get("positions") or []
-            for p in positions:
-                if role_category(p.get("name", "")):
-                    found[p["id"]] = p
-            if len(positions) < 10:
-                break
+    try:
+        for term in SEARCH_TERMS:
+            for start in (0, 10, 20):
+                data = get(f"{base}/api/pcsx/search?domain={domain}&query={quote(term)}"
+                           f"&location=United%20States&start={start}").json()
+                positions = (data.get("data") or {}).get("positions") or []
+                for p in positions:
+                    if role_category(p.get("name", "")):
+                        found[p["id"]] = p
+                if len(positions) < 10:
+                    break
+    except Exception:
+        if found:
+            raise
+        return scan_eightfold(c)  # older Eightfold sites use a different search address
     jobs = []
     for pid, p in found.items():
-        d = (get(f"{base}/api/pcsx/position_details?position_id={pid}&domain=microsoft.com&hl=en").json()
+        d = (get(f"{base}/api/pcsx/position_details?position_id={pid}&domain={domain}&hl=en").json()
              .get("data") or {})
-        worksite = d.get("efcustomTextWorkSite", "")
+        desc = strip_html(d.get("jobDescription", ""))
+        worksite = " ".join(str(d.get(k, "")) for k in ("efcustomTextWorkSite", "workLocationOption",
+                                                         "locationFlexibility") if d.get(k))
         location = "; ".join((d.get("locations") or p.get("locations") or [])[:4])
-        setup = "Remote" if "remote" in worksite.lower() else work_setup(worksite)
+        option = str(p.get("workLocationOption") or "")
+        if "remote" in (worksite + " " + option).lower():
+            setup = "Remote"
+        else:
+            setup = work_setup(worksite, option if option != "onsite" else "", snippet(desc))
+            if setup.startswith("Unclear") and option == "onsite":
+                setup = "On-site"
         posted = dt.datetime.utcfromtimestamp(p["postedTs"]).date().isoformat() if p.get("postedTs") else ""
-        jobs.append(make_job(c, p["name"], location, base + p.get("positionUrl", ""), setup, posted, worksite,
-                             strip_html(d.get("jobDescription", ""))))
+        jobs.append(make_job(c, p["name"], location, base + p.get("positionUrl", ""), setup, posted,
+                             worksite or snippet(desc), desc))
+    return jobs
+
+
+def scan_microsoft(c):
+    return scan_pcsx({**c, "host": "https://apply.careers.microsoft.com", "domain": "microsoft.com"})
+
+
+def scan_avature(c):
+    """Avature career sites (IBM, MetLife, Lululemon and others)."""
+    found = {}
+    for term in SEARCH_TERMS:
+        soup = BeautifulSoup(get(f"{c['base']}/SearchJobs/?search={quote(term)}&jobRecordsPerPage=50",
+                                 headers={"Accept": "text/html"}).text, "html.parser")
+        for a in soup.select('a[href*="/JobDetail/"]'):
+            title = a.get_text(" ", strip=True)
+            if not title or not role_category(title):
+                continue
+            box = a.find_parent(["article", "li", "tr"]) or a.parent
+            found[a["href"].split("?")[0]] = (title, box.get_text(" ", strip=True) if box else "")
+    jobs = []
+    for href, (title, text) in found.items():
+        loc = text.replace(title, "").strip()[:120]
+        if not is_us(loc):
+            continue
+        desc = ""
+        try:
+            desc = strip_html(get(urljoin(c["base"] + "/", href), headers={"Accept": "text/html"}).text)[:20000]
+        except Exception:
+            pass
+        jobs.append(make_job(c, title, loc, urljoin(c["base"] + "/", href),
+                             work_setup(title, loc, snippet(desc)), "", snippet(desc), desc))
     return jobs
 
 
@@ -490,7 +538,43 @@ def scan_phenom(c):
     return jobs
 
 
+def scan_jibe(c):
+    """Branded iCIMS job sites (for example careers.costco.com)."""
+    found = {}
+    for term in SEARCH_TERMS:
+        for page in (1, 2):
+            data = get(f"{c['host']}/api/jobs?keywords={quote(term)}&page={page}&limit=100").json()
+            batch = data.get("jobs") or []
+            for item in batch:
+                j = item.get("data") or item
+                if role_category(j.get("title", "")):
+                    found[j.get("slug") or j.get("req_id")] = j
+            if len(batch) < 100:
+                break
+    jobs = []
+    for slug, j in found.items():
+        location = j.get("full_location") or j.get("location_name") or ", ".join(
+            x for x in (j.get("city"), j.get("state")) if x)
+        if j.get("country_code") not in (None, "", "US") or not is_us(location):
+            continue
+        desc = strip_html(j.get("description", ""))
+        loc_type = str(j.get("location_type") or "")
+        setup = "Remote" if loc_type.upper() in ("REMOTE", "TELECOMMUTE") else work_setup(
+            loc_type, location, snippet(desc))
+        jobs.append(make_job(c, j["title"], location, f"{c['host']}/jobs/{slug}", setup,
+                             str(j.get("posted_date", ""))[:10], snippet(desc), desc))
+    return jobs
+
+
 def scan_icims(c):
+    # Many iCIMS addresses forward to the company's own branded job site.
+    try:
+        r = get(f"{c['host']}/jobs/search?ss=1&searchKeyword=marketing&in_iframe=1", headers={"Accept": "text/html"})
+        final = urlparse(r.url)
+        if "icims.com" not in final.netloc:
+            return scan_jibe({**c, "host": f"{final.scheme}://{final.netloc}"})
+    except Exception as e:
+        raise RuntimeError(f"iCIMS search page failed: {e}")
     found = {}
     for term in SEARCH_TERMS:
         url = (f"{c['host']}/jobs/search?ss=1&searchKeyword={quote(term)}"
@@ -614,11 +698,14 @@ SCANNERS = {
     "workday": scan_workday,
     "oracle": scan_oracle,
     "microsoft": scan_microsoft,
+    "pcsx": scan_pcsx,
+    "avature": scan_avature,
     "amazon": scan_amazon,
     "google": scan_google,
     "talentbrew": scan_talentbrew,
     "phenom": scan_phenom,
     "icims": scan_icims,
+    "jibe": scan_jibe,
     "rmk": scan_rmk,
     "eightfold": scan_eightfold,
     "greenhouse": scan_greenhouse,
@@ -777,12 +864,15 @@ def resolve(c, cache, today):
     """Turn an 'auto' company into scanner settings (using the cache when fresh)."""
     key = f"{c['rank']}|{c['name']}"
     hit = cache.get(key)
-    if hit and hit.get("config") and not hit.get("failed"):
+    if hit and hit.get("date"):
         age = (dt.date.fromisoformat(today) - dt.date.fromisoformat(hit["date"])).days
-        if age < REDISCOVER_DAYS:
+        if hit.get("config") and not hit.get("failed") and age < REDISCOVER_DAYS:
             return {**c, **hit["config"], "source": "auto (cached)"}, hit.get("careers_url", ""), ""
-    config, careers_url, reason = disc.discover(c, get)
-    cache[key] = {"config": config, "careers_url": careers_url, "reason": reason, "date": today, "failed": False}
+        if not hit.get("config") and hit.get("v") == DISCOVERY_VERSION and age < RETRY_UNKNOWN_DAYS:
+            return None, hit.get("careers_url", ""), hit.get("reason", "") + " (will retry)"
+    config, careers_url, reason = disc.discover(c, get, post)
+    cache[key] = {"config": config, "careers_url": careers_url, "reason": reason, "date": today, "failed": False,
+                  "v": DISCOVERY_VERSION}
     if not config:
         return None, careers_url, reason
     return {**c, **config, "source": "auto (" + reason + ")"}, careers_url, ""
@@ -808,7 +898,8 @@ def process(c, cache, today):
         key = f"{c['rank']}|{c['name']}"
         if key in cache:
             cache[key]["failed"] = True   # try to re-discover next time
-        return [c["name"], c["rank"], "Couldn't read", 0, 0, c["type"],
+        where = c.get("host") or c.get("token") or c.get("company") or ""
+        return [c["name"], c["rank"], "Couldn't read", 0, 0, f"{c['type']} {where}".strip(),
                 f"{type(e).__name__}: {e}"[:300]], [], True
 
 
@@ -836,6 +927,9 @@ def run(companies=None, send=True):
 
     disc.save_cache(DISCOVERED_FILE, cache)
     log.sort(key=lambda r: r[1])
+    STATUS_FILE.write_text(json.dumps(
+        {"date": today, "companies": [dict(zip(["company", "rank", "status", "kept", "role_matches", "job_system",
+                                                "details"], r)) for r in log]}, indent=1))
 
     # de-duplicate (same posting can appear under several search terms)
     unique = {j["url"]: j for j in all_jobs}

@@ -61,6 +61,9 @@ COMPANIES = [
     {"name": "Alphabet (Google)", "rank": 5, "type": "google"},
     {"name": "Microsoft", "rank": 11, "type": "microsoft"},
     {"name": "Apple", "rank": 4, "type": "apple"},
+    {"name": "Pfizer", "rank": 69, "type": "workday",   # pfizer.com blocks GitHub; job system confirmed by hand
+     "host": "https://pfizer.wd1.myworkdayjobs.com", "tenant": "pfizer", "site": "PfizerCareers"},
+    {"name": "Costco Wholesale", "rank": 13, "type": "jibe", "host": "https://careers.costco.com"},
     {"name": "McKesson", "rank": 8, "type": "talentbrew",
      "host": "https://careers.mckesson.com", "org_id": "733", "lang_prefix": "/en"},
     {"name": "Comcast", "rank": 36, "type": "talentbrew",
@@ -81,6 +84,7 @@ CAREERS_URL_OVERRIDES = {
     34: "https://www.att.jobs",
     35: "https://higher.gs.com",
     37: "https://www.wellsfargojobs.com",
+    219: "https://jobs.intuit.com",
 }
 
 # Companies to leave out on purpose: (name, rank, reason)

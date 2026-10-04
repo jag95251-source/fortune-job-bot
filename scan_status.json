@@ -1,0 +1,68 @@
+{
+ "date": "2026-10-04",
+ "companies": [
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 1,
+   "job_system": "amazon - ",
+   "details": ""
+  },
+  {
+   "company": "Google",
+   "rank": 5,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 1,
+   "job_system": "google - ",
+   "details": ""
+  },
+  {
+   "company": "TB Co",
+   "rank": 8,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 2,
+   "job_system": "talentbrew - ",
+   "details": ""
+  },
+  {
+   "company": "WD Co",
+   "rank": 10,
+   "status": "OK",
+   "kept": 3,
+   "role_matches": 5,
+   "job_system": "workday - ",
+   "details": ""
+  },
+  {
+   "company": "Microsoft",
+   "rank": 11,
+   "status": "OK",
+   "kept": 1,
+   "role_matches": 2,
+   "job_system": "microsoft - ",
+   "details": ""
+  },
+  {
+   "company": "Oracle Co",
+   "rank": 12,
+   "status": "OK",
+   "kept": 2,
+   "role_matches": 3,
+   "job_system": "oracle - ",
+   "details": ""
+  },
+  {
+   "company": "Broken Co",
+   "rank": 99,
+   "status": "Couldn't read",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday https://b",
+   "details": "ConnectionError: site down"
+  }
+ ]
+}

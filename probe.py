@@ -19,6 +19,10 @@ import job_bot as jb
 OUT = Path("probe_out")
 OUT.mkdir(exist_ok=True)
 
+import faulthandler
+_stacks = open(OUT / "stacks.txt", "w")
+faulthandler.dump_traceback_later(90, repeat=True, file=_stacks)   # shows where anything gets stuck
+
 
 def do_discover(names):
     companies = jb.build_company_list()
@@ -33,9 +37,13 @@ def do_discover(names):
     items = [(c, (cache.get(f"{c['rank']}|{c['name']}") or {}).get("careers_url") or c.get("careers_url", ""))
              for c in todo]
     results, started = [], time.time()
-    for c, cfg, url, reason in bd.discover_many(items, jb.get, minutes=45):
+    log = open(OUT / "progress.txt", "w")
+    def say(msg):
+        log.write(f"{time.time() - started:7.0f}s {msg}\n"); log.flush()
+    for c, cfg, url, reason in bd.discover_many(items, jb.get, minutes=45, log=say):
         row = {"rank": c["rank"], "name": c["name"], "domain": c["domain"], "config": cfg, "careers_url": url,
                "reason": reason, "hosts": bd.last_hosts.get(c["name"], [])[:40]}
+        say(f"scanning {c['name']}" if cfg else f"done {c['name']}")
         if cfg:
             try:
                 jobs = jb.SCANNERS[cfg["type"]]({**c, **cfg})

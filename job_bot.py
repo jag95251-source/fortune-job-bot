@@ -180,6 +180,8 @@ REDISCOVER_DAYS = 14      # how often to re-check where each company's job syste
 RETRY_UNKNOWN_DAYS = 3    # how often to retry companies whose job system wasn't found
 INCLUDE_FORTUNE_1000 = True   # also search Fortune ranks 501-1000 (set False for just the Fortune 500)
 USE_BROWSER = True        # open hard careers pages in a real browser to find their job system
+SCAN_MINUTES = 80         # hard stop for the company search, so the email always goes out
+DISCOVERY_MINUTES = 45    # after this long, companies not yet discovered wait for the next run
 BROWSER_MINUTES = 20      # time limit for the browser step each run (the rest wait for the next run)
 DISCOVERY_VERSION = 6     # bump when discovery improves, so unknown companies are retried at once
 
@@ -1081,6 +1083,9 @@ def build_company_list():
     return out
 
 
+_run_started = time.time()
+
+
 def resolve(c, cache, today):
     """Turn an 'auto' company into scanner settings (using the cache when fresh)."""
     key = f"{c['rank']}|{c['name']}"
@@ -1091,6 +1096,8 @@ def resolve(c, cache, today):
             return {**c, **hit["config"], "source": "auto (cached)"}, hit.get("careers_url", ""), ""
         if not hit.get("config") and hit.get("v") == DISCOVERY_VERSION and age < RETRY_UNKNOWN_DAYS:
             return None, hit.get("careers_url", ""), hit.get("reason", "") + " (will retry)"
+    if time.time() - _run_started > DISCOVERY_MINUTES * 60:
+        return None, "", "not checked yet (daily time limit) - will be checked on the next run"
     config, careers_url, reason = disc.discover(c, get, post)
     cache[key] = {"config": config, "careers_url": careers_url, "reason": reason, "date": today, "failed": False,
                   "v": DISCOVERY_VERSION}
@@ -1103,6 +1110,8 @@ def process(c, cache, today):
     """Scan one company. Returns (log_row, kept_jobs, failed_flag)."""
     if c["type"] == "skip":
         return [c["name"], c["rank"], "Skipped", "", "", "", c["why"]], [], False
+    if time.time() - _run_started > SCAN_MINUTES * 60:
+        return [c["name"], c["rank"], "Not searched today", "", "", "", "daily time limit reached"], [], False
     careers_url = ""
     if c["type"] == "auto":
         cfg, careers_url, reason = resolve(c, cache, today)
@@ -1166,6 +1175,8 @@ def run(companies=None, send=True):
     cache = disc.load_cache(DISCOVERED_FILE)
     all_jobs, log, failed = [], [], []
     started = time.time()
+    global _run_started
+    _run_started = started
 
     with ThreadPoolExecutor(max_workers=PARALLEL_COMPANIES) as pool:
         futures = {pool.submit(process, c, cache, today): c for c in companies}
@@ -1180,6 +1191,11 @@ def run(companies=None, send=True):
             if bad:
                 failed.append(c["name"])
             print(f"[{n}/{len(companies)}] {row[0]}: {row[2]} ({row[3]} kept)", flush=True)
+            if n % 50 == 0:   # save what was learned so far, in case the run is cut short
+                try:
+                    disc.save_cache(DISCOVERED_FILE, dict(cache))
+                except Exception:
+                    pass
 
     # Second chance: open careers pages whose job system wasn't found in a real browser
     if USE_BROWSER:

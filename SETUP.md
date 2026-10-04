@@ -166,7 +166,12 @@ Comcast. Apple is read with its own reader. Everyone else is found automatically
 Every bot email includes a small data file. A script in your Google Sheet reads
 it every hour and keeps one running list. New jobs are added with Status "New",
 existing jobs get updated, and jobs that drop out of the results are marked.
-Your **Status** and **Your notes** columns are never changed.
+It also reads your application confirmation emails ("Thanks for applying to
+...") from the past year. Any job in the tracker you've applied to is marked
+**Applied** with the date, and every application it finds is listed on a
+**My applications** tab, even ones that don't match a tracker job. Apart from
+setting "Applied" on jobs still marked New or Interested, your **Status** and
+**Your notes** columns are never changed.
 
 To set it up (about 3 minutes):
 1. Go to https://sheets.new and name the sheet `Job Bot Tracker`.

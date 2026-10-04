@@ -149,7 +149,7 @@ HEADERS = {
 PARALLEL_COMPANIES = 12   # how many companies to scan at the same time
 REDISCOVER_DAYS = 14      # how often to re-check where each company's job system lives
 RETRY_UNKNOWN_DAYS = 3    # how often to retry companies whose job system wasn't found
-DISCOVERY_VERSION = 2     # bump when discovery improves, so unknown companies are retried at once
+DISCOVERY_VERSION = 3     # bump when discovery improves, so unknown companies are retried at once
 
 HERE = Path(__file__).resolve().parent
 SEEN_FILE = HERE / "seen_jobs.json"
@@ -574,7 +574,16 @@ def scan_icims(c):
         if "icims.com" not in final.netloc:
             return scan_jibe({**c, "host": f"{final.scheme}://{final.netloc}"})
     except Exception as e:
-        raise RuntimeError(f"iCIMS search page failed: {e}")
+        # iCIMS often refuses automated searches; many of these companies also run a
+        # branded job site with a search feed, so try that before giving up.
+        bare = (c.get("domain") or "").lower().removeprefix("www.")
+        for host in (f"https://careers.{bare}", f"https://jobs.{bare}") if bare else ():
+            try:
+                if "jobs" in (get(f"{host}/api/jobs?keywords=marketing&page=1&limit=1").json() or {}):
+                    return scan_jibe({**c, "host": host})
+            except Exception:
+                pass
+        raise RuntimeError(f"iCIMS refused the automated search ({e.__class__.__name__}: {str(e)[:80]})")
     found = {}
     for term in SEARCH_TERMS:
         url = (f"{c['host']}/jobs/search?ss=1&searchKeyword={quote(term)}"

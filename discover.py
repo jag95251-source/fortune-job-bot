@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 
 CAREER_LINK_WORDS = re.compile(r"career|job|opening|opportunit|join|search|position|work[- ]with|hiring", re.I)
 
-WD_RE = re.compile(r"https?://([\w-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?([\w-]+)")
+WD_RE = re.compile(r"https?://([\w-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:[a-zA-Z]{2}-[a-zA-Z]{2}/)?([\w-]+)")
 WDSITE_RE = re.compile(r"https?://(wd\d+)\.myworkdaysite\.com/(?:[a-z]{2}-[A-Z]{2}/)?recruiting/([\w-]+)/([\w-]+)")
 ORACLE_RE = re.compile(r"https?://([\w.-]+)/hcmUI/CandidateExperience/[a-z]{2}(?:-[A-Z]{2})?/sites/([\w-]+)")
 ICIMS_RE = re.compile(r"https?://([\w-]+\.icims\.com)")
@@ -29,7 +29,7 @@ JOB_SEARCH_WORDS = re.compile(r"search (?:all )?jobs|view (?:all )?jobs|see (?:a
 EIGHTFOLD_DOMAIN_RE = re.compile(r"\\?[\"']domain\\?[\"']\s*:\s*\\?[\"']([\w.-]+\.[a-z]{2,})")
 SITE_NUMBER_RE = re.compile(r"siteNumber[\"'=:\s]+[\"']?(CX_\d+)")
 
-BAD_WD_SITES = {"wday", "en-US", "job", "jobs", "login", "userHome"}
+BAD_WD_SITES = {"wday", "en-US", "en-us", "job", "jobs", "login", "userHome"}
 
 
 def candidate_urls(domain):
@@ -81,9 +81,11 @@ def detect(url, html, get):
               or "oraclecloud" in low0):
         host, site = m.groups()
         sm = SITE_NUMBER_RE.search(text)
-        site_number = sm.group(1) if sm else (site if re.fullmatch(r"CX_\d+", site) else "CX_1")
+        site_number = sm.group(1) if sm else site
         lang = re.search(r"/([a-z]{2}(?:[-_][A-Za-z]{2})?)/sites/", url)
-        return {"type": "oracle", "host": f"https://{host}", "site_number": site_number, "site_path": site,
+        api = re.search(r"https?://[\w.-]+\.oraclecloud\.com", text)
+        return {"type": "oracle", "host": api.group(0) if api else f"https://{host}", "site_number": site_number,
+                "site_path": site,
                 "public_job_base": f"https://{host}/{lang.group(1) if lang else 'en'}/sites/{site}/job/"}
 
     icims = [h for h in dict.fromkeys(ICIMS_RE.findall(blob))
@@ -107,7 +109,8 @@ def detect(url, html, get):
             return {"type": "phenom", "host": base, "ref_num": m.group(1),
                     "lang_path": lang.group(1) if lang else "/us/en"}
 
-    if "rmkcdn" in low or ("successfactors" in low and "jobtitle-link" in low):
+    if ("rmkcdn" in low or ("successfactors" in low and "jobtitle-link" in low)) \
+            and not re.match(r"career\d*\.successfactors\.", p.netloc):
         return {"type": "rmk", "host": base}
 
     m = TB_ORG_RE.search(text)
@@ -116,10 +119,18 @@ def detect(url, html, get):
         lang = "/en" if re.search(r"[\"']/en/search-jobs", text) else ""
         return {"type": "talentbrew", "host": base, "org_id": org, "lang_prefix": lang}
 
-    if "eightfold" in low or "vscdn.net" in low or "pcsx" in low:
+    netloc = p.netloc.split(":")[0]
+    if "vscdn.net" in low or ("eightfold" in low and "pcsx" in low):
         m = EIGHTFOLD_DOMAIN_RE.search(text)
-        domain = m.group(1) if m else ".".join(p.netloc.split(".")[-2:])
-        return {"type": "pcsx", "host": base, "domain": domain}
+        domain = m.group(1) if m else ".".join(netloc.split(".")[-2:])
+        return {"type": "pcsx", "host": f"{p.scheme}://{netloc}", "domain": domain}
+    m = re.search(r"https?://((?:apply|careers|jobs)\.[\w.-]+|(?![\w-]*sandbox)[\w-]+\.eightfold\.ai)/careers"
+                  r"(?:\?[^\"'<>\s]*)?", text) if "eightfold" in low else None
+    if m:
+        host = m.group(1)
+        dm = re.search(r"domain=([\w.-]+)", m.group(0))
+        domain = dm.group(1) if dm else ".".join(host.split(".")[-2:])
+        return {"type": "pcsx", "host": f"https://{host}", "domain": domain}
 
     m = AVATURE_RE.search(url)
     if "avature" in low or (m and re.search(r"SearchJobs|JobDetail", text)):

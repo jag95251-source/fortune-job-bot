@@ -20,6 +20,7 @@ ORACLE_RE = re.compile(r"https?://([\w.-]+)/hcmUI/CandidateExperience/[a-z]{2}(?
 ICIMS_RE = re.compile(r"https?://([\w-]+\.icims\.com)")
 GH_RE = re.compile(r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board(?:/js)?\?for=)?([\w-]+)")
 LEVER_RE = re.compile(r"jobs\.lever\.co/([\w-]+)")
+SR_RE = re.compile(r"(?:jobs|careers)\.smartrecruiters\.com/(?!oneclick|sr-|static|assets)([\w-]+)", re.I)
 TB_ORG_RE = re.compile(r"/search-jobs/[^\"'<>\s]*?/(\d{2,6})/\d+|data-org-id=[\"'](\d{2,6})[\"']|\"orgId\"\s*:\s*\"?(\d{2,6})")
 PHENOM_REF_RE = re.compile(r"\\?[\"']refNum\\?[\"']\s*:\s*\\?[\"']([\w-]+)")
 ORACLE_CUSTOM_RE = re.compile(r"^https?://([\w.-]+)/(?:[a-z]{2}(?:[-_][A-Za-z]{2})?/)?sites/([\w-]+)")
@@ -143,6 +144,9 @@ def detect(url, html, get):
     m = LEVER_RE.search(blob)
     if m:
         return {"type": "lever", "company": m.group(1)}
+    m = SR_RE.search(blob)
+    if m:
+        return {"type": "smartrecruiters", "company": m.group(1)}
     return None
 
 
@@ -161,7 +165,7 @@ def follow_links(url, html, limit=8):
             continue
         netloc = urlparse(full).netloc
         same_company = netloc.split(".")[-2:] == host
-        known_ats = re.search(r"myworkday|oraclecloud|icims|greenhouse|lever\.co|eightfold|successfactors|phenom|taleo|ultipro|adp|avature", full)
+        known_ats = re.search(r"myworkday|oraclecloud|icims|greenhouse|lever\.co|eightfold|successfactors|phenom|taleo|ultipro|adp|avature|smartrecruiters", full)
         clear_jobs_link = bool(JOB_SEARCH_WORDS.search(a.get_text(" ", strip=True) or ""))
         social = re.search(r"linkedin|facebook|twitter|x\.com|instagram|youtube|glassdoor|indeed|tiktok", netloc)
         if (same_company or known_ats or (clear_jobs_link and not social)) and full not in seen:
@@ -260,6 +264,9 @@ def guess(company, get, post):
         j = ok_json(lambda: get(f"https://api.lever.co/v0/postings/{slug}?mode=json&limit=1"))
         if isinstance(j, list) and j:
             return {"type": "lever", "company": slug}
+        j = ok_json(lambda: get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=1"))
+        if isinstance(j, dict) and j.get("totalFound"):
+            return {"type": "smartrecruiters", "company": slug}
     # Workday: company name x Workday data center x common site names.
     # Workday answers 422 when the company isn't on that data center, and 404 when the
     # company is there but the site name is wrong - so wrong data centers cost one request.
@@ -274,7 +281,8 @@ def guess(company, get, post):
     for slug in slugs[:2]:
         sites = ["External", "Careers", "External_Careers", f"{slug}careers", f"{slug.capitalize()}Careers",
                  f"{slug.capitalize()}_Careers", "careers", "ExternalCareerSite", "External_Career_Site",
-                 "Search", slug, slug.upper(), "jobs", "en-US"]
+                 "Search", slug, slug.upper(), "jobs", "apply", "Ext", "External_Site", "Global",
+                 "CorporateCareers", "Corporate_Careers", f"{slug.capitalize()}_External"]
         for wd in WD_HOSTS:
             host = f"https://{slug}.{wd}.myworkdayjobs.com"
             first = wd_status(host, slug, sites[0])

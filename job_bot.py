@@ -149,7 +149,7 @@ HEADERS = {
 PARALLEL_COMPANIES = 12   # how many companies to scan at the same time
 REDISCOVER_DAYS = 14      # how often to re-check where each company's job system lives
 RETRY_UNKNOWN_DAYS = 3    # how often to retry companies whose job system wasn't found
-DISCOVERY_VERSION = 3     # bump when discovery improves, so unknown companies are retried at once
+DISCOVERY_VERSION = 4     # bump when discovery improves, so unknown companies are retried at once
 
 HERE = Path(__file__).resolve().parent
 SEEN_FILE = HERE / "seen_jobs.json"
@@ -172,19 +172,31 @@ def _session():
     return _local.s
 
 
+RETRY_STATUSES = {429, 500, 502, 503, 504}
+
+
+def _with_retry(send):
+    for attempt in (1, 2):
+        time.sleep(REQUEST_PAUSE if attempt == 1 else 4)
+        try:
+            r = send()
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt == 2:
+                raise
+            continue
+        if r.status_code in RETRY_STATUSES and attempt == 1:
+            continue
+        r.raise_for_status()
+        return r
+
+
 def get(url, **kw):
-    time.sleep(REQUEST_PAUSE)
-    r = _session().get(url, timeout=TIMEOUT, **kw)
-    r.raise_for_status()
-    return r
+    return _with_retry(lambda: _session().get(url, timeout=TIMEOUT, **kw))
 
 
 def post(url, payload):
-    time.sleep(REQUEST_PAUSE)
-    r = _session().post(url, json=payload, timeout=TIMEOUT,
-                        headers={"Content-Type": "application/json", "Accept": "application/json"})
-    r.raise_for_status()
-    return r
+    return _with_retry(lambda: _session().post(
+        url, json=payload, timeout=TIMEOUT, headers={"Content-Type": "application/json", "Accept": "application/json"}))
 
 
 def strip_html(text):
@@ -348,23 +360,33 @@ def scan_oracle(c):
 
 def scan_pcsx(c):
     """Eightfold career sites (Microsoft, Qualcomm, Applied Materials, Deere and others)."""
-    base, domain = c["host"], c["domain"]
-    found = {}
-    try:
-        for term in SEARCH_TERMS:
-            for start in (0, 10, 20):
-                data = get(f"{base}/api/pcsx/search?domain={domain}&query={quote(term)}"
-                           f"&location=United%20States&start={start}").json()
-                positions = (data.get("data") or {}).get("positions") or []
-                for p in positions:
-                    if role_category(p.get("name", "")):
-                        found[p["id"]] = p
-                if len(positions) < 10:
-                    break
-    except Exception:
-        if found:
-            raise
-        return scan_eightfold(c)  # older Eightfold sites use a different search address
+    base = c["host"]
+    domains = [x for x in dict.fromkeys([c.get("domain"), c.get("company_domain"),
+                                         c.get("company_domain", "").removeprefix("www.")])
+               if x and x != "eightfold.ai"]
+    found, domain, first_error = {}, None, None
+    for candidate in domains:
+        try:
+            get(f"{base}/api/pcsx/search?domain={candidate}&query=marketing&location=United%20States&start=0").json()
+            domain = candidate
+            break
+        except Exception as e:
+            first_error = first_error or e
+    if not domain:
+        try:
+            return scan_eightfold({**c, "domain": domains[0] if domains else ""})  # older Eightfold search address
+        except Exception:
+            raise first_error or RuntimeError("Eightfold search not available")
+    for term in SEARCH_TERMS:
+        for start in (0, 10, 20):
+            data = get(f"{base}/api/pcsx/search?domain={domain}&query={quote(term)}"
+                       f"&location=United%20States&start={start}").json()
+            positions = (data.get("data") or {}).get("positions") or []
+            for p in positions:
+                if role_category(p.get("name", "")):
+                    found[p["id"]] = p
+            if len(positions) < 10:
+                break
     jobs = []
     for pid, p in found.items():
         d = (get(f"{base}/api/pcsx/position_details?position_id={pid}&domain={domain}&hl=en").json()
@@ -687,6 +709,37 @@ def scan_lever(c):
     return jobs
 
 
+def scan_smartrecruiters(c):
+    """Company job pages hosted on SmartRecruiters."""
+    found = {}
+    for term in SEARCH_TERMS:
+        data = get(f"https://api.smartrecruiters.com/v1/companies/{c['company']}/postings"
+                   f"?q={quote(term)}&limit=100&country=us").json()
+        for p in data.get("content") or []:
+            if role_category(p.get("name", "")):
+                found[p["id"]] = p
+    jobs = []
+    for pid, p in found.items():
+        loc = p.get("location") or {}
+        location = ", ".join(x for x in (loc.get("city"), loc.get("region"), (loc.get("country") or "").upper()) if x)
+        if (loc.get("country") or "us").lower() != "us":
+            continue
+        desc = ""
+        try:
+            d = get(f"https://api.smartrecruiters.com/v1/companies/{c['company']}/postings/{pid}").json()
+            sec = (d.get("jobAd") or {}).get("sections") or {}
+            desc = strip_html(" ".join((v or {}).get("text", "") for v in sec.values() if isinstance(v, dict)))
+        except Exception:
+            pass
+        if loc.get("remote") or loc.get("fullyRemote"):
+            setup = "Remote"
+        else:
+            setup = work_setup(location, "hybrid" if loc.get("hybrid") else "", snippet(desc))
+        jobs.append(make_job(c, p["name"], location, f"https://jobs.smartrecruiters.com/{c['company']}/{pid}",
+                             setup, str(p.get("releasedDate", ""))[:10], snippet(desc), desc))
+    return jobs
+
+
 def scan_apple(c):
     found = {}
     for term in SEARCH_TERMS:
@@ -719,6 +772,7 @@ SCANNERS = {
     "eightfold": scan_eightfold,
     "greenhouse": scan_greenhouse,
     "lever": scan_lever,
+    "smartrecruiters": scan_smartrecruiters,
     "apple": scan_apple,
 }
 
@@ -860,6 +914,7 @@ def build_company_list():
     skip = {rank: why for _, rank, why in NOT_YET_AUTOMATED}
     out = []
     for f in load_f500():
+        f["company_domain"] = f["domain"]
         if f["rank"] in skip:
             out.append({**f, "type": "skip", "why": skip[f["rank"]]})
         elif f["rank"] in explicit:

@@ -2,9 +2,17 @@ name: Daily Job Scanner
 
 on:
   schedule:
-    # 15:17 UTC = 8:17 AM Pacific (daylight time) / 7:17 AM Pacific (standard time)
+    # Morning run: 15:17 UTC = 8:17 AM Pacific (daylight time) / 7:17 AM (standard time). Always emails.
     - cron: "17 15 * * *"
+    # Afternoon run: 22:17 UTC = 3:17 PM Pacific (daylight time) / 2:17 PM (standard time).
+    # Emails only when it finds something new.
+    - cron: "17 22 * * *"
   workflow_dispatch: # lets you run it any time from the Actions tab
+
+# never let two runs overlap (the second waits for the first to finish)
+concurrency:
+  group: job-bot
+  cancel-in-progress: false
 
 permissions:
   contents: write # needed to save the "already seen" list back to the repo
@@ -30,7 +38,7 @@ jobs:
           EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
           EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
-          SEND_IF_NOTHING_NEW: "true"
+          SEND_IF_NOTHING_NEW: ${{ github.event.schedule == '17 22 * * *' && 'false' || 'true' }}
         run: python job_bot.py
 
       - name: Save what the bot learned (jobs already sent, where each company's job system is)
@@ -40,6 +48,7 @@ jobs:
           git config user.email "job-bot@users.noreply.github.com"
           git add seen_jobs.json discovered.json scan_status.json 2>/dev/null || true
           git commit -m "Update job bot memory $(date -u +%F)" || echo "Nothing new to save"
+          git pull --rebase -X theirs || true
           git push
 
       - name: Keep a copy of today's spreadsheet

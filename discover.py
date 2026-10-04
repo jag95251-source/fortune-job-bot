@@ -20,6 +20,7 @@ ORACLE_RE = re.compile(r"https?://([\w.-]+)/hcmUI/CandidateExperience/[a-z]{2}(?
 ICIMS_RE = re.compile(r"https?://([\w-]+\.icims\.com)")
 GH_RE = re.compile(r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board(?:/js)?\?for=)?([\w-]+)")
 LEVER_RE = re.compile(r"jobs\.lever\.co/([\w-]+)")
+ASHBY_RE = re.compile(r"jobs\.ashbyhq\.com/([\w.-]+)", re.I)
 SR_RE = re.compile(r"(?:jobs|careers)\.smartrecruiters\.com/(?!oneclick|sr-|static|assets)([\w-]+)", re.I)
 TB_ORG_RE = re.compile(r"/search-jobs/[^\"'<>\s]*?/(\d{2,6})/\d+|data-org-id=[\"'](\d{2,6})[\"']|\"orgId\"\s*:\s*\"?(\d{2,6})")
 PHENOM_REF_RE = re.compile(r"\\?[\"']refNum\\?[\"']\s*:\s*\\?[\"']([\w-]+)")
@@ -147,6 +148,9 @@ def detect(url, html, get):
     m = SR_RE.search(blob)
     if m:
         return {"type": "smartrecruiters", "company": m.group(1)}
+    m = ASHBY_RE.search(blob)
+    if m and m.group(1).lower() not in ("api", "embed"):
+        return {"type": "ashby", "company": m.group(1)}
     return None
 
 
@@ -165,7 +169,7 @@ def follow_links(url, html, limit=8):
             continue
         netloc = urlparse(full).netloc
         same_company = netloc.split(".")[-2:] == host
-        known_ats = re.search(r"myworkday|oraclecloud|icims|greenhouse|lever\.co|eightfold|successfactors|phenom|taleo|ultipro|adp|avature|smartrecruiters", full)
+        known_ats = re.search(r"myworkday|oraclecloud|icims|greenhouse|lever\.co|eightfold|successfactors|phenom|taleo|ultipro|adp|avature|smartrecruiters|ashbyhq", full)
         clear_jobs_link = bool(JOB_SEARCH_WORDS.search(a.get_text(" ", strip=True) or ""))
         social = re.search(r"linkedin|facebook|twitter|x\.com|instagram|youtube|glassdoor|indeed|tiktok", netloc)
         if (same_company or known_ats or (clear_jobs_link and not social)) and full not in seen:
@@ -284,10 +288,13 @@ def guess(company, get, post):
         if isinstance(j, dict) and j.get("totalFound") and same_company(
                 ((j.get("content") or [{}])[0].get("company") or {}).get("name")):
             return {"type": "smartrecruiters", "company": slug}
-        if slug == own and len(own) >= 5:
+        if slug == own and len(own) >= 4:
             j = ok_json(lambda: get(f"https://api.lever.co/v0/postings/{slug}?mode=json&limit=1"))
             if isinstance(j, list) and j:
                 return {"type": "lever", "company": slug}
+            j = ok_json(lambda: get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}"))
+            if isinstance(j, dict) and j.get("jobs"):
+                return {"type": "ashby", "company": slug}
     # Workday: company name x Workday data center x common site names.
     # Workday answers 422 when the company isn't on that data center, and 404 when the
     # company is there but the site name is wrong - so wrong data centers cost one request.

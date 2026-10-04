@@ -143,8 +143,9 @@ and click the pencil icon.
 | Search words sent to each careers site | `job_bot.py` → `SEARCH_TERMS` |
 | Which job titles count as a match | `job_bot.py` → `ROLE_PATTERNS` and `EXCLUDE_TITLES` |
 | Cities where hybrid roles are OK | `job_bot.py` → `HYBRID_OK_CITIES` |
-| Email only on days with new matches | `.github/workflows/daily.yml` → set `SEND_IF_NOTHING_NEW: "false"` |
-| What time it runs | `.github/workflows/daily.yml` → the `cron` line (the time is in UTC) |
+| When it runs | Twice a day (about 8 AM and 3 PM Pacific). The afternoon run only emails when there's something new. Change the `cron` lines in `.github/workflows/daily.yml` (times are UTC) |
+| **Fit score** (your job levels, $120k minimum, favorite role types, keywords) | `job_bot.py` → the "Fit score" settings near the top |
+| Add or remove remote-friendly companies | `remote_companies.py` → one line per company: `Company|website` |
 | Fix a company the bot couldn't find | `companies.py` → add its careers page address to `CAREERS_URL_OVERRIDES` |
 | Add companies outside the Fortune 500 | `f500_list.py` → add a line `rank|Company|website` |
 
@@ -157,3 +158,22 @@ the bot doesn't need to discover them: CVS, Cigna, Cardinal Health, Nvidia,
 Elevance, Centene, Chevron, GM, Home Depot, Fannie Mae, Verizon, Freddie Mac,
 Humana, Target, JPMorgan Chase, Dell, Amazon, Google, Microsoft, McKesson, and
 Comcast. Apple is read with its own reader. Everyone else is found automatically.
+
+---
+
+## Your running tracker (Google Sheet)
+
+Every bot email includes a small data file. A script in your Google Sheet reads
+it every hour and keeps one running list. New jobs are added with Status "New",
+existing jobs get updated, and jobs that drop out of the results are marked.
+Your **Status** and **Your notes** columns are never changed.
+
+To set it up (about 3 minutes):
+1. Go to https://sheets.new and name the sheet `Job Bot Tracker`.
+2. Click **Extensions**, then **Apps Script**.
+3. Delete what's there, paste in everything from `tracker/tracker.gs`, and click the **Save** icon.
+4. In the function menu at the top, choose **setup**, then click **Run**.
+5. Google will ask you to allow access to your Sheet and Gmail. Choose your
+   account, then **Advanced**, then **Go to (unsafe)**, then **Allow**.
+   It says "unsafe" only because you wrote the script yourself and Google
+   hasn't reviewed it. It runs only in your own account.

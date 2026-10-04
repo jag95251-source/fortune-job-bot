@@ -38,6 +38,7 @@ from openpyxl.utils import get_column_letter
 
 from companies import COMPANIES, NOT_YET_AUTOMATED, CAREERS_URL_OVERRIDES
 from f500_list import load_f500
+from remote_companies import load_remote_companies
 import discover as disc
 
 # ---------------------------------------------------------------------------
@@ -106,10 +107,37 @@ NON_US_WORDS = (
 REQUEST_PAUSE = 0.4  # seconds between requests, to be polite to each site
 
 # ---------------------------------------------------------------------------
+# Fit score (1-10)  (EDIT THESE to match what you're looking for)
+# Every job gets a score; the spreadsheet and email list the best fits first.
+# ---------------------------------------------------------------------------
+# Job levels in your order of preference, with how many points each adds (first match wins).
+# "Senior Director" and "Associate Director" count as Director; "Senior Marketing Manager" as Sr. Manager.
+LEVEL_POINTS = [
+    ("Director", r"\bdirector\b", 2.0),
+    ("Sr. Manager", r"\b(?:senior|sr\.?)\b.*\bmanager\b", 1.6),
+    ("Lead", r"\blead\b(?!\s*gen)", 1.3),
+    ("Manager", r"\bmanager\b", 1.0),
+    ("Strategist", r"\bstrateg(?:ist|y lead)\b", 0.7),
+    ("Analyst", r"\banalyst\b", 0.4),
+    ("Specialist", r"\bspecialist\b", 0.2),
+    ("Consultant", r"\bconsultant\b", 0.0),
+]
+JUNIOR_TITLES = r"\b(?:intern|coordinator|assistant|apprentice|trainee|representative)\b"   # ranked lower
+MIN_SALARY = 120000       # postings whose pay tops out below this rank lower; 0 = ignore pay
+FAVORITE_ROLE_TYPES = []  # e.g. ["Lifecycle", "Demand Gen"] to rank those higher. Empty = all equal.
+BONUS_KEYWORDS = ["b2b", "saas", "hubspot", "marketo", "salesforce", "braze", "iterable", "customer.io",
+                  "klaviyo", "abm", "pipeline", "marketing automation", "segmentation", "a/b test",
+                  "retention", "nurture", "attribution"]
+MINUS_KEYWORDS = ["commission only", "commission-only", "door-to-door", "1099", "part-time", "part time",
+                  "temporary", "temp-to-hire", "contract-to-hire"]
+
+# ---------------------------------------------------------------------------
 # Spreadsheet columns  (EDIT THIS LIST to choose what goes in your Excel file)
 # Add, remove, or reorder names. Pick from:
+#   "fit"          Fit score 1-10 (see the Fit score settings above)
+#   "fit_why"      Short reasons for the fit score
 #   "company"      Company name
-#   "rank"         Fortune 500 rank
+#   "rank"         Fortune 500 rank ("Remote list" for the remote-friendly companies)
 #   "title"        Job title
 #   "role_type"    Lifecycle / Growth / Email / Field / Demand Gen
 #   "work_setup"   Remote / Hybrid
@@ -124,8 +152,8 @@ REQUEST_PAUSE = 0.4  # seconds between requests, to be polite to each site
 #   "your_notes"   Empty column for your own notes
 # ---------------------------------------------------------------------------
 EXCEL_COLUMNS = [
-    "company", "title", "role_type", "work_setup", "location", "pay",
-    "posted", "first_seen", "link", "notes", "your_status", "your_notes",
+    "fit", "company", "title", "role_type", "work_setup", "location", "pay",
+    "posted", "first_seen", "link", "fit_why", "notes", "your_status", "your_notes",
 ]
 
 # Hybrid roles are kept ONLY if one of their locations is one of these cities.
@@ -149,7 +177,7 @@ HEADERS = {
 PARALLEL_COMPANIES = 12   # how many companies to scan at the same time
 REDISCOVER_DAYS = 14      # how often to re-check where each company's job system lives
 RETRY_UNKNOWN_DAYS = 3    # how often to retry companies whose job system wasn't found
-DISCOVERY_VERSION = 4     # bump when discovery improves, so unknown companies are retried at once
+DISCOVERY_VERSION = 5     # bump when discovery improves, so unknown companies are retried at once
 
 HERE = Path(__file__).resolve().parent
 SEEN_FILE = HERE / "seen_jobs.json"
@@ -280,6 +308,81 @@ PAY_RE = re.compile(
 def pay_range(text):
     m = PAY_RE.search(text or "")
     return re.sub(r"\s+", " ", m.group(0)) if m else ""
+
+
+def rank_label(rank):
+    return "Remote list" if isinstance(rank, int) and rank > 1000 else rank
+
+
+def _money(x):
+    n = float(re.sub(r"[^\d.]", "", x) or 0)
+    return n * 1000 if re.search(r"k\b", x, re.I) or n < 1000 else n
+
+
+def _days_ago(posted, today):
+    p = str(posted or "")
+    m = re.match(r"(\d{4}-\d{2}-\d{2})", p)
+    if m:
+        try:
+            return (today - dt.date.fromisoformat(m.group(1))).days
+        except ValueError:
+            return None
+    if re.search(r"today|just posted|hours? ago", p, re.I):
+        return 0
+    if re.search(r"yesterday", p, re.I):
+        return 1
+    m = re.search(r"(\d+)\+? days? ago", p, re.I)
+    if m:
+        return int(m.group(1))
+    m = re.match(r"(\d{1,2})/(\d{1,2})/(\d{4})", p)
+    if m:
+        try:
+            return (today - dt.date(int(m.group(3)), int(m.group(1)), int(m.group(2)))).days
+        except ValueError:
+            return None
+    return None
+
+
+def fit_score(job, today=None):
+    """Score 1-10 using the Fit score settings. Returns (score, reasons)."""
+    today = today or dt.date.today()
+    score, why = 5.0, []
+    title = job["title"].lower()
+    text = (job["title"] + " " + job.get("description", "") + " " + job.get("note", "")).lower()
+    setup = job["work_setup"]
+    if setup.startswith("Remote"):
+        score += 1.5; why.append("remote")
+    elif setup.startswith("Hybrid"):
+        score += 0.5; why.append("hybrid in your area")
+    if FAVORITE_ROLE_TYPES and job.get("category") in FAVORITE_ROLE_TYPES:
+        score += 1; why.append(f"favorite type ({job['category']})")
+    level = next(((name, pts) for name, pat, pts in LEVEL_POINTS if re.search(pat, title)), None)
+    if level:
+        score += level[1]; why.append(f"level: {level[0]}")
+    elif re.search(JUNIOR_TITLES, title):
+        score -= 1.5; why.append("junior-level title")
+    hits = [k for k in BONUS_KEYWORDS if k in text]
+    if hits:
+        score += min(2.0, 0.4 * len(hits)); why.append("keywords: " + ", ".join(hits[:4]))
+    bad = [k for k in MINUS_KEYWORDS if k in text]
+    if bad:
+        score -= min(3.0, 1.5 * len(bad)); why.append("watch out: " + ", ".join(bad[:2]))
+    pay = job.get("pay", "")
+    if pay:
+        nums = [_money(x) for x in re.findall(r"\$\s?[\d,.]+\s?k?", pay, re.I)]
+        if MIN_SALARY and nums:
+            if max(nums) < MIN_SALARY:
+                score -= 2; why.append("pay below your minimum")
+            elif min(nums) >= MIN_SALARY:
+                score += 1; why.append("pay meets your minimum")
+            else:
+                score += 0.5; why.append("pay range reaches your minimum")
+        else:
+            score += 0.25; why.append("pay listed")
+    age = _days_ago(job.get("posted"), today)
+    if age is not None and age <= 7:
+        score += 0.5; why.append("posted this week")
+    return round(max(1.0, min(10.0, score)), 1), "; ".join(why)
 
 
 def make_job(company, title, location, url, setup, posted="", note="", description=""):
@@ -740,6 +843,29 @@ def scan_smartrecruiters(c):
     return jobs
 
 
+def scan_ashby(c):
+    """Company job pages hosted on Ashby (common at software companies)."""
+    data = get(f"https://api.ashbyhq.com/posting-api/job-board/{c['company']}?includeCompensation=true").json()
+    jobs = []
+    for j in data.get("jobs") or []:
+        title = j.get("title", "")
+        if not role_category(title) or j.get("isListed") is False:
+            continue
+        locs = [j.get("location") or ""] + [x.get("location", "") for x in (j.get("secondaryLocations") or [])
+                                             if isinstance(x, dict)]
+        location = "; ".join(x for x in locs if x)
+        addr = ((j.get("address") or {}).get("postalAddress") or {}).get("addressCountry", "")
+        if not is_us(location + " " + addr):
+            continue
+        desc = j.get("descriptionPlain") or strip_html(j.get("descriptionHtml", ""))
+        comp = ((j.get("compensation") or {}).get("compensationTierSummary") or "")
+        wp = str(j.get("workplaceType") or "")
+        setup = "Remote" if j.get("isRemote") or wp.lower() == "remote" else work_setup(wp, location, snippet(desc))
+        jobs.append(make_job(c, title, location, j.get("jobUrl", ""), setup, str(j.get("publishedAt", ""))[:10],
+                             snippet(desc), desc + " " + comp))
+    return jobs
+
+
 def scan_apple(c):
     found = {}
     for term in SEARCH_TERMS:
@@ -773,6 +899,7 @@ SCANNERS = {
     "greenhouse": scan_greenhouse,
     "lever": scan_lever,
     "smartrecruiters": scan_smartrecruiters,
+    "ashby": scan_ashby,
     "apple": scan_apple,
 }
 
@@ -797,8 +924,10 @@ def save_seen(seen):
 
 COLUMN_DEFS = {
     # key: (header, width, how to get the value)
+    "fit": ("Fit (1-10)", 9, lambda j, s: j.get("fit", "")),
+    "fit_why": ("Why this fit score", 40, lambda j, s: j.get("fit_why", "")),
     "company": ("Company", 26, lambda j, s: j["company"]),
-    "rank": ("F500 Rank", 9, lambda j, s: j["rank"]),
+    "rank": ("F500 Rank", 10, lambda j, s: rank_label(j["rank"])),
     "title": ("Job title", 46, lambda j, s: j["title"]),
     "role_type": ("Role type", 12, lambda j, s: j["category"]),
     "work_setup": ("Work setup", 20, lambda j, s: j["work_setup"]),
@@ -864,7 +993,7 @@ def build_excel(new_jobs, all_kept, log, seen, today):
         wl.column_dimensions[get_column_letter(i)].width = w
     for r, row in enumerate(log, 2):
         for col, v in enumerate(row, 1):
-            wl.cell(row=r, column=col, value=v).font = Font(name="Arial", size=10)
+            wl.cell(row=r, column=col, value=rank_label(v) if col == 2 else v).font = Font(name="Arial", size=10)
     OUTPUT_DIR.mkdir(exist_ok=True)
     path = OUTPUT_DIR / f"remote_marketing_jobs_{today}.xlsx"
     wb.save(path)
@@ -874,6 +1003,23 @@ def build_excel(new_jobs, all_kept, log, seen, today):
 # ---------------------------------------------------------------------------
 # 6. Email
 # ---------------------------------------------------------------------------
+
+TRACKER_FIELDS = ["url", "fit", "company", "title", "role_type", "work_setup", "location", "pay", "posted",
+                  "first_seen", "fit_why"]
+
+
+def tracker_csv(jobs):
+    import csv, io
+    seen = load_seen()
+    buf = io.StringIO()
+    w = csv.writer(buf)
+    w.writerow(TRACKER_FIELDS)
+    for j in jobs:
+        w.writerow([j["url"], j.get("fit", ""), j["company"], j["title"], j.get("category", ""), j["work_setup"],
+                    j["location"], j.get("pay", ""), str(j.get("posted", ""))[:10], seen.get(j["url"], ""),
+                    j.get("fit_why", "")])
+    return buf.getvalue()
+
 
 def send_email(path, new_jobs, all_kept, failed, today, ok=0, total=0):
     sender = os.environ.get("EMAIL_ADDRESS")
@@ -888,7 +1034,8 @@ def send_email(path, new_jobs, all_kept, failed, today, ok=0, total=0):
     lines = [f"New matches today: {len(new_jobs)}",
              f"All open matches: {len(all_kept)}", ""]
     for j in new_jobs[:25]:
-        lines.append(f"- {j['company']}: {j['title']} ({j['work_setup']}; {j['location'][:60]})\n  {j['url']}")
+        lines.append(f"- [{j.get('fit', '')}] {j['company']}: {j['title']} ({j['work_setup']}; {j['location'][:60]})"
+                     f"\n  {j['url']}")
     if total:
         lines += ["", f"Companies searched today: {ok} of {total}. "
                       f"{len(failed)} couldn't be read or their job system wasn't recognized "
@@ -897,6 +1044,9 @@ def send_email(path, new_jobs, all_kept, failed, today, ok=0, total=0):
     msg.set_content("\n".join(lines))
     msg.add_attachment(path.read_bytes(), maintype="application",
                        subtype="vnd.openxmlformats-officedocument.spreadsheetml.sheet", filename=path.name)
+    # data file for the Google Sheet tracker (all currently open matches)
+    msg.add_attachment(tracker_csv(all_kept).encode("utf-8"), maintype="text", subtype="csv",
+                       filename=f"job_bot_tracker_{today}.csv")
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
         s.login(sender, password)
         s.send_message(msg)
@@ -913,7 +1063,10 @@ def build_company_list():
     explicit = {c["rank"]: c for c in COMPANIES}
     skip = {rank: why for _, rank, why in NOT_YET_AUTOMATED}
     out = []
-    for f in load_f500():
+    f500 = load_f500()
+    known = {f["domain"].lower().removeprefix("www.") for f in f500}
+    extra = [r for r in load_remote_companies() if r["domain"].lower() not in known]
+    for f in f500 + extra:
         f["company_domain"] = f["domain"]
         if f["rank"] in skip:
             out.append({**f, "type": "skip", "why": skip[f["rank"]]})
@@ -997,7 +1150,9 @@ def run(companies=None, send=True):
 
     # de-duplicate (same posting can appear under several search terms)
     unique = {j["url"]: j for j in all_jobs}
-    kept = sorted(unique.values(), key=lambda j: (j["rank"], j["title"]))
+    for j in unique.values():
+        j["fit"], j["fit_why"] = fit_score(j)
+    kept = sorted(unique.values(), key=lambda j: (-j["fit"], j["rank"], j["title"]))
     new_jobs = [j for j in kept if j["url"] not in seen]
     for j in kept:
         seen.setdefault(j["url"], today)

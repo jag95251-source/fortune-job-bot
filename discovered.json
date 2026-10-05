@@ -464,7 +464,7 @@
    "host": "https://jobs.northropgrumman.com",
    "type": "pcsx"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -516,7 +516,7 @@
    "host": "https://api.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found 1 click in",
   "v": 6
@@ -527,7 +527,7 @@
    "host": "https://api.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found 1 click in",
   "v": 6
@@ -613,7 +613,7 @@
    "token": "grammarly",
    "type": "greenhouse"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -752,7 +752,7 @@
    "host": "https://www.yelp.careers",
    "type": "jibe"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -1770,12 +1770,13 @@
   "v": 5
  },
  "1151|HashiCorp": {
+  "browser": true,
   "careers_url": "",
   "config": null,
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.hashicorp.com: ConnectionError; https://jobs.hashicorp.com: ConnectionError; https://www.hashicorp.com/careers: HTTPError)",
-  "v": 5
+  "reason": "browser: timed out",
+  "v": 6
  },
  "1152|Confluent": {
   "careers_url": "https://www.confluent.io/",
@@ -2100,7 +2101,7 @@
    "tenant": "usertesting",
    "type": "workday"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -2123,7 +2124,7 @@
    "token": "g2crowd",
    "type": "greenhouse"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -2165,7 +2166,7 @@
    "type": "ashby"
   },
   "date": "2026-10-04",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 6
  },
@@ -2286,12 +2287,13 @@
   "v": 6
  },
  "1195|ON24": {
+  "browser": true,
   "careers_url": "",
   "config": null,
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.on24.com: ConnectionError; https://jobs.on24.com: ConnectionError; https://www.on24.com/careers: HTTPError)",
-  "v": 5
+  "reason": "browser: timed out",
+  "v": 6
  },
  "1196|Cvent": {
   "careers_url": "https://careers.cvent.com/",
@@ -2305,20 +2307,22 @@
   "v": 5
  },
  "1197|Bizzabo": {
+  "browser": true,
   "careers_url": "https://www.bizzabo.com/careers",
   "config": null,
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": false,
-  "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "v": 6
  },
  "1198|TechTarget": {
+  "browser": true,
   "careers_url": "https://www.techtarget.com/",
   "config": null,
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": false,
-  "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "v": 6
  },
  "1199|Gartner": {
   "careers_url": "https://jobs.gartner.com/",
@@ -2447,12 +2451,18 @@
   "v": 5
  },
  "1209|Postman": {
+  "browser": true,
   "careers_url": "https://www.postman.com/company/careers/",
-  "config": null,
-  "date": "2026-10-04",
+  "config": {
+   "host": "https://postman.wd108.myworkdayjobs.com",
+   "site": "careers",
+   "tenant": "postman",
+   "type": "workday"
+  },
+  "date": "2026-10-05",
   "failed": false,
-  "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "reason": "found by opening the careers page in a browser (1 click)",
+  "v": 6
  },
  "120|Amgen": {
   "careers_url": "https://careers.amgen.com/en",
@@ -2530,12 +2540,16 @@
   "v": 5
  },
  "1216|Toggl": {
-  "careers_url": "https://toggl.com:443/jobs/",
-  "config": null,
-  "date": "2026-10-04",
-  "failed": false,
-  "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "browser": true,
+  "careers_url": "https://toggl.com/jobs/",
+  "config": {
+   "company": "toggl",
+   "type": "ashby"
+  },
+  "date": "2026-10-05",
+  "failed": true,
+  "reason": "found by opening the careers page in a browser",
+  "v": 6
  },
  "1217|Hotjar": {
   "careers_url": "https://contentsquare.com/careers/",
@@ -2561,11 +2575,14 @@
  },
  "1219|Hubstaff": {
   "careers_url": "https://hubstaff.com/",
-  "config": null,
-  "date": "2026-10-04",
+  "config": {
+   "company": "hubstaff",
+   "type": "ashby"
+  },
+  "date": "2026-10-05",
   "failed": false,
-  "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
  },
  "121|AMD": {
   "careers_url": "https://careers.amd.com/careers-home/jobs",
@@ -2623,12 +2640,16 @@
   "v": 5
  },
  "1224|Ashby": {
+  "browser": true,
   "careers_url": "https://www.ashbyhq.com/careers",
-  "config": null,
-  "date": "2026-10-04",
+  "config": {
+   "company": "Ashby",
+   "type": "ashby"
+  },
+  "date": "2026-10-05",
   "failed": false,
-  "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "reason": "found by opening the careers page in a browser",
+  "v": 6
  },
  "1225|Workato": {
   "careers_url": "https://www.workato.com/careers",
@@ -2747,12 +2768,13 @@
   "v": 5
  },
  "1234|Appcues": {
+  "browser": true,
   "careers_url": "https://www.appcues.com/careers",
   "config": null,
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": false,
-  "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "v": 6
  },
  "1235|FullStory": {
   "careers_url": "https://www.fullstory.com/careers/",
@@ -2945,12 +2967,13 @@
   "v": 6
  },
  "1250|Indeed": {
-  "careers_url": "",
+  "browser": true,
+  "careers_url": "https://careers.indeed.com/",
   "config": null,
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.indeed.com: HTTPError; https://jobs.indeed.com: ConnectionError; https://www.indeed.com/careers: HTTPError)",
-  "v": 5
+  "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "v": 6
  },
  "1251|LinkedIn": {
   "careers_url": "https://careers.linkedin.com/",
@@ -2964,12 +2987,13 @@
   "v": 5
  },
  "1252|Glassdoor": {
+  "browser": true,
   "careers_url": "",
   "config": null,
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.glassdoor.com: ConnectionError; https://jobs.glassdoor.com: HTTPError; https://www.glassdoor.com/careers: HTTPError)",
-  "v": 5
+  "reason": "browser: timed out",
+  "v": 6
  },
  "1253|ZipRecruiter": {
   "careers_url": "https://www.ziprecruiter.com/",
@@ -3095,12 +3119,13 @@
   "v": 5
  },
  "1263|Varo Bank": {
+  "browser": true,
   "careers_url": "https://www.varomoney.com/careers/",
   "config": null,
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": false,
-  "reason": "careers page found, but its job system wasn't recognized",
-  "v": 5
+  "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "v": 6
  },
  "1264|Dave": {
   "careers_url": "https://dave.com/careers",
@@ -3364,7 +3389,7 @@
    "host": "https://careers-quanta.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -4309,7 +4334,7 @@
    "host": "https://careers-vulcan.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -4547,7 +4572,7 @@
    "host": "https://careers-emcorgroup.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -4591,7 +4616,7 @@
    "host": "https://apply.keurigdrpepper.com",
    "type": "pcsx"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -4947,7 +4972,7 @@
    "type": "oracle"
   },
   "date": "2026-10-02",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page"
  },
  "283|Textron": {
@@ -4977,7 +5002,7 @@
    "host": "https://careers-berkley.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -7042,7 +7067,7 @@
    "type": "phenom"
   },
   "date": "2026-10-02",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page"
  },
  "462|Sonoco Products": {
@@ -7811,7 +7836,7 @@
    "type": "phenom"
   },
   "date": "2026-10-04",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 6
  },
@@ -7959,7 +7984,7 @@
    "host": "https://careers-stifel.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -8030,7 +8055,7 @@
    "host": "https://careers-kbhome.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -8080,7 +8105,7 @@
    "host": "https://hub-urbn.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -8276,7 +8301,7 @@
    "host": "https://careers-mercuryinsurance.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -8531,7 +8556,7 @@
    "tenant": "nglenergypartners",
    "type": "workday"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found via link (2 click)",
   "v": 6
@@ -9013,7 +9038,7 @@
    "host": "https://globalcareers-lennox.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -9035,7 +9060,7 @@
    "host": "https://careers-snapon.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -9689,7 +9714,7 @@
    "host": "https://careers-eastwestbank.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -9750,7 +9775,7 @@
    "host": "https://careers-agnc.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -10579,7 +10604,7 @@
    "host": "https://careerhub-itt-inc.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -10855,7 +10880,7 @@
    "host": "https://careers-oldnational.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -11135,7 +11160,7 @@
    "host": "https://cds-uscareers.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -11274,7 +11299,7 @@
    "host": "https://worldwidecareers-bruker.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -11352,7 +11377,7 @@
    "host": "https://sanjac-kirbycorp.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -11498,7 +11523,7 @@
    "host": "https://external-corp-teldta.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -11559,7 +11584,7 @@
    "host": "https://careers-gbrx.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -11752,7 +11777,7 @@
    "tenant": "vhr-unither",
    "type": "workday"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -11830,7 +11855,7 @@
    "host": "https://ukcareers-msci.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -11880,7 +11905,7 @@
    "tenant": "sallie-mae",
    "type": "workday"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -11891,7 +11916,7 @@
    "host": "https://careers-cedarfair.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -11912,7 +11937,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -12370,7 +12395,7 @@
    "host": "https://careers-stagwellglobal.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found 1 click in",
   "v": 6
@@ -12389,7 +12414,7 @@
    "host": "https://careers-adspipe.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -12894,7 +12919,7 @@
    "host": "https://careers.deere.com",
    "type": "pcsx"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found on careers page",
   "v": 6
@@ -12981,7 +13006,7 @@
    "host": "https://explore.jobs.netflix.net",
    "type": "pcsx"
   },
-  "date": "2026-10-04",
+  "date": "2026-10-05",
   "failed": true,
   "reason": "found 1 click in",
   "v": 6

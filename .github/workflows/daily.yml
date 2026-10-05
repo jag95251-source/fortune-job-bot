@@ -7,6 +7,9 @@ on:
     # below only continues for the one that lands at 1 PM Pacific.
     - cron: "3 20 * * *"
     - cron: "3 21 * * *"
+    # Backup: if GitHub failed to start today's run, try again a couple of hours later
+    # (it does nothing when today's search already finished).
+    - cron: "3 23 * * *"
   workflow_dispatch: # lets you run it any time from the Actions tab
 
 # never let two runs overlap (the second waits for the first to finish)
@@ -22,22 +25,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
-      - name: Only run at 1 PM Pacific
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Only run at 1 PM Pacific (or as a backup if today's run didn't happen)
         id: when
         run: |
           offset=$(TZ=America/Los_Angeles date +%z)   # -0700 in summer (PDT), -0800 in winter (PST)
           sched="${{ github.event.schedule }}"
+          last=$(python3 -c "import json;print(json.load(open('scan_status.json'))['date'])" 2>/dev/null || echo none)
+          today=$(date -u +%F)
           if [ "${{ github.event_name }}" != "schedule" ] \
              || { [ "$sched" = "3 20 * * *" ] && [ "$offset" = "-0700" ]; } \
-             || { [ "$sched" = "3 21 * * *" ] && [ "$offset" = "-0800" ]; }; then
+             || { [ "$sched" = "3 21 * * *" ] && [ "$offset" = "-0800" ]; } \
+             || { [ "$sched" = "3 23 * * *" ] && [ "$last" != "$today" ]; }; then
             echo "go=true" >> "$GITHUB_OUTPUT"
           else
-            echo "go=false" >> "$GITHUB_OUTPUT"; echo "This is the other half of the daylight-saving pair - skipping."
+            echo "go=false" >> "$GITHUB_OUTPUT"; echo "Nothing to do at this time (last search: $last)."
           fi
-
-      - name: Get the code
-        if: steps.when.outputs.go == 'true'
-        uses: actions/checkout@v4
 
       - name: Set up Python
         if: steps.when.outputs.go == 'true'

@@ -1,5 +1,5 @@
 {
- "date": "2026-10-05",
+ "date": "2026-10-06",
  "companies": [
   {
    "company": "Amazon",
@@ -105,7 +105,7 @@
    "rank": 12,
    "status": "OK",
    "kept": 0,
-   "role_matches": 7,
+   "role_matches": 9,
    "job_system": "oracle - hand-checked",
    "details": ""
   },
@@ -203,8 +203,8 @@
    "company": "General Motors",
    "rank": 23,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
+   "kept": 2,
+   "role_matches": 2,
    "job_system": "workday - hand-checked",
    "details": ""
   },
@@ -312,7 +312,7 @@
    "rank": 35,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 1,
    "job_system": "oracle - auto (cached)",
    "details": "https://higher.gs.com/results?&page=1&sort=RELEVANCE"
   },
@@ -393,7 +393,7 @@
    "rank": 44,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://www.careers.jnj.com/en/"
   },
@@ -492,7 +492,7 @@
    "rank": 55,
    "status": "OK",
    "kept": 0,
-   "role_matches": 3,
+   "role_matches": 4,
    "job_system": "oracle - auto (cached)",
    "details": "https://careers.americanexpress.com/en/sites/CX_1"
   },
@@ -708,7 +708,7 @@
    "rank": 79,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "phenom - auto (cached)",
    "details": "https://careers.cisco.com/global/en"
   },
@@ -717,7 +717,7 @@
    "rank": 80,
    "status": "OK",
    "kept": 1,
-   "role_matches": 7,
+   "role_matches": 6,
    "job_system": "pcsx - hand-checked",
    "details": ""
   },
@@ -888,7 +888,7 @@
    "rank": 99,
    "status": "OK",
    "kept": 1,
-   "role_matches": 7,
+   "role_matches": 8,
    "job_system": "workday - auto (cached)",
    "details": "https://www.jobs.abbott/us/en"
   },
@@ -1059,7 +1059,7 @@
    "rank": 118,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "pcsx - auto (cached)",
    "details": "https://careers.starbucks.com/"
   },
@@ -1167,7 +1167,7 @@
    "rank": 130,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://careers.mastercard.com/us/en/"
   },
@@ -1247,8 +1247,8 @@
    "company": "Truist Financial",
    "rank": 139,
    "status": "OK",
-   "kept": 4,
-   "role_matches": 4,
+   "kept": 3,
+   "role_matches": 3,
    "job_system": "phenom - auto (cached)",
    "details": "https://careers.truist.com/us/en"
   },
@@ -1563,7 +1563,7 @@
    "rank": 174,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "rmk - auto (cached)",
    "details": "https://careers.pge.com/"
   },
@@ -1625,8 +1625,8 @@
    "company": "Adobe",
    "rank": 181,
    "status": "OK",
-   "kept": 2,
-   "role_matches": 2,
+   "kept": 3,
+   "role_matches": 3,
    "job_system": "phenom - auto (cached)",
    "details": "https://careers.adobe.com/us/en"
   },
@@ -1815,7 +1815,7 @@
    "rank": 202,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "workday - auto (cached)",
    "details": "https://careers.bjs.com/"
   },
@@ -1896,7 +1896,7 @@
    "rank": 211,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "rmk - auto (cached)",
    "details": "https://jobs.bostonscientific.com/"
   },
@@ -1968,7 +1968,7 @@
    "rank": 219,
    "status": "OK",
    "kept": 2,
-   "role_matches": 7,
+   "role_matches": 9,
    "job_system": "talentbrew - hand-checked",
    "details": ""
   },
@@ -2490,7 +2490,7 @@
    "rank": 277,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "smartrecruiters - auto (cached)",
    "details": "https://jobs.sonicautomotive.com/"
   },
@@ -2533,11 +2533,11 @@
   {
    "company": "EchoStar",
    "rank": 282,
-   "status": "Couldn't read",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "oracle https://efgz-dev2.fa.us6.oraclecloud.com",
-   "details": "HTTPError: 503 Server Error: Service Unavailable for url: https://efgz-dev2.fa.us6.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1,keyword=lifecycle%20marketing,limit=100,sortBy=POSTING_DA"
+   "job_system": "oracle - auto (found on careers page)",
+   "details": "https://jobs.echostar.com/jobs"
   },
   {
    "company": "Textron",
@@ -2796,7 +2796,7 @@
    "rank": 311,
    "status": "OK",
    "kept": 3,
-   "role_matches": 10,
+   "role_matches": 5,
    "job_system": "smartrecruiters - auto (cached)",
    "details": "https://careers.servicenow.com/"
   },
@@ -2894,8 +2894,8 @@
    "company": "Assurant",
    "rank": 322,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "workday - auto (cached)",
    "details": "https://jobs.assurant.com/en/"
   },
@@ -3039,7 +3039,7 @@
    "rank": 338,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 3,
    "job_system": "workday - auto (cached)",
    "details": "https://www.kla.com/careers"
   },
@@ -3246,7 +3246,7 @@
    "rank": 361,
    "status": "OK",
    "kept": 0,
-   "role_matches": 5,
+   "role_matches": 4,
    "job_system": "oracle - auto (cached)",
    "details": "https://www.caesars.com/careers"
   },
@@ -3570,7 +3570,7 @@
    "rank": 397,
    "status": "OK",
    "kept": 2,
-   "role_matches": 6,
+   "role_matches": 7,
    "job_system": "workday - auto (cached)",
    "details": "https://jobs.concentrix.com/"
   },
@@ -3687,7 +3687,7 @@
    "rank": 410,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "workday - auto (cached)",
    "details": "https://careers.equinix.com/"
   },
@@ -3696,7 +3696,7 @@
    "rank": 411,
    "status": "OK",
    "kept": 0,
-   "role_matches": 5,
+   "role_matches": 6,
    "job_system": "workday - auto (cached)",
    "details": "https://jobs.paloaltonetworks.com/en"
   },
@@ -4144,11 +4144,11 @@
   {
    "company": "KBR",
    "rank": 461,
-   "status": "Couldn't read",
+   "status": "OK",
    "kept": 0,
-   "role_matches": 0,
-   "job_system": "phenom https://careers.kbr.com",
-   "details": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "role_matches": 1,
+   "job_system": "workday - auto (found by trying likely job-system addresses)",
+   "details": "https://careers.kbr.com/overview/"
   },
   {
    "company": "Sonoco Products",
@@ -4191,7 +4191,7 @@
    "rank": 466,
    "status": "OK",
    "kept": 0,
-   "role_matches": 3,
+   "role_matches": 2,
    "job_system": "rmk - auto (cached)",
    "details": "https://careers.irco.com/"
   },
@@ -4729,11 +4729,11 @@
   {
    "company": "Avantor",
    "rank": 526,
-   "status": "Couldn't read",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "phenom https://careers.avantorsciences.com",
-   "details": "HTTPError: 404 Client Error: Not Found for url: https://careers.avantorsciences.com/widgets"
+   "status": "Job system not recognized",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://careers.avantorsciences.com/"
   },
   {
    "company": "ARKO",
@@ -4748,8 +4748,8 @@
    "company": "Levi Strauss",
    "rank": 528,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 1,
+   "kept": 1,
+   "role_matches": 2,
    "job_system": "workday - auto (cached)",
    "details": "https://www.levistrauss.com/"
   },
@@ -5163,7 +5163,7 @@
    "rank": 574,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 0,
    "job_system": "rmk - auto (cached)",
    "details": "https://careers.hubbell.com/"
   },
@@ -5442,7 +5442,7 @@
    "rank": 605,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "workday - auto (cached)",
    "details": "https://www.westernalliancebancorporation.com/about-us/careers"
   },
@@ -5505,7 +5505,7 @@
    "rank": 612,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://www.cadence.com/en_US/home/company.html"
   },
@@ -5883,7 +5883,7 @@
    "rank": 654,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://www.crowdstrike.com/en-us/careers/"
   },
@@ -8114,8 +8114,8 @@
    "company": "Stewart Information Services",
    "rank": 902,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://www.stewart.com/en/about-stewart/careers"
   },
@@ -8565,7 +8565,7 @@
    "rank": 952,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "rmk - auto (cached)",
    "details": "https://careers.belden.com/"
   },
@@ -8574,7 +8574,7 @@
    "rank": 953,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://www.insulet.com/"
   },
@@ -8808,7 +8808,7 @@
    "rank": 1035,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 3,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://careers.qualtrics.com/login"
   },
@@ -8943,7 +8943,7 @@
    "rank": 1050,
    "status": "OK",
    "kept": 1,
-   "role_matches": 2,
+   "role_matches": 1,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://www.figma.com/careers/"
   },
@@ -9059,8 +9059,8 @@
    "company": "Stripe",
    "rank": 1073,
    "status": "OK",
-   "kept": 6,
-   "role_matches": 9,
+   "kept": 7,
+   "role_matches": 10,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://stripe.com/careers"
   },
@@ -9086,8 +9086,8 @@
    "company": "Brex",
    "rank": 1078,
    "status": "OK",
-   "kept": 3,
-   "role_matches": 11,
+   "kept": 4,
+   "role_matches": 13,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://www.brex.com/careers"
   },
@@ -9728,7 +9728,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.hashicorp.com: ConnectionError; https://jobs.hashicorp.com: ConnectionError; https://www.hashicorp.com/careers: HTTPError)"
+   "details": "browser: timed out (will retry)"
   },
   {
    "company": "Confluent",
@@ -9780,7 +9780,7 @@
    "rank": 1157,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 4,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://www.fivetran.com/careers"
   },
@@ -10049,8 +10049,8 @@
    "company": "Anthropic",
    "rank": 1187,
    "status": "OK",
-   "kept": 3,
-   "role_matches": 4,
+   "kept": 5,
+   "role_matches": 6,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://www.anthropic.com/careers"
   },
@@ -10124,7 +10124,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.on24.com: ConnectionError; https://jobs.on24.com: ConnectionError; https://www.on24.com/careers: HTTPError)"
+   "details": "browser: timed out (will retry)"
   },
   {
    "company": "Cvent",
@@ -10142,7 +10142,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://www.bizzabo.com/careers"
+   "details": "browser: careers page opened, but its job system wasn't recognized (will retry) https://www.bizzabo.com/careers"
   },
   {
    "company": "TechTarget",
@@ -10151,7 +10151,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://www.techtarget.com/"
+   "details": "browser: careers page opened, but its job system wasn't recognized (will retry) https://www.techtarget.com/"
   },
   {
    "company": "Forrester",
@@ -10330,7 +10330,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "ashby - auto (found by trying likely job-system addresses)",
+   "job_system": "ashby - auto (cached)",
    "details": "https://hubstaff.com/"
   },
   {
@@ -10466,7 +10466,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://www.appcues.com/careers"
+   "details": "browser: careers page opened, but its job system wasn't recognized (will retry) https://www.appcues.com/careers"
   },
   {
    "company": "FullStory",
@@ -10610,7 +10610,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.indeed.com: HTTPError; https://jobs.indeed.com: ConnectionError; https://www.indeed.com/careers: HTTPError)"
+   "details": "browser: careers page opened, but its job system wasn't recognized (will retry) https://careers.indeed.com/"
   },
   {
    "company": "LinkedIn",
@@ -10628,14 +10628,14 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.glassdoor.com: ConnectionError; https://jobs.glassdoor.com: HTTPError; https://www.glassdoor.com/careers: HTTPError)"
+   "details": "browser: timed out (will retry)"
   },
   {
    "company": "ZipRecruiter",
    "rank": 1253,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://www.ziprecruiter.com/"
   },
@@ -10727,7 +10727,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://www.varomoney.com/careers/"
+   "details": "browser: careers page opened, but its job system wasn't recognized (will retry) https://www.varomoney.com/careers/"
   },
   {
    "company": "Dave",

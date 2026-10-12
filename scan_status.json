@@ -1,12 +1,12 @@
 {
- "date": "2026-10-11",
+ "date": "2026-10-12",
  "companies": [
   {
    "company": "Amazon",
    "rank": 1,
    "status": "OK",
    "kept": 0,
-   "role_matches": 33,
+   "role_matches": 34,
    "job_system": "amazon - hand-checked",
    "details": ""
   },
@@ -78,7 +78,7 @@
    "rank": 9,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "rmk - auto (cached)",
    "details": "https://jobs.exxonmobil.com/"
   },
@@ -105,7 +105,7 @@
    "rank": 12,
    "status": "OK",
    "kept": 0,
-   "role_matches": 8,
+   "role_matches": 7,
    "job_system": "oracle - hand-checked",
    "details": ""
   },
@@ -492,7 +492,7 @@
    "rank": 55,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 1,
    "job_system": "oracle - auto (cached)",
    "details": "https://careers.americanexpress.com/en/sites/CX_1"
   },
@@ -941,8 +941,8 @@
    "company": "Salesforce",
    "rank": 105,
    "status": "OK",
-   "kept": 3,
-   "role_matches": 3,
+   "kept": 2,
+   "role_matches": 2,
    "job_system": "workday - auto (cached)",
    "details": "https://www.salesforce.com/company/careers/?bc=OTH"
   },
@@ -960,7 +960,7 @@
    "rank": 107,
    "status": "OK",
    "kept": 1,
-   "role_matches": 8,
+   "role_matches": 9,
    "job_system": "oracle - auto (cached)",
    "details": "https://careers.honeywell.com/en/sites/Honeywell"
   },
@@ -1257,7 +1257,7 @@
    "rank": 140,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://careers.jabil.com/"
   },
@@ -1509,7 +1509,7 @@
    "rank": 168,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 3,
    "job_system": "oracle - auto (cached)",
    "details": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers"
   },
@@ -1518,7 +1518,7 @@
    "rank": 169,
    "status": "OK",
    "kept": 0,
-   "role_matches": 4,
+   "role_matches": 3,
    "job_system": "workday - auto (cached)",
    "details": "https://www.livenationentertainment.com/careers"
   },
@@ -1563,7 +1563,7 @@
    "rank": 174,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "rmk - auto (cached)",
    "details": "https://careers.pge.com/"
   },
@@ -1850,8 +1850,8 @@
    "company": "GE HealthCare",
    "rank": 206,
    "status": "OK",
-   "kept": 2,
-   "role_matches": 2,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "phenom - auto (cached)",
    "details": "https://careers.gehealthcare.com/global/en"
   },
@@ -2283,7 +2283,7 @@
    "rank": 254,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "rmk - auto (cached)",
    "details": "https://careers.dominionenergy.com/"
   },
@@ -2823,7 +2823,7 @@
    "rank": 314,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "rmk - auto (cached)",
    "details": "https://jobs.gxo.com/"
   },
@@ -4109,8 +4109,8 @@
    "company": "Dover",
    "rank": 457,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "workday - auto (cached)",
    "details": "https://dover.wd103.myworkdayjobs.com/Dover"
   },
@@ -4175,7 +4175,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://www.cmc.com/en-us/landing-pages/cmc-careers"
+   "details": "browser: careers page opened, but its job system wasn't recognized (will retry) https://www.cmc.com/en-us/landing-pages/cmc-careers"
   },
   {
    "company": "Moody's",
@@ -4733,7 +4733,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "browser: careers page opened, but its job system wasn't recognized (will retry) https://careers.avantorsciences.com/"
+   "details": "careers page found, but its job system wasn't recognized https://careers.avantorsciences.com/"
   },
   {
    "company": "ARKO",
@@ -4956,7 +4956,7 @@
    "rank": 551,
    "status": "OK",
    "kept": 1,
-   "role_matches": 2,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://edwards.wd5.myworkdayjobs.com/edwardscareers"
   },
@@ -5883,7 +5883,7 @@
    "rank": 654,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "workday - auto (cached)",
    "details": "https://www.crowdstrike.com/en-us/careers/"
   },
@@ -8033,8 +8033,8 @@
    "company": "Sunrun",
    "rank": 893,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 2,
+   "kept": 0,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://careers.sunrun.com/"
   },
@@ -8753,8 +8753,8 @@
    "company": "Iterable",
    "rank": 1029,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "ashby - auto (cached)",
    "details": "https://iterable.com/careers/"
   },
@@ -9728,7 +9728,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.hashicorp.com: ConnectionError; https://jobs.hashicorp.com: ConnectionError; https://www.hashicorp.com/careers: HTTPError)"
+   "details": "browser: careers page opened, but its job system wasn't recognized (will retry)"
   },
   {
    "company": "Confluent",
@@ -10058,8 +10058,8 @@
    "company": "Scale AI",
    "rank": 1188,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 2,
+   "role_matches": 2,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://scale.com/careers"
   },
@@ -10124,7 +10124,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.on24.com: ConnectionError; https://jobs.on24.com: ConnectionError; https://www.on24.com/careers: HTTPError)"
+   "details": "browser: timed out (will retry)"
   },
   {
    "company": "Cvent",
@@ -10142,7 +10142,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.bizzabo.com: ConnectionError; https://jobs.bizzabo.com: ConnectionError; https://www.bizzabo.com/careers: HTTPError)"
+   "details": "browser: timed out (will retry)"
   },
   {
    "company": "TechTarget",
@@ -10151,7 +10151,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://www.techtarget.com/"
+   "details": "browser: careers page opened, but its job system wasn't recognized (will retry) https://www.techtarget.com/"
   },
   {
    "company": "Forrester",
@@ -10466,7 +10466,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://www.appcues.com/careers"
+   "details": "browser: careers page opened, but its job system wasn't recognized (will retry) https://www.appcues.com/careers"
   },
   {
    "company": "FullStory",
@@ -10610,7 +10610,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.indeed.com: HTTPError; https://jobs.indeed.com: ConnectionError; https://www.indeed.com/careers: HTTPError)"
+   "details": "browser: careers page opened, but its job system wasn't recognized (will retry) https://careers.indeed.com/"
   },
   {
    "company": "LinkedIn",
@@ -10628,7 +10628,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "no careers page reachable (https://careers.glassdoor.com: ConnectionError; https://jobs.glassdoor.com: HTTPError; https://www.glassdoor.com/careers: HTTPError)"
+   "details": "browser: timed out (will retry)"
   },
   {
    "company": "ZipRecruiter",
@@ -10727,7 +10727,7 @@
    "kept": "",
    "role_matches": "",
    "job_system": "",
-   "details": "careers page found, but its job system wasn't recognized https://www.varomoney.com/careers/"
+   "details": "browser: careers page opened, but its job system wasn't recognized (will retry) https://www.varomoney.com/careers/"
   },
   {
    "company": "Dave",

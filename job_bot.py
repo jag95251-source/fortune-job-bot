@@ -39,6 +39,7 @@ from openpyxl.utils import get_column_letter
 from companies import COMPANIES, NOT_YET_AUTOMATED, CAREERS_URL_OVERRIDES
 from f500_list import load_f500
 from f1000_list import load_f1000_rest
+from next1000_list import load_next_1000
 from remote_companies import load_remote_companies
 import discover as disc
 
@@ -175,10 +176,11 @@ HEADERS = {
     "Accept": "application/json, text/html;q=0.9",
     "Accept-Language": "en-US,en;q=0.9",
 }
-PARALLEL_COMPANIES = 12   # how many companies to scan at the same time
+PARALLEL_COMPANIES = 16   # how many companies to scan at the same time
 REDISCOVER_DAYS = 14      # how often to re-check where each company's job system lives
 RETRY_UNKNOWN_DAYS = 3    # how often to retry companies whose job system wasn't found
 INCLUDE_FORTUNE_1000 = True   # also search Fortune ranks 501-1000 (set False for just the Fortune 500)
+INCLUDE_NEXT_1000 = True      # also search the next ~1,000 largest US public companies by revenue
 USE_BROWSER = True        # open hard careers pages in a real browser to find their job system
 SCAN_MINUTES = 80         # hard stop for the company search, so the email always goes out
 DISCOVERY_MINUTES = 45    # after this long, companies not yet discovered wait for the next run
@@ -317,6 +319,8 @@ def pay_range(text):
 
 
 def rank_label(rank):
+    if isinstance(rank, int) and rank > 2000:
+        return "Next 1000"
     return "Remote list" if isinstance(rank, int) and rank > 1000 else rank
 
 
@@ -1071,7 +1075,12 @@ def build_company_list():
     out = []
     f500 = load_f500() + (load_f1000_rest() if INCLUDE_FORTUNE_1000 else [])
     known = {f["domain"].lower().removeprefix("www.") for f in f500}
-    extra = [r for r in load_remote_companies() if r["domain"].lower() not in known]
+    extra = []
+    for r in load_remote_companies() + (load_next_1000() if INCLUDE_NEXT_1000 else []):
+        d = r["domain"].lower().removeprefix("www.")
+        if d not in known:
+            known.add(d)
+            extra.append(r)
     for f in f500 + extra:
         f["company_domain"] = f["domain"]
         if f["rank"] in skip:

@@ -40,6 +40,11 @@ off with `INCLUDE_FORTUNE_1000 = False` in `job_bot.py`. Fortune's own complete 
 paywall. Berkshire Hathaway is left out on purpose: it's a holding company with
 no corporate hiring.
 
+**The next 1,000 by revenue** (`next1000_list.py`, about 1,040 companies with roughly
+$440M-$3B in yearly revenue) comes from stockanalysis.com's list of US-listed companies by
+revenue, minus anything already on the lists above. They show as "Next 1000" in the
+Fortune Rank column. Turn them off with `INCLUDE_NEXT_1000 = False` in `job_bot.py`.
+
 ---
 
 ## Step 1 — Create a free GitHub account (skip if you have one)

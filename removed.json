@@ -1007,6 +1007,12 @@
   "rank": 2073,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.bench.com/careers/our-work"
  },
+ "bentley.com": {
+  "date": "2026-10-14",
+  "name": "Bentley Systems",
+  "rank": 2322,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "berkley.com": {
   "date": "2026-10-14",
   "name": "W.R. Berkley",

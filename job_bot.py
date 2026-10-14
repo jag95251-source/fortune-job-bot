@@ -1095,6 +1095,16 @@ def load_removed():
         return {}
 
 
+def clean_board_name(name):
+    """Workday gives legal names like '23-2942737 Fisher Scientific Company L.L.C.' or '100 Panera, LLC'."""
+    n = re.sub(r"^\s*(\d{2}-\d{7}|\d{1,4})\s+", "", name or "")
+    for _ in range(2):
+        n = re.sub(r"[,.]?\s+(inc|incorporated|llc|l\.l\.c|ltd|corp|corporation|co|company|lp|l\.p|plc|stores)\.?$", "",
+                   n.strip(), flags=re.I)
+    n = re.sub(r"^the\s+", "", n.strip(), flags=re.I)
+    return n.strip() or name
+
+
 def load_boards(start_rank=5001):
     try:
         boards = json.loads(BOARDS_FILE.read_text()).get("boards", [])
@@ -1104,7 +1114,8 @@ def load_boards(start_rank=5001):
     for i, b in enumerate(boards):
         bid = (f"workday:{b['tenant']}" if b["type"] == "workday"
                else f"{b['type']}:{b.get('token') or b.get('company')}").lower()
-        out.append({**b, "rank": start_rank + i, "list": "Top 10K (private)", "board_id": bid,
+        out.append({**b, "name": clean_board_name(b.get("name", "")), "rank": start_rank + i,
+                    "list": "Top 10K (private)", "board_id": bid,
                     "domain": bid, "company_domain": bid, "source": f"job board list ({b.get('jobs', 0)} US jobs)"})
     return out
 
@@ -1133,11 +1144,14 @@ def build_company_list(include_boards=None, include_removed=False):
             out.append({**f, **explicit[f["rank"]], "source": "hand-checked"})
         else:
             out.append({**f, "type": "auto", "careers_url": CAREERS_URL_OVERRIDES.get(f["rank"], "")})
+    removed = load_removed() if REMOVE_NO_ACCESS and not include_removed else {}
+    out = [c for c in out if company_key(c) not in removed]
     if INCLUDE_BOARDS if include_boards is None else include_boards:
-        out += load_boards()
-    if REMOVE_NO_ACCESS and not include_removed:
-        removed = load_removed()
-        out = [c for c in out if company_key(c) not in removed]
+        def nk(x):
+            return re.sub(r"[^a-z0-9]", "", re.sub(r"\b(inc|corp|corporation|company|co|the|group|holdings|stores)\b", "",
+                                                  x.lower()))
+        have = {nk(c["name"]) for c in out}
+        out += [b for b in load_boards() if company_key(b) not in removed and nk(b["name"]) not in have]
     return out
 
 

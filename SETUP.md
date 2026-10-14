@@ -1,6 +1,6 @@
 # Fortune 1000 Remote Marketing Job Bot — Setup Guide
 
-Every day at about 11 AM Pacific this bot:
+Every other day at about 11 AM Pacific this bot:
 
 1. Searches the **own careers site** of every Fortune 1000 company (plus a list of remote-friendly companies) for Growth,
    Lifecycle, Email, Field, and Demand Generation marketing roles. It never uses
@@ -43,7 +43,7 @@ no corporate hiring.
 **Top 10,000 and the no-access rule.** The bot searches up to 10,000 companies: the lists above, the
 largest US public companies by revenue down to $100M, and private companies whose job boards it can read
 directly (Greenhouse, Lever, Ashby, Workday; picked by how many US jobs they have open, from the MIT-licensed
-lists at github.com/Feashliaa/job-board-aggregator - see `build_boards.py`, refreshed weekly by
+lists at github.com/Feashliaa/job-board-aggregator - see `build_boards.py`, refreshed twice a month by
 `boards.yml`). Any company the bot can't get into is dropped the first time and recorded in `removed.json`
 with the reason; delete its entry there to have it tried again. Turn the rule off with
 `REMOVE_NO_ACCESS = False`. Companies cut off by the daily time limit go first the next day.
@@ -157,7 +157,7 @@ and click the pencil icon.
 | Search words sent to each careers site | `job_bot.py` → `SEARCH_TERMS` |
 | Which job titles count as a match | `job_bot.py` → `ROLE_PATTERNS` and `EXCLUDE_TITLES` |
 | Cities where hybrid roles are OK | `job_bot.py` → `HYBRID_OK_CITIES` |
-| When it runs | Once a day at about 11 AM Pacific. Change the `cron` lines and the 11 AM check in `.github/workflows/daily.yml` (times there are UTC) |
+| When it runs | Every other day at about 11 AM Pacific (the search_day line in daily.yml). Change the `cron` lines and the 11 AM check in `.github/workflows/daily.yml` (times there are UTC) |
 | **Fit score** (your job levels, $120k minimum, favorite role types, keywords) | `job_bot.py` → the "Fit score" settings near the top |
 | Add or remove remote-friendly companies | `remote_companies.py` → one line per company: `Company|website` |
 | Fix a company the bot couldn't find | `companies.py` → add its careers page address to `CAREERS_URL_OVERRIDES` |

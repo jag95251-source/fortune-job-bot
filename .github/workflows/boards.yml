@@ -2,7 +2,7 @@ name: Refresh private-company job boards
 
 on:
   schedule:
-    - cron: "17 9 * * 0"   # weekly (Sunday ~2 AM Pacific); each run continues where the last stopped
+    - cron: "17 9 1,15 * *"   # twice a month (~2 AM Pacific); each run continues where the last stopped
   workflow_dispatch:
 
 # shares the daily scanner's lock so the two never save at the same time

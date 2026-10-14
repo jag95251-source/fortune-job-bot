@@ -43,7 +43,7 @@ no corporate hiring.
 **Top 10,000 and the no-access rule.** The bot searches up to 10,000 companies: the lists above, the
 largest US public companies by revenue down to $100M, and private companies whose job boards it can read
 directly (Greenhouse, Lever, Ashby, Workday; picked by how many US jobs they have open, from the MIT-licensed
-lists at github.com/Feashliaa/job-board-aggregator - see `build_boards.py`, refreshed monthly by
+lists at github.com/Feashliaa/job-board-aggregator - see `build_boards.py`, refreshed weekly by
 `boards.yml`). Any company the bot can't get into is dropped the first time and recorded in `removed.json`
 with the reason; delete its entry there to have it tried again. Turn the rule off with
 `REMOVE_NO_ACCESS = False`. Companies cut off by the daily time limit go first the next day.

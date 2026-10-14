@@ -2,7 +2,7 @@ name: Refresh private-company job boards
 
 on:
   schedule:
-    - cron: "17 9 1 * *"   # once a month (1st, ~2 AM Pacific)
+    - cron: "17 9 * * 0"   # weekly (Sunday ~2 AM Pacific); each run continues where the last stopped
   workflow_dispatch:
 
 # shares the daily scanner's lock so the two never save at the same time
@@ -29,7 +29,7 @@ jobs:
         run: |
           git config user.name "job-bot"
           git config user.email "job-bot@users.noreply.github.com"
-          git add ats_boards.json
+          git add ats_boards.json board_sizes.json
           git commit -m "Refresh private-company job boards $(date -u +%F)" || echo "No change"
           git pull --rebase -X theirs || true
           git push

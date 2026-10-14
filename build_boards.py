@@ -100,6 +100,21 @@ def board_id(b):
     return f"{b['type']}:{b.get('token') or b.get('company')}".lower()
 
 
+SIZES = jb.HERE / "board_sizes.json"   # every board checked so far (so each run continues where the last stopped)
+RESIZE_DAYS = 30
+
+
+def workday_name(b):
+    """Workday boards only give a short code (e.g. 'jci'); a job's details carry the real company name."""
+    api = f"{b['host']}/wday/cxs/{b['tenant']}/{b['site']}"
+    r = _s.post(f"{api}/jobs", json={"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": ""}, timeout=15)
+    posts = r.json().get("jobPostings") or []
+    if not posts:
+        return ""
+    d = _s.get(f"{api}{posts[0]['externalPath']}", timeout=15).json()
+    return ((d.get("hiringOrganization") or {}).get("name") or "").strip()
+
+
 def main():
     # what the bot already searches: names, plus job boards it already found for them
     base = [c for c in jb.build_company_list(include_boards=False)]
@@ -115,12 +130,35 @@ def main():
     need = TARGET_TOTAL - len(base)
     print(f"{len(base)} companies on the other lists; filling {need} from job boards", flush=True)
 
-    todo = []
+    try:
+        sizes = json.loads(SIZES.read_text())
+    except Exception:
+        sizes = {}
+        try:   # first time: start from the boards already chosen
+            for b in json.loads(OUT.read_text()).get("boards", []):
+                sizes[board_id(b)] = {**b, "checked": "2026-10-14"}
+        except Exception:
+            pass
+    today = time.strftime("%Y-%m-%d")
+    cutoff = time.strftime("%Y-%m-%d", time.gmtime(time.time() - RESIZE_DAYS * 86400))
+
+    groups = []
     for kind in SIZERS:
         items = requests.get(SRC.format(kind), timeout=60).json()
         print(f"{kind}: {len(items)} boards", flush=True)
-        todo.append([(kind, x) for x in items])
-    todo = [x for group in __import__("itertools").zip_longest(*todo) for x in group if x]
+        groups.append([(kind, x) for x in items])
+    every = [x for g in __import__("itertools").zip_longest(*groups) for x in g if x]
+
+    def item_id(item):
+        kind, x = item
+        return f"workday:{x.split('|')[0]}".lower() if kind == "workday" else f"{kind}:{x}".lower()
+
+    new = [it for it in every if item_id(it) not in sizes]
+    unnamed = [("name", k) for k, v in sizes.items() if v.get("type") == "workday" and v.get("jobs") and not v.get("named")]
+    stale = sorted((it for it in every if item_id(it) in sizes and sizes[item_id(it)].get("checked", "") < cutoff),
+                   key=lambda it: sizes[item_id(it)].get("checked", ""))
+    todo = new + unnamed + stale
+    print(f"to check: {len(new)} new, {len(unnamed)} Workday names, {len(stale)} older than {RESIZE_DAYS} days", flush=True)
 
     started = time.time()
     deadline = started + BUDGET_MINUTES * 60
@@ -130,21 +168,42 @@ def main():
             return None
         kind, x = item
         try:
-            return SIZERS[kind](x)
+            if kind == "name":
+                b = sizes[x]
+                nm = workday_name(b)
+                return {**b, "name": nm or b["name"], "named": True}
+            b = SIZERS[kind](x)
+            if b is None:
+                return {"id": item_id(item), "dead": True}
+            if b["type"] == "workday" and b["jobs"]:
+                try:
+                    nm = workday_name(b)
+                    if nm:
+                        b["name"] = nm
+                    b["named"] = True
+                except Exception:
+                    pass
+            return b
         except Exception:
             return None
 
-    results = []
+    done = 0
     with ThreadPoolExecutor(WORKERS) as pool:
         for n, b in enumerate(pool.map(one, todo), 1):
-            if b and b["jobs"] > 0:
-                results.append(b)
+            if b:
+                done += 1
+                if b.get("dead"):
+                    sizes[b["id"]] = {"dead": True, "checked": today}
+                else:
+                    sizes[board_id(b)] = {**b, "checked": today}
             if n % 2000 == 0:
-                print(f"  sized {n}/{len(todo)} ({len(results)} with US jobs, {time.time() - started:.0f}s)", flush=True)
+                print(f"  checked {n}/{len(todo)} ({time.time() - started:.0f}s)", flush=True)
+    SIZES.write_text(json.dumps(sizes, separators=(",", ":")))
     if time.time() > deadline:
-        print("Time budget reached; keeping the boards sized so far", flush=True)
+        print(f"Time budget reached after {done} checks; the rest continue next run", flush=True)
 
-    results.sort(key=lambda b: -b["jobs"])
+    results = sorted((v for v in sizes.values() if not v.get("dead") and v.get("jobs", 0) > 0),
+                     key=lambda b: -b["jobs"])
     chosen, seen_ids, seen_names = [], set(), set()
     for b in results:
         bid, nm = board_id(b), norm(b["name"])
@@ -152,12 +211,13 @@ def main():
             continue
         seen_ids.add(bid)
         seen_names.add(nm)
-        chosen.append(b)
+        chosen.append({k: v for k, v in b.items() if k != "checked"})
         if len(chosen) >= need:
             break
-    OUT.write_text(json.dumps({"built": time.strftime("%Y-%m-%d"), "boards": chosen}, indent=0))
+    OUT.write_text(json.dumps({"built": today, "boards": chosen}, indent=0))
+    left = len(todo) - done
     print(f"Wrote {len(chosen)} boards to {OUT.name} (smallest has {chosen[-1]['jobs'] if chosen else 0} US jobs); "
-          f"took {time.time() - started:.0f}s")
+          f"{left} boards still to check; took {time.time() - started:.0f}s")
     return 0 if chosen else 1
 
 

@@ -22,7 +22,8 @@ import requests
 import job_bot as jb
 
 TARGET_TOTAL = 10000          # companies on all lists together
-WORKERS = 64
+WORKERS = 96
+BUDGET_MINUTES = 40      # stop sizing after this long and keep what was sized (the job is killed at 60)
 SRC = "https://raw.githubusercontent.com/Feashliaa/job-board-aggregator/main/data/{}_companies.json"
 OUT = jb.HERE / "ats_boards.json"
 
@@ -41,7 +42,7 @@ def pretty(slug):
 
 
 def size_greenhouse(t):
-    r = _s.get(f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs", timeout=20)
+    r = _s.get(f"https://boards-api.greenhouse.io/v1/boards/{t}/jobs", timeout=15)
     if r.status_code != 200:
         return None
     jobs = r.json().get("jobs") or []
@@ -56,7 +57,7 @@ def size_greenhouse(t):
 
 
 def size_lever(c):
-    r = _s.get(f"https://api.lever.co/v0/postings/{c}?mode=json", timeout=30)
+    r = _s.get(f"https://api.lever.co/v0/postings/{c}?mode=json", timeout=15)
     if r.status_code != 200:
         return None
     jobs = r.json() or []
@@ -65,7 +66,7 @@ def size_lever(c):
 
 
 def size_ashby(c):
-    r = _s.get(f"https://api.ashbyhq.com/posting-api/job-board/{c}", timeout=30)
+    r = _s.get(f"https://api.ashbyhq.com/posting-api/job-board/{c}", timeout=15)
     if r.status_code != 200:
         return None
     jobs = [j for j in (r.json().get("jobs") or []) if j.get("isListed") is not False]
@@ -118,16 +119,21 @@ def main():
     for kind in SIZERS:
         items = requests.get(SRC.format(kind), timeout=60).json()
         print(f"{kind}: {len(items)} boards", flush=True)
-        todo += [(kind, x) for x in items]
+        todo.append([(kind, x) for x in items])
+    todo = [x for group in __import__("itertools").zip_longest(*todo) for x in group if x]
+
+    started = time.time()
+    deadline = started + BUDGET_MINUTES * 60
 
     def one(item):
+        if time.time() > deadline:
+            return None
         kind, x = item
         try:
             return SIZERS[kind](x)
         except Exception:
             return None
 
-    started = time.time()
     results = []
     with ThreadPoolExecutor(WORKERS) as pool:
         for n, b in enumerate(pool.map(one, todo), 1):
@@ -135,6 +141,8 @@ def main():
                 results.append(b)
             if n % 2000 == 0:
                 print(f"  sized {n}/{len(todo)} ({len(results)} with US jobs, {time.time() - started:.0f}s)", flush=True)
+    if time.time() > deadline:
+        print("Time budget reached; keeping the boards sized so far", flush=True)
 
     results.sort(key=lambda b: -b["jobs"])
     chosen, seen_ids, seen_names = [], set(), set()

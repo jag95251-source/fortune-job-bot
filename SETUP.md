@@ -1,6 +1,6 @@
 # Fortune 1000 Remote Marketing Job Bot — Setup Guide
 
-Every day at about 1 PM Pacific this bot:
+Every day at about 11 AM Pacific this bot:
 
 1. Searches the **own careers site** of every Fortune 1000 company (plus a list of remote-friendly companies) for Growth,
    Lifecycle, Email, Field, and Demand Generation marketing roles. It never uses
@@ -157,14 +157,14 @@ and click the pencil icon.
 | Search words sent to each careers site | `job_bot.py` → `SEARCH_TERMS` |
 | Which job titles count as a match | `job_bot.py` → `ROLE_PATTERNS` and `EXCLUDE_TITLES` |
 | Cities where hybrid roles are OK | `job_bot.py` → `HYBRID_OK_CITIES` |
-| When it runs | Once a day at about 1 PM Pacific. Change the `cron` lines and the 1 PM check in `.github/workflows/daily.yml` (times there are UTC) |
+| When it runs | Once a day at about 11 AM Pacific. Change the `cron` lines and the 11 AM check in `.github/workflows/daily.yml` (times there are UTC) |
 | **Fit score** (your job levels, $120k minimum, favorite role types, keywords) | `job_bot.py` → the "Fit score" settings near the top |
 | Add or remove remote-friendly companies | `remote_companies.py` → one line per company: `Company|website` |
 | Fix a company the bot couldn't find | `companies.py` → add its careers page address to `CAREERS_URL_OVERRIDES` |
 | Add other companies | `remote_companies.py` → add a line `Company|website` |
 
 **Run time and daylight saving.** GitHub schedules are in UTC, so the workflow has
-two entries (20:03 and 21:03 UTC) and only the one that lands at 1 PM Pacific does
+two entries (18:03 and 19:03 UTC) and only the one that lands at 11 AM Pacific does
 any work; the other stops after a few seconds. GitHub sometimes starts scheduled
 runs a few minutes late.
 

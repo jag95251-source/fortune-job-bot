@@ -2,14 +2,14 @@ name: Daily Job Scanner
 
 on:
   schedule:
-    # Once a day at about 1 PM Pacific. GitHub schedules use UTC and ignore daylight saving,
-    # so there are two entries (1 PM PDT = 20:00 UTC, 1 PM PST = 21:00 UTC) and the run
-    # below only continues for the one that lands at 1 PM Pacific.
-    - cron: "3 20 * * *"
-    - cron: "3 21 * * *"
+    # Once a day at about 11 AM Pacific. GitHub schedules use UTC and ignore daylight saving,
+    # so there are two entries (11 AM PDT = 18:00 UTC, 11 AM PST = 19:00 UTC) and the run
+    # below only continues for the one that lands at 11 AM Pacific.
+    - cron: "3 18 * * *"
+    - cron: "3 19 * * *"
     # Backup: if GitHub failed to start today's run, try again a couple of hours later
     # (it does nothing when today's search already finished).
-    - cron: "3 23 * * *"
+    - cron: "3 21 * * *"
   workflow_dispatch: # lets you run it any time from the Actions tab
 
 # never let two runs overlap (the second waits for the first to finish)
@@ -28,7 +28,7 @@ jobs:
       - name: Get the code
         uses: actions/checkout@v4
 
-      - name: Only run at 1 PM Pacific (or as a backup if today's run didn't happen)
+      - name: Only run at 11 AM Pacific (or as a backup if today's run didn't happen)
         id: when
         run: |
           offset=$(TZ=America/Los_Angeles date +%z)   # -0700 in summer (PDT), -0800 in winter (PST)
@@ -36,9 +36,9 @@ jobs:
           last=$(python3 -c "import json;print(json.load(open('scan_status.json'))['date'])" 2>/dev/null || echo none)
           today=$(date -u +%F)
           if [ "${{ github.event_name }}" != "schedule" ] \
-             || { [ "$sched" = "3 20 * * *" ] && [ "$offset" = "-0700" ]; } \
-             || { [ "$sched" = "3 21 * * *" ] && [ "$offset" = "-0800" ]; } \
-             || { [ "$sched" = "3 23 * * *" ] && [ "$last" != "$today" ]; }; then
+             || { [ "$sched" = "3 18 * * *" ] && [ "$offset" = "-0700" ]; } \
+             || { [ "$sched" = "3 19 * * *" ] && [ "$offset" = "-0800" ]; } \
+             || { [ "$sched" = "3 21 * * *" ] && [ "$last" != "$today" ]; }; then
             echo "go=true" >> "$GITHUB_OUTPUT"
           else
             echo "go=false" >> "$GITHUB_OUTPUT"; echo "Nothing to do at this time (last search: $last)."

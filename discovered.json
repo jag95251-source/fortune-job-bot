@@ -3997,6 +3997,99 @@
   "reason": "browser: careers page opened, but its job system wasn't recognized",
   "v": 6
  },
+ "2001|T-Mobile US": {
+  "careers_url": "https://careers.t-mobile.com/",
+  "config": {
+   "host": "https://tmobile.wd1.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "tmobile",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2002|Bunge Global": {
+  "careers_url": "https://jobs.bunge.com/",
+  "config": {
+   "host": "https://jobs.bunge.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2003|Sunoco": {
+  "careers_url": "https://www.sunocolp.com/about-us/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2004|SLB": {
+  "careers_url": "https://careers.slb.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2005|Flex": {
+  "careers_url": "https://flex.com/careers",
+  "config": {
+   "host": "https://flextronics.wd1.myworkdayjobs.com",
+   "site": "Careers",
+   "tenant": "flextronics",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2006|Skydance": {
+  "careers_url": "",
+  "config": {
+   "company": "skydance",
+   "type": "lever"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2007|Carnival Corporation": {
+  "careers_url": "https://jobs.carnivalcorp.com/",
+  "config": {
+   "host": "https://jobs.carnivalcorp.com",
+   "lang_prefix": "",
+   "org_id": "8858",
+   "type": "talentbrew"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2008|Space Exploration Technologies": {
+  "careers_url": "https://www.spacex.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2009|Royal Caribbean Cruises": {
+  "careers_url": "https://careers.royalcaribbeangroup.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
  "200|Becton Dickinson": {
   "careers_url": "https://jobs.bd.com/en",
   "config": {
@@ -4008,6 +4101,109 @@
   "date": "2026-10-04",
   "failed": false,
   "reason": "found on careers page",
+  "v": 6
+ },
+ "2010|Pilgrim's Pride": {
+  "careers_url": "https://www.pilgrims.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2011|Vylor": {
+  "careers_url": "https://www.vylor.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2012|Flutter Entertainment": {
+  "careers_url": "https://flutter.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2013|Smithfield Foods": {
+  "careers_url": "https://www.smithfieldfoods.com/careers/why-smithfield",
+  "config": {
+   "host": "https://smithfieldfoods.wd1.myworkdayjobs.com",
+   "site": "Careers",
+   "tenant": "smithfieldfoods",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2014|CNA Financial": {
+  "careers_url": "",
+  "config": {
+   "host": "https://cna.wd1.myworkdayjobs.com",
+   "site": "Cna_Careers",
+   "tenant": "cna",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2015|MPLX": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.mplx.com: ConnectionError; https://jobs.mplx.com: ConnectionError; https://www.mplx.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2016|AngloGold Ashanti": {
+  "careers_url": "https://careers.anglogoldashanti.com/",
+  "config": {
+   "host": "https://careers.anglogoldashanti.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2017|Sunbelt Rentals Holdings": {
+  "careers_url": "https://careers.sunbeltrentals.com/",
+  "config": {
+   "host": "https://sunbeltrentals.wd1.myworkdayjobs.com",
+   "site": "sbcareers",
+   "tenant": "sunbeltrentals",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2018|Cushman & Wakefield": {
+  "careers_url": "https://careers.cushmanwakefield.com/en/",
+  "config": {
+   "host": "https://cw.wd1.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "cw",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2019|Norwegian Cruise Line Holdings": {
+  "careers_url": "https://www.nclhltd.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 6
  },
  "201|Carrier Global": {
@@ -4023,6 +4219,121 @@
   "reason": "found by trying likely job-system addresses",
   "v": 2
  },
+ "2020|Restaurant Brands International": {
+  "careers_url": "https://careers.rbi.com/global/en",
+  "config": {
+   "host": "https://careers.rbi.com",
+   "lang_path": "/us/en",
+   "ref_num": "RBINGLOBAL",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2021|Franklin Templeton": {
+  "careers_url": "https://careers.franklintempleton.com/us/en",
+  "config": {
+   "host": "https://careers.franklintempleton.com",
+   "lang_path": "/us/en",
+   "ref_num": "FTGFTMUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2022|CVR Energy": {
+  "careers_url": "https://www.cvrenergy.com/company/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2023|GLOBALFOUNDRIES": {
+  "careers_url": "https://careers.gf.com/careers",
+  "config": {
+   "domain": "gf.com",
+   "host": "https://careers.gf.com",
+   "type": "pcsx"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2024|SharkNinja": {
+  "careers_url": "https://careers.sharkninja.com/",
+  "config": {
+   "host": "https://careers.sharkninja.com",
+   "lang_prefix": "",
+   "org_id": "47204",
+   "type": "talentbrew"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2025|Invesco": {
+  "careers_url": "https://careers.invesco.com/",
+  "config": {
+   "host": "https://invesco.wd1.myworkdayjobs.com",
+   "site": "IVZ",
+   "tenant": "invesco",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2026|Versant Media Group": {
+  "careers_url": "https://careers.versantmedia.com/",
+  "config": {
+   "company": "my-applications",
+   "type": "smartrecruiters"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2027|F&G Annuities & Life": {
+  "careers_url": "https://www.fglife.com/about/careers",
+  "config": {
+   "token": "fidelityguarantylife",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2028|STERIS": {
+  "careers_url": "https://careers.steris.com/us/en",
+  "config": {
+   "host": "https://careers.steris.com",
+   "lang_path": "/us/en",
+   "ref_num": "SCZSCCUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2029|ARKO Petroleum": {
+  "careers_url": "https://www.arkopetroleum.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
  "202|BJ's Wholesale Club": {
   "careers_url": "https://careers.bjs.com/",
   "config": {
@@ -4034,6 +4345,116 @@
   "date": "2026-10-02",
   "failed": false,
   "reason": "found on careers page"
+ },
+ "2030|GMR Solutions": {
+  "careers_url": "https://careers.gmr.net/gmr/",
+  "config": {
+   "host": "https://amr-careers-gmr.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2031|FuboTV": {
+  "careers_url": "https://careers.fubo.tv/",
+  "config": {
+   "token": "fubotv",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2032|TKO Group Holdings": {
+  "careers_url": "https://tkogrp.com/",
+  "config": {
+   "host": "https://wwecorp.wd5.myworkdayjobs.com",
+   "site": "TKO",
+   "tenant": "wwecorp",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2033|Herbalife": {
+  "careers_url": "https://careers.herbalife.com/en-us/u",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2034|Axalta Coating Systems": {
+  "careers_url": "https://www.axalta.com/careers_global/en_US.html",
+  "config": {
+   "host": "https://axalta.wd1.myworkdayjobs.com",
+   "site": "en",
+   "tenant": "axalta",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2035|ADI Global Distribution": {
+  "careers_url": "https://www.adiglobal.com/careers",
+  "config": {
+   "host": "https://ehtl.fa.us6.oraclecloud.com",
+   "site_number": "CX_2",
+   "site_path": "CX_2",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2036|RB Global": {
+  "careers_url": "https://careers.rbglobal.com/",
+  "config": {
+   "host": "https://fa-exew-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "CX_1",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2037|Weatherford International": {
+  "careers_url": "https://careers.weatherford.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2038|Amdocs": {
+  "careers_url": "https://jobs.amdocs.com/careers",
+  "config": {
+   "domain": "amdocs.com",
+   "host": "https://jobs.amdocs.com",
+   "type": "pcsx"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2039|NIQ Global Intelligence": {
+  "careers_url": "https://nielseniq.com/global/en/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
  },
  "203|Tenet Healthcare": {
   "careers_url": "https://jobs.tenethealth.com/",
@@ -4047,6 +4468,108 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2040|Erie Indemnity": {
+  "careers_url": "https://jobs.erieinsurance.com/",
+  "config": {
+   "host": "https://jobs.erieinsurance.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2041|Solstice Advanced Materials": {
+  "careers_url": "https://www.solstice.com/us/en/careers",
+  "config": {
+   "host": "https://ibzdjb.fa.ocs.oraclecloud.com",
+   "site_number": "CX_3001",
+   "site_path": "SolsticeAdvanced",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2042|Formula One Group": {
+  "careers_url": "https://www.libertymedia.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2043|Brookfield Renewable": {
+  "careers_url": "https://www.brookfield.com/careers/life-at-brookfield",
+  "config": {
+   "host": "https://brookfield.wd5.myworkdayjobs.com",
+   "site": "brookfield",
+   "tenant": "brookfield",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2044|Reynolds Consumer Products": {
+  "careers_url": "https://www.reynoldsconsumerproducts.com/careers",
+  "config": {
+   "host": "https://careers-reynoldsconsumerproducts.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2045|Leonardo DRS": {
+  "careers_url": "https://careers.leonardodrs.com/",
+  "config": {
+   "host": "https://careers.leonardodrs.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2046|Sensata Technologies Holding": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.sensata.com: ConnectionError; https://jobs.sensata.com: ConnectTimeout; https://www.sensata.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2047|Legence": {
+  "careers_url": "https://www.wearelegence.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2048|Talen Energy": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.talenenergy.com: ConnectionError; https://jobs.talenenergy.com: ConnectionError; https://www.talenenergy.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2049|Uniti Group": {
+  "careers_url": "https://careers.uniti.com/",
+  "config": {
+   "company": "uniti",
+   "type": "ashby"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
  "204|Fiserv": {
   "careers_url": "https://careers.fiserv.com/us/en",
   "config": {
@@ -4059,6 +4582,113 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2050|Gates Industrial Corporation": {
+  "careers_url": "https://careers.gates.com/",
+  "config": {
+   "host": "https://careers.gates.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2051|Sterling Infrastructure": {
+  "careers_url": "https://www.strlco.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2052|Modine Manufacturing": {
+  "careers_url": "https://careers.modine.com/",
+  "config": {
+   "host": "https://careers.modine.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2053|Ubiquiti": {
+  "careers_url": "https://careers.ui.com/",
+  "config": {
+   "token": "ubiquiti",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2054|MiniMed Group": {
+  "careers_url": "https://www.minimed.com/en-us/careers",
+  "config": {
+   "host": "https://mdtkangaroo.wd108.myworkdayjobs.com",
+   "site": "MiniMedCareers",
+   "tenant": "mdtkangaroo",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2055|SOLV Energy": {
+  "careers_url": "https://www.solvenergy.com/",
+  "config": {
+   "host": "https://solvenergy.wd1.myworkdayjobs.com",
+   "site": "SOLV_External_Career",
+   "tenant": "solvenergy",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2056|Coeur Mining": {
+  "careers_url": "https://www.coeur.com/careers/overview/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2057|Element Solutions": {
+  "careers_url": "https://careers.elementsolutionsinc.com/",
+  "config": {
+   "host": "https://careers.elementsolutionsinc.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2058|Bloom Energy": {
+  "careers_url": "",
+  "config": {
+   "host": "https://bloomenergy.wd1.myworkdayjobs.com",
+   "site": "bloomenergycareers",
+   "tenant": "bloomenergy",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2059|FTAI Aviation": {
+  "careers_url": "https://www.ftaiaviation.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
  "205|Cognizant": {
   "browser": true,
   "careers_url": "https://careers.cognizant.com/us-en/",
@@ -4066,6 +4696,105 @@
   "date": "2026-10-13",
   "failed": false,
   "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2060|Vivmark Residential": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.vivmarkresidential.com: ConnectionError; https://jobs.vivmarkresidential.com: HTTPError; https://www.vivmarkresidential.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2061|Tronox Holdings": {
+  "careers_url": "https://jobs.tronox.com/",
+  "config": {
+   "host": "https://jobs.tronox.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2062|Celsius Holdings": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.celsiusholdingsinc.com: ConnectionError; https://jobs.celsiusholdingsinc.com: ConnectionError; https://www.celsiusholdingsinc.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2063|Lumentum Holdings": {
+  "careers_url": "https://www.lumentum.com/careers",
+  "config": {
+   "host": "https://lumentum.wd5.myworkdayjobs.com",
+   "site": "LITE",
+   "tenant": "lumentum",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2064|Pattern Group": {
+  "careers_url": "https://www.pattern.com/careers",
+  "config": {
+   "company": "pattern",
+   "type": "lever"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2065|Yesway": {
+  "careers_url": "https://yesway.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2066|Bally's": {
+  "careers_url": "https://careers.ballys.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2067|UWM Holdings": {
+  "careers_url": "https://www.uwm.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2068|Allegiant Travel": {
+  "careers_url": "",
+  "config": {
+   "company": "allegiantair",
+   "type": "lever"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2069|Noble Corporation": {
+  "careers_url": "https://noblecorp.com/",
+  "config": {
+   "host": "https://noblecorp.wd1.myworkdayjobs.com",
+   "site": "noblecorp",
+   "tenant": "noblecorp",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
   "v": 6
  },
  "206|GE HealthCare": {
@@ -4080,6 +4809,105 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2070|Lionsgate Studios": {
+  "careers_url": "https://jobs.lionsgate.com/",
+  "config": {
+   "host": "https://jobs.lionsgate.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2071|Nutanix": {
+  "careers_url": "https://careers.nutanix.com/en/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2072|GEO Group": {
+  "careers_url": "https://jobs.geogroup.com/working-at-geo/",
+  "config": {
+   "host": "https://careers-geogroup.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2073|Benchmark Electronics": {
+  "careers_url": "https://www.bench.com/careers/our-work",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2074|Ollie's Bargain Outlet Holdings": {
+  "careers_url": "https://www.ollies.com/pages/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2075|WEX": {
+  "careers_url": "https://careers.wexinc.com/us/en",
+  "config": {
+   "host": "https://careers.wexinc.com",
+   "lang_path": "/us/en",
+   "ref_num": "WEXWEXUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2076|Medpace Holdings": {
+  "careers_url": "https://careers.medpace.com/jobs",
+  "config": {
+   "host": "https://coloradocareers-medpace.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2077|Steven Madden": {
+  "careers_url": "https://www.stevemadden.com/pages/steve-madden-careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2078|BrightView Holdings": {
+  "careers_url": "https://www.brightview.com/",
+  "config": {
+   "host": "https://brightview.wd501.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "brightview",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2079|Ryman Hospitality Properties": {
+  "careers_url": "https://www.rymanhp.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
  "207|ADP": {
   "browser": true,
   "careers_url": "https://jobs.adp.com/en/",
@@ -4089,6 +4917,107 @@
   "reason": "browser: careers page opened, but its job system wasn't recognized",
   "v": 6
  },
+ "2080|Acushnet Holdings": {
+  "careers_url": "https://employment.acushnetgolf.com/",
+  "config": {
+   "host": "https://acushnetgolf.wd12.myworkdayjobs.com",
+   "site": "ACU",
+   "tenant": "acushnetgolf",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2081|Natera": {
+  "careers_url": "https://www.natera.com/company/careers/",
+  "config": {
+   "token": "natera",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2082|Rackspace Technology": {
+  "careers_url": "https://rackspace.wd1.myworkdayjobs.com/External",
+  "config": {
+   "host": "https://rackspace.wd1.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "rackspace",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2083|Watts Water Technologies": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.watts.com: ConnectionError; https://jobs.watts.com: ConnectionError; https://www.watts.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2084|Champion Homes": {
+  "careers_url": "https://www.championhomes.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2085|Spire": {
+  "careers_url": "https://jobs.spireenergy.com/",
+  "config": {
+   "host": "https://jobs.spireenergy.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2086|Century Aluminum": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.centuryaluminum.com: ConnectTimeout; https://jobs.centuryaluminum.com: ConnectTimeout; https://www.centuryaluminum.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2087|Symbotic": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.symbotic.com: ConnectionError; https://jobs.symbotic.com: ConnectionError; https://www.symbotic.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2088|Fluence Energy": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.fluenceenergy.com: SSLError; https://jobs.fluenceenergy.com: SSLError; https://www.fluenceenergy.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2089|Gentex": {
+  "careers_url": "https://careers.gentex.com/",
+  "config": {
+   "host": "https://gentex.wd5.myworkdayjobs.com",
+   "site": "Gentex",
+   "tenant": "gentex",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
  "208|Colgate-Palmolive": {
   "browser": true,
   "careers_url": "",
@@ -4096,6 +5025,99 @@
   "date": "2026-10-13",
   "failed": false,
   "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2090|PROG Holdings": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.progholdings.com: ConnectionError; https://jobs.progholdings.com: ConnectionError; https://www.progholdings.com/careers: ReadTimeout)",
+  "v": 6
+ },
+ "2091|Littelfuse": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.littelfuse.com: ConnectionError; https://jobs.littelfuse.com: ConnectionError; https://www.littelfuse.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2092|Americold Realty Trust": {
+  "careers_url": "https://careers.americold.com/",
+  "config": {
+   "host": "https://fa-ewwt-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site_number": "CX_6001",
+   "site_path": "CX_6001",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2093|Aveanna Healthcare Holdings": {
+  "careers_url": "https://jobs.aveanna.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2094|Chemed": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.chemed.com: ConnectionError; https://jobs.chemed.com: ConnectionError; https://www.chemed.com/careers: ReadTimeout)",
+  "v": 6
+ },
+ "2095|Crane": {
+  "careers_url": "",
+  "config": {
+   "company": "craneco",
+   "type": "smartrecruiters"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2096|Bio-Rad Laboratories": {
+  "careers_url": "https://careers.bio-rad.com/homepage",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2097|Essential Utilities": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.essential.co: ConnectionError; https://jobs.essential.co: ConnectionError; https://www.essential.co/careers: ReadTimeout)",
+  "v": 6
+ },
+ "2098|Morningstar": {
+  "careers_url": "https://www.morningstar.com/company/careers",
+  "config": {
+   "host": "https://morningstar.wd5.myworkdayjobs.com",
+   "site": "morningstar",
+   "tenant": "morningstar",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2099|Griffon": {
+  "careers_url": "https://griffon.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 6
  },
  "209|Carvana": {
@@ -4122,6 +5144,109 @@
   "reason": "found on careers page",
   "v": 3
  },
+ "2100|Park Hotels & Resorts": {
+  "careers_url": "https://parkhotelsandresorts.wd503.myworkdayjobs.com/Careers",
+  "config": {
+   "host": "https://parkhotelsandresorts.wd503.myworkdayjobs.com",
+   "site": "Careers",
+   "tenant": "parkhotelsandresorts",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2101|Jack Henry & Associates": {
+  "careers_url": "https://careers.jackhenry.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2102|NCR Voyix": {
+  "careers_url": "https://www.ncrvoyix.com/about/careers",
+  "config": {
+   "host": "https://ncr.wd1.myworkdayjobs.com",
+   "site": "ext_apac",
+   "tenant": "ncr",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2103|Royalty Pharma": {
+  "careers_url": "https://www.royaltypharma.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2104|Houlihan Lokey": {
+  "careers_url": "https://hl.com/careers",
+  "config": {
+   "host": "https://hl.wd1.myworkdayjobs.com",
+   "site": "Campus",
+   "tenant": "hl",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2105|Stride": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.stridelearning.com: ConnectionError; https://jobs.stridelearning.com: ConnectionError; https://www.stridelearning.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2106|Forward Air": {
+  "careers_url": "https://eguq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/MovingYouForward",
+  "config": {
+   "host": "https://eguq.fa.us2.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "MovingYouForward",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2107|National Fuel Gas": {
+  "careers_url": "https://www.nationalfuel.com/corporate/faces-of-fuel/",
+  "config": {
+   "host": "https://careers-srcx.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found 2 click in",
+  "v": 6
+ },
+ "2108|American Healthcare REIT": {
+  "careers_url": "https://americanhealthcarereit.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2109|UniFirst": {
+  "careers_url": "https://jobs.unifirst.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
  "210|Altria Group": {
   "careers_url": "https://careers.altria.com/",
   "config": {
@@ -4132,6 +5257,107 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2110|CoreCivic": {
+  "careers_url": "https://jobs.corecivic.com/us/en",
+  "config": {
+   "host": "https://jobs.corecivic.com",
+   "lang_path": "/us/en",
+   "ref_num": "CCRCUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2111|FactSet Research Systems": {
+  "careers_url": "https://www.factset.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2112|SPX Technologies": {
+  "careers_url": "https://careers.spx.com/",
+  "config": {
+   "host": "https://careers.spx.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2113|Bob's Discount Furniture": {
+  "careers_url": "https://careers.mybobs.com/us/en",
+  "config": {
+   "host": "https://bobsdf.wd1.myworkdayjobs.com",
+   "site": "Bobs_Careers",
+   "tenant": "bobsdf",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2114|SEI Investments": {
+  "careers_url": "https://www.seic.com/careers/home",
+  "config": {
+   "host": "https://seic.wd1.myworkdayjobs.com",
+   "site": "SEI_Global_Services",
+   "tenant": "seic",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2115|ePlus": {
+  "careers_url": "https://job-boards.greenhouse.io/eplusinc",
+  "config": {
+   "token": "eplusinc",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2116|Federal Signal": {
+  "careers_url": "https://recruiting2.ultipro.com/FED1002FSC/JobBoard/d5675b81-d6f5-4226-9f8c-be296cda2308?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2117|AMCON Distributing": {
+  "careers_url": "https://www.amcon.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2118|Exelixis": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.exelixis.com: ConnectionError; https://jobs.exelixis.com: ConnectionError; https://www.exelixis.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2119|Genesco": {
+  "careers_url": "https://careers.genesco.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
  "211|Boston Scientific": {
   "careers_url": "https://jobs.bostonscientific.com/",
   "config": {
@@ -4141,6 +5367,110 @@
   "date": "2026-10-02",
   "failed": false,
   "reason": "found on careers page"
+ },
+ "2120|Stepan": {
+  "careers_url": "https://jobs.stepan.com/",
+  "config": {
+   "host": "https://jobs.stepan.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2121|Tyler Technologies": {
+  "careers_url": "https://www.tylertech.com:443/?src=careers.tylertech.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2122|Simpson Manufacturing Co.": {
+  "careers_url": "https://www.simpsonmfg.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2123|Village Super Market": {
+  "careers_url": "https://myvillagesupermarket.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2124|Fair Isaac": {
+  "careers_url": "https://www.fico.com/en/careers",
+  "config": {
+   "host": "https://fico.wd1.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "fico",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2125|People": {
+  "careers_url": "https://www.people.inc/careers",
+  "config": {
+   "host": "https://meredith.wd5.myworkdayjobs.com",
+   "site": "EXT",
+   "tenant": "meredith",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2126|Quad/Graphics": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.quad.com: ConnectionError; https://jobs.quad.com: ConnectionError; https://www.quad.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2127|Howard Hughes Holdings": {
+  "careers_url": "https://careers.howardhughes.com/us/en",
+  "config": {
+   "host": "https://careers.howardhughes.com",
+   "lang_path": "/us/en",
+   "ref_num": "HOHUUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2128|Privia Health Group": {
+  "careers_url": "https://www.priviahealth.com/",
+  "config": {
+   "company": "priviahealth",
+   "type": "smartrecruiters"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2129|Kennametal": {
+  "careers_url": "https://jobs.kennametal.com/",
+  "config": {
+   "host": "https://jobs.kennametal.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
  },
  "212|Cheniere Energy": {
   "careers_url": "https://www.cheniere.com/careers",
@@ -4154,6 +5484,107 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2130|BellRing Brands": {
+  "careers_url": "https://bellring.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2131|Boot Barn Holdings": {
+  "careers_url": "https://www.bootbarn.com/careers.html",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2132|Sun Communities": {
+  "careers_url": "https://careers.suncommunities.com/",
+  "config": {
+   "host": "https://careers.suncommunities.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2133|Lamar Advertising": {
+  "careers_url": "https://lamar.com/en/about/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2134|Eagle Materials": {
+  "careers_url": "https://www.eaglematerials.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2135|Manitowoc Company": {
+  "careers_url": "https://www.manitowoc.com/careers",
+  "config": {
+   "host": "https://fda.fa.us1.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "CX_1",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2136|ONE Gas": {
+  "careers_url": "https://jobs.onegas.com/",
+  "config": {
+   "host": "https://ibedqy.fa.ocs.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "ONEGas-Careers",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2137|Titan Machinery": {
+  "careers_url": "https://www.titanmachinery.com/titan-careers/careers",
+  "config": {
+   "host": "https://careers-titanmachinery.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2138|Itron": {
+  "careers_url": "https://na.itron.com/careers",
+  "config": {
+   "host": "https://itron.wd5.myworkdayjobs.com",
+   "site": "Early_Careers",
+   "tenant": "itron",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2139|Black Hills": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.blackhillscorp.com: HTTPError; https://jobs.blackhillscorp.com: ConnectionError; https://www.blackhillscorp.com/careers: ReadTimeout)",
+  "v": 6
+ },
  "213|Parker-Hannifin": {
   "careers_url": "",
   "config": {
@@ -4165,6 +5596,118 @@
   "reason": "found by trying likely job-system addresses",
   "v": 5
  },
+ "2140|Cavco Industries": {
+  "careers_url": "https://careers.cavco.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2141|Enovis": {
+  "careers_url": "https://enovis.com/careers",
+  "config": {
+   "host": "https://enovis.wd5.myworkdayjobs.com",
+   "site": "enovis",
+   "tenant": "enovis",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2142|WillScot Holdings": {
+  "careers_url": "https://careers.willscot.com/",
+  "config": {
+   "host": "https://careers.willscot.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2143|Green Dot": {
+  "careers_url": "https://www.greendot.com/working-here",
+  "config": {
+   "host": "https://greendotcorp.wd1.myworkdayjobs.com",
+   "site": "gdc",
+   "tenant": "greendotcorp",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2144|Concentra Group Holdings Parent": {
+  "careers_url": "https://www.concentra.com/careers/",
+  "config": {
+   "host": "https://www.concentra.com",
+   "type": "jibe"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2145|Affiliated Managers Group": {
+  "careers_url": "https://www.amg.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2146|RadNet": {
+  "careers_url": "https://careers.radnet.com/careers-home",
+  "config": {
+   "host": "https://careers-radnet.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2147|Graco": {
+  "careers_url": "https://www.graco.com/us/en/careers.html",
+  "config": {
+   "host": "https://graco.wd501.myworkdayjobs.com",
+   "site": "Graco_Careers",
+   "tenant": "graco",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2148|AMC Global Media": {
+  "careers_url": "https://www.amcglobalmedia.com/careers/",
+  "config": {
+   "host": "https://amcn.wd5.myworkdayjobs.com",
+   "site": "amcnetworks",
+   "tenant": "amcn",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2149|Edgewell Personal Care": {
+  "careers_url": "https://careers.edgewell.com/",
+  "config": {
+   "host": "https://careers.edgewell.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
  "214|Kimberly-Clark": {
   "careers_url": "https://careers.kimberly-clark.com/",
   "config": {
@@ -4175,6 +5718,109 @@
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 4
+ },
+ "2150|Real REMAX Group": {
+  "careers_url": "",
+  "config": {
+   "company": "realremaxgroup",
+   "type": "ashby"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2151|ExlService Holdings": {
+  "careers_url": "https://www.exlservice.com/careers",
+  "config": {
+   "host": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site_number": "CX_2",
+   "site_path": "CX_2",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2152|TXNM Energy": {
+  "careers_url": "https://jobs.txnmenergy.com/psc/pnmjobs/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2153|Alight": {
+  "careers_url": "https://careers.alight.com/us/en",
+  "config": {
+   "host": "https://careers.alight.com",
+   "lang_path": "/us/en",
+   "ref_num": "ALIGUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2154|USA TODAY Co.": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.usatodayco.com: ConnectionError; https://jobs.usatodayco.com: ConnectionError; https://www.usatodayco.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2155|New Jersey Resources": {
+  "careers_url": "https://www.njresources.com/about/careers/index.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2156|Moderna": {
+  "careers_url": "https://www.modernatx.com/",
+  "config": {
+   "host": "https://modernatx.wd1.myworkdayjobs.com",
+   "site": "M_tx",
+   "tenant": "modernatx",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2157|Mid-America Apartment Communities": {
+  "careers_url": "https://careers.maac.com/us/en",
+  "config": {
+   "host": "https://careers.maac.com",
+   "lang_path": "/us/en",
+   "ref_num": "MACMUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2158|Franklin Electric Co.": {
+  "careers_url": "https://franklin-electric.pinpointhq.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2159|Tradeweb Markets": {
+  "careers_url": "https://www.tradeweb.com/who-we-are/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
  },
  "215|General Mills": {
   "careers_url": "https://www.careers.generalmills.com/",
@@ -4188,6 +5834,97 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2160|The Wendy's": {
+  "careers_url": "https://wendys-careers.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2161|MarineMax": {
+  "careers_url": "https://www.marinemax.com/pages/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2162|Ultra Clean Holdings": {
+  "careers_url": "https://www.uct.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2163|Kimco Realty": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.kimcorealty.com: ConnectionError; https://jobs.kimcorealty.com: ConnectionError; https://www.kimcorealty.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2164|Ralliant": {
+  "careers_url": "https://ralliant.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2165|Alliance Resource Partners": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.arlp.com: ConnectionError; https://jobs.arlp.com: ConnectionError; https://www.arlp.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2166|Valhi": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.valhi.net: ConnectionError; https://jobs.valhi.net: ConnectionError; https://www.valhi.net/careers: ReadTimeout)",
+  "v": 6
+ },
+ "2167|ICU Medical": {
+  "careers_url": "https://www.icumed.com/about-us/careers/",
+  "config": {
+   "host": "https://eduu.fa.us2.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "CX_1",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2168|Dorman Products": {
+  "careers_url": "https://jobs.dormanproducts.com/",
+  "config": {
+   "host": "https://jobs.dormanproducts.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2169|Minerals Technologies": {
+  "careers_url": "https://www.mineralstech.com/careers",
+  "config": {
+   "host": "https://china-careers-mineralstech.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
  "216|Edison International": {
   "browser": true,
   "careers_url": "https://www.edisoncareers.com/",
@@ -4195,6 +5932,104 @@
   "date": "2026-10-13",
   "failed": false,
   "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2170|Paycom Software": {
+  "careers_url": "https://www.paycom.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2171|CNX Resources": {
+  "careers_url": "https://www.cnx.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2172|DXP Enterprises": {
+  "careers_url": "https://www.dxpe.com/404-2/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2173|Valaris": {
+  "careers_url": "https://efqq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1008",
+  "config": {
+   "host": "https://efqq.fa.us6.oraclecloud.com",
+   "site_number": "CX_1008",
+   "site_path": "CX_1008",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2174|Enviri": {
+  "careers_url": "https://careers.enviri.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2175|McGraw Hill": {
+  "careers_url": "https://careers.mheducation.com/",
+  "config": {
+   "host": "https://careers-mheducation.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2176|Piper Sandler Companies": {
+  "careers_url": "https://www.pipersandler.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2177|Deluxe": {
+  "careers_url": "https://jobs.deluxe.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2178|La-Z-Boy": {
+  "careers_url": "https://careers.la-z-boy.com/",
+  "config": {
+   "host": "https://lazboy.wd1.myworkdayjobs.com",
+   "site": "LZBCareers",
+   "tenant": "lazboy",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2179|Materion": {
+  "careers_url": "https://www.materion.com/careers",
+  "config": {
+   "host": "https://materion.wd5.myworkdayjobs.com",
+   "site": "Materion",
+   "tenant": "materion",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
   "v": 6
  },
  "217|AutoZone": {
@@ -4209,6 +6044,102 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2180|Evolent Health": {
+  "careers_url": "https://www.evolent.com/careers",
+  "config": {
+   "host": "https://evolent.wd1.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "evolent",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2181|E.W. Scripps": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.scripps.com: ConnectionError; https://jobs.scripps.com: ConnectionError; https://www.scripps.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2182|Beazer Homes USA": {
+  "careers_url": "https://careers.beazer.com/careershome",
+  "config": {
+   "host": "https://careers-beazer.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2183|Dave & Buster's Entertainment": {
+  "careers_url": "https://www.daveandbusters.com/us/en/careers",
+  "config": {
+   "host": "https://daveandbusters.wd1.myworkdayjobs.com",
+   "site": "Dave_and_Busters_Careers",
+   "tenant": "daveandbusters",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2184|OPENLANE": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.openlane.com: ConnectionError; https://jobs.openlane.com: ConnectionError; https://www.openlane.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2185|Alpha Metallurgical Resources": {
+  "careers_url": "https://www.alphametresources.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2186|TIC Solutions": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.ticsolutions.com: ConnectionError; https://jobs.ticsolutions.com: ConnectionError; https://www.ticsolutions.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2187|Distribution Solutions Group": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.distributionsolutionsgroup.com: ConnectionError; https://jobs.distributionsolutionsgroup.com: ConnectionError; https://www.distributionsolutionsgroup.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2188|GATX": {
+  "careers_url": "https://www.gatx.com/",
+  "config": {
+   "host": "https://careers-gatx.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2189|Cirrus Logic": {
+  "careers_url": "https://www.cirrus.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
  "218|Ameriprise Financial": {
   "careers_url": "https://www.ameriprise.com/careers",
   "config": {
@@ -4220,6 +6151,105 @@
   "date": "2026-10-02",
   "failed": false,
   "reason": "found on careers page"
+ },
+ "2190|Trinity Industries": {
+  "careers_url": "https://www.trin.net/overview/default.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2191|TTEC Holdings": {
+  "careers_url": "",
+  "config": {
+   "company": "ttec",
+   "type": "smartrecruiters"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2192|Advanced Energy Industries": {
+  "careers_url": "https://www.advancedenergy.com/en-us/about/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2193|Custom Truck One Source": {
+  "careers_url": "https://online.adp.com/olp/olplanding.html?APPID=WFNPORTAL",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2194|National Vision Holdings": {
+  "careers_url": "https://www.nationalvision.com/careers/",
+  "config": {
+   "company": "NationalVision1",
+   "type": "smartrecruiters"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2195|Unity Software": {
+  "careers_url": "https://unity.com/careers",
+  "config": {
+   "host": "https://unitytech.wd1.myworkdayjobs.com",
+   "site": "Unity",
+   "tenant": "unitytech",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2196|Ameresco": {
+  "careers_url": "",
+  "config": {
+   "host": "https://ameresco.wd5.myworkdayjobs.com",
+   "site": "ameresco",
+   "tenant": "ameresco",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2197|Northern Oil and Gas": {
+  "careers_url": "https://www.noginc.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2198|StepStone Group": {
+  "careers_url": "https://www.stepstonegroup.com/",
+  "config": {
+   "token": "stepstone",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2199|Red Rock Resorts": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.redrockresorts.com: ConnectionError; https://jobs.redrockresorts.com: ConnectionError; https://www.redrockresorts.com/careers: HTTPError)",
+  "v": 6
  },
  "219|Intuit": {
   "careers_url": "https://jobs.intuit.com/",
@@ -4234,6 +6264,110 @@
   "reason": "found 1 click in",
   "v": 2
  },
+ "2200|AeroVironment": {
+  "careers_url": "https://www.avinc.com/careers/",
+  "config": {
+   "host": "https://avav.wd1.myworkdayjobs.com",
+   "site": "AVAV",
+   "tenant": "avav",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2201|Kinsale Capital Group": {
+  "careers_url": "https://www.kinsalecapitalgroup.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2202|Mativ Holdings": {
+  "careers_url": "https://careers.mativ.com/",
+  "config": {
+   "host": "https://careers.mativ.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2203|Essex Property Trust": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.essexapartmenthomes.com: ConnectionError; https://jobs.essexapartmenthomes.com: ConnectionError; https://www.essexapartmenthomes.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2204|Talos Energy": {
+  "careers_url": "https://www.talosenergy.com/careers/overview/default.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2205|Hexcel": {
+  "careers_url": "https://www.hexcel.com/careers/",
+  "config": {
+   "host": "https://hexcel.wd5.myworkdayjobs.com",
+   "site": "HexcelCareers",
+   "tenant": "hexcel",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2206|Quaker Chemical": {
+  "careers_url": "https://careers.quakerhoughton.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2207|Republic Airways Holdings": {
+  "careers_url": "https://careers.rjet.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2208|RLI": {
+  "careers_url": "https://careers.rlicorp.com/",
+  "config": {
+   "host": "https://wd1.myworkdaysite.com",
+   "public_base": "https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers",
+   "site": "RLI_Corp_Careers",
+   "tenant": "rlicorp",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2209|Sarepta Therapeutics": {
+  "careers_url": "https://www.sarepta.com/",
+  "config": {
+   "host": "https://sarepta.wd5.myworkdayjobs.com",
+   "site": "sarepta_external",
+   "tenant": "sarepta",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
  "220|Cleveland-Cliffs": {
   "browser": true,
   "careers_url": "https://careers.clevelandcliffs.com/",
@@ -4241,6 +6375,111 @@
   "date": "2026-10-13",
   "failed": false,
   "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2210|Green Brick Partners": {
+  "careers_url": "https://greenbrickpartners.com/careers/",
+  "config": {
+   "host": "https://careers-greenbrickpartners.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2211|Papa John's International": {
+  "careers_url": "https://jobs.papajohns.com/",
+  "config": {
+   "host": "https://papajohns.wd1.myworkdayjobs.com",
+   "site": "papajohnscareers",
+   "tenant": "papajohns",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2212|Valvoline": {
+  "careers_url": "https://jobs.valvoline.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2213|Taboola.com": {
+  "careers_url": "https://www.taboola.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2214|Casella Waste Systems": {
+  "careers_url": "https://www.casella.com/careers/",
+  "config": {
+   "host": "https://careers-casella.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2215|RBC Bearings": {
+  "careers_url": "https://www.rbcbearings.com/404",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2216|Covista": {
+  "careers_url": "https://careers.covista.com/",
+  "config": {
+   "company": "covista",
+   "type": "smartrecruiters"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2217|Wolverine World Wide": {
+  "careers_url": "https://careers.wolverineworldwide.com/",
+  "config": {
+   "host": "https://wwwinc.wd1.myworkdayjobs.com",
+   "site": "WWW",
+   "tenant": "wwwinc",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2218|Pediatrix Medical Group": {
+  "careers_url": "https://www.joinpediatrix.com/",
+  "config": {
+   "host": "https://mednax.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2219|MSA Safety": {
+  "careers_url": "https://careers.msasafety.com/",
+  "config": {
+   "host": "https://careers-msasafety.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
   "v": 6
  },
  "221|Global Partners": {
@@ -4255,6 +6494,115 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2220|Unisys": {
+  "careers_url": "https://www.unisys.com/careers/",
+  "config": {
+   "host": "https://unisys.wd5.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "unisys",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2221|Diversified Energy": {
+  "careers_url": "https://careers.div.energy/careers-home",
+  "config": {
+   "host": "https://careers.div.energy",
+   "type": "jibe"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2222|Kronos Worldwide": {
+  "careers_url": "https://jobs.kronosww.com/",
+  "config": {
+   "host": "https://jobs.kronosww.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2223|YETI Holdings": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.yeti.com: ConnectionError; https://jobs.yeti.com: ConnectionError; https://www.yeti.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2224|Federated Hermes": {
+  "careers_url": "https://careers.federatedhermes.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2225|Viper Energy": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.viperenergy.com: ConnectionError; https://jobs.viperenergy.com: ConnectionError; https://www.viperenergy.com/careers: ReadTimeout)",
+  "v": 6
+ },
+ "2226|OUTFRONT Media": {
+  "careers_url": "https://www.outfront.com/careers",
+  "config": {
+   "host": "https://outfrontmedia.wd1.myworkdayjobs.com",
+   "site": "outfrontmedia",
+   "tenant": "outfrontmedia",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2227|AAON": {
+  "careers_url": "https://www.aaon.com/careers",
+  "config": {
+   "host": "https://aaon.wd108.myworkdayjobs.com",
+   "site": "AAON",
+   "tenant": "aaon",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2228|Driven Brands Holdings": {
+  "careers_url": "https://careers.drivenbrands.com/us/en",
+  "config": {
+   "host": "https://careers.drivenbrands.com",
+   "lang_path": "/us/en",
+   "ref_num": "DBJDBNUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2229|The Marzetti": {
+  "careers_url": "https://careers.marzetticompany.com/careers-home/",
+  "config": {
+   "host": "https://careers-marzetti.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
  "222|Aramark": {
   "careers_url": "https://careers.aramark.com/",
   "config": {
@@ -4265,6 +6613,111 @@
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 4
+ },
+ "2230|Boston Beer Company": {
+  "careers_url": "https://hcrb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
+  "config": {
+   "host": "https://hcrb.fa.us2.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "CX",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2231|Avista": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.avistacorp.com: ConnectionError; https://jobs.avistacorp.com: ConnectionError; https://www.avistacorp.com/careers: ReadTimeout)",
+  "v": 6
+ },
+ "2232|Star Group": {
+  "careers_url": "https://www.stargrouplp.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2233|Encore Capital Group": {
+  "careers_url": "https://careers.encorecapital.com/en",
+  "config": {
+   "host": "https://encore.wd1.myworkdayjobs.com",
+   "site": "externalnew",
+   "tenant": "encore",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2234|Atmus Filtration Technologies": {
+  "careers_url": "https://www.atmus.com/careers",
+  "config": {
+   "host": "https://fa-ewfi-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "CX_1",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2235|SunCoke Energy": {
+  "careers_url": "https://www.suncoke.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2236|Koppers Holdings": {
+  "careers_url": "https://www.koppers.com/careers",
+  "config": {
+   "host": "https://koppers.wd5.myworkdayjobs.com",
+   "site": "Koppers",
+   "tenant": "koppers",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2237|Kinetik Holdings": {
+  "careers_url": "https://www.kinetik.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2238|PJT Partners": {
+  "careers_url": "https://www.pjtpartners.com/careers",
+  "config": {
+   "host": "https://pjtpartners.wd1.myworkdayjobs.com",
+   "site": "Careers",
+   "tenant": "pjtpartners",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2239|Comstock Resources": {
+  "careers_url": "https://comstockresources.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
  },
  "223|Corebridge Financial": {
   "careers_url": "https://www.corebridgefinancial.com/careers",
@@ -4278,6 +6731,111 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2240|Dutch Bros": {
+  "careers_url": "https://careers.dutchbros.com/us/en",
+  "config": {
+   "host": "https://careers.dutchbros.com",
+   "lang_path": "/us/en",
+   "ref_num": "DUTDBCUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2241|Vornado Realty Trust": {
+  "careers_url": "https://www.vno.com/careers/overview",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2242|American Homes 4 Rent": {
+  "careers_url": "https://www.amh.com/careers",
+  "config": {
+   "host": "https://ejpe.fa.us6.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "CX_1",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2243|Titan International": {
+  "careers_url": "https://www.titan-intl.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2244|Pitney Bowes": {
+  "careers_url": "https://www.pitneybowes.com/us",
+  "config": {
+   "host": "https://pitneybowes.wd1.myworkdayjobs.com",
+   "site": "PBCareers",
+   "tenant": "pitneybowes",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2245|Healthcare Services Group": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.hcsgcorp.com: ConnectionError; https://jobs.hcsgcorp.com: ConnectionError; https://www.hcsgcorp.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2246|Quanex Building Products": {
+  "careers_url": "https://careers.quanex.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2247|Commerce Bancshares": {
+  "careers_url": "https://careers.commercebank.com/us/en",
+  "config": {
+   "host": "https://careers.commercebank.com",
+   "lang_path": "/us/en",
+   "ref_num": "COBAUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2248|Integer Holdings": {
+  "careers_url": "https://www.integer.net/careers/",
+  "config": {
+   "host": "https://integer.wd1.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "integer",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2249|Innospec": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.innospec.com: ConnectionError; https://jobs.innospec.com: ConnectionError; https://www.innospec.com/careers: HTTPError)",
+  "v": 6
+ },
  "224|Loews": {
   "careers_url": "https://www.loews.com/careers/",
   "config": {
@@ -4289,6 +6847,99 @@
   "date": "2026-10-02",
   "failed": false,
   "reason": "found on careers page"
+ },
+ "2250|Ashland": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.ashland.com: ConnectionError; https://jobs.ashland.com: ConnectionError; https://www.ashland.com/careers: SSLError)",
+  "v": 6
+ },
+ "2251|Standard Motor Products": {
+  "careers_url": "https://careers.smpcorp.com/en",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2252|Genesis Energy": {
+  "careers_url": "https://www.genesisenergy.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2253|MDU Resources Group": {
+  "careers_url": "https://www.mdu.com/careers/open-positions/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2254|Tripadvisor": {
+  "careers_url": "https://careers.tripadvisor.com/",
+  "config": {
+   "token": "tripadvisor",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2255|Laureate Education": {
+  "careers_url": "https://www.laureate.net/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2256|Green Plains": {
+  "careers_url": "https://careers.gpreinc.com/us/en",
+  "config": {
+   "host": "https://careers.gpreinc.com",
+   "lang_path": "/us/en",
+   "ref_num": "GPINUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2257|Helen of Troy": {
+  "careers_url": "https://careers.helenoftroy.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2258|ICF International": {
+  "careers_url": "https://careers.icf.com/us/en",
+  "config": {
+   "host": "https://careers.icf.com",
+   "lang_path": "/us/en",
+   "ref_num": "IIIIIIUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2259|W. P. Carey": {
+  "careers_url": "https://www.wpcarey.com/about-us/working-at-wpc",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
  },
  "225|Lam Research": {
   "careers_url": "https://careers.lamresearch.com/careers",
@@ -4302,6 +6953,101 @@
   "reason": "found on careers page",
   "v": 2
  },
+ "2260|ACI Worldwide": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.aciworldwide.com: HTTPError; https://jobs.aciworldwide.com: ConnectionError; https://www.aciworldwide.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2261|Alta Equipment Group": {
+  "careers_url": "https://altg.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2262|Mobility Global": {
+  "careers_url": "https://www.careers.mobilityglobal.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2263|OneWater Marine": {
+  "careers_url": "https://www.onewatermarine.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2264|Remitly Global": {
+  "careers_url": "https://careers.remitly.com/",
+  "config": {
+   "host": "https://remitly.wd5.myworkdayjobs.com",
+   "site": "Remitly_Careers",
+   "tenant": "remitly",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2265|Crane NXT": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.cranenxt.com: ConnectionError; https://jobs.cranenxt.com: ConnectionError; https://www.cranenxt.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2266|IDACORP": {
+  "careers_url": "https://www.idacorpinc.com/home/default.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2267|RPC": {
+  "careers_url": "https://www.rpc.net/careers/",
+  "config": {
+   "host": "https://rpcinc.wd1.myworkdayjobs.com",
+   "site": "RPC",
+   "tenant": "rpcinc",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2268|ProFrac Holding": {
+  "careers_url": "https://www.pfholdingscorp.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2269|Zurn Elkay Water Solutions": {
+  "careers_url": "https://zurnelkay.com/careers",
+  "config": {
+   "host": "https://elkay.wd1.myworkdayjobs.com",
+   "site": "Elkay_External",
+   "tenant": "elkay",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
  "226|Goodyear Tire & Rubber": {
   "careers_url": "https://corporate.goodyear.com/us/en/company/working-at-goodyear.html",
   "config": {
@@ -4314,6 +7060,106 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2270|OSI Systems": {
+  "careers_url": "https://www.osi-systems.jobs/careers-home/",
+  "config": {
+   "host": "https://apply-jobs-osi-systems.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2271|Alliance Laundry Holdings": {
+  "careers_url": "https://alliancelaundry.com/careers-at-alliance/",
+  "config": {
+   "host": "https://uscareeropenings-alliancelaundry.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2272|Huron Consulting Group": {
+  "careers_url": "https://www.huronconsultinggroup.com/en/careers",
+  "config": {
+   "host": "https://huron.wd1.myworkdayjobs.com",
+   "site": "huroncareers",
+   "tenant": "huron",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2273|B&G Foods": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.bgfoods.com: ConnectTimeout; https://jobs.bgfoods.com: ConnectTimeout; https://www.bgfoods.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2274|Arxis": {
+  "careers_url": "https://www.arxis.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2275|Seneca Foods": {
+  "careers_url": "https://careers.senecafoods.com/",
+  "config": {
+   "host": "https://careers.senecafoods.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2276|UDR": {
+  "careers_url": "https://www.udr.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2277|e.l.f. Beauty": {
+  "careers_url": "https://www.elfbeauty.com/work-with-us",
+  "config": {
+   "company": "elfbeauty",
+   "type": "lever"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2278|Freedom Holding": {
+  "careers_url": "https://www.freedomholdingcorp.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2279|AZZ": {
+  "careers_url": "https://www.azz.com/careers/",
+  "config": {
+   "company": "PrecoatMetals",
+   "type": "smartrecruiters"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
  "227|Lincoln Financial": {
   "careers_url": "https://jobs.lincolnfinancial.com/",
   "config": {
@@ -4324,6 +7170,104 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2280|Horace Mann Educators": {
+  "careers_url": "https://www.horacemann.com/about-us/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2281|F.N.B.": {
+  "careers_url": "https://www.fnb-online.com/",
+  "config": {
+   "host": "https://fnbcorp.wd501.myworkdayjobs.com",
+   "site": "FNBCORP",
+   "tenant": "fnbcorp",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2282|Hecla Mining": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.hecla.com: ConnectionError; https://jobs.hecla.com: ConnectionError; https://www.hecla.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2283|Savers Value Village": {
+  "careers_url": "https://www.savers.com/about/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2284|Southwest Gas Holdings": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.swgasholdings.com: ConnectionError; https://jobs.swgasholdings.com: ConnectionError; https://www.swgasholdings.com/careers: ReadTimeout)",
+  "v": 6
+ },
+ "2285|Baldwin Insurance Group": {
+  "careers_url": "https://baldwin.com/careers/",
+  "config": {
+   "host": "https://baldwin.wd1.myworkdayjobs.com",
+   "site": "Baldwin",
+   "tenant": "baldwin",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2286|Pegasystems": {
+  "careers_url": "https://www.pega.com/about/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2287|Skyward Specialty Insurance Group": {
+  "careers_url": "https://skywardinsurance.com/about/careers/",
+  "config": {
+   "host": "https://skywardinsurance.wd12.myworkdayjobs.com",
+   "site": "SKY",
+   "tenant": "skywardinsurance",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2288|Immersion": {
+  "careers_url": "https://www.immersion.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2289|Penguin Solutions": {
+  "careers_url": "https://careers.penguinsolutions.com/",
+  "config": {
+   "host": "https://careers.penguinsolutions.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
  "228|Steel Dynamics": {
   "careers_url": "https://www.steeldynamics.com/careersnew/",
   "config": {
@@ -4332,6 +7276,105 @@
   },
   "date": "2026-10-13",
   "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2290|Katapult Holdings": {
+  "careers_url": "https://ir.katapultholdings.com/overview/default.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2291|Forestar Group": {
+  "careers_url": "https://www.forestar.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2292|Barnes & Noble Education": {
+  "careers_url": "https://www.bned.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2293|Oppenheimer Holdings": {
+  "careers_url": "https://www.oppenheimer.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2294|VeriSign": {
+  "careers_url": "https://www.verisign.com/careers",
+  "config": {
+   "token": "verisign",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2295|Sensient Technologies": {
+  "careers_url": "https://careers.sensient.com/en",
+  "config": {
+   "host": "https://eour.fa.us2.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "CX",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2296|Armstrong World Industries": {
+  "careers_url": "https://jobs.armstrong.com/",
+  "config": {
+   "host": "https://jobs.armstrong.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2297|Enova International": {
+  "careers_url": "https://www.enova.com/careers/",
+  "config": {
+   "token": "enova",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2298|NorthWestern Energy Group": {
+  "careers_url": "https://www.northwesternenergy.com/about-us/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2299|TrueBlue": {
+  "careers_url": "https://www.trueblue.com/careers/",
+  "config": {
+   "host": "https://ehnn.fa.us2.oraclecloud.com",
+   "site_number": "CX_3001",
+   "site_path": "CX_3001",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
   "reason": "found on careers page",
   "v": 6
  },
@@ -4359,6 +7402,116 @@
   "reason": "found by trying likely job-system addresses",
   "v": 2
  },
+ "2300|Teradata": {
+  "careers_url": "https://careers.teradata.com/jobs",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2301|Regency Centers": {
+  "careers_url": "https://www.regencycenters.com/regency/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2302|LGI Homes": {
+  "careers_url": "https://www.lgihomes.com/",
+  "config": {
+   "host": "https://lgi.wd5.myworkdayjobs.com",
+   "site": "Lgi_Careers",
+   "tenant": "lgi",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2303|Warrior Met Coal": {
+  "careers_url": "https://warriormetcoal.com/careers/",
+  "config": {
+   "host": "https://coal.wd1.myworkdayjobs.com",
+   "site": "Warrior_Met_Coal",
+   "tenant": "coal",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2304|Clear Channel Outdoor Holdings": {
+  "careers_url": "https://clearchanneloutdoor.com/careers/",
+  "config": {
+   "host": "https://clearchanneloutdoor.wd5.myworkdayjobs.com",
+   "site": "CCO",
+   "tenant": "clearchanneloutdoor",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2305|John Wiley & Sons": {
+  "careers_url": "https://www.wiley.com/en-us",
+  "config": {
+   "host": "https://wiley.wd1.myworkdayjobs.com",
+   "site": "Wiley_Careers",
+   "tenant": "wiley",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2306|Halozyme Therapeutics": {
+  "careers_url": "https://halozyme.com/careers/",
+  "config": {
+   "host": "https://halozyme.wd115.myworkdayjobs.com",
+   "site": "halozymecareers",
+   "tenant": "halozyme",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2307|First Advantage": {
+  "careers_url": "",
+  "config": {
+   "host": "https://firstadvantage.wd5.myworkdayjobs.com",
+   "site": "firstadvantage",
+   "tenant": "firstadvantage",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2308|Alamo Group": {
+  "careers_url": "https://www.alamo-group.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2309|Brady": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.bradyid.com: ConnectionError; https://jobs.bradyid.com: ConnectionError; https://www.bradyid.com/careers: HTTPError)",
+  "v": 6
+ },
  "230|Asbury Automotive Group": {
   "careers_url": "",
   "config": {
@@ -4370,6 +7523,102 @@
   "reason": "found by trying likely job-system addresses",
   "v": 4
  },
+ "2310|Gaming and Leisure Properties": {
+  "careers_url": "https://www.glpropinc.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2311|Park-Ohio Holdings": {
+  "careers_url": "https://pkoh.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2312|Radian Group": {
+  "careers_url": "https://careers.radian.com/us/en",
+  "config": {
+   "host": "https://compass.wd501.myworkdayjobs.com",
+   "site": "Radian_External_Career_Site",
+   "tenant": "compass",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2313|Integra LifeSciences Holdings": {
+  "careers_url": "https://www.integralife.com/careers",
+  "config": {
+   "host": "https://integralife.wd1.myworkdayjobs.com",
+   "site": "Careers",
+   "tenant": "integralife",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2314|United Parks & Resorts": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.unitedparks.com: ConnectionError; https://jobs.unitedparks.com: ConnectionError; https://www.unitedparks.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2315|Diodes": {
+  "careers_url": "https://careers.diodes.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2316|Octave Intelligence": {
+  "careers_url": "https://careers.octave.com/",
+  "config": {
+   "host": "https://careers.octave.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2317|National Energy Services Reunited": {
+  "careers_url": "https://www.nesr.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2318|SelectQuote": {
+  "careers_url": "https://careers.selectquote.com/career-home/",
+  "config": {
+   "host": "https://careers-selectquoteinc.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2319|Hess Midstream": {
+  "careers_url": "https://hessmidstream.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
  "231|ManpowerGroup": {
   "browser": true,
   "careers_url": "https://www.manpowergroup.com/careers",
@@ -4377,6 +7626,112 @@
   "date": "2026-10-13",
   "failed": false,
   "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2320|Blue Bird": {
+  "careers_url": "https://www.blue-bird.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2321|Hillman Solutions": {
+  "careers_url": "https://www.hillmangroup.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2322|Bentley Systems": {
+  "careers_url": "https://bentleysystems.wd5.myworkdayjobs.com/bentley",
+  "config": {
+   "host": "https://bentleysystems.wd5.myworkdayjobs.com",
+   "site": "bentley",
+   "tenant": "bentleysystems",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2323|LifeStance Health Group": {
+  "careers_url": "https://careers.lifestance.com/",
+  "config": {
+   "company": "lifestance",
+   "type": "lever"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2324|Kosmos Energy": {
+  "careers_url": "https://www.kosmosenergy.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2325|EZCORP": {
+  "careers_url": "",
+  "config": {
+   "host": "https://ezcorp.wd12.myworkdayjobs.com",
+   "site": "ezcorp",
+   "tenant": "ezcorp",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2326|Camden Property Trust": {
+  "careers_url": "https://www.camdenliving.com/",
+  "config": {
+   "host": "https://ehap.fa.us2.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "CX",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2327|Gentherm": {
+  "careers_url": "https://careers.gentherm.com/",
+  "config": {
+   "host": "https://careers.gentherm.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2328|Merit Medical Systems": {
+  "careers_url": "https://www.merit.com/careers/",
+  "config": {
+   "host": "https://merit.wd503.myworkdayjobs.com",
+   "site": "Merit",
+   "tenant": "merit",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2329|Clearway Energy": {
+  "careers_url": "https://www.clearwayenergy.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 6
  },
  "232|W.W. Grainger": {
@@ -4388,6 +7743,104 @@
   "date": "2026-10-02",
   "failed": false,
   "reason": "found on careers page"
+ },
+ "2330|Moelis &": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.moelis.com: ConnectionError; https://jobs.moelis.com: ConnectionError; https://www.moelis.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2331|Scholastic": {
+  "careers_url": "https://www.scholastic.com/aboutscholastic/careers/",
+  "config": {
+   "host": "https://scholastic.wd5.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "scholastic",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2332|ACCO Brands": {
+  "careers_url": "https://www.accobrands.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2333|Zeta Global Holdings": {
+  "careers_url": "https://www.zetaglobal.com/about/life-at-zeta/",
+  "config": {
+   "token": "zetaglobal",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2334|Equity LifeStyle Properties": {
+  "careers_url": "https://www.equitylifestyleproperties.com/",
+  "config": {
+   "host": "https://equitylifestyleproperties.wd5.myworkdayjobs.com",
+   "site": "ELS",
+   "tenant": "equitylifestyleproperties",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2335|Bristow Group": {
+  "careers_url": "https://www.bristowgroup.com/careers",
+  "config": {
+   "host": "https://bristow.wd1.myworkdayjobs.com",
+   "site": "Careers",
+   "tenant": "bristow",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2336|AdvanSix": {
+  "careers_url": "https://www.advansix.com/people-careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2337|National HealthCare": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.nhccare.com: ConnectionError; https://jobs.nhccare.com: ConnectionError; https://www.nhccare.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2338|Victory Capital Holdings": {
+  "careers_url": "https://www.vcm.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2339|Lantheus Holdings": {
+  "careers_url": "https://www.lantheus.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
  },
  "233|O'Reilly Automotive": {
   "careers_url": "https://careers.oreillyauto.com/us/en",
@@ -4401,6 +7854,102 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2340|Associated Banc-Corp": {
+  "careers_url": "https://www.associatedbank.com/",
+  "config": {
+   "host": "https://associatedbank.wd1.myworkdayjobs.com",
+   "site": "external_careers",
+   "tenant": "associatedbank",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2341|Astec Industries": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.astecindustries.com: ConnectionError; https://jobs.astecindustries.com: ConnectionError; https://www.astecindustries.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2342|Expro": {
+  "careers_url": "https://www.expro.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2343|Shake Shack": {
+  "careers_url": "https://careers.shakeshack.com/",
+  "config": {
+   "host": "https://shakeshack.wd5.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "shakeshack",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2344|Lucid Group": {
+  "careers_url": "https://lucidmotors.com:443/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2345|Rubrik": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.rubrik.com: ConnectionError; https://jobs.rubrik.com: ConnectionError; https://www.rubrik.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2346|Royal Gold": {
+  "careers_url": "https://www.royalgold.com/home/default.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2347|J&J Snack Foods": {
+  "careers_url": "https://www.jjsnack.com/careers/",
+  "config": {
+   "token": "icee",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2348|Kratos Defense & Security Solutions": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.kratosdefense.com: ConnectionError; https://jobs.kratosdefense.com: ConnectionError; https://www.kratosdefense.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2349|Trupanion": {
+  "careers_url": "https://www.trupanion.com/about/careers",
+  "config": {
+   "company": "Trupanion1",
+   "type": "smartrecruiters"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
  "234|Vistra": {
   "careers_url": "https://vistracorp.com/careers/",
   "config": {
@@ -4412,6 +7961,102 @@
   "date": "2026-10-02",
   "failed": false,
   "reason": "found on careers page"
+ },
+ "2350|Clearwater Paper": {
+  "careers_url": "https://www.clearwaterpaper.com/careers/default.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2351|Viavi Solutions": {
+  "careers_url": "https://www.viavisolutions.com/en-us/corporate/careers",
+  "config": {
+   "host": "https://viavisolutions.wd1.myworkdayjobs.com",
+   "site": "Careers",
+   "tenant": "viavisolutions",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2352|Phibro Animal Health": {
+  "careers_url": "https://jobs.pahc.com/",
+  "config": {
+   "host": "https://jobs.pahc.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2353|INNOVATE": {
+  "careers_url": "https://innovatecorp.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2354|Atlantic Union Bankshares": {
+  "careers_url": "https://www.atlanticunionbank.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2355|Penumbra": {
+  "careers_url": "",
+  "config": {
+   "company": "penumbrainc",
+   "type": "lever"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2356|Archrock": {
+  "careers_url": "https://www.archrock.com/careers/",
+  "config": {
+   "host": "https://edva.fa.us2.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "CX_1",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2357|1-800-FLOWERS.COM": {
+  "careers_url": "https://www.1800flowersinc.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2358|P3 Health Partners": {
+  "careers_url": "https://p3hp.org/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2359|Interparfums": {
+  "careers_url": "https://www.interparfumsinc.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
  },
  "235|Texas Instruments": {
   "careers_url": "https://careers.ti.com/en/sites/CX",
@@ -4427,6 +8072,104 @@
   "reason": "found on careers page",
   "v": 3
  },
+ "2360|Pebblebrook Hotel Trust": {
+  "careers_url": "https://pebblebrookhotels.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2361|Diversified Healthcare Trust": {
+  "careers_url": "https://www.dhcreit.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2362|Sonos": {
+  "careers_url": "https://sonos.wd1.myworkdayjobs.com/Sonos",
+  "config": {
+   "host": "https://sonos.wd1.myworkdayjobs.com",
+   "site": "Sonos",
+   "tenant": "sonos",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2363|Columbus McKinnon": {
+  "careers_url": "https://careers.cmco.com/",
+  "config": {
+   "host": "https://careers.cmco.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2364|Nelnet": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.nelnet.com: ConnectionError; https://jobs.nelnet.com: ConnectionError; https://www.nelnet.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2365|Magnolia Oil & Gas": {
+  "careers_url": "https://www.magnoliaoilgas.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2366|Mueller Water Products": {
+  "careers_url": "https://www.muellerwaterproducts.com/careers",
+  "config": {
+   "host": "https://muellerwaterproducts.wd5.myworkdayjobs.com",
+   "site": "Mueller",
+   "tenant": "muellerwaterproducts",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2367|Addus HomeCare": {
+  "careers_url": "https://addus.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2368|Seadrill": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.seadrill.com: SSLError; https://jobs.seadrill.com: ConnectionError; https://www.seadrill.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2369|Guidewire Software": {
+  "careers_url": "https://www.guidewire.com/about/careers",
+  "config": {
+   "host": "https://guidewire.wd5.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "guidewire",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
  "236|MGM Resorts International": {
   "careers_url": "https://careers.mgmresorts.com/",
   "config": {
@@ -4437,6 +8180,106 @@
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 4
+ },
+ "2370|United Fire Group": {
+  "careers_url": "https://www.ufginsurance.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2371|Excelerate Energy": {
+  "careers_url": "https://excelerateenergy.com/careers/",
+  "config": {
+   "host": "https://excelerateenergy.wd503.myworkdayjobs.com",
+   "site": "ExcelerateEnergy",
+   "tenant": "excelerateenergy",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2372|Oxford Industries": {
+  "careers_url": "https://www.oxfordinc.com/careers",
+  "config": {
+   "host": "https://oxford.wd5.myworkdayjobs.com",
+   "site": "Oxford",
+   "tenant": "oxford",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2373|Miami International Holdings": {
+  "careers_url": "https://www.miaxglobal.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2374|GigaCloud Technology": {
+  "careers_url": "https://www.gigacloudtech.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2375|Krispy Kreme": {
+  "careers_url": "https://www.krispykreme.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2376|Rayonier Advanced Materials": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.ryam.com: ConnectionError; https://jobs.ryam.com: ConnectionError; https://www.ryam.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2377|Fox Factory Holding": {
+  "careers_url": "https://ridefox.com/pages/careers",
+  "config": {
+   "host": "https://foxfactory.wd1.myworkdayjobs.com",
+   "site": "FOX",
+   "tenant": "foxfactory",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2378|Guardian Pharmacy Services": {
+  "careers_url": "https://guardianpharmacy.com/careers/",
+  "config": {
+   "host": "https://guardianpharmacy.wd5.myworkdayjobs.com",
+   "site": "Guardian_Pharmacy",
+   "tenant": "guardianpharmacy",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2379|Utz Brands": {
+  "careers_url": "https://www.utzsnacks.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
  },
  "237|Corteva": {
   "careers_url": "https://careers.corteva.com/",
@@ -4450,6 +8293,112 @@
   "reason": "found on careers page",
   "v": 3
  },
+ "2380|Corsair Gaming": {
+  "careers_url": "https://www.corsair.com/us/en/s/careers",
+  "config": {
+   "host": "https://edix.fa.us2.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "CX_1",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2381|Gibraltar Industries": {
+  "careers_url": "https://www.gibraltar1.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2382|Cable One": {
+  "careers_url": "https://www.cableone.biz/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2383|Interface": {
+  "careers_url": "https://www.interface.com/US/en-US/more-from-interface/careers.html",
+  "config": {
+   "host": "https://interface.wd1.myworkdayjobs.com",
+   "site": "interface",
+   "tenant": "interface",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2384|Ziff Davis": {
+  "careers_url": "https://www.ziffdavis.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2385|Global Industrial": {
+  "careers_url": "https://careers.globalindustrial.com/",
+  "config": {
+   "host": "https://careers.globalindustrial.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2386|Apogee Enterprises": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.apog.com: ConnectionError; https://jobs.apog.com: ConnectionError; https://www.apog.com/careers: ReadTimeout)",
+  "v": 6
+ },
+ "2387|BJ's Restaurants": {
+  "careers_url": "https://careers.bjsrestaurants.com/",
+  "config": {
+   "host": "https://bjsrestaurants.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2388|Tempus AI": {
+  "careers_url": "",
+  "config": {
+   "host": "https://tempus.wd5.myworkdayjobs.com",
+   "site": "Tempus_Careers",
+   "tenant": "tempus",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2389|Kimball Electronics": {
+  "careers_url": "https://www.kimballelectronics.com/page-not-found?initialRequestUrl=https%3a%2f%2fwww.kimballelectronics.com%2fcareers",
+  "config": {
+   "host": "https://kei.wd1.myworkdayjobs.com",
+   "site": "GlobalKimballCareers",
+   "tenant": "kei",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
  "238|Universal Health Services": {
   "careers_url": "https://jobs.uhs.com/careers/",
   "config": {
@@ -4460,6 +8409,109 @@
   "failed": false,
   "reason": "found on careers page",
   "v": 3
+ },
+ "2390|Select Water Solutions": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.selectwater.com: ConnectionError; https://jobs.selectwater.com: ConnectionError; https://www.selectwater.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2391|Jack in the Box": {
+  "careers_url": "https://www.jackinthebox.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2392|Wabash National": {
+  "careers_url": "https://myjobs.adp.com/wabashcareers/cx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2393|Worthington Enterprises": {
+  "careers_url": "https://www.worthingtonenterprises.com/careers",
+  "config": {
+   "host": "https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site_number": "CX_2001",
+   "site_path": "CX_2001",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2394|Forgent Power Solutions": {
+  "careers_url": "https://www.forgentpower.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2395|Wyndham Hotels & Resorts": {
+  "careers_url": "https://careers.wyndhamhotels.com/",
+  "config": {
+   "host": "https://careers.wyndhamhotels.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2396|Hagerty": {
+  "careers_url": "https://www.hagerty.com/about-us/careers",
+  "config": {
+   "host": "https://hagerty.wd5.myworkdayjobs.com",
+   "site": "hagerty",
+   "tenant": "hagerty",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2397|Hancock Whitney": {
+  "careers_url": "https://www.hancockwhitney.com/careers-home",
+  "config": {
+   "host": "https://hancockwhitney.wd5.myworkdayjobs.com",
+   "site": "Careers",
+   "tenant": "hancockwhitney",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2398|Arhaus": {
+  "careers_url": "https://www.arhaus.com/pages/careers#erid9649948",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2399|Brixmor Property Group": {
+  "careers_url": "https://www.brixmor.com/careers",
+  "config": {
+   "host": "https://brixmor.wd504.myworkdayjobs.com",
+   "site": "External_Career",
+   "tenant": "brixmor",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
  },
  "239|PulteGroup": {
   "careers_url": "https://pultegroupinc.com/careers/opportunities/default.aspx",
@@ -4473,6 +8525,109 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2400|Suburban Propane Partners": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.suburbanpropane.com: ConnectionError; https://jobs.suburbanpropane.com: HTTPError; https://www.suburbanpropane.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2401|Happen": {
+  "careers_url": "https://www.happen.com:443/company/careers",
+  "config": {
+   "host": "https://lendingclub.wd1.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "lendingclub",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2402|Kodiak Gas Services": {
+  "careers_url": "https://careers.kodiakgas.com/",
+  "config": {
+   "host": "https://kodiakgas.wd12.myworkdayjobs.com",
+   "site": "KodiakGasCareers",
+   "tenant": "kodiakgas",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2403|Simply Good Foods": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.thesimplygoodfoodscompany.com: ConnectionError; https://jobs.thesimplygoodfoodscompany.com: ConnectionError; https://www.thesimplygoodfoodscompany.com/careers: ReadTimeout)",
+  "v": 6
+ },
+ "2404|Prosperity Bancshares": {
+  "careers_url": "https://www.prosperitybankusa.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2405|Accel Entertainment": {
+  "careers_url": "https://www.accelentertainment.com/",
+  "config": {
+   "host": "https://accelentertainment.wd12.myworkdayjobs.com",
+   "site": "AccelEntertainment_Careers",
+   "tenant": "accelentertainment",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2406|Pagaya Technologies": {
+  "careers_url": "https://pagaya.com/careers",
+  "config": {
+   "token": "pagaya",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2407|Slide Insurance Holdings": {
+  "careers_url": "https://www.slideinsurance.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2408|RLJ Lodging Trust": {
+  "careers_url": "https://www.rljlodgingtrust.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2409|Axos Financial": {
+  "careers_url": "https://investors.axosfinancial.com/corporate-profile/default.aspx",
+  "config": {
+   "host": "https://axos.wd5.myworkdayjobs.com",
+   "site": "axos",
+   "tenant": "axos",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
  "240|Omnicom Group": {
   "careers_url": "https://www.omc.com/",
   "config": {
@@ -4483,6 +8638,107 @@
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 4
+ },
+ "2410|ITG": {
+  "careers_url": "https://www.itgcomm.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2411|Newegg Commerce": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.newegg.com: ConnectionError; https://jobs.newegg.com: ConnectionError; https://www.newegg.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2412|Nu Skin Enterprises": {
+  "careers_url": "https://careers.nuskin.com/content/nuskin/storefront-redirect.html",
+  "config": {
+   "host": "https://nuskin.wd5.myworkdayjobs.com",
+   "site": "nuskin",
+   "tenant": "nuskin",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2413|CAVA Group": {
+  "careers_url": "https://cava.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2414|CONMED": {
+  "careers_url": "https://careers.conmed.com/",
+  "config": {
+   "host": "https://careers.conmed.com",
+   "lang_path": "/us/en",
+   "ref_num": "CONMGLOBAL",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2415|WEBTOON Entertainment": {
+  "careers_url": "https://careers.webtoon.com/",
+  "config": {
+   "company": "wattpad",
+   "type": "lever"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2416|Rush Street Interactive": {
+  "careers_url": "https://www.rushstreetinteractive.com/careers",
+  "config": {
+   "token": "rushstreetinteractive",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2417|Cactus": {
+  "careers_url": "https://cactuswhd.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2418|HealthEquity": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.healthequity.com: ConnectionError; https://jobs.healthequity.com: ConnectionError; https://www.healthequity.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2419|Gulfport Energy": {
+  "careers_url": "https://www.gulfportenergy.com/careers",
+  "config": {
+   "host": "https://gulfportenergy.wd5.myworkdayjobs.com",
+   "site": "GPOR_Career_Site",
+   "tenant": "gulfportenergy",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
  },
  "241|Dick's Sporting Goods": {
   "careers_url": "https://www.dickssportinggoods.jobs",
@@ -4495,6 +8751,100 @@
   "date": "2026-10-02",
   "failed": false,
   "reason": "found on careers page"
+ },
+ "2420|Paymentus Holdings": {
+  "careers_url": "https://www.paymentus.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2421|VSE": {
+  "careers_url": "https://vsecorp.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2422|Sphere Entertainment": {
+  "careers_url": "https://www.sphereentertainmentco.com/careers/",
+  "config": {
+   "token": "sphereentertainment",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2423|Dolby Laboratories": {
+  "careers_url": "https://careers.dolby.com/",
+  "config": {
+   "host": "https://careers.dolby.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2424|Hain Celestial Group": {
+  "careers_url": "https://www.hain.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2425|Haemonetics": {
+  "careers_url": "https://www.haemonetics.com/careers",
+  "config": {
+   "host": "https://haemonetics.wd5.myworkdayjobs.com",
+   "site": "HAE",
+   "tenant": "haemonetics",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2426|Tidewater": {
+  "careers_url": "https://www.tdw.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2427|Kforce": {
+  "careers_url": "https://www.kforce.com/about/careers-at-kforce",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2428|Natural Grocers by Vitamin Cottage": {
+  "careers_url": "https://www.naturalgrocers.com/our-careers",
+  "config": {
+   "host": "https://careers-naturalgrocers.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2429|Mission Produce": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.missionproduce.com: ConnectionError; https://jobs.missionproduce.com: ConnectionError; https://www.missionproduce.com/careers: HTTPError)",
+  "v": 6
  },
  "242|Devon Energy": {
   "careers_url": "https://www.devonenergy.com/careers",
@@ -4509,6 +8859,102 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2430|Federal Realty Investment Trust": {
+  "careers_url": "https://www.federalrealty.com/about/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2431|Fulton Financial": {
+  "careers_url": "https://careers.fultonbank.com/",
+  "config": {
+   "host": "https://careers.fultonbank.com",
+   "type": "jibe"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2432|PRA Group": {
+  "careers_url": "",
+  "config": {
+   "host": "https://pra.wd1.myworkdayjobs.com",
+   "site": "Pra_Careers",
+   "tenant": "pra",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2433|Indivior Pharmaceuticals": {
+  "careers_url": "https://www.indivior.com/careers",
+  "config": {
+   "host": "https://indivior.wd3.myworkdayjobs.com",
+   "site": "indivior",
+   "tenant": "indivior",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2434|The Buckle": {
+  "careers_url": "https://corporate.buckle.com/careers/stores/default.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2435|Enphase Energy": {
+  "careers_url": "https://enphase.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2436|Lands' End": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.landsend.com: ConnectionError; https://jobs.landsend.com: ConnectionError; https://www.landsend.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2437|First Watch Restaurant Group": {
+  "careers_url": "https://careers.firstwatch.com/",
+  "config": {
+   "host": "https://jobs.firstwatch.com",
+   "type": "jibe"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2438|Otter Tail": {
+  "careers_url": "https://www.ottertail.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2439|FS KKR Capital": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.fskkrcapitalcorp.com: ConnectionError; https://jobs.fskkrcapitalcorp.com: ConnectionError; https://www.fskkrcapitalcorp.com/careers: HTTPError)",
+  "v": 6
+ },
  "243|Leidos": {
   "careers_url": "https://www.leidos.com/",
   "config": {
@@ -4522,6 +8968,101 @@
   "reason": "found by trying likely job-system addresses",
   "v": 2
  },
+ "2440|Antero Midstream": {
+  "careers_url": "https://www.anteromidstream.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2441|Progyny": {
+  "careers_url": "https://progyny.com/careers",
+  "config": {
+   "host": "https://progyny.wd5.myworkdayjobs.com",
+   "site": "progyny",
+   "tenant": "progyny",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2442|Revolve Group": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.revolve.com: ConnectionError; https://jobs.revolve.com: ConnectionError; https://www.revolve.com/careers: ReadTimeout)",
+  "v": 6
+ },
+ "2443|DT Midstream": {
+  "careers_url": "https://dtmidstream.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2444|Westrock Coffee": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.westrockcoffee.com: SSLError; https://jobs.westrockcoffee.com: SSLError; https://www.westrockcoffee.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2445|Blue Owl Technology Finance": {
+  "careers_url": "https://www.blueowltechnologyfinance.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2446|Credit Acceptance": {
+  "careers_url": "https://creditacceptance.wd5.myworkdayjobs.com/Credit_Acceptance",
+  "config": {
+   "host": "https://creditacceptance.wd5.myworkdayjobs.com",
+   "site": "Credit_Acceptance",
+   "tenant": "creditacceptance",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2447|Planet Fitness": {
+  "careers_url": "",
+  "config": {
+   "host": "https://planet.wd3.myworkdayjobs.com",
+   "site": "planet",
+   "tenant": "planet",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2448|Mach Natural Resources": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.machnr.com: ConnectionError; https://jobs.machnr.com: ConnectionError; https://www.machnr.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2449|IDT": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.idt.net: ConnectionError; https://jobs.idt.net: ConnectionError; https://www.idt.net/careers: HTTPError)",
+  "v": 6
+ },
  "244|Aflac": {
   "careers_url": "https://careers.aflac.com/",
   "config": {
@@ -4532,6 +9073,105 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2450|QuinStreet": {
+  "careers_url": "https://www.quinstreet.com/careers/",
+  "config": {
+   "token": "quinstreet",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2451|Northwest Natural Holding": {
+  "careers_url": "https://www.nwnaturalholdings.com/nw-natural-holdings/default.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2452|ESCO Technologies": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.escotechnologies.com: ConnectionError; https://jobs.escotechnologies.com: ConnectionError; https://www.escotechnologies.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2453|Aura Minerals": {
+  "careers_url": "https://www.auraminerals.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2454|Strategic Education": {
+  "careers_url": "https://www.strategiceducation.com/",
+  "config": {
+   "host": "https://strayer.wd1.myworkdayjobs.com",
+   "site": "SEI",
+   "tenant": "strayer",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 2 click in",
+  "v": 6
+ },
+ "2455|Safety Insurance Group": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.safetyinsurance.com: ConnectionError; https://jobs.safetyinsurance.com: ConnectionError; https://www.safetyinsurance.com/careers: ConnectTimeout)",
+  "v": 6
+ },
+ "2456|Madrigal Pharmaceuticals": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.madrigalpharma.com: ConnectionError; https://jobs.madrigalpharma.com: ConnectionError; https://www.madrigalpharma.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2457|Extreme Networks": {
+  "careers_url": "https://www.extremenetworks.com/about-extreme-networks/career",
+  "config": {
+   "company": "extremenetworks",
+   "type": "lever"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2458|Legend Biotech": {
+  "careers_url": "https://legendbiotech.com/careers/",
+  "config": {
+   "company": "legendbiotech",
+   "type": "smartrecruiters"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2459|Texas Capital Bancshares": {
+  "careers_url": "https://texascapitalbank.com/who-we-are/careers",
+  "config": {
+   "host": "https://texascapitalbank.wd12.myworkdayjobs.com",
+   "site": "Careers",
+   "tenant": "texascapitalbank",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
  "245|Targa Resources": {
   "browser": true,
   "careers_url": "",
@@ -4541,6 +9181,104 @@
   "reason": "browser: timed out",
   "v": 6
  },
+ "2460|Hilltop Holdings": {
+  "careers_url": "https://www.hilltop.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2461|LendingTree": {
+  "careers_url": "https://www.lendingtree.com/careers/",
+  "config": {
+   "token": "lendingtree",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2462|New Fortress Energy": {
+  "careers_url": "https://www.newfortressenergy.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2463|Barrett Business Services": {
+  "careers_url": "https://www.bbsi.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2464|Crawford &": {
+  "careers_url": "https://www.crawco.com/about/careers",
+  "config": {
+   "host": "https://fa-esau-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site_number": "CX_1001",
+   "site_path": "crawco-jobs",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2465|International Seaways": {
+  "careers_url": "https://www.intlseas.com/careers/opportunities/default.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2466|Omega Healthcare Investors": {
+  "careers_url": "https://www.omegahealthcare.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2467|loanDepot": {
+  "careers_url": "https://jobs.jobvite.com/loandepot",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2468|Enact Holdings": {
+  "careers_url": "https://info.enactmi.com/careers",
+  "config": {
+   "host": "https://gnw.wd1.myworkdayjobs.com",
+   "site": "Enact_MI",
+   "tenant": "gnw",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2469|HF Foods Group": {
+  "careers_url": "https://hffoodsgroup.com/careers/",
+  "config": {
+   "host": "https://hffoodsgroup.wd5.myworkdayjobs.com",
+   "site": "HFFoodsCareers",
+   "tenant": "hffoodsgroup",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
  "246|Murphy USA": {
   "browser": true,
   "careers_url": "https://myjobs.adp.com/murphyusa/cx",
@@ -4548,6 +9286,103 @@
   "date": "2026-10-13",
   "failed": false,
   "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2470|United Bankshares": {
+  "careers_url": "https://ubsi-inc.com/careers/opportunities/default.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2471|Artisan Partners Asset Management": {
+  "careers_url": "https://www.artisanpartners.com/content/artisanpartners/en_us/careers/our-people.html",
+  "config": {
+   "token": "artisanpartners",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2472|Omnicell": {
+  "careers_url": "https://careers.omnicell.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2473|Lucky Strike Entertainment": {
+  "careers_url": "https://careers.luckystrikeent.com/careers-home",
+  "config": {
+   "host": "https://sales-bowlerocorp.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2474|Covenant Logistics Group": {
+  "careers_url": "https://jobs.covenantlogistics.com/?rr_p=192",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2475|TaskUs": {
+  "careers_url": "https://jobs.taskus.com/",
+  "config": {
+   "host": "https://taskus.wd1.myworkdayjobs.com",
+   "site": "Careers",
+   "tenant": "taskus",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2476|MediaAlpha": {
+  "careers_url": "https://mediaalpha.com/careers/",
+  "config": {
+   "token": "mediaalpha",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2477|Enpro": {
+  "careers_url": "https://careers.enpro.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2478|Albany International": {
+  "careers_url": "https://www.albint.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2479|Metallus": {
+  "careers_url": "https://careers.metallus.com/",
+  "config": {
+   "host": "https://careers.metallus.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
   "v": 6
  },
  "247|LPL Financial": {
@@ -4562,6 +9397,115 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2480|Teads Holding": {
+  "careers_url": "https://www.teads.com/",
+  "config": {
+   "token": "teads1",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 2 click in",
+  "v": 6
+ },
+ "2481|Sportsman's Warehouse Holdings": {
+  "careers_url": "https://careers.sportsmans.com/career/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2482|Tennant": {
+  "careers_url": "https://jobs.tennantco.com/",
+  "config": {
+   "host": "https://jobs.tennantco.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2483|Sotera Health": {
+  "careers_url": "",
+  "config": {
+   "host": "https://soterahealth.wd501.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "soterahealth",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2484|Commvault Systems": {
+  "careers_url": "https://www.commvault.com/",
+  "config": {
+   "host": "https://commvault.wd1.myworkdayjobs.com",
+   "site": "commvault",
+   "tenant": "commvault",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2485|Bio-Techne": {
+  "careers_url": "",
+  "config": {
+   "host": "https://biotechne.wd5.myworkdayjobs.com",
+   "site": "biotechne",
+   "tenant": "biotechne",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2486|Trex Company": {
+  "careers_url": "https://careers.trex.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2487|Waystar Holding": {
+  "careers_url": "https://careers.waystar.com/",
+  "config": {
+   "host": "https://waystar.wd1.myworkdayjobs.com",
+   "site": "waystar",
+   "tenant": "waystar",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2488|XPLR Infrastructure": {
+  "careers_url": "https://www2.investisdigital.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2489|Astera Labs": {
+  "careers_url": "",
+  "config": {
+   "token": "asteralabs",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
  "248|EMCOR Group": {
   "careers_url": "https://emcorgroup.com/careers",
   "config": {
@@ -4571,6 +9515,107 @@
   "date": "2026-10-13",
   "failed": true,
   "reason": "found on careers page",
+  "v": 6
+ },
+ "2490|Delek Logistics Partners": {
+  "careers_url": "https://jobs.delekus.com/go/Logistics-Jobs/2562800/",
+  "config": {
+   "host": "https://jobs.delekus.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2491|Walker & Dunlop": {
+  "careers_url": "https://www.walkerdunlop.com/about/careers",
+  "config": {
+   "host": "https://walkerdunlop.wd1.myworkdayjobs.com",
+   "site": "WD",
+   "tenant": "walkerdunlop",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2492|Synaptics": {
+  "careers_url": "https://www.synaptics.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2493|MGIC Investment": {
+  "careers_url": "https://www.mgic.com/careers",
+  "config": {
+   "host": "https://mgic.wd5.myworkdayjobs.com",
+   "site": "MGIC",
+   "tenant": "mgic",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2494|Red Robin Gourmet Burgers": {
+  "careers_url": "https://www.redrobin.com/jobs-and-careers",
+  "config": {
+   "host": "https://redrobin.wd1.myworkdayjobs.com",
+   "site": "RedRobin_Careers",
+   "tenant": "redrobin",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2495|Ormat Technologies": {
+  "careers_url": "https://careers.ormat.com/",
+  "config": {
+   "host": "https://careers.ormat.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2496|Argan": {
+  "careers_url": "https://www.arganinc.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2497|Array Technologies": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.arraytechinc.com: ConnectionError; https://jobs.arraytechinc.com: ConnectionError; https://www.arraytechinc.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2498|Ameris Bancorp": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.amerisbank.com: ConnectionError; https://jobs.amerisbank.com: ConnectionError; https://www.amerisbank.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2499|Guardant Health": {
+  "careers_url": "https://www.guardanthealth.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 6
  },
  "249|Kinder Morgan": {
@@ -4596,6 +9641,106 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2500|National Beverage": {
+  "careers_url": "https://www.nationalbeverage.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2501|Freshpet": {
+  "careers_url": "https://jobs.freshpet.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2502|USA Compression Partners": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.usacompression.com: ConnectionError; https://jobs.usacompression.com: ConnectionError; https://www.usacompression.com/careers: SSLError)",
+  "v": 6
+ },
+ "2503|John B. Sanfilippo & Son": {
+  "careers_url": "https://jbssinc.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2504|Semtech": {
+  "careers_url": "https://www.semtech.com/careers",
+  "config": {
+   "host": "https://semtech.wd1.myworkdayjobs.com",
+   "site": "SemtechCareers",
+   "tenant": "semtech",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2505|CSW Industrials": {
+  "careers_url": "https://csw.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2506|Hayward Holdings": {
+  "careers_url": "",
+  "config": {
+   "host": "https://hayward.wd1.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "hayward",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2507|SailPoint": {
+  "careers_url": "https://www.sailpoint.com/company/careers",
+  "config": {
+   "host": "https://sailpoint.wd1.myworkdayjobs.com",
+   "site": "SailPoint",
+   "tenant": "sailpoint",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2508|MACOM Technology Solutions Holdings": {
+  "careers_url": "https://www.macom.com/about-macom/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2509|Ingevity": {
+  "careers_url": "https://www.ingevity.com/careers/",
+  "config": {
+   "host": "https://ingevity.wd1.myworkdayjobs.com",
+   "site": "Ingevity",
+   "tenant": "ingevity",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
  "250|Consolidated Edison": {
   "browser": true,
   "careers_url": "https://www.conedison.com/en-us/careers",
@@ -4603,6 +9748,127 @@
   "date": "2026-10-13",
   "failed": false,
   "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2510|ProPetro Holding": {
+  "careers_url": "https://www.propetroservices.com/careers/",
+  "config": {
+   "host": "https://propetroservices.wd5.myworkdayjobs.com",
+   "site": "ProPetro_Careers",
+   "tenant": "propetroservices",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2511|Powell Industries": {
+  "careers_url": "https://www.powellind.com/careers",
+  "config": {
+   "host": "https://ekcf.fa.us6.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "CX_1",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2512|Madison Square Garden Sports": {
+  "careers_url": "https://www.msgsports.com:443/jobs/",
+  "config": {
+   "token": "msgsports",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2513|Kadant": {
+  "careers_url": "https://careers.kadant.com/",
+  "config": {
+   "host": "https://careers.kadant.com",
+   "type": "jibe"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2514|Alliance Entertainment Holding": {
+  "careers_url": "https://www.aent.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2515|Blackbaud": {
+  "careers_url": "https://careers.blackbaud.com/us/en",
+  "config": {
+   "host": "https://careers.blackbaud.com",
+   "lang_path": "/us/en",
+   "ref_num": "BLBBUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2516|Healthcare Realty Trust": {
+  "careers_url": "",
+  "config": {
+   "host": "https://healthcarerealty.wd501.myworkdayjobs.com",
+   "site": "External_Career_Site",
+   "tenant": "healthcarerealty",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2517|Onity Group": {
+  "careers_url": "https://ebhz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Onity",
+  "config": {
+   "host": "https://ebhz.fa.us2.oraclecloud.com",
+   "site_number": "CX_3003",
+   "site_path": "Onity",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2518|Monro": {
+  "careers_url": "https://ibqmjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Monro-Careers",
+  "config": {
+   "host": "https://ibqmjb.fa.ocs.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "Monro-Careers",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2519|Grand Canyon Education": {
+  "careers_url": "https://www.gce.com/careers.html",
+  "config": {
+   "host": "https://gcu.wd1.myworkdayjobs.com",
+   "site": "GCE",
+   "tenant": "gcu",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
   "v": 6
  },
  "251|Keurig Dr Pepper": {
@@ -4614,6 +9880,113 @@
   },
   "date": "2026-10-13",
   "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2520|Neighborhood Intelligence": {
+  "careers_url": "https://www.neighborhoodintelligence.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2521|Trulieve Cannabis": {
+  "careers_url": "https://careers.trulieve.com/",
+  "config": {
+   "host": "https://careers.trulieve.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2522|CubeSmart": {
+  "careers_url": "https://careers.cubesmart.com/careers-home",
+  "config": {
+   "host": "https://careers.cubesmart.com",
+   "type": "jibe"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2523|Acadia Pharmaceuticals": {
+  "careers_url": "https://acadia.com/en-us/careers",
+  "config": {
+   "token": "acadiapharmaceuticals",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2524|ADTRAN Holdings": {
+  "careers_url": "https://www.adtran.com/en/about-us/careers",
+  "config": {
+   "host": "https://adtran.wd3.myworkdayjobs.com",
+   "site": "ADTRAN",
+   "tenant": "adtran",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2525|Insmed": {
+  "careers_url": "https://careers.insmed.com/",
+  "config": {
+   "host": "https://insmed.wd504.myworkdayjobs.com",
+   "site": "EXTERNAL",
+   "tenant": "insmed",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2526|DiamondRock Hospitality": {
+  "careers_url": "https://drhc.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2527|Eastman Kodak": {
+  "careers_url": "https://careers.kodak.com/",
+  "config": {
+   "host": "https://careers.kodak.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2528|Glacier Bancorp": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.glacierbancorp.com: ConnectionError; https://jobs.glacierbancorp.com: ConnectionError; https://www.glacierbancorp.com/careers: ReadTimeout)",
+  "v": 6
+ },
+ "2529|Manhattan Associates": {
+  "careers_url": "https://www.manh.com/about-us/careers",
+  "config": {
+   "host": "https://manh.wd5.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "manh",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
   "reason": "found on careers page",
   "v": 6
  },
@@ -4629,6 +10002,102 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2530|Children's Place": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.childrensplace.com: ConnectionError; https://jobs.childrensplace.com: ConnectionError; https://www.childrensplace.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2531|Onto Innovation": {
+  "careers_url": "https://ontoinnovation.com/careers/",
+  "config": {
+   "host": "https://wd1.myworkdaysite.com",
+   "public_base": "https://wd1.myworkdaysite.com/recruiting/onto/ONTO_Careers",
+   "site": "ONTO_Careers",
+   "tenant": "onto",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2532|Resolute Holdings Management": {
+  "careers_url": "https://resoluteholdings.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2533|TowneBank": {
+  "careers_url": "https://www.townebank.com/about-towne/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2534|Bakkt": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.bakkt.com: ConnectionError; https://jobs.bakkt.com: ConnectionError; https://www.bakkt.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2535|CCC Intelligent Solutions Holdings": {
+  "careers_url": "https://www.cccis.com/about/careers",
+  "config": {
+   "host": "https://cccis.wd1.myworkdayjobs.com",
+   "site": "broadbean_external",
+   "tenant": "cccis",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2536|Calix": {
+  "careers_url": "https://www.calix.com/",
+  "config": {
+   "host": "https://calix.wd1.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "calix",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2537|United Community Banks": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.ucbi.com: ConnectionError; https://jobs.ucbi.com: ConnectionError; https://www.ucbi.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2538|Matthews International": {
+  "careers_url": "https://www.matw.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2539|Shoe Station Group": {
+  "careers_url": "https://careers.shoecarnival.com/en-US",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
  "253|Markel Group": {
   "careers_url": "https://www.markel.com/about-us/careers",
   "config": {
@@ -4641,6 +10110,89 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2540|Hawkins": {
+  "careers_url": "https://www.hawkinsinc.com/careers/",
+  "config": {
+   "company": "hawkinsinc",
+   "type": "smartrecruiters"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2541|Medical Properties Trust": {
+  "careers_url": "https://www.medicalpropertiestrust.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2542|Prestige Consumer Healthcare": {
+  "careers_url": "https://www.prestigebrands.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2543|Pennant Group": {
+  "careers_url": "https://www.pennantgroup.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2544|Home BancShares": {
+  "careers_url": "https://www.homebancshares.com/corporate-profile/default.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2545|Eastern Bankshares": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.easternbank.com: ConnectionError; https://jobs.easternbank.com: ConnectionError; https://www.easternbank.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2546|RideNow Group": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.ridenow.com: ConnectionError; https://jobs.ridenow.com: ConnectionError; https://www.ridenow.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2547|Kilroy Realty": {
+  "careers_url": "https://kilroyrealty.com/company/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2548|Xenia Hotels & Resorts": {
+  "careers_url": "https://xeniareit.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2549|Palomar Holdings": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.plmr.com: ConnectionError; https://jobs.plmr.com: ConnectionError; https://www.plmr.com/careers: HTTPError)",
+  "v": 6
+ },
  "254|Dominion Energy": {
   "careers_url": "https://careers.dominionenergy.com/",
   "config": {
@@ -4650,6 +10202,94 @@
   "date": "2026-10-02",
   "failed": false,
   "reason": "found on careers page"
+ },
+ "2550|Cognex": {
+  "careers_url": "",
+  "config": {
+   "host": "https://cognex.wd1.myworkdayjobs.com",
+   "site": "External_Career_Site",
+   "tenant": "cognex",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2551|Balchem": {
+  "careers_url": "https://balchem.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2552|Payoneer Global": {
+  "careers_url": "https://careers.payoneer.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2553|America's Car-Mart": {
+  "careers_url": "https://www.car-mart.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2554|WSFS Financial": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.wsfsbank.com: ConnectionError; https://jobs.wsfsbank.com: ConnectionError; https://www.wsfsbank.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2555|Central Bancompany": {
+  "careers_url": "https://www.centralbank.net/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2556|IPG Photonics": {
+  "careers_url": "https://www.ipgphotonics.com/de/company#[karriere-deutschland]",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2557|Atlas Energy Solutions": {
+  "careers_url": "https://www.atlas.energy/careers/",
+  "config": {
+   "token": "atlassand",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2558|BRC Group Holdings": {
+  "careers_url": "https://www.brcgh.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2559|Ashford Hospitality Trust": {
+  "careers_url": "https://www.ahtreit.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
  },
  "255|IQVIA": {
   "careers_url": "https://www.iqvia.com/",
@@ -4664,6 +10304,97 @@
   "reason": "found by trying likely job-system addresses",
   "v": 2
  },
+ "2560|Renasant": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.renasant.com: ConnectionError; https://jobs.renasant.com: ConnectionError; https://www.renasant.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2561|Alarm.com Holdings": {
+  "careers_url": "https://international.alarm.com/eu/",
+  "config": {
+   "token": "alarmcom",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2562|Madison Square Garden Entertainment": {
+  "careers_url": "https://www.msgentertainment.com:443/jobs/",
+  "config": {
+   "token": "msgentertainmentholdingsllc",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
+ "2563|Csquare": {
+  "careers_url": "https://www.csquare.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2564|First Interstate BancSystem": {
+  "careers_url": "https://fibk.com/overview/default.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2565|California Water Service Group": {
+  "careers_url": "https://www.calwatergroup.com/careers",
+  "config": {
+   "host": "https://calwatergroup.wd5.myworkdayjobs.com",
+   "site": "CWSG",
+   "tenant": "calwatergroup",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2566|Tecnoglass Holdings": {
+  "careers_url": "https://www.tecnoglass.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2567|BKV": {
+  "careers_url": "https://www.bkv.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2568|WesBanco": {
+  "careers_url": "https://www.wesbanco.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2569|BankUnited": {
+  "careers_url": "https://www.bankunited.com/contact-us/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
  "256|Fox Corporation": {
   "browser": true,
   "careers_url": "https://www.foxcorporation.com/",
@@ -4673,6 +10404,93 @@
   "reason": "browser: timed out",
   "v": 6
  },
+ "2570|Methode Electronics": {
+  "careers_url": "https://www.methode.com/careers/",
+  "config": {
+   "host": "https://methode.wd5.myworkdayjobs.com",
+   "site": "methode",
+   "tenant": "methode",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2571|Lumexa Imaging Holdings": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.lumexaimaging.com: ConnectionError; https://jobs.lumexaimaging.com: ConnectionError; https://www.lumexaimaging.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2572|Tandem Diabetes Care": {
+  "careers_url": "https://www.tandemdiabetes.com/about-us/careers",
+  "config": {
+   "host": "https://tandemdiabetes.wd12.myworkdayjobs.com",
+   "site": "tandemdiabetes",
+   "tenant": "tandemdiabetes",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2573|AppFolio": {
+  "careers_url": "https://www.appfolio.com/page-not-found-sub",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2574|ACM Research": {
+  "careers_url": "https://www.acmr.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2575|Liberty Capital": {
+  "careers_url": "https://www.libertycapitalcorp.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2576|Novanta": {
+  "careers_url": "https://novanta.com/careers-culture/",
+  "config": {
+   "host": "https://novanta.wd5.myworkdayjobs.com",
+   "site": "Novanta-Careers",
+   "tenant": "novanta",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2578|Cousins Properties": {
+  "careers_url": "https://cousins.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2579|Mirion Technologies": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.mirion.com: ConnectionError; https://jobs.mirion.com: ConnectionError; https://www.mirion.com/careers: HTTPError)",
+  "v": 6
+ },
  "257|AECOM": {
   "browser": true,
   "careers_url": "https://aecom.com/careers/",
@@ -4680,6 +10498,107 @@
   "date": "2026-10-13",
   "failed": false,
   "reason": "browser: careers page opened, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2580|Embecta": {
+  "careers_url": "https://www.embecta.com/en-us/careers",
+  "config": {
+   "host": "https://embecta.wd1.myworkdayjobs.com",
+   "site": "embectacareers",
+   "tenant": "embecta",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2581|Ichor Holdings": {
+  "careers_url": "https://www.ichorsystems.com/company/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2582|Phoenix Education Partners": {
+  "careers_url": "https://www.phoenix.edu/jobs.html",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2583|DigitalOcean Holdings": {
+  "careers_url": "https://www.digitalocean.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2584|PTC Therapeutics": {
+  "careers_url": "https://www.ptcbio.com/careers/",
+  "config": {
+   "host": "https://ptcbio.wd5.myworkdayjobs.com",
+   "site": "PTC_Careers",
+   "tenant": "ptcbio",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2585|Douglas Emmett": {
+  "careers_url": "https://www.douglasemmett.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2586|Verra Mobility": {
+  "careers_url": "https://careers.verramobility.com/",
+  "config": {
+   "token": "verramobility",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2587|Choice Hotels International": {
+  "careers_url": "https://careers.choicehotels.com/",
+  "config": {
+   "host": "https://choicehotels.wd5.myworkdayjobs.com",
+   "site": "HotelExternal",
+   "tenant": "choicehotels",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2588|Douglas Elliman": {
+  "careers_url": "https://www.elliman.com",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2589|Smith Douglas Homes": {
+  "careers_url": "https://www.smithdouglas.com/careers",
+  "config": {
+   "token": "smithdouglashomes",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
   "v": 6
  },
  "258|C.H. Robinson": {
@@ -4694,6 +10613,84 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2590|Sunstone Hotel Investors": {
+  "careers_url": "https://www.sunstonehotels.com/home/default.aspx",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2591|Clear Secure": {
+  "careers_url": "https://www.clearme.com/careers",
+  "config": {
+   "token": "clear",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2592|Priority Technology Holdings": {
+  "careers_url": "https://prioritycommerce.com/about-us/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2593|Progress Software": {
+  "careers_url": "https://www.progress.com/company/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2594|SL Green Realty": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.slgreen.com: SSLError; https://jobs.slgreen.com: SSLError; https://www.slgreen.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2595|Innovex International": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.innovex-inc.com: HTTPError; https://jobs.innovex-inc.com: HTTPError; https://www.innovex-inc.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2597|EVERTEC": {
+  "careers_url": "https://jobs.evertecinc.com/",
+  "config": {
+   "host": "https://jobs.evertecinc.com",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2598|Chesapeake Utilities": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.chpk.com: ConnectionError; https://jobs.chpk.com: ConnectionError; https://www.chpk.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2599|Rexford Industrial Realty": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.rexfordindustrial.com: ConnectionError; https://jobs.rexfordindustrial.com: ConnectionError; https://www.rexfordindustrial.com/careers: HTTPError)",
+  "v": 6
+ },
  "259|BitGo Holdings": {
   "careers_url": "https://www.bitgo.com/company/careers/",
   "config": {
@@ -4703,6 +10700,115 @@
   "date": "2026-10-02",
   "failed": false,
   "reason": "found on careers page"
+ },
+ "2600|InnovAge Holding": {
+  "careers_url": "https://careers.innovage.com/",
+  "config": {
+   "host": "https://careers-innovage.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2601|Caris Life Sciences": {
+  "careers_url": "https://www.carislifesciences.com/about/careers/",
+  "config": {
+   "host": "https://wd12.myworkdaysite.com",
+   "public_base": "https://wd12.myworkdaysite.com/recruiting/carislifesciences/CLS",
+   "site": "CLS",
+   "tenant": "carislifesciences",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2602|Neutron Holdings": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.li.me: ConnectionError; https://jobs.li.me: ConnectionError; https://www.li.me/careers: HTTPError)",
+  "v": 6
+ },
+ "2603|Fossil Group": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.fossilgroup.com: ConnectionError; https://jobs.fossilgroup.com: ConnectionError; https://www.fossilgroup.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2604|CorVel": {
+  "careers_url": "https://www.corvel.com/company/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2605|ANI Pharmaceuticals": {
+  "careers_url": "https://jobs.anipharmaceuticals.com/",
+  "config": {
+   "host": "https://iboijb.fa.ocs.oraclecloud.com",
+   "site_number": "CX_1003",
+   "site_path": "CX_1003",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2606|Rayonier": {
+  "careers_url": "https://www.rayonier.com/careers",
+  "config": {
+   "host": "https://rayonier.wd501.myworkdayjobs.com",
+   "site": "Rayonier_Careers",
+   "tenant": "rayonier",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2607|CarGurus": {
+  "careers_url": "https://careers.cargurus.com/us/en",
+  "config": {
+   "host": "https://careers.cargurus.com",
+   "lang_path": "/us/en",
+   "ref_num": "CABCARUS",
+   "type": "phenom"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2608|Workiva": {
+  "careers_url": "https://www.workiva.com/careers",
+  "config": {
+   "host": "https://workiva.wd503.myworkdayjobs.com",
+   "site": "careers",
+   "tenant": "workiva",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2609|Donegal Group": {
+  "careers_url": "https://www.donegalgroup.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
  },
  "260|United Rentals": {
   "careers_url": "https://jobs.unitedrentals.com/",
@@ -4716,6 +10822,99 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2610|Harmony Biosciences Holdings": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.harmonybiosciences.com: ConnectionError; https://jobs.harmonybiosciences.com: ConnectionError; https://www.harmonybiosciences.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2611|First BanCorp.": {
+  "careers_url": "https://www.1firstbank.com/pr/es/personal/homepage.html",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2612|NNN REIT": {
+  "careers_url": "https://www.nnnreit.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2613|First Financial Bancorp.": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.bankatfirst.com: ConnectionError; https://jobs.bankatfirst.com: ConnectionError; https://www.bankatfirst.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2614|HCI Group": {
+  "careers_url": "https://www.hcigroup.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2615|Torrid Holdings": {
+  "careers_url": "https://www.torrid.com/on/demandware.store/Sites-torrid-Site/default/DDUser-Challenge?redirect=%2Fon%2Fdemandware.store%2FSites-torrid-Site",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2616|Independent Bank": {
+  "careers_url": "https://careers.rocklandtrust.com/",
+  "config": {
+   "host": "https://eehb.fa.us2.oraclecloud.com",
+   "site_number": "CX_2005",
+   "site_path": "CX_2005",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2617|Allegro MicroSystems": {
+  "careers_url": "https://www.allegromicro.com/en/careers",
+  "config": {
+   "host": "https://allegromicro.wd5.myworkdayjobs.com",
+   "site": "AllegroCareers",
+   "tenant": "allegromicro",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2618|Alto Ingredients": {
+  "careers_url": "https://www.altoingredients.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2619|Astronics": {
+  "careers_url": "https://www.astronics.com/careers",
+  "config": {
+   "token": "astronicscorporation",
+   "type": "greenhouse"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found 1 click in",
+  "v": 6
+ },
  "261|Ecolab": {
   "careers_url": "https://jobs.ecolab.com/global/en",
   "config": {
@@ -4727,6 +10926,99 @@
   "date": "2026-10-02",
   "failed": false,
   "reason": "found on careers page"
+ },
+ "2620|BioCryst Pharmaceuticals": {
+  "careers_url": "",
+  "config": {
+   "host": "https://biocryst.wd501.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "biocryst",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2621|Midera Food Processing": {
+  "careers_url": "https://midera.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2622|Radiant Logistics": {
+  "careers_url": "https://radiantdelivers.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2623|McGrath RentCorp": {
+  "careers_url": "https://www.mgrc.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2624|Zumiez": {
+  "careers_url": "https://www.zumiez.com/jobs",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2625|Funko": {
+  "careers_url": "https://funko.com/careers-pages/careers-landing.html",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2626|Malibu Boats": {
+  "careers_url": "https://www.paycomonline.net/v4/ats/web.php/portal/ADAE5283BD25BD25FB87E5F239A1D53F/career-page",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2627|USANA Health Sciences": {
+  "careers_url": "https://careers.usana.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2628|Andersen Group": {
+  "careers_url": "https://careers.andersen.com/jobs",
+  "config": {
+   "host": "https://andersentax.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2629|Gogo": {
+  "careers_url": "https://www.gogoair.com/about/careers",
+  "config": {
+   "host": "https://gogo.wd503.myworkdayjobs.com",
+   "site": "careers",
+   "tenant": "gogo",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
  },
  "262|Illinois Tool Works": {
   "careers_url": "https://careers.itw.com/us/en",
@@ -4740,6 +11032,107 @@
   "failed": false,
   "reason": "found on careers page"
  },
+ "2630|CECO Environmental": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.cecoenviro.com: ConnectionError; https://jobs.cecoenviro.com: ConnectionError; https://www.cecoenviro.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2631|FormFactor": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.formfactor.com: ConnectionError; https://jobs.formfactor.com: HTTPError; https://www.formfactor.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2632|Janus International Group": {
+  "careers_url": "https://www.janusintl.com/about/careers",
+  "config": {
+   "host": "https://careers-janusintl.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2633|Shutterstock": {
+  "careers_url": "https://careers.shutterstock.com/us/en",
+  "config": {
+   "host": "https://shutterstock.wd1.myworkdayjobs.com",
+   "site": "ShutterstockCareers",
+   "tenant": "shutterstock",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2634|Dine Brands Global": {
+  "careers_url": "https://www.dinebrands.com/en/careers",
+  "config": {
+   "host": "https://dinebrands.wd503.myworkdayjobs.com",
+   "site": "DineCareers",
+   "tenant": "dinebrands",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2635|Inspire Medical Systems": {
+  "careers_url": "https://www.inspiresleep.com/en-us/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2636|Texas Pacific Land": {
+  "careers_url": "https://www.texaspacific.com/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2637|Stoneridge": {
+  "careers_url": "https://www.stoneridge.com/careers/",
+  "config": {
+   "host": "https://stoneridge.wd5.myworkdayjobs.com",
+   "site": "Careers",
+   "tenant": "stoneridge",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2638|Orion Group Holdings": {
+  "careers_url": "https://www.oriongroupholdingsinc.com/careers",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2639|Provident Financial Services": {
+  "careers_url": "https://careers.provident.bank/",
+  "config": {
+   "host": "https://careers.provident.bank",
+   "type": "rmk"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
  "263|Casey's General Stores": {
   "browser": true,
   "careers_url": "",
@@ -4747,6 +11140,85 @@
   "date": "2026-10-13",
   "failed": false,
   "reason": "browser: timed out",
+  "v": 6
+ },
+ "2640|Team": {
+  "careers_url": "",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.teaminc.com: ConnectionError; https://jobs.teaminc.com: ConnectionError; https://www.teaminc.com/careers: HTTPError)",
+  "v": 6
+ },
+ "2641|Standex International": {
+  "careers_url": "https://standex.com/careers/",
+  "config": null,
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
+ },
+ "2642|Helios Technologies": {
+  "careers_url": "https://www.heliostechnologies.com/careers",
+  "config": {
+   "host": "https://helios.wd501.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "helios",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2643|Iridium Communications": {
+  "careers_url": "https://www.iridium.com/company/careers",
+  "config": {
+   "host": "https://careers-iridium.icims.com",
+   "type": "icims"
+  },
+  "date": "2026-10-13",
+  "failed": true,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2644|Neogen": {
+  "careers_url": "",
+  "config": {
+   "host": "https://neogen.wd5.myworkdayjobs.com",
+   "site": "neogencareers",
+   "tenant": "neogen",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
+  "v": 6
+ },
+ "2645|NetScout Systems": {
+  "careers_url": "https://www.netscout.com/company/be-a-guardian",
+  "config": {
+   "host": "https://netscout.wd108.myworkdayjobs.com",
+   "site": "Careers",
+   "tenant": "netscout",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
+ },
+ "2646|First Hawaiian": {
+  "careers_url": "https://www.fhb.com/en/careers",
+  "config": {
+   "host": "https://ibfhqy.fa.ocs.oraclecloud.com",
+   "site_number": "CX_1",
+   "site_path": "FHBCareers",
+   "type": "oracle"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
   "v": 6
  },
  "264|Raymond James Financial": {
@@ -4761,6 +11233,19 @@
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 2
+ },
+ "2659|Varex Imaging": {
+  "careers_url": "https://www.vareximaging.com/careers/",
+  "config": {
+   "host": "https://vareximaging.wd103.myworkdayjobs.com",
+   "site": "External_Career_Site",
+   "tenant": "vareximaging",
+   "type": "workday"
+  },
+  "date": "2026-10-13",
+  "failed": false,
+  "reason": "found on careers page",
+  "v": 6
  },
  "265|PPG Industries": {
   "careers_url": "https://careers.ppg.com/us/en",

@@ -25,7 +25,7 @@ import sys
 import threading
 import time
 import traceback
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor, as_completed, TimeoutError as FutureTimeout
 from email.message import EmailMessage
 from pathlib import Path
 from urllib.parse import quote, urljoin, urlparse
@@ -185,6 +185,7 @@ USE_BROWSER = True        # open hard careers pages in a real browser to find th
 SCAN_MINUTES = 80         # hard stop for the company search, so the email always goes out
 DISCOVERY_MINUTES = 45    # after this long, companies not yet discovered wait for the next run
 BROWSER_MINUTES = 20      # time limit for the browser step each run (the rest wait for the next run)
+RUN_MINUTES = 95          # the search + browser step must finish by this point (the job is killed at 120)
 DISCOVERY_VERSION = 6     # bump when discovery improves, so unknown companies are retried at once
 
 HERE = Path(__file__).resolve().parent
@@ -1159,7 +1160,12 @@ def browser_pass(companies, cache, today, log, failed):
     print(f"Opening {len(todo)} careers pages in a browser...", flush=True)
     rows = {(r[1], r[0]): i for i, r in enumerate(log)}
     kept_jobs = []
-    for c, cfg, url, reason in bd.discover_many(todo, get, minutes=BROWSER_MINUTES):
+    # keep the whole run inside RUN_MINUTES so the email always goes out before the job's time limit
+    minutes = min(BROWSER_MINUTES, RUN_MINUTES - (time.time() - _run_started) / 60)
+    if minutes < 3:
+        print(f"(browser step skipped today: run time limit reached; {len(todo)} wait for the next run)")
+        return []
+    for c, cfg, url, reason in bd.discover_many(todo, get, minutes=minutes):
         key = f"{c['rank']}|{c['name']}"
         cache[key].update({"browser": True, "careers_url": url or cache[key].get("careers_url", "")})
         if not cfg:
@@ -1187,9 +1193,14 @@ def run(companies=None, send=True):
     global _run_started
     _run_started = started
 
-    with ThreadPoolExecutor(max_workers=PARALLEL_COMPANIES) as pool:
-        futures = {pool.submit(process, c, cache, today): c for c in companies}
-        for n, fut in enumerate(as_completed(futures), 1):
+    pool = ThreadPoolExecutor(max_workers=PARALLEL_COMPANIES)
+    futures = {pool.submit(process, c, cache, today): c for c in companies}
+    # Hard stop: a company whose site hangs must never hold up the whole run (the job is killed at 120 min)
+    wait_left = SCAN_MINUTES * 60 + 300 - (time.time() - started)
+    done_futs = set()
+    try:
+        for n, fut in enumerate(as_completed(futures, timeout=max(wait_left, 60)), 1):
+            done_futs.add(fut)
             c = futures[fut]
             try:
                 row, kept, bad = fut.result()
@@ -1205,6 +1216,13 @@ def run(companies=None, send=True):
                     disc.save_cache(DISCOVERED_FILE, dict(cache))
                 except Exception:
                     pass
+    except FutureTimeout:
+        stuck = [futures[f] for f in futures if f not in done_futs]
+        print(f"Time limit: giving up on {len(stuck)} companies that were still loading", flush=True)
+        for c in stuck:
+            log.append([c["name"], c["rank"], "Not searched today", 0, 0, "",
+                        "site was too slow today - will be checked on the next run"])
+    pool.shutdown(wait=False, cancel_futures=True)
 
     # Second chance: open careers pages whose job system wasn't found in a real browser
     if USE_BROWSER:
@@ -1242,3 +1260,5 @@ def run(companies=None, send=True):
 
 if __name__ == "__main__":
     run()
+    sys.stdout.flush()
+    os._exit(0)   # don't wait for any company request that is still hanging in the background

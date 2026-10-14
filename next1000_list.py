@@ -1,6 +1,7 @@
 """
-The next ~1,000 largest US public companies by revenue, after the Fortune 1000 list
-(roughly $440M-$3B in yearly revenue), and their main websites.
+The next largest US public companies by revenue after the Fortune 1000 list, and their main websites:
+first ~1,040 with roughly $440M-$3B in yearly revenue (stockanalysis.com), then ~500 more down to
+$100M (SEC company financial data, CY2025 revenue).
 
 Source: stockanalysis.com's "highest revenue" list (US-listed companies), October 2026,
 minus companies already in f500_list.py, f1000_list.py or remote_companies.py.
@@ -1049,6 +1050,503 @@ Office Properties Income Trust|opireit.com
 Innoviva|inva.com
 Aviat Networks|aviatnetworks.com
 Dime Commercial Bancshares|dime.com
+Perion Network|perion.com
+Grindr|grindr.com
+Brilliant Earth Group|brilliantearth.com
+American Assets Trust|americanassetstrust.com
+Atlantic International|circle8group.com
+Destination Xl Group|dxl.com
+Aviat Networks|aviatnetworks.com
+Consumer Portfolio Services|consumerportfolio.com
+Via Transportation|ridewithvia.com
+Ampco-pittsburgh|ampcopgh.com
+Fiverr International|fiverr.com
+Digi International|digi.com
+GeneDx|genedx.com
+Microvast|microvast.com
+Townsquare Media|townsquaremedia.com
+Clean Energy Fuels|cleanenergyfuels.com
+Ategrity Specialty Insurance Company|ategrity.com
+Cannae|cannaeholdings.com
+Nn|nninc.com
+Rimini Street|riministreet.com
+Fathom|fathominc.com
+AvePoint|avepoint.com
+Certara|certara.com
+Mimedx Group|mimedx.com
+Republic Bancorp|republicbank.com
+Carriage Services|carriageservices.com
+Burford Capital Limited|burfordcapital.com
+Grid Dynamics|griddynamics.com
+Innoviva|inva.com
+ChargePoint|chargepoint.com
+Energy Services of America|energyservicesofamerica.com
+Acadia Realty Trust|acadiarealty.com
+Imax|imax.com
+Ardelyx|ardelyx.com
+fuboTV|fubo.tv
+TXO Partners|txopartners.com
+Ha Sustainable Infrastructure Capital|hasi.com
+Cognyte Software|cognyte.com
+Immunocore|immunocore.com
+Brc|blackriflecoffee.com
+Caesarstone|caesarstone.com
+Forrester Research|forrester.com
+Biglari|biglariholdings.com
+Ranpak|ranpak.com
+Bark|bark.co
+Golar LNG Limited|golarlng.com
+Concrete Pumping|concretepumpingholdings.com
+Ennis|ennis.com
+Riley Exploration Permian|rileypermian.com
+Ambarella|ambarella.com
+Tucows|tucows.com
+Evi Industries|evi-ind.com
+Krystal Biotech|krystalbio.com
+Ethos Technologies|ethos.com
+3d Systems|3dsystems.com
+Key Tronic|keytronic.com
+Medifast|medifastinc.com
+Safehold|safeholdinc.com
+Luxfer|luxfer.com
+EVgo|evgo.com
+Liberty Live|libertyliveholdings.com
+OppFi|oppfi.com
+Sonida Senior Living|sonidaseniorliving.com
+Caredx|caredx.com
+Chegg|chegg.com
+Twist Bioscience|twistbioscience.com
+Arcutis Biotherapeutics|arcutis.com
+flyExclusive|flyexclusive.com
+National Health Investors|nhireit.com
+Urban One|urban1.com
+United States Lime & Minerals|uslm.com
+The Honest Company|honest.com
+InMode|inmodemd.com
+Universal Electronics|uei.com
+Goosehead Insurance|goosehead.com
+Wealthfront|wealthfront.com
+KNOT Offshore Partners|knotoffshorepartners.com
+Impinj|impinj.com
+Harmonic|harmonicinc.com
+Vaalco Energy|vaalco.com
+Ituran Location and Control|ituran.com
+Shenandoah Telecommunications Company|shentel.com
+Comscore|comscore.com
+Infinity Natural Resources|infinitynaturalresources.com
+Lxp Industrial Trust|lxp.com
+Consensus Cloud Solutions|consensus.com
+Opal Fuels|opalfuels.com
+MannKind|mannkindcorp.com
+Inogen|provider.inogen.com
+Flex Lng|flexlng.com
+Riskified|riskified.com
+Security National Financial|securitynational.com
+Dlh|dlhcorp.com
+Castle Biosciences|castlebiosciences.com
+Viant Technology|viantinc.com
+Amplitude|amplitude.com
+Ibotta|ibotta.com
+Commerce.com|commerce.com
+National Healthcare Properties|nhpreit.com
+Genco Shipping & Trading Limited|gencoshipping.com
+Yalla Group Limited|yalla.com
+Twin Disc|twindisc.com
+Ceragon Networks|ceragon.com
+Easterly Government Properties|easterlyreit.com
+American Coastal Insurance|amcoastal.com
+Redwire|rdw.com
+AerSale|aersale.com
+Bassett Furniture Industries|bassettfurniture.com
+Kimbell Royalty Partners|kimbellrp.com
+Transcat|transcat.com
+Brightspire Capital|brightspire.com
+Smart Sand|smartsand.com
+Rent the Runway|renttherunway.com
+Tactile Systems Technology|tactilemedical.com
+MarketWise|marketwise.com
+Univest Financial|univest.net
+Air T|airt.com
+SiTime|sitime.com
+Fulgent Genetics|fulgentgenetics.com
+Docgo|docgo.com
+Angel Studios|angel.com
+Target Hospitality|targethospitality.com
+AngioDynamics|angiodynamics.com
+Turtle Beach|turtlebeach.com
+RCM Technologies|rcmt.com
+Agilysys|agilysys.com
+Core Scientific|corescientific.com
+Domo|huckleberry.ai
+Amerisafe|amerisafe.com
+Iqstel|iqstel.com
+Xponential Fitness|xponential.com
+Cormedix|cormedix.com
+Health Catalyst|healthcatalyst.com
+ThredUp|thredup.com
+Ardmore Shipping|ardmoreshipping.com
+Repay|repay.com
+Procept Biorobotics|procept-biorobotics.com
+Planet Labs PBC|planet.com
+PennyMac Mortgage Investment Trust|pmt.pennymac.com
+Vishay Precision Group|vpgsensors.com
+Ring Energy|ringenergy.com
+Hackett Group|thehackettgroup.com
+BillionToOne|billiontoone.com
+Inspired Entertainment|inseinc.com
+Healthstream|healthstream.com
+Full House Resorts|fullhouseresorts.com
+Radware|radware.com
+The Beauty Health Company|skinhealthsystems.com
+Vince Holding|vince.com
+SunPower|us.sunpower.com
+Inventrust Properties|inventrustproperties.com
+American Superconductor|amsc.com
+Intrepid Potash|intrepidpotash.com
+Hive Digital Technologies|hivedigitaltechnologies.com
+Ridgepost Capital|ridgepostcapital.com
+Evolus|evolus.com
+Ironwood Pharmaceuticals|ironwoodpharma.com
+Chatham Lodging Trust|chathamlodgingtrust.com
+Rigel Pharmaceuticals|rigel.com
+Four Corners Property Trust|fcpt.com
+Xeris Biopharma|xerispharma.com
+Katapult|ir.katapultholdings.com
+Nordic American Tankers|nat.bm
+A10 Networks|a10networks.com
+Mntn|mountain.com
+Saul Centers|saulcenters.com
+Acacia Research|acaciaresearch.com
+Ni|niholdingsinc.com
+Mastercraft Boat|mastercraft.com
+Aurinia Pharmaceuticals|auriniapharma.com
+Peapack-gladstone Financial|peapackprivate.com
+Pubmatic|pubmatic.com
+Kura Sushi Usa|kurasushi.com
+Similarweb|similarweb.com
+Lulu’s Fashion Lounge|lulus.com
+Kewaunee Scientific|kewaunee.com
+SmartStop Self Storage REIT|smartstopselfstorage.com
+Farmers National Banc|farmersbankgroup.com
+Quantum|quantum.com
+Rci Hospitality|rcihospitality.com
+Hooker Furnishings|hookerfurniture.com
+Nacco Industries|nacco.com
+NPK International|npki.com
+Adaptive Biotechnologies|adaptivebiotech.com
+Fulton Financial|fultonbank.com
+American Integrity Insurance Group|aii.com
+Vericel|vcel.com
+Weyco Group|weycogroup.com
+Cohen & Company|cohenandcompany.com
+Beyond Meat|beyondmeat.com
+Vitesse Energy|vitesse-vts.com
+Core Molding Technologies|coremt.com
+Centerspace|centerspacehomes.com
+Ooma|ooma.com
+Globalstar|globalstar.com
+Investors Title|invtitle.com
+Harrow|harrow.com
+Apollo Commercial Real Estate Finance|apollocref.com
+Aspen Aerogels|aerogel.com
+Navient|navient.com
+Viemed Healthcare|viemed.com
+Hanmi Financial|hanmi.com
+Franklin Bsp Realty Trust|fbrtreit.com
+Vera Bradley|verabradley.com
+Ligand Pharmaceuticals|ligand.com
+Franklin Covey|franklincovey.com
+System1|system1.com
+Innovative Industrial Properties|innovativeindustrialproperties.com
+Wintrust Financial|wintrust.com
+Iovance Biotherapeutics|iovance.com
+Amplify Energy|amplifyenergy.com
+Ltc Properties|ltcreit.com
+Arvinas|arvinas.com
+UMH Properties|umh.reit
+Nlight|nlight.net
+Omada Health|omadahealth.com
+Zepp Health|zepp.com
+Nextdoor|nextdoor.com
+Schrodinger|schrodinger.com
+Citizens|citizensinc.com
+Northrim Bancorp|northrim.com
+AlTi Global|alti-global.com
+Cerence|cerence.com
+The Beachbody Company|thebeachbodycompany.com
+Innodata|innodata.com
+NexPoint Residential Trust|nxrt.nexpoint.com
+Octave Specialty Group|octavegroup.com
+Clarus|claruscorp.com
+C3.ai|c3.ai
+Quest Resource Holding|investors.qrhc.com
+Lemaitre Vascular|lemaitre.com
+American Well|business.amwell.com
+Mesa Laboratories|mesalabs.com
+The Eastern Company|easterncompany.com
+Twfg|twfg.com
+Arcus Biosciences|arcusbio.com
+Sadot Group|sadotgroupinc.com
+Hudson Technologies|hudsontech.com
+Tss|tssiusa.com
+Audiocodes|audiocodes.com
+Graham|grahamcorp.com
+Information Services Group|isg-one.com
+Keros Therapeutics|kerostx.com
+National Cinemedia|ncm.com
+OneSpan|onespan.com
+Elme Communities|elmecommunities.com
+Prairie Operating|prairieopco.com
+Definitive Healthcare|definitivehc.com
+Envela|envela.com
+Vtex|vtex.com
+Escalade|escaladeinc.com
+Staar Surgical|staar.com
+Weave Communications|getweave.com
+Flotek Industries|flotekind.com
+Orthopediatrics|orthopediatrics.com
+Akebia Therapeutics|akebia.com
+Abacus Global Management|abacusgm.com
+Hut 8|hut8.com
+Playstudios|playstudios.com
+Anaptysbio|anaptysbio.com
+Cerus|cerus.com
+Cardlytics|cardlytics.com
+Natural Resource Partners|nrplp.com
+Bridgford Foods|bridgford.com
+Bitfarms|keelinfra.com
+Washington Trust Bancorp|washtrust.com
+Richardson Electronics|rell.com
+Lifevantage|lifevantage.com
+Puma Biotechnology|pumabiotechnology.com
+SEACOR Marine|seacormarine.com
+ChoiceOne Financial Services|choiceone.bank
+Axogen|axogeninc.com
+MP Materials|mpmaterials.com
+Cipher Digital|cipherdigital.com
+Getty Realty|gettyrealty.com
+Pdf Solutions|pdf.com
+IDEAYA Biosciences|ideayabio.com
+Indie Semiconductor|indie.inc
+Exzeo Group|exzeo.com
+Upland Software|uplandsoftware.com
+Vanda Pharmaceuticals|vandapharma.com
+Village Farms International|villagefarms.com
+Kingstone Companies|kingstonecompanies.com
+Amarin|amarincorp.com
+Alexanders|alx-inc.com
+i3 Verticals|i3verticals.com
+Treace Medical Concepts|treace.com
+GEN Restaurant Group|genkoreanbbq.com
+Lifeway Foods|lifewaykefir.com
+Establishment Labs|establishmentlabs.com
+Perma-Pipe International|permapipe.com
+Regis|regiscorp.com
+Intuitive Machines|intuitivemachines.com
+Ah Realty Trust|ahrealtytrust.com
+Fluent|fluentco.com
+Kornit Digital|kornit.com
+Beasley Broadcast Group|bbgi.com
+Flanigan’s Enterprises|flanigans.net
+Energy Vault|energyvault.com
+Culp|culp.com
+Reading International|readingrdi.com
+Cytek Biosciences|cytekbio.com
+Si-bone|si-bone.com
+Black Rock Coffee Bar|br.coffee
+Virco Mfg|virco.com
+LandBridge Company|landbridgeco.com
+Aemetis|aemetis.com
+McEWEN|mcewenmining.com
+Strata Critical Medical|stratacritical.com
+Acme United|acmeunited.com
+Netstreit|netstreit.com
+Middlesex Water Company|middlesexwater.com
+Lifemd|lifemd.com
+Cronos Group|thecronosgroup.com
+Lakeland Industries|lakeland.com
+biote|biote.com
+Acnb|acnb.com
+Mastech Digital|mastechdigital.com
+Ultralife|ultralifecorporation.com
+Cass Information Systems|cassinfo.com
+American Outdoor Brands|aob.com
+Armlogi Holding|armlogi.com
+Rhythm Pharmaceuticals|rhythmtx.com
+Newsmax|newsmax.com
+Atlantic American|atlam.com
+Claros Mortgage Trust|clarosmortgage.com
+Binah Capital Group|binahcap.com
+Uranium Royalty|uraniumroyalty.com
+Public Policy Holding Company|pphcompany.com
+Maravai LifeSciences|maravai.com
+BuzzFeed|buzzfeed.com
+American Bitcoin|abtc.com
+Stoke Therapeutics|stoketherapeutics.com
+NBT Bancorp|nbtbancorp.com
+Curbline Properties|curbline.com
+Napco Security Technologies|napcosecurity.com
+Kaltura|corp.kaltura.com
+Mitek Systems|miteksystems.com
+Gemini Space Station|gemini.com
+Petmed Express|1800petmeds.com
+Nerdy|nerdy.com
+Hurco Companies|hurco.com
+Tat Technologies|tat-technologies.com
+Columbia Banking System|columbiabankingsystem.com
+Montauk Renewables|montaukrenewables.com
+Cryoport|cryoportinc.com
+Heartflow|heartflow.com
+Reservoir Media|reservoir-media.com
+Phathom Pharmaceuticals|phathompharma.com
+Grove Collaborative|grove.co
+Syndax Pharmaceuticals|syndax.com
+Natural Gas Services Group|ngsgi.com
+Star Equity|starequity.com
+Mama's Creations|mamascreations.com
+Altisource Portfolio Solutions|altisource.com
+Regenxbio|regenxbio.com
+Ginkgo Bioworks|ginkgo.bio
+Ouster|ouster.com
+Soundhound Ai|soundhound.com
+Terawulf|terawulf.com
+Mynd.ai|mynd.ai
+Maze Therapeutics|mazetx.com
+Voyager Technologies|voyagertechnologies.com
+Inseego|inseego.com
+Battalion Oil|battalionoil.com
+Ark Restaurants|arkrestaurants.com
+Better Home & Finance Holding Company|better.com
+Telos|telos.com
+Legacy Housing|legacyhousing.com
+Array Digital Infrastructure|arrayinc.com
+Nathan’s Famous|nathansfamous.com
+Growgeneration|growgeneration.com
+Gladstone Commercial|gladstonecommercial.com
+Zevia PBC|zevia.com
+Gevo|gevo.com
+Pacific Biosciences of California|pacb.com
+Firefly Aerospace|fireflyspace.com
+Limoneira Company|limoneira.com
+Drilling Tools International|drillingtools.com
+Harte Hanks|hartehanks.com
+Neptune Insurance|neptuneflood.com
+Liquidia|liquidia.com
+NL Industries|nliholdingsinc.com
+Compx International|compxinternational.com
+Fuelcell Energy|fuelcellenergy.com
+Broadwind|bwen.com
+CS Disco|csdisco.com
+Sandridge Energy|sandridgeenergy.com
+Stem|stem.com
+Strawberry Fields Reit|strawberryfieldsreit.com
+Heron Therapeutics|herontx.com
+Clipper Realty|clipperrealty.com
+Dorchester Minerals|dmlp.net
+Smartrent|smartrent.com
+AirSculpt Technologies|airsculpt.com
+WidePoint|widepoint.com
+Clearfield|seeclearfield.com
+Cto Realty Growth|ctoreit.com
+Macrogenics|macrogenics.com
+Neuronetics|neurostar.com
+Chiron Real Estate|chironre.com
+Orion Properties|onlreit.com
+Grail|grail.com
+Karyopharm Therapeutics|karyopharm.com
+Evolv Technologies|evolv.com
+Backblaze|backblaze.com
+InfuSystem|infusystem.com
+Hour Loop|hourloop.com
+Expensify|expensify.com
+Good Times Restaurants|goodtimesburgers.com
+The Bancorp|thebancorp.com
+C & F Financial|cffc.com
+Beam Therapeutics|beamtx.com
+Spok|spok.com
+Quanterix|quanterix.com
+Apartment Investment and Management Company|aimco.com
+National Research|nrchealth.com
+Western Alliance Bancorporation|westernalliancebancorporation.com
+MainStreet Bancshares|mstreetbank.com
+Kingsway Financial Services|kingsway-financial.com
+Energy Recovery|energyrecovery.com
+RxSight|rxsight.com
+Hydrofarm Holdings Group|hydrofarm.com
+Eastern Bankshares|easternbank.com
+Xtant Medical|xtantmedical.com
+Consolidated Water|cwco.com
+FGI Industries|fgi-industries.com
+Seaport Entertainment Group|seaportentertainment.com
+Ionq|ionq.com
+Natural Alternatives International|nai-online.com
+Niagen Bioscience|niagenbioscience.com
+Lifecore Biomedical|lifecore.com
+DHI Group|dhigroupinc.com
+BigBear.ai|bigbear.ai
+Xencor|xencor.com
+Silvercrest Asset Management Group|silvercrestgroup.com
+Maison Solutions|maisonsolutionsinc.com
+Monte Rosa Therapeutics|monterosatx.com
+SITE Centers|sitecenters.com
+Blend Labs|blend.com
+Dominari|dominariholdings.com
+Lantronix|lantronix.com
+Bridger Aerospace Group|bridgeraerospace.com
+Bank of Hawaii|boh.com
+Exodus Movement|exodus.com
+Community Healthcare Trust|chct.reit
+Playboy|playboy.com
+Atara Biotherapeutics|atarabio.com
+CareCloud|carecloud.com
+Arq|arq.com
+Sypris Solutions|sypris.com
+Outset Medical|outsetmedical.com
+Net Lease Office Properties|nloproperties.com
+Nortech Systems|nortechsys.com
+Byrna Technologies|byrna.com
+Gyre Therapeutics|gyretx.com
+Gencor Industries|gencor.com
+Orasure Technologies|orasure.com
+Boston Omaha|bostonomaha.com
+Eos Energy Enterprises|eose.com
+Agenus|agenusbio.com
+InTest|intest.com
+Bit Digital|bit-digital.com
+Immunitybio|immunitybio.com
+JAKKS Pacific|jakks.com
+Artesian Resources|artesianwater.com
+Anika Therapeutics|anika.com
+Spruce Power Holding|sprucepower.com
+KVH Industries|kvh.com
+Geospace Technologies|geospace.com
+Star|starholdingsco.com
+Five Point|fivepoint.com
+UroGen Pharma|urogen.com
+Ceva|ceva-ip.com
+OptimizeRx|optimizerx.com
+Boxlight|boxlight.com
+Century Therapeutics|centurytx.com
+Mannatech|mannatech.com
+Franklin Street Properties|fspreit.com
+Saga Communications|sagacom.com
+Blacksky Technology|blacksky.com
+Surf Air Mobility|surfair.com
+Zevra Therapeutics|zevra.com
+Owlet|owletcare.com
+Capstone Energy Plus|capstoneenergyplus.com
+Zymeworks|zymeworks.com
+SoundThinking|soundthinking.com
+Gauzy|gauzy.com
+Blink Charging|blinkcharging.com
+Sanara Medtech|sanaramedtech.com
+Sutro Biopharma|sutrobio.com
+Nano Dimension|nano-di.com
+Hyperscale Data|hyperscaledata.com
+Allot|allot.com
+Glacier Bancorp|glacierbancorp.com
+Rumble|rum.group
+Beta Bionics|betabionics.com
 """
 
 
@@ -1057,5 +1555,5 @@ def load_next_1000(start_rank=2001):
     for i, line in enumerate(l for l in NEXT_RAW.strip().splitlines() if l.strip()):
         name, domain = line.split("|")
         out.append({"rank": start_rank + i, "name": name.strip(), "domain": domain.strip(),
-                    "list": "Next 1000 by revenue"})
+                    "list": "Top 10K (public)"})
     return out

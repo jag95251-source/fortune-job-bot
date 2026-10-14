@@ -40,6 +40,14 @@ off with `INCLUDE_FORTUNE_1000 = False` in `job_bot.py`. Fortune's own complete 
 paywall. Berkshire Hathaway is left out on purpose: it's a holding company with
 no corporate hiring.
 
+**Top 10,000 and the no-access rule.** The bot searches up to 10,000 companies: the lists above, the
+largest US public companies by revenue down to $100M, and private companies whose job boards it can read
+directly (Greenhouse, Lever, Ashby, Workday; picked by how many US jobs they have open, from the MIT-licensed
+lists at github.com/Feashliaa/job-board-aggregator - see `build_boards.py`, refreshed monthly by
+`boards.yml`). Any company the bot can't get into is dropped the first time and recorded in `removed.json`
+with the reason; delete its entry there to have it tried again. Turn the rule off with
+`REMOVE_NO_ACCESS = False`. Companies cut off by the daily time limit go first the next day.
+
 **The next 1,000 by revenue** (`next1000_list.py`, about 1,040 companies with roughly
 $440M-$3B in yearly revenue) comes from stockanalysis.com's list of US-listed companies by
 revenue, minus anything already on the lists above. They show as "Next 1000" in the

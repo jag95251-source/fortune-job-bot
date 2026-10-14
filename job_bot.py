@@ -176,22 +176,27 @@ HEADERS = {
     "Accept": "application/json, text/html;q=0.9",
     "Accept-Language": "en-US,en;q=0.9",
 }
-PARALLEL_COMPANIES = 16   # how many companies to scan at the same time
+PARALLEL_COMPANIES = 40   # how many companies to scan at the same time
 REDISCOVER_DAYS = 14      # how often to re-check where each company's job system lives
 RETRY_UNKNOWN_DAYS = 3    # how often to retry companies whose job system wasn't found
 INCLUDE_FORTUNE_1000 = True   # also search Fortune ranks 501-1000 (set False for just the Fortune 500)
 INCLUDE_NEXT_1000 = True      # also search the next ~1,000 largest US public companies by revenue
-USE_BROWSER = True        # open hard careers pages in a real browser to find their job system
+USE_BROWSER = False       # open hard careers pages in a real browser to find their job system
 SCAN_MINUTES = 80         # hard stop for the company search, so the email always goes out
 DISCOVERY_MINUTES = 45    # after this long, companies not yet discovered wait for the next run
 BROWSER_MINUTES = 20      # time limit for the browser step each run (the rest wait for the next run)
 RUN_MINUTES = 95          # the search + browser step must finish by this point (the job is killed at 120)
+INCLUDE_BOARDS = True     # also search the private companies in ats_boards.json (made by build_boards.py)
+REMOVE_NO_ACCESS = True   # drop a company for good the first time the bot can't get into its job listings
 DISCOVERY_VERSION = 6     # bump when discovery improves, so unknown companies are retried at once
 
 HERE = Path(__file__).resolve().parent
 SEEN_FILE = HERE / "seen_jobs.json"
 DISCOVERED_FILE = HERE / "discovered.json"
-STATUS_FILE = HERE / "scan_status.json"   # per-company result of the latest run (for fixing problems)
+STATUS_FILE = HERE / "scan_status.json"
+REMOVED_FILE = HERE / "removed.json"      # companies dropped because the bot couldn't get in (delete a line to retry)
+BOARDS_FILE = HERE / "ats_boards.json"
+LAST_SEARCHED_FILE = HERE / "last_searched.json"   # so companies cut off by the time limit go first next run   # per-company result of the latest run (for fixing problems)
 OUTPUT_DIR = HERE / "output"
 
 
@@ -320,8 +325,10 @@ def pay_range(text):
 
 
 def rank_label(rank):
+    if isinstance(rank, int) and rank > 5000:
+        return "Top 10K (private)"
     if isinstance(rank, int) and rank > 2000:
-        return "Next 1000"
+        return "Top 10K (public)"
     return "Remote list" if isinstance(rank, int) and rank > 1000 else rank
 
 
@@ -789,7 +796,8 @@ def scan_eightfold(c):
 
 def scan_greenhouse(c):
     """Company job pages hosted on Greenhouse (the company's own listings)."""
-    data = get(f"https://boards-api.greenhouse.io/v1/boards/{c['token']}/jobs?content=true").json()
+    base = f"https://boards-api.greenhouse.io/v1/boards/{c['token']}/jobs"
+    data = get(base).json()   # titles and locations only (fast); details are fetched just for matching jobs
     jobs = []
     for j in data.get("jobs") or []:
         title = j.get("title", "")
@@ -798,6 +806,10 @@ def scan_greenhouse(c):
         loc = (j.get("location") or {}).get("name", "")
         if not is_us(loc):
             continue
+        try:
+            j = {**j, **get(f"{base}/{j['id']}").json()}
+        except Exception:
+            pass
         desc = strip_html(html.unescape(j.get("content", "")))
         jobs.append(make_job(c, title, loc, j.get("absolute_url", ""), work_setup(loc, snippet(desc)),
                              j.get("updated_at", "")[:10], snippet(desc), desc))
@@ -1069,8 +1081,37 @@ def send_email(path, new_jobs, all_kept, failed, today, ok=0, total=0):
 # 7. Run
 # ---------------------------------------------------------------------------
 
-def build_company_list():
-    """All Fortune 1000 companies plus the remote-friendly list, using hand-checked settings where we have them."""
+def company_key(c):
+    """Stable id for a company across runs (used for the removed list and the search rotation)."""
+    if c.get("board_id"):
+        return c["board_id"]
+    return (c.get("company_domain") or c.get("domain") or c["name"]).lower().removeprefix("www.")
+
+
+def load_removed():
+    try:
+        return json.loads(REMOVED_FILE.read_text())
+    except Exception:
+        return {}
+
+
+def load_boards(start_rank=5001):
+    try:
+        boards = json.loads(BOARDS_FILE.read_text()).get("boards", [])
+    except Exception:
+        return []
+    out = []
+    for i, b in enumerate(boards):
+        bid = (f"workday:{b['tenant']}" if b["type"] == "workday"
+               else f"{b['type']}:{b.get('token') or b.get('company')}").lower()
+        out.append({**b, "rank": start_rank + i, "list": "Top 10K (private)", "board_id": bid,
+                    "domain": bid, "company_domain": bid, "source": f"job board list ({b.get('jobs', 0)} US jobs)"})
+    return out
+
+
+def build_company_list(include_boards=None, include_removed=False):
+    """Every company the bot searches: Fortune 1000, remote-friendly list, the next largest US public companies,
+    and private companies with readable job boards - minus any removed because the bot couldn't get in."""
     explicit = {c["rank"]: c for c in COMPANIES}
     skip = {rank: why for _, rank, why in NOT_YET_AUTOMATED}
     out = []
@@ -1078,6 +1119,8 @@ def build_company_list():
     known = {f["domain"].lower().removeprefix("www.") for f in f500}
     extra = []
     for r in load_remote_companies() + (load_next_1000() if INCLUDE_NEXT_1000 else []):
+        if not r.get("domain"):
+            continue
         d = r["domain"].lower().removeprefix("www.")
         if d not in known:
             known.add(d)
@@ -1090,6 +1133,11 @@ def build_company_list():
             out.append({**f, **explicit[f["rank"]], "source": "hand-checked"})
         else:
             out.append({**f, "type": "auto", "careers_url": CAREERS_URL_OVERRIDES.get(f["rank"], "")})
+    if INCLUDE_BOARDS if include_boards is None else include_boards:
+        out += load_boards()
+    if REMOVE_NO_ACCESS and not include_removed:
+        removed = load_removed()
+        out = [c for c in out if company_key(c) not in removed]
     return out
 
 
@@ -1193,6 +1241,14 @@ def run(companies=None, send=True):
     global _run_started
     _run_started = started
 
+    try:
+        last = json.loads(LAST_SEARCHED_FILE.read_text())
+    except Exception:
+        last = {}
+    # companies searched longest ago go first, so anything cut off by the time limit is first in line next run
+    companies = sorted(companies, key=lambda c: last.get(company_key(c), ""))
+    removed = load_removed()
+    newly_removed = []
     pool = ThreadPoolExecutor(max_workers=PARALLEL_COMPANIES)
     futures = {pool.submit(process, c, cache, today): c for c in companies}
     # Hard stop: a company whose site hangs must never hold up the whole run (the job is killed at 120 min)
@@ -1206,9 +1262,16 @@ def run(companies=None, send=True):
                 row, kept, bad = fut.result()
             except Exception as e:  # should not happen, but never let one company stop the run
                 row, kept, bad = [c["name"], c["rank"], "Error", 0, 0, "", str(e)[:300]], [], True
+            if row[2] in ("OK", "Job system not recognized", "Couldn't read", "Skipped"):
+                last[company_key(c)] = today
+            if REMOVE_NO_ACCESS and (bad or row[2] == "Skipped"):
+                removed[company_key(c)] = {"name": c["name"], "rank": c["rank"], "date": today,
+                                           "why": f"{row[2]}: {row[6] or row[5]}"[:200]}
+                newly_removed.append(c["name"])
+                row = row[:2] + ["Removed (no access)"] + row[3:]
             log.append(row)
             all_jobs += kept
-            if bad:
+            if bad and not REMOVE_NO_ACCESS:
                 failed.append(c["name"])
             print(f"[{n}/{len(companies)}] {row[0]}: {row[2]} ({row[3]} kept)", flush=True)
             if n % 50 == 0:   # save what was learned so far, in case the run is cut short
@@ -1229,6 +1292,10 @@ def run(companies=None, send=True):
         all_jobs += browser_pass(companies, cache, today, log, failed)
 
     disc.save_cache(DISCOVERED_FILE, cache)
+    LAST_SEARCHED_FILE.write_text(json.dumps(last, indent=0, sort_keys=True))
+    if REMOVE_NO_ACCESS:
+        REMOVED_FILE.write_text(json.dumps(removed, indent=1, sort_keys=True))
+        print(f"Removed {len(newly_removed)} companies the bot couldn't get into ({len(removed)} removed in total)")
     log.sort(key=lambda r: r[1])
     STATUS_FILE.write_text(json.dumps(
         {"date": today, "companies": [dict(zip(["company", "rank", "status", "kept", "role_matches", "job_system",

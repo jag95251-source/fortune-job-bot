@@ -3161,6 +3161,12 @@
   "rank": 2210,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-greenbrickpartners.icims.)"
  },
+ "greenhouse:skinlaundry": {
+  "date": "2026-10-15",
+  "name": "Skin Laundry",
+  "rank": 7838,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/skinlaundry/jobs"
+ },
  "griddynamics.com": {
   "date": "2026-10-14",
   "name": "Grid Dynamics",
@@ -4138,6 +4144,12 @@
   "name": "Lennox International",
   "rank": 623,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://globalcareers-lennox.icims.com/jo)"
+ },
+ "lever:cogentanalytics": {
+  "date": "2026-10-15",
+  "name": "Cogentanalytics",
+  "rank": 5827,
+  "why": "Recruiter or job site: 4 of 5 matching jobs are posted for clients"
  },
  "li.me": {
   "date": "2026-10-14",
@@ -7498,6 +7510,12 @@
   "name": "Willis Lease Finance",
   "rank": 2742,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.wlfc.global/careers"
+ },
+ "workday:bluescopenac": {
+  "date": "2026-10-15",
+  "name": "BlueScope Coated Products",
+  "rank": 5753,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "wpcarey.com": {
   "date": "2026-10-14",

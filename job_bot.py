@@ -299,6 +299,62 @@ def hybrid_ok_city(location):
     return False
 
 
+# Job sites and recruiters post other companies' jobs - you only want companies hiring for themselves.
+NOT_EMPLOYERS = {   # company keys (domain or board id) and names, all lower case
+    "lever:jobgether", "jobgether", "rightsideup", "vacancies", "toogeza", "andela", "remote people",
+    "getwingapp", "workwhilejobs", "2020companies", "globalhr", "dijital team pty",
+    "roberthalf.com", "manpowergroup.com", "kellyservices.com", "kornferry.com", "trueblue.com", "kforce.com",
+    "amnhealthcare.com", "crosscountry.com", "bgsf.com", "geegroup.com", "mastechdigital.com", "rcmt.com",
+    "hirequest.com", "heidrick.com",
+    "robert half", "workday:roberthalf", "manpowergroup", "kelly services", "korn ferry", "trueblue", "kforce",
+    "amn healthcare services", "cross country healthcare", "aerotek", "allegis group", "teksystems", "randstad",
+    "adecco", "insight global", "beacon hill staffing group", "kforce inc",
+    "liquid personnel",
+    "bwm biltmore workforce management",
+    "reed specialist recruitment",
+    "axiom talent platform",
+    "crisp recruit",
+    "strategic hr client job openings",
+    "job duck",
+    "career team",
+    "foremost personnel ltd ft drivers",
+    "jpi employment services",
+    "sustainable talent",
+    "designworkstalent",
+    "talentful",
+    "third-party job posts",
+    "growe talents",
+    "mthree recruiting portal",
+    "superiorexecutiveandlegalrecruiting",
+    "bee talents",
+    "jobandtalent",
+    "hcs healthcare support staffing",
+    "fullsteam personnel",
+    "attain talent",
+    "dev talent network",
+    "favorite healthcare staffing",
+    "boltjobs",
+    "talentsafari",
+    "admios jobs",
+    "altamira for freelancers",
+    "nimbletalent",
+    "extenteam careers",
+    "tsmg",
+}
+RECRUITER_RE = re.compile(
+    r"on behalf of (?:our|a|one of our) client|\bour client(?:,| is| has| seeks| needs)|for (?:our|a) client\b|"
+    r"a client of ours|one of our clients|client of (?:jobgether|ours)|jobgether|recruit(?:ment|ing) (?:agency|firm)|"
+    r"staffing (?:agency|firm|company)|our partner company|we are recruiting for|talent network for", re.I)
+
+
+def is_recruiter_post(job):
+    return bool(RECRUITER_RE.search(" ".join([job.get("title", ""), job.get("note", ""), job.get("description", "")])))
+
+
+def is_not_employer(c):
+    return company_key(c) in NOT_EMPLOYERS or c["name"].lower() in NOT_EMPLOYERS
+
+
 def keep(job):
     """Your rule: remote anywhere in the US, or hybrid in one of your CA cities."""
     setup = job["work_setup"]
@@ -1003,8 +1059,7 @@ def build_excel(new_jobs, all_kept, log, seen, today):
     wb = Workbook()
     ws = wb.active
     ws.title = "New today"
-    write_sheet(ws, new_jobs, seen)
-    write_sheet(wb.create_sheet("All current matches"), all_kept, seen)
+    write_sheet(ws, new_jobs, seen)   # only jobs never sent before (your tracker keeps the full list)
 
     wl = wb.create_sheet("Companies scanned")
     for i, (h, w) in enumerate([("Company", 28), ("Fortune Rank", 10), ("Status", 22),
@@ -1054,16 +1109,16 @@ def send_email(path, new_jobs, all_kept, failed, today, ok=0, total=0):
     msg = EmailMessage()
     msg["Subject"] = f"{len(new_jobs)} new marketing roles (remote / hybrid in your CA cities) - {today}"
     msg["From"], msg["To"] = sender, to
-    lines = [f"New matches today: {len(new_jobs)}",
-             f"All open matches: {len(all_kept)}", ""]
-    for j in new_jobs[:25]:
+    lines = [f"New matches today (never sent before): {len(new_jobs)}", ""]
+    for j in new_jobs[:40]:
         lines.append(f"- [{j.get('fit', '')}] {j['company']}: {j['title']} ({j['work_setup']}; {j['location'][:60]})"
                      f"\n  {j['url']}")
     if total:
         lines += ["", f"Companies searched today: {ok} of {total}. "
                       f"{len(failed)} couldn't be read or their job system wasn't recognized "
                       f"(see the 'Companies scanned' tab)."]
-    lines += ["", "Full list attached."]
+    lines += ["", "The attached spreadsheet has today's new jobs only. (The small .csv is for your Google Sheet "
+                  "tracker - no need to open it.)"]
     msg.set_content("\n".join(lines))
     msg.add_attachment(path.read_bytes(), maintype="application",
                        subtype="vnd.openxmlformats-officedocument.spreadsheetml.sheet", filename=path.name)
@@ -1145,13 +1200,14 @@ def build_company_list(include_boards=None, include_removed=False):
         else:
             out.append({**f, "type": "auto", "careers_url": CAREERS_URL_OVERRIDES.get(f["rank"], "")})
     removed = load_removed() if REMOVE_NO_ACCESS and not include_removed else {}
-    out = [c for c in out if company_key(c) not in removed]
+    out = [c for c in out if company_key(c) not in removed and not is_not_employer(c)]
     if INCLUDE_BOARDS if include_boards is None else include_boards:
         def nk(x):
             return re.sub(r"[^a-z0-9]", "", re.sub(r"\b(inc|corp|corporation|company|co|the|group|holdings|stores)\b", "",
                                                   x.lower()))
         have = {nk(c["name"]) for c in out}
-        out += [b for b in load_boards() if company_key(b) not in removed and nk(b["name"]) not in have]
+        out += [b for b in load_boards() if company_key(b) not in removed and nk(b["name"]) not in have
+                and not is_not_employer(b)]
     return out
 
 
@@ -1193,7 +1249,11 @@ def process(c, cache, today):
         c = cfg
     try:
         jobs = SCANNERS[c["type"]](c)
-        kept = [j for j in jobs if keep(j)]
+        flagged = [j for j in jobs if is_recruiter_post(j)]
+        if len(flagged) >= 2 and len(flagged) * 2 >= len(jobs):   # mostly other companies' jobs: a recruiter/job site
+            return [c["name"], c["rank"], "Recruiter or job site", 0, len(jobs), f"{c['type']} - {c.get('source', '')}",
+                    f"{len(flagged)} of {len(jobs)} matching jobs are posted for clients"], [], True
+        kept = [j for j in jobs if keep(j) and not is_recruiter_post(j)]
         return [c["name"], c["rank"], "OK", len(kept), len(jobs), f"{c['type']} - {c.get('source', '')}",
                 careers_url], kept, False
     except Exception as e:
@@ -1276,7 +1336,7 @@ def run(companies=None, send=True):
                 row, kept, bad = fut.result()
             except Exception as e:  # should not happen, but never let one company stop the run
                 row, kept, bad = [c["name"], c["rank"], "Error", 0, 0, "", str(e)[:300]], [], True
-            if row[2] in ("OK", "Job system not recognized", "Couldn't read", "Skipped"):
+            if row[2] in ("OK", "Job system not recognized", "Couldn't read", "Skipped", "Recruiter or job site"):
                 last[company_key(c)] = today
             if REMOVE_NO_ACCESS and (bad or row[2] == "Skipped"):
                 removed[company_key(c)] = {"name": c["name"], "rank": c["rank"], "date": today,

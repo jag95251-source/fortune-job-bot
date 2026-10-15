@@ -2,7 +2,7 @@ name: Daily Job Scanner
 
 on:
   schedule:
-    # Every other day at about 11 AM Pacific. GitHub schedules use UTC and ignore daylight saving,
+    # Once a day at about 11 AM Pacific. GitHub schedules use UTC and ignore daylight saving,
     # so there are two entries (11 AM PDT = 18:00 UTC, 11 AM PST = 19:00 UTC) and the run
     # below only continues for the one that lands at 11 AM Pacific.
     - cron: "3 18 * * *"
@@ -35,11 +35,6 @@ jobs:
           sched="${{ github.event.schedule }}"
           last=$(python3 -c "import json;print(json.load(open('scan_status.json'))['date'])" 2>/dev/null || echo none)
           today=$(date -u +%F)
-          # every other day (keeps the ~10,000-company search inside GitHub's free monthly minutes)
-          search_day=$(( ($(date -u +%s) / 86400) % 2 == 0 ))
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$search_day" != "1" ]; then
-            echo "go=false" >> "$GITHUB_OUTPUT"; echo "Off day (the search runs every other day)."; exit 0
-          fi
           if [ "${{ github.event_name }}" != "schedule" ] \
              || { [ "$sched" = "3 18 * * *" ] && [ "$offset" = "-0700" ]; } \
              || { [ "$sched" = "3 19 * * *" ] && [ "$offset" = "-0800" ]; } \

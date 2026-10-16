@@ -713,6 +713,12 @@
   "rank": 2274,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.arxis.com/careers"
  },
+ "ashby:polaranalytics": {
+  "date": "2026-10-16",
+  "name": "Polaranalytics",
+  "rank": 12121,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/polaranalytics?includeCompensation=true"
+ },
  "ashland.com": {
   "date": "2026-10-14",
   "name": "Ashland",
@@ -1768,6 +1774,12 @@
   "name": "Columbia Sportswear",
   "rank": 815,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.columbiasportswearcompany.com/careers"
+ },
+ "comfortsystemsusa.com": {
+  "date": "2026-10-16",
+  "name": "Comfort Systems USA",
+  "rank": 414,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.comfortsystemsusa.com/careers"
  },
  "compass.com": {
   "date": "2026-10-14",
@@ -3161,11 +3173,41 @@
   "rank": 2210,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-greenbrickpartners.icims.)"
  },
+ "greenhouse:amdaris": {
+  "date": "2026-10-16",
+  "name": "Amdaris",
+  "rank": 11082,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/amdaris/jobs"
+ },
+ "greenhouse:andurilindustries": {
+  "date": "2026-10-16",
+  "name": "Anduril Industries",
+  "rank": 5016,
+  "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Read timed out. (read timeout=25)"
+ },
+ "greenhouse:navierai": {
+  "date": "2026-10-16",
+  "name": "Navier AI",
+  "rank": 13537,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/navierai/jobs"
+ },
+ "greenhouse:residenthome": {
+  "date": "2026-10-16",
+  "name": "Ashley Digital",
+  "rank": 10395,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/residenthome/jobs"
+ },
  "greenhouse:skinlaundry": {
   "date": "2026-10-15",
   "name": "Skin Laundry",
   "rank": 7838,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/skinlaundry/jobs"
+ },
+ "greenhouse:thinkmarkets": {
+  "date": "2026-10-16",
+  "name": "ThinkMarkets",
+  "rank": 12979,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/thinkmarkets/jobs"
  },
  "griddynamics.com": {
   "date": "2026-10-14",
@@ -3742,6 +3784,12 @@
   "name": "Information Services Group",
   "rank": 3282,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://isg-one.com/careers"
+ },
+ "iterable.com": {
+  "date": "2026-10-16",
+  "name": "Iterable",
+  "rank": 1029,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/6354799f-b3c6-430a-8a94-3df5dd290ca7?includeCompensation=true"
  },
  "itgcomm.com": {
   "date": "2026-10-14",
@@ -7515,6 +7563,42 @@
   "date": "2026-10-15",
   "name": "BlueScope Coated Products",
   "rank": 5753,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:htsc": {
+  "date": "2026-10-16",
+  "name": "Huatai Financial Holdings (Hong Kong) Limited",
+  "rank": 6255,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:marinabaysands": {
+  "date": "2026-10-16",
+  "name": "Marina Bay Sands Pte",
+  "rank": 5384,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:mmsgroup": {
+  "date": "2026-10-16",
+  "name": "PT Mitra Informatika Gemilang",
+  "rank": 13490,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:ocbc": {
+  "date": "2026-10-16",
+  "name": "OCBC Bank",
+  "rank": 5099,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:piramalpharma": {
+  "date": "2026-10-16",
+  "name": "Piramal Pharma Limited",
+  "rank": 5514,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:sggovterp": {
+  "date": "2026-10-16",
+  "name": "MAS Monetary Authority of Singapore",
+  "rank": 5123,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "wpcarey.com": {

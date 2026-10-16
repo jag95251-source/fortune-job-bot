@@ -224,9 +224,10 @@
    "tenant": "usbank",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "1020|Zendesk": {
   "careers_url": "https://www.zendesk.com/help-center-closed/?utm_source=helpcenter-closed&utm_medium=poweredbyzendesk&utm_campaign=text&utm_content=careers.zendesk.com",
@@ -329,7 +330,7 @@
    "type": "ashby"
   },
   "date": "2026-10-04",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 5
  },
@@ -341,9 +342,10 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "1030|Customer.io": {
   "careers_url": "https://customer.io/careers",
@@ -807,9 +809,10 @@
    "site_path": "BNY-Careers",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "1070|Lyft": {
   "careers_url": "https://www.lyft.com/careers",
@@ -1160,9 +1163,10 @@
    "ref_num": "CHKCENUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "1100|Procore": {
   "careers_url": "https://careers.procore.com/",
@@ -1279,9 +1283,10 @@
    "tenant": "visa",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "1110|Omada Health": {
   "careers_url": "https://www.omadahealth.com/about-us/careers",
@@ -1525,9 +1530,10 @@
    "ref_num": "UFSUFAUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "1130|Glossier": {
   "careers_url": "https://life.glossier.com/",
@@ -1864,9 +1870,10 @@
    "tenant": "gevernova",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "1160|Mixpanel": {
   "careers_url": "https://mixpanel.com/jobs/",
@@ -1988,9 +1995,10 @@
    "tenant": "micron",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "1170|Typeform": {
   "careers_url": "https://www.typeform.com/",
@@ -2110,9 +2118,10 @@
    "ref_num": "WAMEGLOBAL",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "1180|G2": {
   "careers_url": "https://company.g2.com/careers",
@@ -2338,9 +2347,10 @@
    "tenant": "wfscorp",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "1200|Forrester": {
   "careers_url": "https://www.forrester.com/careers/",
@@ -2465,9 +2475,10 @@
    "tenant": "amgen",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "1210|JFrog": {
   "careers_url": "https://join.jfrog.com",
@@ -2830,9 +2841,10 @@
    "ref_num": "HPE1US",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "1240|Gorgias": {
   "careers_url": "https://careers.gorgias.com/",
@@ -3145,9 +3157,10 @@
    "ref_num": "PNC1GLOBAL",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "127|Cummins": {
   "browser": true,
@@ -3166,9 +3179,10 @@
    "tenant": "oneok",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "129|PayPal": {
   "careers_url": "https://careers.pypl.com/home/",
@@ -3190,9 +3204,10 @@
    "tenant": "mastercard",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "131|Nucor": {
   "careers_url": "https://jobs.nucor.com/",
@@ -3200,9 +3215,10 @@
    "host": "https://jobs.nucor.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "132|Apollo Global Management": {
   "careers_url": "https://www.apollo.com/careers",
@@ -3212,9 +3228,10 @@
    "tenant": "athene",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "133|Penske Automotive Group": {
   "browser": true,
@@ -3233,9 +3250,10 @@
    "tenant": "dukeenergy",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "135|United Natural Foods": {
   "browser": true,
@@ -3267,9 +3285,10 @@
    "tenant": "arrow",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "138|NRG Energy": {
   "browser": true,
@@ -3288,9 +3307,10 @@
    "ref_num": "TBJTBFUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "13|Costco Wholesale": {
   "careers_url": "https://careers.costco.com/",
@@ -3310,9 +3330,10 @@
    "tenant": "jabil",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "141|Southern Company": {
   "careers_url": "https://southerncompany.jobs/",
@@ -3335,9 +3356,10 @@
    "tenant": "gilead",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "143|PBF Energy": {
   "careers_url": "https://www.pbfenergy.com/careers/",
@@ -3347,9 +3369,10 @@
    "tenant": "pbfenergy",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "144|Paramount Skydance": {
   "careers_url": "https://careers.paramount.com/",
@@ -3357,9 +3380,10 @@
    "host": "https://careers.paramount.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "145|KKR": {
   "careers_url": "https://www.kkr.com/careers",
@@ -3367,9 +3391,10 @@
    "token": "stage",
    "type": "greenhouse"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found one click in"
+  "reason": "found 1 click in",
+  "v": 6
  },
  "146|Quanta Services": {
   "careers_url": "https://www.quantaservices.com/careers",
@@ -3388,9 +3413,10 @@
    "host": "https://jobs.paccar.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "148|Medline": {
   "careers_url": "",
@@ -3425,9 +3451,10 @@
    "tenant": "thehartford",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "151|CarMax": {
   "careers_url": "https://careers.carmax.com/",
@@ -3437,9 +3464,10 @@
    "tenant": "carmax",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "152|Southwest Airlines": {
   "careers_url": "https://careers.southwestair.com/us/en/",
@@ -3449,9 +3477,10 @@
    "ref_num": "SOUTUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "153|Baker Hughes": {
   "careers_url": "https://careers.bakerhughes.com/global/en",
@@ -3461,9 +3490,10 @@
    "tenant": "bakerhughes",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "154|Charles Schwab": {
   "browser": true,
@@ -3482,9 +3512,10 @@
    "ref_num": "AUMAIHUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "156|NextEra Energy": {
   "careers_url": "https://jobs.nexteraenergy.com/",
@@ -3492,9 +3523,10 @@
    "host": "https://jobs.nexteraenergy.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "157|Marsh McLennan": {
   "careers_url": "https://careers.marsh.com/global/en",
@@ -3504,9 +3536,10 @@
    "ref_num": "MAMCGLOBAL",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "158|Booking Holdings": {
   "browser": true,
@@ -3523,9 +3556,10 @@
    "host": "https://jobs.mcdonalds.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "160|HF Sinclair": {
   "careers_url": "https://careers.hfsinclair.com/",
@@ -3533,9 +3567,10 @@
    "host": "https://careers.hfsinclair.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "161|AIG": {
   "careers_url": "https://www.aig.com/careers",
@@ -3545,9 +3580,10 @@
    "tenant": "aig",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "162|Occidental Petroleum": {
   "careers_url": "https://www.oxy.com/careers",
@@ -3557,9 +3593,10 @@
    "tenant": "oxy",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "163|Marriott International": {
   "careers_url": "https://careers.marriott.com/",
@@ -3569,9 +3606,10 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "164|JLL": {
   "careers_url": "https://www.jll.com/en-us/careers",
@@ -3581,9 +3619,10 @@
    "tenant": "jll",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "165|International Paper": {
   "careers_url": "https://iazbqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
@@ -3593,9 +3632,10 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "166|Freeport-McMoRan": {
   "careers_url": "https://jobs.fcx.com/",
@@ -3603,9 +3643,10 @@
    "host": "https://jobs.fcx.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "167|Constellation Energy": {
   "careers_url": "https://jobs.constellationenergy.com/careers-home",
@@ -3626,9 +3667,10 @@
    "site_path": "WMCareers",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "169|Live Nation Entertainment": {
   "careers_url": "https://www.livenationentertainment.com/careers",
@@ -3638,9 +3680,10 @@
    "tenant": "livenation",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "170|Stryker": {
   "careers_url": "https://careers.stryker.com/",
@@ -3650,9 +3693,10 @@
    "tenant": "stryker",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "171|Dollar Tree": {
   "careers_url": "https://careers.dollartree.com/us/en",
@@ -3662,9 +3706,10 @@
    "ref_num": "DTYDTJUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "172|3M": {
   "careers_url": "",
@@ -3698,9 +3743,10 @@
    "host": "https://careers.pge.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "175|Danaher": {
   "careers_url": "https://jobs.danaher.com/global/en",
@@ -3710,9 +3756,10 @@
    "ref_num": "DANAGLOBAL",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "176|Union Pacific": {
   "browser": true,
@@ -3802,9 +3849,10 @@
    "ref_num": "RGORGOUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "183|Sherwin-Williams": {
   "careers_url": "https://careers.sherwin-williams.com/us/en/home.html",
@@ -3814,9 +3862,10 @@
    "site_path": "CX_2",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "184|WESCO International": {
   "browser": true,
@@ -3833,9 +3882,10 @@
    "host": "https://jobs.lear.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "186|Synchrony": {
   "browser": true,
@@ -3861,9 +3911,10 @@
    "host": "https://careers.rossstores.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "189|Newmont": {
   "careers_url": "https://jobs.newmont.com/us/en",
@@ -3873,9 +3924,10 @@
    "ref_num": "NMCNMCUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "190|EOG Resources": {
   "browser": true,
@@ -3894,9 +3946,10 @@
    "tenant": "statestreet",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "192|Macy's": {
   "careers_url": "https://www.macysinc.com:443/work-with-us/careers/default.aspx",
@@ -3906,9 +3959,10 @@
    "site_path": "CX_1001",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "193|Group 1 Automotive": {
   "browser": true,
@@ -3964,9 +4018,10 @@
    "host": "https://jobs.supermicro.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "198|American Electric Power": {
   "careers_url": "https://www.aep.com/careers/",
@@ -3976,9 +4031,10 @@
    "tenant": "aep",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "199|L3Harris Technologies": {
   "browser": true,
@@ -4334,9 +4390,10 @@
    "tenant": "bjswholesaleclub",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2030|GMR Solutions": {
   "careers_url": "https://careers.gmr.net/gmr/",
@@ -4456,9 +4513,10 @@
    "site_path": "CX_1001",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2040|Erie Indemnity": {
   "careers_url": "https://jobs.erieinsurance.com/",
@@ -4567,9 +4625,10 @@
    "ref_num": "FFFYJUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2050|Gates Industrial Corporation": {
   "careers_url": "https://careers.gates.com/",
@@ -4794,9 +4853,10 @@
    "ref_num": "GEVGHLGLOBAL",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2070|Lionsgate Studios": {
   "careers_url": "https://jobs.lionsgate.com/",
@@ -5206,9 +5266,10 @@
    "host": "https://careers.altria.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2110|CoreCivic": {
   "careers_url": "https://jobs.corecivic.com/us/en",
@@ -5290,9 +5351,10 @@
    "host": "https://jobs.bostonscientific.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2120|Stepan": {
   "careers_url": "https://jobs.stepan.com/",
@@ -5374,9 +5436,10 @@
    "site_path": "CX_2",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2130|BellRing Brands": {
   "careers_url": "https://bellring.com/careers",
@@ -5724,9 +5787,10 @@
    "tenant": "genmills",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2160|The Wendy's": {
   "careers_url": "https://wendys-careers.com/",
@@ -5934,9 +5998,10 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2180|Evolent Health": {
   "careers_url": "https://www.evolent.com/careers",
@@ -6042,9 +6107,10 @@
    "tenant": "ameriprise",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2190|Trinity Industries": {
   "careers_url": "https://www.trin.net/overview/default.aspx",
@@ -6384,9 +6450,10 @@
    "tenant": "global",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2220|Unisys": {
   "careers_url": "https://www.unisys.com/careers/",
@@ -6621,9 +6688,10 @@
    "tenant": "corebridgefinancial",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2240|Dutch Bros": {
   "careers_url": "https://careers.dutchbros.com/us/en",
@@ -6738,9 +6806,10 @@
    "tenant": "loewscorp",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2250|Ashland": {
   "careers_url": "",
@@ -6950,9 +7019,10 @@
    "tenant": "goodyear",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2270|OSI Systems": {
   "careers_url": "https://www.osi-systems.jobs/careers-home/",
@@ -7060,9 +7130,10 @@
    "host": "https://jobs.lincolnfinancial.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2280|Horace Mann Educators": {
   "careers_url": "https://www.horacemann.com/about-us/careers",
@@ -7280,9 +7351,10 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "22|Ford Motor": {
   "careers_url": "https://www.careers.ford.com",
@@ -7634,9 +7706,10 @@
    "host": "https://jobs.grainger.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2330|Moelis &": {
   "careers_url": "",
@@ -7744,9 +7817,10 @@
    "ref_num": "OAPOAPUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2340|Associated Banc-Corp": {
   "careers_url": "https://www.associatedbank.com/",
@@ -7852,9 +7926,10 @@
    "tenant": "vst",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2350|Clearwater Paper": {
   "careers_url": "https://www.clearwaterpaper.com/careers/default.aspx",
@@ -8415,9 +8490,10 @@
    "tenant": "pultegroup",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2400|Suburban Propane Partners": {
   "careers_url": "",
@@ -8642,9 +8718,10 @@
    "tenant": "dickssportinggoods",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2420|Paymentus Holdings": {
   "careers_url": "https://www.paymentus.com/careers/",
@@ -8749,9 +8826,10 @@
    "tenant": "devonenergy",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2430|Federal Realty Investment Trust": {
   "careers_url": "https://www.federalrealty.com/about/careers/",
@@ -8963,9 +9041,10 @@
    "host": "https://careers.aflac.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2450|QuinStreet": {
   "careers_url": "https://www.quinstreet.com/careers/",
@@ -9287,9 +9366,10 @@
    "ref_num": "LFMLFFUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2480|Teads Holding": {
   "careers_url": "https://www.teads.com/",
@@ -9531,9 +9611,10 @@
    "tenant": "citi",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2500|National Beverage": {
   "careers_url": "https://www.nationalbeverage.com/careers/",
@@ -9892,9 +9973,10 @@
    "ref_num": "ROURSAUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2530|Children's Place": {
   "careers_url": "",
@@ -10000,9 +10082,10 @@
    "tenant": "markelcorp",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2540|Hawkins": {
   "careers_url": "https://www.hawkinsinc.com/careers/",
@@ -10093,9 +10176,10 @@
    "host": "https://careers.dominionenergy.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2550|Cognex": {
   "careers_url": "",
@@ -10512,9 +10596,10 @@
    "tenant": "chrobinson",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2590|Sunstone Hotel Investors": {
   "careers_url": "https://www.sunstonehotels.com/home/default.aspx",
@@ -10611,9 +10696,10 @@
    "token": "bitgo",
    "type": "greenhouse"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2600|InnovAge Holding": {
   "careers_url": "https://careers.innovage.com/",
@@ -10732,9 +10818,10 @@
    "tenant": "ur",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2610|Harmony Biosciences Holdings": {
   "careers_url": "",
@@ -10837,9 +10924,10 @@
    "ref_num": "EIYEIEUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2620|BioCryst Pharmaceuticals": {
   "careers_url": "",
@@ -10942,9 +11030,10 @@
    "ref_num": "ITWITWUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2630|CECO Environmental": {
   "careers_url": "",
@@ -11285,9 +11374,10 @@
    "ref_num": "PIIPIIUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2660|Sabra Health Care REIT": {
   "browser": true,
@@ -11397,9 +11487,10 @@
    "host": "https://careers.dteenergy.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2670|Myers Industries": {
   "browser": true,
@@ -11748,9 +11839,10 @@
    "tenant": "kohls",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2700|Netskope": {
   "careers_url": "https://www.netskope.com/company/careers",
@@ -12083,12 +12175,14 @@
  "272|Fluor": {
   "careers_url": "https://careers.fluor.com/careers",
   "config": {
-   "host": "https://thrivecareers.fluor.com",
-   "type": "rmk"
+   "domain": "fluor.com",
+   "host": "https://careers.fluor.com",
+   "type": "pcsx"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found one click in"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2730|NeoGenomics": {
   "browser": true,
@@ -12315,9 +12409,10 @@
    "tenant": "spgi",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2750|Atlanta Braves Holdings": {
   "browser": true,
@@ -12427,9 +12522,10 @@
    "tenant": "ally",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2760|Mechanics Bancorp": {
   "careers_url": "https://www.mechanicsbank.com/about-us/careers/joining-mechanics-bank/",
@@ -12867,9 +12963,10 @@
    "tenant": "kenvue",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "27|Kroger": {
   "careers_url": "https://www.krogerfamilycareers.com/en/sites/CX_2001",
@@ -12995,9 +13092,10 @@
    "tenant": "kyndryl",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2810|PennyMac Mortgage Investment Trust": {
   "careers_url": "https://pmt.pennymac.com/careers/opportunities/default.aspx",
@@ -13413,9 +13511,10 @@
    "tenant": "expedia",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2850|Prospect Capital": {
   "careers_url": "https://www.prospectstreet.com/",
@@ -13620,9 +13719,10 @@
    "tenant": "xcelenergy",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2870|WisdomTree": {
   "careers_url": "",
@@ -13943,9 +14043,10 @@
    "tenant": "blackstone",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2900|Tilly's": {
   "careers_url": "",
@@ -14053,9 +14154,10 @@
    "tenant": "fntg",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2910|Main Street Capital": {
   "careers_url": "https://www.mainstcapital.com/",
@@ -14266,9 +14368,10 @@
    "tenant": "pae",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2930|Proto Labs": {
   "careers_url": "https://www.protolabs.com/",
@@ -14696,9 +14799,10 @@
    "tenant": "ntrs",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2970|Rocky Brands": {
   "careers_url": "https://www.rockybrands.com/careers/",
@@ -14794,9 +14898,10 @@
    "tenant": "viatris",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2980|PAR Technology": {
   "careers_url": "https://partech.com/careers/",
@@ -15014,9 +15119,10 @@
    "host": "https://careers.phillips66.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "2|Walmart": {
   "browser": true,
@@ -15320,9 +15426,10 @@
    "site_path": "CSXCareers",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3030|Harmonic": {
   "careers_url": "https://careers.harmonicinc.com/",
@@ -15422,9 +15529,10 @@
    "tenant": "lkqcorp",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found one click in"
+  "reason": "found 1 click in",
+  "v": 6
  },
  "3040|Dime Commercial Bancshares": {
   "careers_url": "https://www.dime.com/careers",
@@ -15477,9 +15585,10 @@
    "ref_num": "COVAGLOBAL",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3050|Ampco-pittsburgh": {
   "careers_url": "https://ampcopgh.com/careers/",
@@ -15845,9 +15954,10 @@
    "ref_num": "DAVIUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "30|Marathon Petroleum": {
   "browser": true,
@@ -16098,9 +16208,10 @@
    "tenant": "mtb",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3130|Flex Lng": {
   "careers_url": "https://www.flexlng.com/careers/",
@@ -16196,9 +16307,10 @@
    "tenant": "henryschein",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found one click in"
+  "reason": "found 1 click in",
+  "v": 6
  },
  "3141|Yalla Group Limited": {
   "careers_url": "https://www.yalla.com/careers",
@@ -16278,9 +16390,10 @@
    "host": "https://jobs.gxo.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3150|Transcat": {
   "careers_url": "",
@@ -16358,9 +16471,10 @@
    "host": "https://jobs.ball.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3160|Docgo": {
   "careers_url": "https://docgo.com/career/",
@@ -16463,9 +16577,10 @@
    "tenant": "unum",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3170|Iqstel": {
   "careers_url": "https://iqstel.com/",
@@ -16645,9 +16760,10 @@
    "host": "https://jobs.entergy.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3190|SunPower": {
   "careers_url": "https://us.sunpower.com/careers",
@@ -16848,9 +16964,10 @@
    "tenant": "dxctechnology",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3210|Aurinia Pharmaceuticals": {
   "careers_url": "https://www.auriniapharma.com/company/careers",
@@ -16938,9 +17055,10 @@
    "tenant": "alcoa",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3220|Rci Hospitality": {
   "careers_url": "https://www.rcihospitality.com/careers",
@@ -17030,9 +17148,10 @@
    "tenant": "assurant",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3230|Beyond Meat": {
   "careers_url": "https://www.beyondmeat.com/en-US",
@@ -17388,9 +17507,10 @@
    "ref_num": "CHINUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3270|Quest Resource Holding": {
   "careers_url": "https://investors.qrhc.com/overview/default.aspx",
@@ -18087,9 +18207,10 @@
    "tenant": "crownholdings",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3340|Culp": {
   "careers_url": "https://www.culp.com/careers",
@@ -18460,9 +18581,10 @@
    "host": "https://jobs.pseg.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3380|Petmed Express": {
   "careers_url": "https://www.1800petmeds.com/",
@@ -18555,9 +18677,10 @@
    "tenant": "kla",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3390|Grove Collaborative": {
   "careers_url": "https://job-boards.greenhouse.io/grovecollaborative",
@@ -18665,9 +18788,10 @@
    "host": "https://jobs.expandenergy.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3400|Terawulf": {
   "careers_url": "https://www.terawulf.com/careers",
@@ -18766,9 +18890,10 @@
    "site_path": "CX_2002",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3410|Array Digital Infrastructure": {
   "careers_url": "https://www.arrayinc.com/",
@@ -18956,9 +19081,10 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3430|Strawberry Fields Reit": {
   "careers_url": "https://www.strawberryfieldsreit.com/",
@@ -19060,9 +19186,10 @@
    "tenant": "mosaic",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3440|Neuronetics": {
   "careers_url": "https://neurostar.com/",
@@ -19153,9 +19280,10 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3450|Good Times Restaurants": {
   "careers_url": "https://goodtimesburgers.com/",
@@ -19526,9 +19654,10 @@
    "tenant": "jbhunt",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3490|Arq": {
   "careers_url": "https://www.arq.com/careers/",
@@ -19624,9 +19753,10 @@
    "tenant": "bah",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "34|AT&T": {
   "careers_url": "https://www.att.jobs/",
@@ -19636,9 +19766,10 @@
    "tenant": "att",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3500|Eos Energy Enterprises": {
   "careers_url": "https://www.eose.com/careers/",
@@ -19733,9 +19864,10 @@
    "tenant": "williams",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "3510|Geospace Technologies": {
   "careers_url": "https://www.geospace.com/company/careers/",
@@ -20003,9 +20135,10 @@
    "host": "https://careers.thehersheycompany.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "355|Motorola Solutions": {
   "careers_url": "https://www.motorolasolutions.com/en_us/about/careers.html",
@@ -20015,9 +20148,10 @@
    "tenant": "motorolasolutions",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "356|Equitable Holdings": {
   "browser": true,
@@ -20045,9 +20179,10 @@
    "ref_num": "CXGCONUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "359|Baxter International": {
   "careers_url": "https://jobs.baxter.com/en",
@@ -20057,9 +20192,10 @@
    "tenant": "baxter",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "35|Goldman Sachs": {
   "browser": true,
@@ -20096,9 +20232,10 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "362|Owens Corning": {
   "careers_url": "https://careers.owenscorning.com/",
@@ -20106,9 +20243,10 @@
    "host": "https://careers.owenscorning.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "363|KeyCorp": {
   "careers_url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site",
@@ -20118,9 +20256,10 @@
    "tenant": "keybank",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "364|Westlake": {
   "careers_url": "https://www.westlaketalent.com:443/",
@@ -20130,9 +20269,10 @@
    "tenant": "westlake",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found one click in"
+  "reason": "found 1 click in",
+  "v": 6
  },
  "365|Wabtec": {
   "careers_url": "https://careers.wabtec.com",
@@ -20153,9 +20293,10 @@
    "ref_num": "MQXMOLUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "367|Lululemon Athletica": {
   "careers_url": "https://careers.lululemon.com/en_US/careers",
@@ -20200,9 +20341,10 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "371|Analog Devices": {
   "careers_url": "",
@@ -20225,9 +20367,10 @@
    "tenant": "andersonsinc",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "373|Gold.com": {
   "browser": true,
@@ -20293,9 +20436,10 @@
    "host": "https://careers.mohawkind.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "37|Wells Fargo": {
   "browser": true,
@@ -20324,9 +20468,10 @@
    "tenant": "fis",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "382|Accendra Health": {
   "careers_url": "https://www.accendrahealth.com/careers",
@@ -20336,9 +20481,10 @@
    "tenant": "accendra",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "383|American Tower": {
   "browser": true,
@@ -20380,9 +20526,10 @@
    "ref_num": "OCNOCKUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "387|Cintas": {
   "careers_url": "https://careers.cintas.com/",
@@ -20390,9 +20537,10 @@
    "host": "https://careers.cintas.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "388|Campbell's": {
   "careers_url": "https://careers.thecampbellscompany.com/",
@@ -20402,9 +20550,10 @@
    "tenant": "campbellsoup",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "389|Vertiv Holdings": {
   "careers_url": "https://www.vertiv.com/en-us/about/career-center/?utm_source=careers+launch&utm_campaign=careers&utm_medium=print",
@@ -20414,9 +20563,10 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "38|Morgan Stanley": {
   "browser": true,
@@ -20444,9 +20594,10 @@
    "tenant": "cbrands",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "392|AGCO": {
   "careers_url": "https://careers.agcocorp.com/",
@@ -20454,9 +20605,10 @@
    "host": "https://careers.agcocorp.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "393|Intuitive Surgical": {
   "browser": true,
@@ -20473,9 +20625,10 @@
    "host": "https://jobs.dana.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "395|Biogen": {
   "careers_url": "https://www.biogen.com/careers.html",
@@ -20485,9 +20638,10 @@
    "tenant": "biibhr",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "396|News Corp": {
   "careers_url": "https://careers.newscorp.com/",
@@ -20508,9 +20662,10 @@
    "tenant": "cnx",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "398|WEC Energy Group": {
   "careers_url": "https://careers.wecenergygroup.com/",
@@ -20518,9 +20673,10 @@
    "host": "https://careers.wecenergygroup.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "399|VF Corporation": {
   "careers_url": "https://www.vfc.com/careers",
@@ -20530,9 +20686,10 @@
    "tenant": "vfc",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "39|Valero Energy": {
   "browser": true,
@@ -20551,9 +20708,10 @@
    "org_id": "34088",
    "type": "talentbrew"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "400|Seaboard": {
   "browser": true,
@@ -20580,9 +20738,10 @@
    "ref_num": "RFCOUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "403|Thor Industries": {
   "careers_url": "https://www.thorindustries.com/careers",
@@ -20600,9 +20759,10 @@
    "tenant": "workday",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "405|Celanese": {
   "careers_url": "https://www.celanese.com/careers",
@@ -20636,9 +20796,10 @@
    "tenant": "qvc",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "408|Zoetis": {
   "careers_url": "https://www.zoetis.com/join-us",
@@ -20648,9 +20809,10 @@
    "tenant": "zoetis",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "409|CenterPoint Energy": {
   "careers_url": "https://careers.centerpointenergy.com/",
@@ -20658,9 +20820,10 @@
    "host": "https://careers.centerpointenergy.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "410|Equinix": {
   "careers_url": "https://careers.equinix.com/",
@@ -20670,9 +20833,10 @@
    "tenant": "equinix",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found one click in"
+  "reason": "found 1 click in",
+  "v": 6
  },
  "411|Palo Alto Networks": {
   "careers_url": "https://jobs.paloaltonetworks.com/en",
@@ -20682,9 +20846,10 @@
    "tenant": "paloaltonetworks",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "412|APA": {
   "careers_url": "https://apacorp.com/careers/",
@@ -20706,16 +20871,12 @@
   "v": 6
  },
  "414|Comfort Systems USA": {
-  "careers_url": "https://comfortsystemsusa.com/careers/",
-  "config": {
-   "host": "https://comfortsystemsusa.wd1.myworkdayjobs.com",
-   "site": "Corpcareers",
-   "tenant": "comfortsystemsusa",
-   "type": "workday"
-  },
-  "date": "2026-10-02",
+  "careers_url": "https://www.comfortsystemsusa.com/careers",
+  "config": null,
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 6
  },
  "415|JetBlue Airways": {
   "careers_url": "https://careers.jetblue.com/",
@@ -20723,9 +20884,10 @@
    "host": "https://careers.jetblue.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "416|PPL": {
   "careers_url": "https://careers.pplweb.com/jobs",
@@ -20746,9 +20908,10 @@
    "tenant": "xylem",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "418|Arista Networks": {
   "careers_url": "",
@@ -20777,9 +20940,10 @@
    "ref_num": "PCAPCAUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "421|Ovintiv": {
   "careers_url": "https://www.ovintiv.com/careers/",
@@ -20789,9 +20953,10 @@
    "tenant": "ovintiv",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "422|Avery Dennison": {
   "careers_url": "https://averydennison.jobs/jobs/",
@@ -20831,9 +20996,10 @@
    "tenant": "prologis",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "426|Franklin Resources": {
   "browser": true,
@@ -20855,9 +21021,10 @@
    "host": "https://jobs.eastman.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "428|ABM Industries": {
   "careers_url": "",
@@ -20875,9 +21042,10 @@
    "site_path": "CX_2001",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "42|Tesla": {
   "browser": true,
@@ -20896,9 +21064,10 @@
    "tenant": "smucker",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "431|EQT": {
   "careers_url": "https://www.eqt.com/careers",
@@ -20906,9 +21075,10 @@
    "token": "eqtcorporation",
    "type": "greenhouse"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "432|CACI International": {
   "careers_url": "https://careers.caci.com/",
@@ -20938,9 +21108,10 @@
    "ref_num": "ADVAAPUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "435|Optimum Communications": {
   "careers_url": "https://www.sap.com/products/hcm/recruiting-software.html",
@@ -20997,9 +21168,10 @@
    "tenant": "ameren",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "43|Walt Disney": {
   "careers_url": "https://www.disneycareers.com/en",
@@ -21009,9 +21181,10 @@
    "org_id": "391",
    "type": "talentbrew"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found one click in"
+  "reason": "found 1 click in",
+  "v": 6
  },
  "440|Rockwell Automation": {
   "careers_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation",
@@ -21021,9 +21194,10 @@
    "tenant": "rockwellautomation",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "441|Solventum": {
   "careers_url": "https://www.solventum.com/en-us/home/",
@@ -21054,9 +21228,10 @@
    "tenant": "nasdaq",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "444|Howmet Aerospace": {
   "careers_url": "https://www.howmet.com/joinus/",
@@ -21066,9 +21241,10 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "445|Insight Enterprises": {
   "careers_url": "https://login.microsoftonline.com/6c637512-c417-4e78-9d62-b61258e4b619/saml2?SAMLRequest=fVLLbtswELz7KwTd9aDeJiwXTpy0BlxbiN0eegkoirIJUKTKpdLk7ysqdZMcYl4ILmdmd4ZcAOlEj1eDOcsH9ntgYGaO89wJCXi6Kt1BS6wIcMCSdAywofiw%2Br7FkR%2FiXiujqBLuB9J1DgFg2nAlLWmzLt397m67%2F7rZPUZtQ5osjClFbYFiQrN5HaaUxkmdExTOKSJJVhe5Jf5kGkaN0h0l7dlxKq2eeMP0buxYunf8dDatEs3UBWBgGwmGSDMywijzUOih%2BBiFOC5wmv6yqPVonktiJtmzMT3gIBDqxKXfcaoVqNYoKbhkPlVdkNEszlMUeTRBuZewvPDmTRZ5dYaitGDJuM8DG0dkxat%2FSd1w2XB5uh5R%2FQoC%2FO14rLxqfzhaidUluFslYeiYPjD9xCn78bB9m5dLsM59dvHvEx4AqEcyPvEXQqG8IEYP7nJKbmGnxFNIenlNaBG8R75xe2xD36wrJTh9mep23SvdEfO5VeSjqcIbr52geJDQM8pbzhr3v8xKCPXnVjNixnc1emCuEyxns9dhPv7d5V8%3D&RelayState=https%3A%2F%2Fcareers.insight.com%2Fhome",
@@ -21086,9 +21262,10 @@
    "ref_num": "ZBUZBRUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "447|Yum Brands": {
   "careers_url": "https://jobs.yum.com/",
@@ -21114,9 +21291,10 @@
    "tenant": "marvell",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "44|Johnson & Johnson": {
   "careers_url": "https://www.careers.jnj.com/en/",
@@ -21126,9 +21304,10 @@
    "tenant": "jj",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "450|Voya Financial": {
   "careers_url": "https://www.voya.com/about-us/find-career-voya",
@@ -21138,9 +21317,10 @@
    "tenant": "godirect",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "451|American Financial Group": {
   "careers_url": "",
@@ -21167,9 +21347,10 @@
    "host": "https://jobs.xpo.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "454|DuPont": {
   "careers_url": "https://careers.dupont.com/us/en",
@@ -21179,9 +21360,10 @@
    "ref_num": "DUPOUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "455|Sanmina": {
   "careers_url": "https://www.sanmina.com/careers/",
@@ -21199,9 +21381,10 @@
    "tenant": "taylormorrison",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "457|Dover": {
   "careers_url": "https://dover.wd103.myworkdayjobs.com/Dover",
@@ -21211,9 +21394,10 @@
    "tenant": "dover",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "458|Vulcan Materials": {
   "careers_url": "https://careers.vulcanmaterials.com/hcmUI/CandidateExperience/en/sites/careers/jobs",
@@ -21223,9 +21407,10 @@
    "site_path": "careers",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "459|APi Group": {
   "careers_url": "",
@@ -21278,9 +21463,10 @@
    "tenant": "sonoco",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "463|Williams-Sonoma": {
   "careers_url": "http://www.williams-sonomainc.com/",
@@ -21314,9 +21500,10 @@
    "org_id": "49841",
    "type": "talentbrew"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "466|Ingersoll Rand": {
   "careers_url": "https://careers.irco.com/",
@@ -21324,9 +21511,10 @@
    "host": "https://careers.irco.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "467|Core & Main": {
   "careers_url": "https://jobs.coreandmain.com/p/coreandmain/home",
@@ -21349,9 +21537,10 @@
    "tenant": "prim",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "469|Masco": {
   "careers_url": "https://jobs.masco.com/us/en",
@@ -21361,9 +21550,10 @@
    "ref_num": "MASCUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "46|Boeing": {
   "careers_url": "https://jobs.boeing.com/",
@@ -21373,9 +21563,10 @@
    "tenant": "boeing",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "470|Somnigroup International": {
   "careers_url": "https://somnigroup.com/overview/default.aspx",
@@ -21393,9 +21584,10 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "472|Knight-Swift Transportation": {
   "careers_url": "https://www.knight-swift.com/careers",
@@ -21605,9 +21797,10 @@
    "ref_num": "RAYTGLOBAL",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "490|Newell Brands": {
   "careers_url": "https://careers.newellbrands.com/",
@@ -21961,9 +22154,10 @@
    "ref_num": "LOWEUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "520|Primo Brands": {
   "careers_url": "https://careers.primobrands.com/",
@@ -22327,9 +22521,10 @@
    "tenant": "sysco",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "550|Darling Ingredients": {
   "careers_url": "https://www.darlingii.com/careers",
@@ -23321,9 +23516,10 @@
    "tenant": "allstate",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "630|CoreWeave": {
   "careers_url": "https://www.coreweave.com/careers",
@@ -23827,9 +24023,10 @@
    "tenant": "msd",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "670|Atmos Energy": {
   "careers_url": "https://www.atmosenergy.com/careers/working-atmos-energy/",
@@ -24307,9 +24504,10 @@
    "ref_num": "TSQTSBUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "710|Service Corp. International": {
   "careers_url": "https://jobs.sci-corp.com/",
@@ -24441,9 +24639,10 @@
    "tenant": "conocophillips",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "720|Akamai Technologies": {
   "careers_url": "",
@@ -24546,9 +24745,10 @@
    "token": "galaxydigitalservices",
    "type": "greenhouse"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "730|Valmont Industries": {
   "careers_url": "https://www.valmont.com/careers",
@@ -24774,9 +24974,10 @@
    "tenant": "pru",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "750|Patrick Industries": {
   "careers_url": "https://careers.patrickind.com/",
@@ -24893,9 +25094,10 @@
    "ref_num": "TJCOGLOBAL",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "760|Moog": {
   "careers_url": "https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site",
@@ -25131,9 +25333,10 @@
    "ref_num": "UAIUADUS",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "780|Qorvo": {
   "careers_url": "https://careers.qorvo.com/",
@@ -25367,9 +25570,10 @@
    "ref_num": "CISCISGLOBAL",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "800|Advantage Solutions": {
   "careers_url": "",
@@ -25824,9 +26028,10 @@
    "tenant": "tysonfoods",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "840|Affirm Holdings": {
   "careers_url": "https://www.affirm.com/careers",
@@ -26177,9 +26382,10 @@
    "tenant": "ingrammicro",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "870|F5": {
   "careers_url": "https://www.f5.com/company/careers",
@@ -26422,9 +26628,10 @@
    "site_path": "UberCareers",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "890|Vail Resorts": {
   "careers_url": "https://jobs.vailresortscareers.com/",
@@ -26541,9 +26748,10 @@
    "tenant": "travelers",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "900|Bright Horizons Family Solutions": {
   "careers_url": "https://careers.brighthorizons.com/us/en",
@@ -26662,9 +26870,10 @@
    "tenant": "bristolmyerssquibb",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "910|Designer Brands": {
   "careers_url": "https://designerbrands.com/careers/",
@@ -26784,9 +26993,10 @@
    "tenant": "coke",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "920|HNI": {
   "careers_url": "https://www.hnicorp.com/careers",
@@ -26888,13 +27098,14 @@
   "careers_url": "https://careers.nike.com/",
   "config": {
    "host": "https://nike.wd1.myworkdayjobs.com",
-   "site": "nke",
+   "site": "nke2",
    "tenant": "nike",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "930|Monolithic Power Systems": {
   "careers_url": "https://www.monolithicpower.com/careers",
@@ -27004,9 +27215,10 @@
    "ref_num": "GAOGAYGLOBAL",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "940|PTC": {
   "careers_url": "https://www.ptc.com/en/careers",
@@ -27194,9 +27406,10 @@
    "tenant": "plains",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "96|Molina Healthcare": {
   "careers_url": "https://careers.molinahealthcare.com/",
@@ -27206,9 +27419,10 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "97|Netflix": {
   "careers_url": "https://jobs.netflix.com/",
@@ -27230,9 +27444,10 @@
    "ref_num": "TFSCGLOBAL",
    "type": "phenom"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "99|Abbott Laboratories": {
   "careers_url": "https://www.jobs.abbott/us/en",
@@ -27242,9 +27457,10 @@
    "tenant": "abbott",
    "type": "workday"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "9|ExxonMobil": {
   "careers_url": "https://jobs.exxonmobil.com/",
@@ -27252,8 +27468,9 @@
    "host": "https://jobs.exxonmobil.com",
    "type": "rmk"
   },
-  "date": "2026-10-02",
+  "date": "2026-10-16",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  }
 }

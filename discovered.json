@@ -20456,9 +20456,10 @@
    "host": "https://jobs.delekus.com",
    "type": "rmk"
   },
-  "date": "2026-10-03",
+  "date": "2026-10-17",
   "failed": false,
-  "reason": "found on careers page"
+  "reason": "found on careers page",
+  "v": 6
  },
  "381|FIS": {
   "careers_url": "https://careers.fisglobal.com/us/en",

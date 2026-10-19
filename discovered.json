@@ -700,7 +700,7 @@
    "type": "workday"
   },
   "date": "2026-10-18",
-  "failed": false,
+  "failed": true,
   "reason": "found by trying likely job-system addresses",
   "v": 6
  },
@@ -2444,17 +2444,11 @@
   "v": 6
  },
  "1209|Postman": {
-  "browser": true,
   "careers_url": "https://www.postman.com/company/careers/",
-  "config": {
-   "host": "https://postman.wd108.myworkdayjobs.com",
-   "site": "careers",
-   "tenant": "postman",
-   "type": "workday"
-  },
-  "date": "2026-10-05",
+  "config": null,
+  "date": "2026-10-19",
   "failed": false,
-  "reason": "found by opening the careers page in a browser (1 click)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 6
  },
  "120|Amgen": {
@@ -2572,7 +2566,7 @@
    "company": "hubstaff",
    "type": "ashby"
   },
-  "date": "2026-10-05",
+  "date": "2026-10-19",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 6
@@ -2633,15 +2627,11 @@
   "v": 6
  },
  "1224|Ashby": {
-  "browser": true,
   "careers_url": "https://www.ashbyhq.com/careers",
-  "config": {
-   "company": "Ashby",
-   "type": "ashby"
-  },
-  "date": "2026-10-05",
+  "config": null,
+  "date": "2026-10-19",
   "failed": false,
-  "reason": "found by opening the careers page in a browser",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 6
  },
  "1225|Workato": {

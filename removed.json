@@ -737,6 +737,18 @@
   "rank": 12121,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/polaranalytics?includeCompensation=true"
  },
+ "ashby:pryzm": {
+  "date": "2026-10-19",
+  "name": "Pryzm",
+  "rank": 11639,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/pryzm?includeCompensation=true"
+ },
+ "ashbyhq.com": {
+  "date": "2026-10-19",
+  "name": "Ashby",
+  "rank": 1224,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.ashbyhq.com/careers"
+ },
  "ashland.com": {
   "date": "2026-10-14",
   "name": "Ashland",
@@ -3257,6 +3269,12 @@
   "rank": 5016,
   "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Read timed out. (read timeout=25)"
  },
+ "greenhouse:carbon": {
+  "date": "2026-10-19",
+  "name": "Carbon",
+  "rank": 9541,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/carbon/jobs"
+ },
  "greenhouse:isidor": {
   "date": "2026-10-17",
   "name": "Isidor",
@@ -5765,6 +5783,12 @@
   "rank": 798,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://portlandgeneral.com/careers"
  },
+ "postman.com": {
+  "date": "2026-10-19",
+  "name": "Postman",
+  "rank": 1209,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.postman.com/company/careers/"
+ },
  "power.com": {
   "date": "2026-10-14",
   "name": "Power Integrations",
@@ -6256,6 +6280,12 @@
   "name": "Science Applications International (SAIC)",
   "rank": 484,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.saic.com/"
+ },
+ "salesforce.com": {
+  "date": "2026-10-19",
+  "name": "Salesforce",
+  "rank": 105,
+  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
  },
  "salliemae.com": {
   "date": "2026-10-14",
@@ -7685,6 +7715,12 @@
   "rank": 7255,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "workday:bbh": {
+  "date": "2026-10-19",
+  "name": "BBH (Poland) Sp. Z.o.o.",
+  "rank": 5720,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:bluescopenac": {
   "date": "2026-10-15",
   "name": "BlueScope Coated Products",
@@ -7720,6 +7756,12 @@
   "name": "Piramal Pharma Limited",
   "rank": 5514,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:revature": {
+  "date": "2026-10-19",
+  "name": "Revature",
+  "rank": 10974,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://revature.wd1.myworkdayjobs.com/wday/cxs/revature/revaturecareers/jobs"
  },
  "workday:sggovterp": {
   "date": "2026-10-16",

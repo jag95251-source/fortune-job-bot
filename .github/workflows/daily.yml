@@ -79,6 +79,20 @@ jobs:
           git pull --rebase -X theirs || true
           git push
 
+      - name: Keep a copy in the "reports" branch (readable even if the email fails)
+        if: always() && steps.when.outputs.go == 'true'
+        run: |
+          f=$(ls output/*.xlsx 2>/dev/null | head -1 || true)
+          [ -n "$f" ] || exit 0
+          git fetch origin reports 2>/dev/null || true
+          if git rev-parse --verify -q origin/reports >/dev/null; then
+            git worktree add -B reports /tmp/reports origin/reports
+          else
+            git worktree add --orphan -b reports /tmp/reports
+          fi
+          cp "$f" /tmp/reports/
+          cd /tmp/reports && git add -A && git commit -m "Spreadsheet $(date -u +%F)" && git push origin reports
+
       - name: Keep a copy of today's spreadsheet
         if: always() && steps.when.outputs.go == 'true'
         uses: actions/upload-artifact@v4

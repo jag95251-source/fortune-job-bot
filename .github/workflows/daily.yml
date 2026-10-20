@@ -35,6 +35,10 @@ jobs:
           sched="${{ github.event.schedule }}"
           last=$(python3 -c "import json;print(json.load(open('scan_status.json'))['date'])" 2>/dev/null || echo none)
           today=$(date -u +%F)
+          # a search started by hand earlier today replaces today's scheduled one
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$last" = "$today" ]; then
+            echo "go=false" >> "$GITHUB_OUTPUT"; echo "Already searched today ($last)."; exit 0
+          fi
           if [ "${{ github.event_name }}" != "schedule" ] \
              || { [ "$sched" = "3 18 * * *" ] && [ "$offset" = "-0700" ]; } \
              || { [ "$sched" = "3 19 * * *" ] && [ "$offset" = "-0800" ]; } \

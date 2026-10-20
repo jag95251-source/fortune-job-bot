@@ -7787,6 +7787,12 @@
   "rank": 5099,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "workday:pegasuslogistics": {
+  "date": "2026-10-20",
+  "name": "Pegasus Logistics Group",
+  "rank": 9848,
+  "why": "Couldn't read: HTTPError: 409 Client Error: Conflict for url: https://pegasuslogistics.wd1.myworkdayjobs.com/wday/cxs/pegasuslogistics/plg/jobs"
+ },
  "workday:piramalpharma": {
   "date": "2026-10-16",
   "name": "Piramal Pharma Limited",
@@ -7810,6 +7816,12 @@
   "name": "Specialty Sign",
   "rank": 12323,
   "why": "Couldn't read: HTTPError: 520 Server Error: <none> for url: https://trueupcompanies.wd1.myworkdayjobs.com/wday/cxs/trueupcompanies/trueupcompanies_careers/jobs"
+ },
+ "workday:vantagedc": {
+  "date": "2026-10-20",
+  "name": "Vantage Data Centers Management",
+  "rank": 5751,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "wpcarey.com": {
   "date": "2026-10-14",

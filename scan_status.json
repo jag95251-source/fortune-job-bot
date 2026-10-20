@@ -401,8 +401,8 @@
    "company": "Pfizer",
    "rank": 69,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "workday - hand-checked",
    "details": ""
   },
@@ -18958,11 +18958,11 @@
   {
    "company": "Vantage Data Centers Management",
    "rank": 5751,
-   "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
-   "job_system": "workday - job board list (176 US jobs)",
-   "details": ""
+   "status": "Removed (no access)",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "workday https://vantagedc.wd1.myworkdayjobs.com",
+   "details": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "company": "TooJay\u2019s Deli \u2022 Bakery \u2022 Restaurant",
@@ -43215,7 +43215,7 @@
    "rank": 8476,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "greenhouse - job board list (20 US jobs)",
    "details": ""
   },
@@ -55489,11 +55489,11 @@
   {
    "company": "Pegasus Logistics Group",
    "rank": 9848,
-   "status": "OK",
+   "status": "Removed (no access)",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "workday - job board list (11 US jobs)",
-   "details": ""
+   "job_system": "workday https://pegasuslogistics.wd1.myworkdayjobs.com",
+   "details": "HTTPError: 409 Client Error: Conflict for url: https://pegasuslogistics.wd1.myworkdayjobs.com/wday/cxs/pegasuslogistics/plg/jobs"
   },
   {
    "company": "Movable Ink",
@@ -69135,7 +69135,7 @@
    "rank": 11373,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 3,
    "job_system": "greenhouse - job board list (6 US jobs)",
    "details": ""
   },
@@ -77571,15 +77571,6 @@
    "role_matches": 0,
    "job_system": "greenhouse - job board list (4 US jobs)",
    "details": ""
-  },
-  {
-   "company": "Specialty Sign",
-   "rank": 12323,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday https://trueupcompanies.wd1.myworkdayjobs.com",
-   "details": "HTTPError: 520 Server Error: <none> for url: https://trueupcompanies.wd1.myworkdayjobs.com/wday/cxs/trueupcompanies/trueupcompanies_careers/jobs"
   },
   {
    "company": "Remix Therapeutics",

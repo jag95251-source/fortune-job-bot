@@ -1383,17 +1383,26 @@ def run(companies=None, send=True):
     new_jobs = [j for j in kept if j["url"] not in seen]
     for j in kept:
         seen.setdefault(j["url"], today)
-    save_seen(seen)
 
     minutes = (time.time() - started) / 60
-    path = build_excel(new_jobs, kept, log, seen, today)
     ok = sum(1 for r in log if r[2] == "OK")
-    print(f"Saved {path} | companies searched OK: {ok}/{len(companies)} | new: {len(new_jobs)} | "
-          f"all kept: {len(kept)} | took {minutes:.1f} min")
-
-    send_if_nothing = os.environ.get("SEND_IF_NOTHING_NEW", "true").lower() == "true"
-    if send and (new_jobs or send_if_nothing):
-        send_email(path, new_jobs, kept, failed, today, ok, len(companies))
+    err_file = HERE / "last_error.txt"
+    try:
+        path = build_excel(new_jobs, kept, log, seen, today)
+        print(f"Saved {path} | companies searched OK: {ok}/{len(companies)} | new: {len(new_jobs)} | "
+              f"all kept: {len(kept)} | took {minutes:.1f} min")
+        send_if_nothing = os.environ.get("SEND_IF_NOTHING_NEW", "true").lower() == "true"
+        if send and (new_jobs or send_if_nothing):
+            if send_email(path, new_jobs, kept, failed, today, ok, len(companies)) is False:
+                raise RuntimeError("email settings missing")
+    except Exception:
+        # don't mark today's jobs as sent, so the next run emails them; keep the error where it can be read
+        err_file.write_text(f"{today}\n{traceback.format_exc()}")
+        print(traceback.format_exc(), flush=True)
+        sys.exit(1)
+    save_seen(seen)   # only after the email went out
+    if err_file.exists():
+        err_file.unlink()
     if ok == 0:
         sys.exit(1)  # nothing worked at all - something is badly wrong
     return path

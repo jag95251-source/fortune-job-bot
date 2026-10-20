@@ -13275,7 +13275,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-06",
+  "date": "2026-10-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 6
@@ -21386,7 +21386,7 @@
    "tenant": "kbr",
    "type": "workday"
   },
-  "date": "2026-10-06",
+  "date": "2026-10-20",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 6

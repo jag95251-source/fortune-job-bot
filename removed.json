@@ -3275,6 +3275,12 @@
   "rank": 9541,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/carbon/jobs"
  },
+ "greenhouse:carbonrobotics": {
+  "date": "2026-10-20",
+  "name": "Carbon Robotics",
+  "rank": 10506,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/carbonrobotics/jobs"
+ },
  "greenhouse:isidor": {
   "date": "2026-10-17",
   "name": "Isidor",
@@ -3292,6 +3298,18 @@
   "name": "Ashley Digital",
   "rank": 10395,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/residenthome/jobs"
+ },
+ "greenhouse:rockbot": {
+  "date": "2026-10-20",
+  "name": "Rockbot",
+  "rank": 12327,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/rockbot/jobs"
+ },
+ "greenhouse:scoutai": {
+  "date": "2026-10-20",
+  "name": "Scout AI",
+  "rank": 7900,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/scoutai/jobs"
  },
  "greenhouse:skinlaundry": {
   "date": "2026-10-15",
@@ -4312,6 +4330,12 @@
   "name": "Cogentanalytics",
   "rank": 5827,
   "why": "Recruiter or job site: 4 of 5 matching jobs are posted for clients"
+ },
+ "lever:infstones": {
+  "date": "2026-10-20",
+  "name": "Infstones",
+  "rank": 11765,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/infstones?mode=json"
  },
  "li.me": {
   "date": "2026-10-14",
@@ -7709,6 +7733,12 @@
   "rank": 2742,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.wlfc.global/careers"
  },
+ "workday:accenture": {
+  "date": "2026-10-20",
+  "name": "Accenture AS",
+  "rank": 5022,
+  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs"
+ },
  "workday:babson": {
   "date": "2026-10-18",
   "name": "Babson College",
@@ -7725,6 +7755,12 @@
   "date": "2026-10-15",
   "name": "BlueScope Coated Products",
   "rank": 5753,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:gecina": {
+  "date": "2026-10-20",
+  "name": "Gecina",
+  "rank": 8457,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:htsc": {

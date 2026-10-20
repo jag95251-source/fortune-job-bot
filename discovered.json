@@ -25187,7 +25187,7 @@
    "type": "workday"
   },
   "date": "2026-10-18",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 6
  },

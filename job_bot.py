@@ -1125,9 +1125,26 @@ def send_email(path, new_jobs, all_kept, failed, today, ok=0, total=0):
     # data file for the Google Sheet tracker (all currently open matches)
     msg.add_attachment(tracker_csv(all_kept).encode("utf-8"), maintype="text", subtype="csv",
                        filename=f"job_bot_tracker_{today}.csv")
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
-        s.login(sender, password)
-        s.send_message(msg)
+    last_err = None
+    for attempt in range(3):   # Gmail sometimes drops the connection; retry, also over the other port
+        try:
+            if attempt == 1:
+                with smtplib.SMTP("smtp.gmail.com", 587, timeout=60) as s:
+                    s.starttls()
+                    s.login(sender, password)
+                    s.send_message(msg)
+            else:
+                with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
+                    s.login(sender, password)
+                    s.send_message(msg)
+            last_err = None
+            break
+        except (smtplib.SMTPServerDisconnected, smtplib.SMTPAuthenticationError, OSError) as e:
+            last_err = e
+            print(f"Email attempt {attempt + 1} failed: {type(e).__name__}: {e}", flush=True)
+            time.sleep(20)
+    if last_err:
+        raise last_err
     print(f"Emailed {to}")
     return True
 

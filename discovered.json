@@ -25186,8 +25186,8 @@
    "tenant": "hpinc",
    "type": "workday"
   },
-  "date": "2026-10-18",
-  "failed": true,
+  "date": "2026-10-20",
+  "failed": false,
   "reason": "found on careers page",
   "v": 6
  },
@@ -25425,7 +25425,7 @@
    "type": "pcsx"
   },
   "date": "2026-10-18",
-  "failed": false,
+  "failed": true,
   "reason": "found 1 click in",
   "v": 6
  },
@@ -27367,7 +27367,7 @@
    "type": "workday"
   },
   "date": "2026-10-16",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 6
  },

@@ -71,6 +71,12 @@
   "rank": 3297,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://abacusgm.com/contact/"
  },
+ "abbott.com": {
+  "date": "2026-10-20",
+  "name": "Abbott Laboratories",
+  "rank": 99,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "abm.com": {
   "date": "2026-10-14",
   "name": "ABM Industries",
@@ -3267,6 +3273,12 @@
   "date": "2026-10-16",
   "name": "Anduril Industries",
   "rank": 5016,
+  "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Read timed out. (read timeout=25)"
+ },
+ "greenhouse:bayada": {
+  "date": "2026-10-20",
+  "name": "BAYADA Home Health Care",
+  "rank": 5015,
   "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Read timed out. (read timeout=25)"
  },
  "greenhouse:carbon": {
@@ -7162,6 +7174,12 @@
   "name": "TriMas",
   "rank": 2833,
   "why": "Job system not recognized: no careers page reachable (https://careers.trimas.com: HTTPError; https://jobs.trimas.com: HTTPError; https://www.trimas.com/careers: HTTPError)"
+ },
+ "trimble.com": {
+  "date": "2026-10-20",
+  "name": "Trimble",
+  "rank": 795,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://trimblecareers.trimble.com/api/pcsx/search?domain=trimble.com&query=marketing&location=United%20States&start=0"
  },
  "trin.net": {
   "date": "2026-10-14",

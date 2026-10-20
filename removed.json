@@ -7775,6 +7775,12 @@
   "rank": 5753,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "workday:catalight": {
+  "date": "2026-10-20",
+  "name": "Easter Seals Hawaii",
+  "rank": 6824,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:gecina": {
   "date": "2026-10-20",
   "name": "Gecina",

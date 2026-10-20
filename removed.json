@@ -7805,6 +7805,12 @@
   "rank": 5123,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "workday:trueupcompanies": {
+  "date": "2026-10-20",
+  "name": "Specialty Sign",
+  "rank": 12323,
+  "why": "Couldn't read: HTTPError: 520 Server Error: <none> for url: https://trueupcompanies.wd1.myworkdayjobs.com/wday/cxs/trueupcompanies/trueupcompanies_careers/jobs"
+ },
  "wpcarey.com": {
   "date": "2026-10-14",
   "name": "W. P. Carey",

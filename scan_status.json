@@ -1834,7 +1834,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "oracle - auto (found on careers page)",
+   "job_system": "oracle - auto (cached)",
    "details": "https://jobs.echostar.com/jobs"
   },
   {
@@ -3013,7 +3013,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 1,
-   "job_system": "workday - auto (found by trying likely job-system addresses)",
+   "job_system": "workday - auto (cached)",
    "details": "https://careers.kbr.com/overview/"
   },
   {
@@ -3534,7 +3534,7 @@
    "rank": 547,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://jobs.onemainfinancial.com/"
   },
@@ -4776,7 +4776,7 @@
    "rank": 741,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "avature - auto (cached)",
    "details": "https://careers.mt.com/en_US/careers"
   },
@@ -5415,7 +5415,7 @@
    "rank": 870,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "workday - auto (cached)",
    "details": "https://www.f5.com/company/careers"
   },
@@ -11724,7 +11724,7 @@
    "rank": 3197,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://ironwoodpharma.com/careers/"
   },
@@ -12537,15 +12537,6 @@
    "role_matches": 0,
    "job_system": "workday - job board list (2000 US jobs)",
    "details": ""
-  },
-  {
-   "company": "Accenture AS",
-   "rank": 5022,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday https://accenture.wd103.myworkdayjobs.com",
-   "details": "HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/accenturecareers/jobs"
   },
   {
    "company": "Advance Stores Company Inc (500)",
@@ -15558,7 +15549,7 @@
    "rank": 5366,
    "status": "OK",
    "kept": 0,
-   "role_matches": 28,
+   "role_matches": 29,
    "job_system": "greenhouse - job board list (379 US jobs)",
    "details": ""
   },
@@ -33432,7 +33423,7 @@
    "rank": 7376,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 1,
    "job_system": "lever - job board list (38 US jobs)",
    "details": ""
   },
@@ -38081,15 +38072,6 @@
    "details": ""
   },
   {
-   "company": "Scout AI",
-   "rank": 7900,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "greenhouse scoutai",
-   "details": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/scoutai/jobs"
-  },
-  {
    "company": "Spektrum",
    "rank": 7901,
    "status": "OK",
@@ -38211,7 +38193,7 @@
    "rank": 7914,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "greenhouse - job board list (27 US jobs)",
    "details": ""
   },
@@ -39237,7 +39219,7 @@
    "rank": 8029,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "ashby - job board list (25 US jobs)",
    "details": ""
   },
@@ -43065,15 +43047,6 @@
    "role_matches": 0,
    "job_system": "lever - job board list (20 US jobs)",
    "details": ""
-  },
-  {
-   "company": "Gecina",
-   "rank": 8457,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday https://gecina.wd3.myworkdayjobs.com",
-   "details": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "company": "Financial Technology Partners",
@@ -61409,15 +61382,6 @@
    "details": ""
   },
   {
-   "company": "Carbon Robotics",
-   "rank": 10506,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "greenhouse carbonrobotics",
-   "details": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/carbonrobotics/jobs"
-  },
-  {
    "company": "Cast AI",
    "rank": 10507,
    "status": "OK",
@@ -72650,15 +72614,6 @@
    "details": ""
   },
   {
-   "company": "Infstones",
-   "rank": 11765,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "lever infstones",
-   "details": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/infstones?mode=json"
-  },
-  {
    "company": "Kymber Consulting Group",
    "rank": 11766,
    "status": "OK",
@@ -77620,11 +77575,11 @@
   {
    "company": "Specialty Sign",
    "rank": 12323,
-   "status": "OK",
+   "status": "Removed (no access)",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "workday - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "workday https://trueupcompanies.wd1.myworkdayjobs.com",
+   "details": "HTTPError: 520 Server Error: <none> for url: https://trueupcompanies.wd1.myworkdayjobs.com/wday/cxs/trueupcompanies/trueupcompanies_careers/jobs"
   },
   {
    "company": "Remix Therapeutics",
@@ -77652,15 +77607,6 @@
    "role_matches": 0,
    "job_system": "greenhouse - job board list (4 US jobs)",
    "details": ""
-  },
-  {
-   "company": "Rockbot",
-   "rank": 12327,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "greenhouse rockbot",
-   "details": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/rockbot/jobs"
   },
   {
    "company": "ROLLER",

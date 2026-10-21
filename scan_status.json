@@ -1,5 +1,5 @@
 {
- "date": "2026-10-20",
+ "date": "2026-10-21",
  "companies": [
   {
    "company": "Amazon",
@@ -14,8 +14,8 @@
    "company": "UnitedHealth Group",
    "rank": 3,
    "status": "OK",
-   "kept": 2,
-   "role_matches": 3,
+   "kept": 1,
+   "role_matches": 2,
    "job_system": "talentbrew - auto (cached)",
    "details": "https://careers.unitedhealthgroup.com/search-jobs"
   },
@@ -24,7 +24,7 @@
    "rank": 4,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "apple - hand-checked",
    "details": ""
   },
@@ -77,7 +77,7 @@
    "company": "Microsoft",
    "rank": 11,
    "status": "OK",
-   "kept": 3,
+   "kept": 2,
    "role_matches": 4,
    "job_system": "microsoft - hand-checked",
    "details": ""
@@ -393,7 +393,7 @@
    "rank": 66,
    "status": "OK",
    "kept": 1,
-   "role_matches": 2,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://jobs.merck.com/us/en"
   },
@@ -455,8 +455,8 @@
    "company": "TJX",
    "rank": 75,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "phenom - auto (cached)",
    "details": "https://jobs.tjx.com/global/en"
   },
@@ -645,7 +645,7 @@
    "rank": 107,
    "status": "OK",
    "kept": 1,
-   "role_matches": 9,
+   "role_matches": 8,
    "job_system": "oracle - auto (cached)",
    "details": "https://careers.honeywell.com/en/sites/Honeywell"
   },
@@ -744,7 +744,7 @@
    "rank": 123,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "phenom - auto (cached)",
    "details": "https://careers.hpe.com/us/en"
   },
@@ -1157,8 +1157,8 @@
    "company": "Adobe",
    "rank": 181,
    "status": "OK",
-   "kept": 2,
-   "role_matches": 2,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "phenom - auto (cached)",
    "details": "https://careers.adobe.com/us/en"
   },
@@ -1212,7 +1212,7 @@
    "rank": 191,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "workday - auto (cached)",
    "details": "https://careers.statestreet.com/global/en"
   },
@@ -1221,7 +1221,7 @@
    "rank": 192,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "oracle - auto (cached)",
    "details": "https://www.macysinc.com:443/work-with-us/careers/default.aspx"
   },
@@ -1401,7 +1401,7 @@
    "rank": 219,
    "status": "OK",
    "kept": 1,
-   "role_matches": 6,
+   "role_matches": 5,
    "job_system": "talentbrew - hand-checked",
    "details": ""
   },
@@ -2004,7 +2004,7 @@
    "rank": 311,
    "status": "OK",
    "kept": 4,
-   "role_matches": 6,
+   "role_matches": 7,
    "job_system": "smartrecruiters - auto (cached)",
    "details": "https://careers.servicenow.com/"
   },
@@ -2067,7 +2067,7 @@
    "rank": 318,
    "status": "OK",
    "kept": 0,
-   "role_matches": 5,
+   "role_matches": 7,
    "job_system": "rmk - auto (cached)",
    "details": "https://jobs.entergy.com/"
   },
@@ -2337,7 +2337,7 @@
    "rank": 361,
    "status": "OK",
    "kept": 0,
-   "role_matches": 4,
+   "role_matches": 3,
    "job_system": "oracle - auto (cached)",
    "details": "https://www.caesars.com/careers"
   },
@@ -2571,7 +2571,7 @@
    "rank": 397,
    "status": "OK",
    "kept": 0,
-   "role_matches": 5,
+   "role_matches": 6,
    "job_system": "workday - auto (cached)",
    "details": "https://jobs.concentrix.com/"
   },
@@ -3174,7 +3174,7 @@
    "rank": 489,
    "status": "OK",
    "kept": 0,
-   "role_matches": 3,
+   "role_matches": 2,
    "job_system": "pcsx - auto (cached)",
    "details": "https://jobs.autodesk.com/careers"
   },
@@ -3273,7 +3273,7 @@
    "rank": 506,
    "status": "OK",
    "kept": 0,
-   "role_matches": 3,
+   "role_matches": 0,
    "job_system": "rmk - auto (cached)",
    "details": "https://jobs.domtar.com/"
   },
@@ -3435,7 +3435,7 @@
    "rank": 534,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "smartrecruiters - auto (cached)",
    "details": "https://www.o-i.com/about-o-i/careers/?referrer_uri=/careers&referrer_eol=1735603200"
   },
@@ -3561,7 +3561,7 @@
    "rank": 552,
    "status": "OK",
    "kept": 0,
-   "role_matches": 4,
+   "role_matches": 5,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://www.applovin.com/en/careers"
   },
@@ -3696,7 +3696,7 @@
    "rank": 575,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "talentbrew - auto (cached)",
    "details": "https://careers.dauch.com/en"
   },
@@ -4218,7 +4218,7 @@
    "rank": 654,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "workday - auto (cached)",
    "details": "https://www.crowdstrike.com/en-us/careers/"
   },
@@ -4255,7 +4255,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 6,
-   "job_system": "oracle - auto (cached)",
+   "job_system": "oracle - auto (found 1 click in)",
    "details": "https://compassinternationalholdings.com"
   },
   {
@@ -4461,7 +4461,7 @@
    "rank": 687,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 3,
    "job_system": "workday - auto (cached)",
    "details": "https://www.corpay.com/careers"
   },
@@ -4479,7 +4479,7 @@
    "rank": 689,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "workday - auto (cached)",
    "details": "https://jobs.thetorocompany.com/"
   },
@@ -4777,7 +4777,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 6,
-   "job_system": "workday - auto (cached)",
+   "job_system": "workday - auto (found on careers page)",
    "details": "https://careers.travelandleisureco.com/"
   },
   {
@@ -4831,8 +4831,8 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "workday - auto (cached)",
-   "details": "https://www.mks.com/careers"
+   "job_system": "workday - auto (found 1 click in)",
+   "details": "https://www.mks.com/"
   },
   {
    "company": "iHeartMedia",
@@ -5945,8 +5945,8 @@
    "company": "Zendesk",
    "rank": 1020,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 1,
+   "kept": 1,
+   "role_matches": 2,
    "job_system": "workday - auto (cached)",
    "details": "https://www.zendesk.com/help-center-closed/?utm_source=helpcenter-closed&utm_medium=poweredbyzendesk&utm_campaign=text&utm_content=careers.zendesk.com"
   },
@@ -6350,8 +6350,8 @@
    "company": "Motive",
    "rank": 1102,
    "status": "OK",
-   "kept": 2,
-   "role_matches": 4,
+   "kept": 3,
+   "role_matches": 5,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://gomotive.com/company/careers/"
   },
@@ -6756,7 +6756,7 @@
    "rank": 1161,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 1,
    "job_system": "rmk - auto (cached)",
    "details": "https://careers.optimizely.com/"
   },
@@ -6901,7 +6901,7 @@
    "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "workday - auto (cached)",
+   "job_system": "workday - auto (found on careers page)",
    "details": "https://www.usertesting.com/company/careers"
   },
   {
@@ -7368,7 +7368,7 @@
    "rank": 1245,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "lever - auto (cached)",
    "details": "https://www.rover.com/careers/"
   },
@@ -7619,7 +7619,7 @@
    "company": "Restaurant Brands International",
    "rank": 2020,
    "status": "OK",
-   "kept": 1,
+   "kept": 0,
    "role_matches": 1,
    "job_system": "phenom - auto (cached)",
    "details": "https://careers.rbi.com/global/en"
@@ -12390,7 +12390,7 @@
    "rank": 5004,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "workday - job board list (11360 US jobs)",
    "details": ""
   },
@@ -13146,7 +13146,7 @@
    "rank": 5096,
    "status": "OK",
    "kept": 1,
-   "role_matches": 2,
+   "role_matches": 1,
    "job_system": "workday - job board list (1240 US jobs)",
    "details": ""
   },
@@ -13208,8 +13208,8 @@
    "company": "IN2 COV - COV Engineering Services PL",
    "rank": 5105,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 2,
+   "kept": 0,
+   "role_matches": 1,
    "job_system": "workday - job board list (1157 US jobs)",
    "details": ""
   },
@@ -13578,7 +13578,7 @@
    "rank": 5148,
    "status": "OK",
    "kept": 3,
-   "role_matches": 9,
+   "role_matches": 11,
    "job_system": "workday - job board list (863 US jobs)",
    "details": ""
   },
@@ -13650,7 +13650,7 @@
    "rank": 5156,
    "status": "OK",
    "kept": 0,
-   "role_matches": 8,
+   "role_matches": 7,
    "job_system": "workday - job board list (836 US jobs)",
    "details": ""
   },
@@ -13731,7 +13731,7 @@
    "rank": 5165,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "workday - job board list (799 US jobs)",
    "details": ""
   },
@@ -14028,7 +14028,7 @@
    "rank": 5199,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "workday - job board list (668 US jobs)",
    "details": ""
   },
@@ -14199,7 +14199,7 @@
    "rank": 5218,
    "status": "OK",
    "kept": 0,
-   "role_matches": 3,
+   "role_matches": 2,
    "job_system": "workday - job board list (605 US jobs)",
    "details": ""
   },
@@ -15720,7 +15720,7 @@
    "rank": 5389,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 2,
    "job_system": "workday - job board list (348 US jobs)",
    "details": ""
   },
@@ -15809,8 +15809,8 @@
    "company": "Zipline",
    "rank": 5399,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 3,
+   "kept": 0,
+   "role_matches": 2,
    "job_system": "greenhouse - job board list (340 US jobs)",
    "details": ""
   },
@@ -17700,7 +17700,7 @@
    "rank": 5612,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "workday - job board list (217 US jobs)",
    "details": ""
   },
@@ -18555,7 +18555,7 @@
    "rank": 5707,
    "status": "OK",
    "kept": 0,
-   "role_matches": 3,
+   "role_matches": 4,
    "job_system": "workday - job board list (188 US jobs)",
    "details": ""
   },
@@ -18870,7 +18870,7 @@
    "rank": 5743,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - job board list (178 US jobs)",
    "details": ""
   },
@@ -19086,7 +19086,7 @@
    "rank": 5769,
    "status": "OK",
    "kept": 0,
-   "role_matches": 4,
+   "role_matches": 6,
    "job_system": "workday - job board list (171 US jobs)",
    "details": ""
   },
@@ -19167,7 +19167,7 @@
    "rank": 5778,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "workday - job board list (168 US jobs)",
    "details": ""
   },
@@ -22416,7 +22416,7 @@
    "rank": 6142,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 3,
    "job_system": "greenhouse - job board list (104 US jobs)",
    "details": ""
   },
@@ -23289,7 +23289,7 @@
    "rank": 6239,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - job board list (95 US jobs)",
    "details": ""
   },
@@ -27411,7 +27411,7 @@
    "rank": 6704,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - job board list (63 US jobs)",
    "details": ""
   },
@@ -27960,7 +27960,7 @@
    "rank": 6765,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "workday - job board list (59 US jobs)",
    "details": ""
   },
@@ -28460,15 +28460,6 @@
    "details": ""
   },
   {
-   "company": "Easter Seals Hawaii",
-   "rank": 6824,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday https://catalight.wd1.myworkdayjobs.com",
-   "details": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-  },
-  {
    "company": "CMS CMNO LLP",
    "rank": 6825,
    "status": "OK",
@@ -28905,7 +28896,7 @@
    "rank": 6873,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 2,
    "job_system": "greenhouse - job board list (54 US jobs)",
    "details": ""
   },
@@ -28995,7 +28986,7 @@
    "rank": 6883,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 4,
    "job_system": "lever - job board list (53 US jobs)",
    "details": ""
   },
@@ -32532,7 +32523,7 @@
    "rank": 7280,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "greenhouse - job board list (41 US jobs)",
    "details": ""
   },
@@ -33439,11 +33430,11 @@
   {
    "company": "Old Mission",
    "rank": 7381,
-   "status": "OK",
+   "status": "Removed (no access)",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "greenhouse - job board list (38 US jobs)",
-   "details": ""
+   "job_system": "greenhouse oldmissioncapital",
+   "details": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/oldmissioncapital/jobs"
   },
   {
    "company": "Precisely US Jobs",
@@ -35357,8 +35348,8 @@
    "company": "NAB NorthAB",
    "rank": 7596,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 2,
+   "role_matches": 2,
    "job_system": "workday - job board list (33 US jobs)",
    "details": ""
   },
@@ -36690,7 +36681,7 @@
    "rank": 7745,
    "status": "OK",
    "kept": 4,
-   "role_matches": 4,
+   "role_matches": 5,
    "job_system": "ashby - job board list (30 US jobs)",
    "details": ""
   },
@@ -36869,8 +36860,8 @@
    "company": "Launch Potato",
    "rank": 7766,
    "status": "OK",
-   "kept": 5,
-   "role_matches": 6,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "greenhouse - job board list (30 US jobs)",
    "details": ""
   },
@@ -36915,7 +36906,7 @@
    "rank": 7771,
    "status": "OK",
    "kept": 1,
-   "role_matches": 24,
+   "role_matches": 27,
    "job_system": "greenhouse - job board list (30 US jobs)",
    "details": ""
   },
@@ -39345,7 +39336,7 @@
    "rank": 8046,
    "status": "OK",
    "kept": 1,
-   "role_matches": 3,
+   "role_matches": 4,
    "job_system": "lever - job board list (25 US jobs)",
    "details": ""
   },
@@ -43836,7 +43827,7 @@
    "rank": 8548,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "greenhouse - job board list (19 US jobs)",
    "details": ""
   },
@@ -45087,7 +45078,7 @@
    "rank": 8690,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "greenhouse - job board list (18 US jobs)",
    "details": ""
   },
@@ -45158,8 +45149,8 @@
    "company": "LP Careers Page",
    "rank": 8698,
    "status": "OK",
-   "kept": 3,
-   "role_matches": 3,
+   "kept": 2,
+   "role_matches": 2,
    "job_system": "greenhouse - job board list (18 US jobs)",
    "details": ""
   },
@@ -49253,8 +49244,8 @@
    "company": "Darkroom",
    "rank": 9155,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "ashby - job board list (14 US jobs)",
    "details": ""
   },
@@ -59873,8 +59864,8 @@
    "company": "Tala",
    "rank": 10341,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "lever - job board list (9 US jobs)",
    "details": ""
   },
@@ -62204,8 +62195,8 @@
    "company": "Welltech",
    "rank": 10603,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "ashby - job board list (8 US jobs)",
    "details": ""
   },
@@ -66731,8 +66722,8 @@
    "company": "Cin",
    "rank": 11110,
    "status": "OK",
-   "kept": 3,
-   "role_matches": 3,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "lever - job board list (6 US jobs)",
    "details": ""
   },
@@ -67460,8 +67451,8 @@
    "company": "MetaMask",
    "rank": 11191,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 2,
+   "role_matches": 2,
    "job_system": "greenhouse - job board list (6 US jobs)",
    "details": ""
   },
@@ -68045,8 +68036,8 @@
    "company": "Omnidian",
    "rank": 11256,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "lever - job board list (6 US jobs)",
    "details": ""
   },
@@ -69270,7 +69261,7 @@
    "rank": 11392,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "greenhouse - job board list (6 US jobs)",
    "details": ""
   },
@@ -71923,11 +71914,11 @@
   {
    "company": "Tailwind",
    "rank": 11691,
-   "status": "OK",
+   "status": "Removed (no access)",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "ashby - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "ashby tailwind",
+   "details": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/tailwind?includeCompensation=true"
   },
   {
    "company": "Tarro",
@@ -74669,8 +74660,8 @@
    "company": "Dovetail",
    "rank": 12000,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 2,
+   "role_matches": 2,
    "job_system": "ashby - job board list (4 US jobs)",
    "details": ""
   },
@@ -76047,7 +76038,7 @@
    "rank": 12155,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "lever - job board list (4 US jobs)",
    "details": ""
   },
@@ -88025,8 +88016,8 @@
    "company": "LastPass",
    "rank": 13495,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "greenhouse - job board list (2 US jobs)",
    "details": ""
   },

@@ -2095,7 +2095,7 @@
    "tenant": "usertesting",
    "type": "workday"
   },
-  "date": "2026-10-07",
+  "date": "2026-10-21",
   "failed": false,
   "reason": "found on careers page",
   "v": 6
@@ -23806,7 +23806,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-07",
+  "date": "2026-10-21",
   "failed": false,
   "reason": "found 1 click in",
   "v": 6
@@ -24806,7 +24806,7 @@
    "tenant": "wynd",
    "type": "workday"
   },
-  "date": "2026-10-07",
+  "date": "2026-10-21",
   "failed": false,
   "reason": "found on careers page",
   "v": 6
@@ -24951,16 +24951,16 @@
   "v": 6
  },
  "756|MKS": {
-  "careers_url": "https://www.mks.com/careers",
+  "careers_url": "https://www.mks.com/",
   "config": {
    "host": "https://mksinst.wd1.myworkdayjobs.com",
    "site": "MKSCareersAmericas",
    "tenant": "mksinst",
    "type": "workday"
   },
-  "date": "2026-10-07",
+  "date": "2026-10-21",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "found 1 click in",
   "v": 6
  },
  "757|Evercore": {

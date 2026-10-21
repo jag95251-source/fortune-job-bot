@@ -14,9 +14,15 @@ import requests
 
 import job_bot as jb
 
-MAX_JOBS = 3500
-PER_COMPANY = 12
-BOARDS_TO_READ = 900
+import os
+# Full export for the job site: read every Greenhouse/Lever/Ashby board we know about.
+MAX_JOBS = int(os.environ.get("MAX_JOBS", "60000"))        # total cap for the site file
+PER_COMPANY = int(os.environ.get("PER_COMPANY", "150"))    # so a few giant employers don't crowd out everyone else
+BOARDS_TO_READ = int(os.environ.get("BOARDS_TO_READ", "100000"))
+SAMPLE_JOBS = 3500                                         # small file kept for the old prototype
+# Common URL starts, replaced by a short code in the compact file (the page expands them again)
+URL_PREFIXES = ["https://job-boards.greenhouse.io/", "https://boards.greenhouse.io/", "https://job-boards.eu.greenhouse.io/",
+                "https://jobs.lever.co/", "https://jobs.ashbyhq.com/", "https://jobs.eu.lever.co/"]
 
 S = requests.Session()
 S.headers.update({"User-Agent": jb.HEADERS["User-Agent"], "Accept": "application/json"})
@@ -117,7 +123,8 @@ def main():
     boards = [b for b in json.loads((jb.HERE / "ats_boards.json").read_text())["boards"] if b["type"] in READERS]
     random.seed(7)
     top = boards[:450]
-    rest = random.sample(boards[450:], min(BOARDS_TO_READ - len(top), len(boards) - 450))
+    rest = random.sample(boards[450:], max(0, min(BOARDS_TO_READ - len(top), len(boards) - 450)))
+    print(f"Reading {len(top) + len(rest):,} job boards...", flush=True)
 
     def one(b):
         try:
@@ -128,18 +135,46 @@ def main():
             return []
 
     jobs = []
-    with ThreadPoolExecutor(48) as pool:
+    with ThreadPoolExecutor(96) as pool:
         for got in pool.map(one, top + rest):
             jobs += got
-    jobs = [j for j in jobs if j["url"] and j["title"]]
+    seen_urls = set()
+    jobs = [j for j in jobs if j["url"] and j["title"] and not (j["url"] in seen_urls or seen_urls.add(j["url"]))]
     random.shuffle(jobs)
     jobs = jobs[:MAX_JOBS]
     jobs.sort(key=lambda j: j["posted"], reverse=True)
-    out = {"exported": time.strftime("%Y-%m-%d"), "count": len(jobs), "jobs": jobs}
-    (jb.HERE / "sample_jobs.json").write_text(json.dumps(out, separators=(",", ":")))
+    today = time.strftime("%Y-%m-%d")
+    small = jobs[:]; random.shuffle(small); small = sorted(small[:SAMPLE_JOBS], key=lambda j: j["posted"], reverse=True)
+    (jb.HERE / "sample_jobs.json").write_text(json.dumps({"exported": today, "count": len(small), "jobs": small}, separators=(",", ":")))
+    write_compact(jobs, today)
     import collections
     print(len(jobs), collections.Counter(j["category"] for j in jobs).most_common(),
           collections.Counter(j["setup"] for j in jobs), sum(1 for j in jobs if j["pay"]), "with pay")
+
+
+def write_compact(jobs, today):
+    """site_jobs.json: same facts, packed as arrays with lookup tables so ~50K jobs stay a few MB."""
+    tables = {k: [] for k in ("companies", "setups", "categories", "levels")}
+    index = {k: {} for k in tables}
+
+    def idx(table, value):
+        if value not in index[table]:
+            index[table][value] = len(tables[table]); tables[table].append(value)
+        return index[table][value]
+
+    def short(u):
+        for i, pre in enumerate(URL_PREFIXES):
+            if u.startswith(pre):
+                return f"{i}|{u[len(pre):]}"
+        return u
+
+    rows = [[idx("companies", j["company"]), j["title"], j["location"], idx("setups", j["setup"]), j["pay"], j["posted"],
+             short(j["url"]), idx("categories", j["category"]), idx("levels", j["level"])] for j in jobs]
+    out = {"exported": today, "count": len(rows), "urlPrefixes": URL_PREFIXES,
+           "fields": ["company", "title", "location", "setup", "pay", "posted", "url", "category", "level"], **tables, "rows": rows}
+    path = jb.HERE / "site_jobs.json"
+    path.write_text(json.dumps(out, separators=(",", ":"), ensure_ascii=False))
+    print(f"site_jobs.json: {len(rows):,} jobs from {len(tables['companies']):,} companies, {path.stat().st_size / 1e6:.1f} MB")
 
 
 if __name__ == "__main__":

@@ -1187,6 +1187,12 @@
   "rank": 2320,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.blue-bird.com/careers"
  },
+ "blueowl.com": {
+  "date": "2026-10-21",
+  "name": "Blue Owl Capital",
+  "rank": 915,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "blueowltechnologyfinance.com": {
   "date": "2026-10-14",
   "name": "Blue Owl Technology Finance",
@@ -7787,6 +7793,12 @@
   "rank": 5753,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "workday:cambiahealth": {
+  "date": "2026-10-21",
+  "name": "Cambia Health Solutions",
+  "rank": 6710,
+  "why": "Couldn't read: HTTPError: 503 Server Error: Service Unavailable for url: https://cambiahealth.wd504.myworkdayjobs.com/wday/cxs/cambiahealth/external/jobs"
+ },
  "workday:catalight": {
   "date": "2026-10-20",
   "name": "Easter Seals Hawaii",
@@ -7803,6 +7815,12 @@
   "date": "2026-10-16",
   "name": "Huatai Financial Holdings (Hong Kong) Limited",
   "rank": 6255,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:ivyrehab": {
+  "date": "2026-10-21",
+  "name": "NY001 IVYREHAB PHYSICAL THERAPY OT & SLP PLLC",
+  "rank": 5128,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:marinabaysands": {
@@ -7858,6 +7876,12 @@
   "name": "Vantage Data Centers Management",
   "rank": 5751,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:zillow": {
+  "date": "2026-10-21",
+  "name": "ZMEX Zillow Mexico, S. de R.L. de C.V.",
+  "rank": 5747,
+  "why": "Couldn't read: HTTPError: 520 Server Error: <none> for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/zillow_group_external/jobs"
  },
  "wpcarey.com": {
   "date": "2026-10-14",

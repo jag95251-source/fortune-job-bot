@@ -1,0 +1,27 @@
+name: Export job sample (for the job-site prototype)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python export_sample.py
+      - name: Save to the reports branch
+        run: |
+          git config user.name "job-bot"
+          git config user.email "job-bot@users.noreply.github.com"
+          git fetch origin reports
+          git worktree add -B reports /tmp/reports origin/reports
+          cp sample_jobs.json /tmp/reports/
+          cd /tmp/reports && git add -A && git commit -m "Job sample $(date -u +%F)" && git push origin reports

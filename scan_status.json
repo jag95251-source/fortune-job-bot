@@ -176,8 +176,8 @@
    "company": "General Motors",
    "rank": 23,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "workday - hand-checked",
    "details": ""
   },
@@ -222,7 +222,7 @@
    "rank": 28,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - hand-checked",
    "details": ""
   },
@@ -303,7 +303,7 @@
    "rank": 44,
    "status": "OK",
    "kept": 0,
-   "role_matches": 3,
+   "role_matches": 2,
    "job_system": "workday - auto (cached)",
    "details": "https://www.careers.jnj.com/en/"
   },
@@ -555,7 +555,7 @@
    "rank": 91,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers"
   },
@@ -1338,7 +1338,7 @@
    "rank": 211,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "rmk - auto (cached)",
    "details": "https://jobs.bostonscientific.com/"
   },
@@ -1401,7 +1401,7 @@
    "rank": 219,
    "status": "OK",
    "kept": 1,
-   "role_matches": 5,
+   "role_matches": 7,
    "job_system": "talentbrew - hand-checked",
    "details": ""
   },
@@ -1833,7 +1833,7 @@
    "rank": 284,
    "status": "OK",
    "kept": 1,
-   "role_matches": 4,
+   "role_matches": 3,
    "job_system": "workday - auto (cached)",
    "details": "https://careers.expediagroup.com/"
   },
@@ -1896,7 +1896,7 @@
    "rank": 294,
    "status": "OK",
    "kept": 0,
-   "role_matches": 3,
+   "role_matches": 2,
    "job_system": "pcsx - auto (cached)",
    "details": "https://careers.elcompanies.com/careers"
   },
@@ -2003,8 +2003,8 @@
    "company": "ServiceNow",
    "rank": 311,
    "status": "OK",
-   "kept": 4,
-   "role_matches": 7,
+   "kept": 2,
+   "role_matches": 5,
    "job_system": "smartrecruiters - auto (cached)",
    "details": "https://careers.servicenow.com/"
   },
@@ -3174,7 +3174,7 @@
    "rank": 489,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 3,
    "job_system": "pcsx - auto (cached)",
    "details": "https://jobs.autodesk.com/careers"
   },
@@ -3561,7 +3561,7 @@
    "rank": 552,
    "status": "OK",
    "kept": 0,
-   "role_matches": 5,
+   "role_matches": 6,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://www.applovin.com/en/careers"
   },
@@ -3596,8 +3596,8 @@
    "company": "DraftKings",
    "rank": 558,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 2,
+   "kept": 1,
+   "role_matches": 3,
    "job_system": "workday - auto (cached)",
    "details": "https://careers.draftkings.com/"
   },
@@ -4281,7 +4281,7 @@
    "rank": 664,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "phenom - auto (cached)",
    "details": "https://careers.qnityelectronics.com/us/en"
   },
@@ -5654,15 +5654,6 @@
    "details": "https://www.carpentertechnology.com/careers"
   },
   {
-   "company": "Blue Owl Capital",
-   "rank": 915,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday https://blueowl.wd1.myworkdayjobs.com",
-   "details": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-  },
-  {
    "company": "Neurocrine Biosciences",
    "rank": 916,
    "status": "OK",
@@ -6935,8 +6926,8 @@
    "company": "OpenAI",
    "rank": 1186,
    "status": "OK",
-   "kept": 12,
-   "role_matches": 12,
+   "kept": 11,
+   "role_matches": 11,
    "job_system": "ashby - auto (cached)",
    "details": "https://openai.com/careers/"
   },
@@ -7034,8 +7025,8 @@
    "company": "Grafana Labs",
    "rank": 1203,
    "status": "OK",
-   "kept": 2,
-   "role_matches": 2,
+   "kept": 3,
+   "role_matches": 3,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://grafana.com/careers/"
   },
@@ -11867,8 +11858,8 @@
    "company": "OneSpan",
    "rank": 3285,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 2,
+   "role_matches": 2,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://www.onespan.com/about/careers"
   },
@@ -13146,7 +13137,7 @@
    "rank": 5096,
    "status": "OK",
    "kept": 1,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "workday - job board list (1240 US jobs)",
    "details": ""
   },
@@ -13401,15 +13392,6 @@
    "role_matches": 0,
    "job_system": "workday - job board list (1020 US jobs)",
    "details": ""
-  },
-  {
-   "company": "NY001 IVYREHAB PHYSICAL THERAPY OT & SLP PLLC",
-   "rank": 5128,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday https://ivyrehab.wd5.myworkdayjobs.com",
-   "details": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "company": "Thrive Counseling",
@@ -13937,8 +13919,8 @@
    "company": "CAI Cox Automotive Corp Svcs.",
    "rank": 5189,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "workday - job board list (695 US jobs)",
    "details": ""
   },
@@ -14199,7 +14181,7 @@
    "rank": 5218,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 3,
    "job_system": "workday - job board list (605 US jobs)",
    "details": ""
   },
@@ -14748,7 +14730,7 @@
    "rank": 5280,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "greenhouse - job board list (489 US jobs)",
    "details": ""
   },
@@ -14936,8 +14918,8 @@
    "company": "DoorDash USA",
    "rank": 5301,
    "status": "OK",
-   "kept": 7,
-   "role_matches": 7,
+   "kept": 6,
+   "role_matches": 6,
    "job_system": "greenhouse - job board list (456 US jobs)",
    "details": ""
   },
@@ -14973,7 +14955,7 @@
    "rank": 5305,
    "status": "OK",
    "kept": 0,
-   "role_matches": 4,
+   "role_matches": 5,
    "job_system": "workday - job board list (452 US jobs)",
    "details": ""
   },
@@ -15522,7 +15504,7 @@
    "rank": 5366,
    "status": "OK",
    "kept": 0,
-   "role_matches": 27,
+   "role_matches": 28,
    "job_system": "greenhouse - job board list (379 US jobs)",
    "details": ""
   },
@@ -15972,7 +15954,7 @@
    "rank": 5418,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - job board list (328 US jobs)",
    "details": ""
   },
@@ -16142,8 +16124,8 @@
    "company": "Waymo",
    "rank": 5437,
    "status": "OK",
-   "kept": 4,
-   "role_matches": 5,
+   "kept": 3,
+   "role_matches": 4,
    "job_system": "greenhouse - job board list (317 US jobs)",
    "details": ""
   },
@@ -17988,7 +17970,7 @@
    "rank": 5644,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - job board list (208 US jobs)",
    "details": ""
   },
@@ -18902,15 +18884,6 @@
    "details": ""
   },
   {
-   "company": "ZMEX Zillow Mexico, S. de R.L. de C.V.",
-   "rank": 5747,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday https://zillow.wd5.myworkdayjobs.com",
-   "details": "HTTPError: 520 Server Error: <none> for url: https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/zillow_group_external/jobs"
-  },
-  {
    "company": "Mesquite Modules",
    "rank": 5748,
    "status": "OK",
@@ -19086,7 +19059,7 @@
    "rank": 5769,
    "status": "OK",
    "kept": 0,
-   "role_matches": 6,
+   "role_matches": 3,
    "job_system": "workday - job board list (171 US jobs)",
    "details": ""
   },
@@ -20013,7 +19986,7 @@
    "rank": 5873,
    "status": "OK",
    "kept": 0,
-   "role_matches": 31,
+   "role_matches": 29,
    "job_system": "lever - job board list (143 US jobs)",
    "details": ""
   },
@@ -27461,15 +27434,6 @@
    "details": ""
   },
   {
-   "company": "Cambia Health Solutions",
-   "rank": 6710,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday https://cambiahealth.wd504.myworkdayjobs.com",
-   "details": "HTTPError: 503 Server Error: Service Unavailable for url: https://cambiahealth.wd504.myworkdayjobs.com/wday/cxs/cambiahealth/external/jobs"
-  },
-  {
    "company": "Cambria Title",
    "rank": 6711,
    "status": "OK",
@@ -30651,7 +30615,7 @@
    "rank": 7069,
    "status": "OK",
    "kept": 2,
-   "role_matches": 13,
+   "role_matches": 12,
    "job_system": "greenhouse - job board list (47 US jobs)",
    "details": ""
   },
@@ -32271,7 +32235,7 @@
    "rank": 7251,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "workday - job board list (41 US jobs)",
    "details": ""
   },
@@ -35546,8 +35510,8 @@
    "company": "LE025 Zappy Limited",
    "rank": 7619,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "workday - job board list (32 US jobs)",
    "details": ""
   },
@@ -36699,7 +36663,7 @@
    "rank": 7748,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 0,
    "job_system": "ashby - job board list (30 US jobs)",
    "details": ""
   },
@@ -36897,7 +36861,7 @@
    "rank": 7771,
    "status": "OK",
    "kept": 1,
-   "role_matches": 25,
+   "role_matches": 27,
    "job_system": "greenhouse - job board list (30 US jobs)",
    "details": ""
   },
@@ -37778,8 +37742,8 @@
    "company": "Superpower",
    "rank": 7871,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 3,
+   "kept": 1,
+   "role_matches": 4,
    "job_system": "ashby - job board list (28 US jobs)",
    "details": ""
   },
@@ -38463,7 +38427,7 @@
    "rank": 7950,
    "status": "OK",
    "kept": 1,
-   "role_matches": 4,
+   "role_matches": 5,
    "job_system": "greenhouse - job board list (27 US jobs)",
    "details": ""
   },
@@ -56695,11 +56659,11 @@
   {
    "company": "Covera Health",
    "rank": 9989,
-   "status": "OK",
+   "status": "Removed (no access)",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "greenhouse - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "greenhouse coverahealth",
+   "details": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/coverahealth/jobs"
   },
   {
    "company": "Chicago Public Media",
@@ -56750,8 +56714,8 @@
    "company": "Overflow",
    "rank": 9995,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "ashby - job board list (10 US jobs)",
    "details": ""
   },
@@ -58487,8 +58451,8 @@
    "company": "Coupa",
    "rank": 10189,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "lever - job board list (9 US jobs)",
    "details": ""
   },
@@ -62366,8 +62330,8 @@
    "company": "Spinai",
    "rank": 10624,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 2,
+   "role_matches": 2,
    "job_system": "lever - job board list (8 US jobs)",
    "details": ""
   },
@@ -65562,7 +65526,7 @@
    "rank": 10981,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "greenhouse - job board list (7 US jobs)",
    "details": ""
   },
@@ -73599,7 +73563,7 @@
    "rank": 11883,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "greenhouse - job board list (5 US jobs)",
    "details": ""
   },
@@ -82580,8 +82544,8 @@
    "company": "Pacaso",
    "rank": 12890,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "greenhouse - job board list (3 US jobs)",
    "details": ""
   },

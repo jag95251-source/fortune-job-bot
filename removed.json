@@ -3305,6 +3305,12 @@
   "rank": 10506,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/carbonrobotics/jobs"
  },
+ "greenhouse:coverahealth": {
+  "date": "2026-10-21",
+  "name": "Covera Health",
+  "rank": 9989,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/coverahealth/jobs"
+ },
  "greenhouse:isidor": {
   "date": "2026-10-17",
   "name": "Isidor",

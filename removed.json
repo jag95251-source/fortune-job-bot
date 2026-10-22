@@ -3323,6 +3323,12 @@
   "rank": 13537,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/navierai/jobs"
  },
+ "greenhouse:nothing": {
+  "date": "2026-10-22",
+  "name": "Nothing",
+  "rank": 12876,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/nothing/jobs"
+ },
  "greenhouse:oldmissioncapital": {
   "date": "2026-10-21",
   "name": "Old Mission",
@@ -3352,6 +3358,12 @@
   "name": "Skin Laundry",
   "rank": 7838,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/skinlaundry/jobs"
+ },
+ "greenhouse:slingshotaerospace": {
+  "date": "2026-10-22",
+  "name": "Slingshot Aerospace",
+  "rank": 12954,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/slingshotaerospace/jobs"
  },
  "greenhouse:thinkmarkets": {
   "date": "2026-10-16",
@@ -4042,6 +4054,12 @@
   "name": "J.Jill",
   "rank": 2885,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://jobs.jjill.com/"
+ },
+ "jll.com": {
+  "date": "2026-10-22",
+  "name": "JLL",
+  "rank": 164,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "joe.com": {
   "date": "2026-10-14",
@@ -7810,6 +7828,12 @@
   "name": "Easter Seals Hawaii",
   "rank": 6824,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:damen": {
+  "date": "2026-10-22",
+  "name": "Damen Naval B.V.",
+  "rank": 5814,
+  "why": "Couldn't read: HTTPError: 502 Server Error: Bad Gateway for url: https://damen.wd3.myworkdayjobs.com/wday/cxs/damen/damen_careers/jobs"
  },
  "workday:gecina": {
   "date": "2026-10-20",

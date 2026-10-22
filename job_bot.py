@@ -216,29 +216,47 @@ def _session():
 
 RETRY_STATUSES = {429, 500, 502, 503, 504}
 
+# Shared hosts that hold many companies' job pages answer "429 Too Many Requests" if the bot
+# asks too fast, so only a few requests go to each of them at a time.
+HOST_LIMITS = {"recruiting.paylocity.com": 4, "apply.workable.com": 3, "api.smartrecruiters.com": 6,
+               "ats.rippling.com": 4, "jobs.jobvite.com": 4}
+_host_locks = {h: threading.BoundedSemaphore(n) for h, n in HOST_LIMITS.items()}
 
-def _with_retry(send):
-    for attempt in (1, 2):
-        time.sleep(REQUEST_PAUSE if attempt == 1 else 4)
+
+class RateLimited(Exception):
+    """The site said to slow down (429): try again tomorrow, never drop the company for it."""
+
+
+def _with_retry(send, url=""):
+    lock = _host_locks.get(urlparse(url).netloc.lower())
+    waits = (REQUEST_PAUSE, 4, 15, 40) if lock else (REQUEST_PAUSE, 4)
+    for attempt, pause in enumerate(waits, 1):
+        time.sleep(pause)
         try:
-            r = send()
+            if lock:
+                with lock:
+                    r = send()
+            else:
+                r = send()
         except (requests.ConnectionError, requests.Timeout):
-            if attempt == 2:
+            if attempt == len(waits):
                 raise
             continue
-        if r.status_code in RETRY_STATUSES and attempt == 1:
+        if r.status_code in RETRY_STATUSES and attempt < len(waits):
             continue
+        if r.status_code == 429:
+            raise RateLimited(f"{urlparse(url).netloc} asked the bot to slow down (429)")
         r.raise_for_status()
         return r
 
 
 def get(url, **kw):
-    return _with_retry(lambda: _session().get(url, timeout=TIMEOUT, **kw))
+    return _with_retry(lambda: _session().get(url, timeout=TIMEOUT, **kw), url)
 
 
 def post(url, payload):
     return _with_retry(lambda: _session().post(
-        url, json=payload, timeout=TIMEOUT, headers={"Content-Type": "application/json", "Accept": "application/json"}))
+        url, json=payload, timeout=TIMEOUT, headers={"Content-Type": "application/json", "Accept": "application/json"}), url)
 
 
 def strip_html(text):
@@ -1519,7 +1537,13 @@ def process(c, cache, today):
         kept = [j for j in jobs if keep(j) and not is_recruiter_post(j)]
         return [c["name"], c["rank"], "OK", len(kept), len(jobs), f"{c['type']} - {c.get('source', '')}",
                 careers_url], kept, False
+    except RateLimited as e:
+        return [c["name"], c["rank"], "Not searched today", 0, 0, c["type"],
+                f"{e} - will be checked on the next run"], [], False
     except Exception as e:
+        if "429" in str(e):   # a slow-down answer is temporary: never drop the company for it
+            return [c["name"], c["rank"], "Not searched today", 0, 0, c["type"],
+                    "site asked the bot to slow down - will be checked on the next run"], [], False
         key = f"{c['rank']}|{c['name']}"
         if key in cache:
             cache[key]["failed"] = True   # try to re-discover next time

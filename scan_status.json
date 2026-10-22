@@ -24,7 +24,7 @@
    "rank": 4,
    "status": "OK",
    "kept": 0,
-   "role_matches": 3,
+   "role_matches": 2,
    "job_system": "apple - hand-checked",
    "details": ""
   },
@@ -87,7 +87,7 @@
    "rank": 12,
    "status": "OK",
    "kept": 1,
-   "role_matches": 9,
+   "role_matches": 10,
    "job_system": "oracle - hand-checked",
    "details": ""
   },
@@ -303,7 +303,7 @@
    "rank": 44,
    "status": "OK",
    "kept": 0,
-   "role_matches": 3,
+   "role_matches": 4,
    "job_system": "workday - auto (cached)",
    "details": "https://www.careers.jnj.com/en/"
   },
@@ -1028,15 +1028,6 @@
    "details": "https://careers.marriott.com/"
   },
   {
-   "company": "JLL",
-   "rank": 164,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday https://jll.wd1.myworkdayjobs.com",
-   "details": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-  },
-  {
    "company": "International Paper",
    "rank": 165,
    "status": "OK",
@@ -1148,8 +1139,8 @@
    "company": "Block",
    "rank": 180,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 3,
+   "kept": 1,
+   "role_matches": 4,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://block.xyz/careers/jobs"
   },
@@ -1284,7 +1275,7 @@
    "rank": 202,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://careers.bjs.com/"
   },
@@ -1626,7 +1617,7 @@
    "rank": 252,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 2,
    "job_system": "phenom - auto (cached)",
    "details": "https://jobs.republicservices.com/us/en"
   },
@@ -2003,8 +1994,8 @@
    "company": "ServiceNow",
    "rank": 311,
    "status": "OK",
-   "kept": 3,
-   "role_matches": 6,
+   "kept": 2,
+   "role_matches": 4,
    "job_system": "smartrecruiters - auto (cached)",
    "details": "https://careers.servicenow.com/"
   },
@@ -2445,7 +2436,7 @@
    "rank": 375,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "workday - auto (cached)",
    "details": ""
   },
@@ -2706,7 +2697,7 @@
    "rank": 417,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://www.xylem.com/en-us/careers/"
   },
@@ -3174,7 +3165,7 @@
    "rank": 489,
    "status": "OK",
    "kept": 0,
-   "role_matches": 3,
+   "role_matches": 2,
    "job_system": "pcsx - auto (cached)",
    "details": "https://jobs.autodesk.com/careers"
   },
@@ -3444,7 +3435,7 @@
    "rank": 536,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://www.campingworld.com/"
   },
@@ -7097,8 +7088,8 @@
    "company": "CircleCI",
    "rank": 1212,
    "status": "OK",
-   "kept": 2,
-   "role_matches": 2,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://circleci.com/careers/"
   },
@@ -8232,7 +8223,7 @@
    "rank": 2151,
    "status": "OK",
    "kept": 2,
-   "role_matches": 2,
+   "role_matches": 3,
    "job_system": "oracle - auto (cached)",
    "details": "https://www.exlservice.com/careers"
   },
@@ -10662,7 +10653,7 @@
    "rank": 2801,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "workday - auto (cached)",
    "details": "https://movadogroup.wd1.myworkdayjobs.com:443/Careers"
   },
@@ -11228,8 +11219,8 @@
    "company": "Alkami Technology",
    "rank": 2987,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "workday - auto (cached)",
    "details": "https://www.alkami.com/careers/"
   },
@@ -12263,8 +12254,8 @@
    "company": "Ionq",
    "rank": 3469,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "greenhouse - auto (cached)",
    "details": "https://www.ionq.com/careers"
   },
@@ -13173,7 +13164,7 @@
    "rank": 5102,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "workday - job board list (1189 US jobs)",
    "details": ""
   },
@@ -13541,8 +13532,8 @@
    "company": "Carl Zeiss SMT GmbH",
    "rank": 5146,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 5,
+   "kept": 1,
+   "role_matches": 7,
    "job_system": "workday - job board list (878 US jobs)",
    "details": ""
   },
@@ -16205,8 +16196,8 @@
    "company": "LTL Lennar Homes of TX L&C",
    "rank": 5446,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 9,
+   "kept": 1,
+   "role_matches": 10,
    "job_system": "workday - job board list (311 US jobs)",
    "details": ""
   },
@@ -19460,15 +19451,6 @@
    "details": ""
   },
   {
-   "company": "Damen Naval B.V.",
-   "rank": 5814,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday https://damen.wd3.myworkdayjobs.com",
-   "details": "HTTPError: 502 Server Error: Bad Gateway for url: https://damen.wd3.myworkdayjobs.com/wday/cxs/damen/damen_careers/jobs"
-  },
-  {
    "company": "Easter Seals Southern California",
    "rank": 5815,
    "status": "OK",
@@ -21345,7 +21327,7 @@
    "rank": 6025,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "workday - job board list (117 US jobs)",
    "details": ""
   },
@@ -22344,7 +22326,7 @@
    "rank": 6137,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "greenhouse - job board list (105 US jobs)",
    "details": ""
   },
@@ -23468,8 +23450,8 @@
    "company": "Horizon3ai",
    "rank": 6263,
    "status": "OK",
-   "kept": 2,
-   "role_matches": 3,
+   "kept": 3,
+   "role_matches": 4,
    "job_system": "ashby - job board list (92 US jobs)",
    "details": ""
   },
@@ -23648,8 +23630,8 @@
    "company": "Higgsfieldai",
    "rank": 6284,
    "status": "OK",
-   "kept": 2,
-   "role_matches": 5,
+   "kept": 1,
+   "role_matches": 4,
    "job_system": "ashby - job board list (90 US jobs)",
    "details": ""
   },
@@ -23892,7 +23874,7 @@
    "rank": 6312,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "greenhouse - job board list (87 US jobs)",
    "details": ""
   },
@@ -25476,7 +25458,7 @@
    "rank": 6490,
    "status": "OK",
    "kept": 1,
-   "role_matches": 1,
+   "role_matches": 2,
    "job_system": "lever - job board list (74 US jobs)",
    "details": ""
   },
@@ -25674,7 +25656,7 @@
    "rank": 6512,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "greenhouse - job board list (73 US jobs)",
    "details": ""
   },
@@ -26132,8 +26114,8 @@
    "company": "Chime Financial",
    "rank": 6563,
    "status": "OK",
-   "kept": 3,
-   "role_matches": 5,
+   "kept": 2,
+   "role_matches": 4,
    "job_system": "greenhouse - job board list (69 US jobs)",
    "details": ""
   },
@@ -29075,8 +29057,8 @@
    "company": "Neo4j",
    "rank": 6897,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "greenhouse - job board list (53 US jobs)",
    "details": ""
   },
@@ -31749,7 +31731,7 @@
    "rank": 7197,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "ashby - job board list (43 US jobs)",
    "details": ""
   },
@@ -31918,18 +31900,18 @@
   {
    "company": "Vaco by Highspring",
    "rank": 7216,
-   "status": "OK",
+   "status": "Removed (no access)",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "greenhouse - job board list (43 US jobs)",
-   "details": ""
+   "job_system": "greenhouse vaco",
+   "details": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/vaco/jobs"
   },
   {
    "company": "YipitData",
    "rank": 7217,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
+   "kept": 2,
+   "role_matches": 2,
    "job_system": "greenhouse - job board list (43 US jobs)",
    "details": ""
   },
@@ -32251,11 +32233,11 @@
   {
    "company": "Bpmcpa",
    "rank": 7253,
-   "status": "OK",
+   "status": "Removed (no access)",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "lever - job board list (41 US jobs)",
-   "details": ""
+   "job_system": "lever bpmcpa",
+   "details": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)"
   },
   {
    "company": "Asset Living",
@@ -34953,7 +34935,7 @@
    "rank": 7557,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "workday - job board list (34 US jobs)",
    "details": ""
   },
@@ -36861,7 +36843,7 @@
    "rank": 7771,
    "status": "OK",
    "kept": 1,
-   "role_matches": 27,
+   "role_matches": 26,
    "job_system": "greenhouse - job board list (30 US jobs)",
    "details": ""
   },
@@ -38175,7 +38157,7 @@
    "rank": 7921,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "ashby - job board list (27 US jobs)",
    "details": ""
   },
@@ -56183,8 +56165,8 @@
    "company": "Ditto",
    "rank": 9936,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "ashby - job board list (10 US jobs)",
    "details": ""
   },
@@ -60845,8 +60827,8 @@
    "company": "Coder",
    "rank": 10457,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "ashby - job board list (8 US jobs)",
    "details": ""
   },
@@ -65453,8 +65435,8 @@
    "company": "Numa",
    "rank": 10973,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "greenhouse - job board list (7 US jobs)",
    "details": ""
   },
@@ -70520,8 +70502,8 @@
    "company": "Daos Hub",
    "rank": 11541,
    "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "lever - job board list (5 US jobs)",
    "details": ""
   },
@@ -72698,8 +72680,8 @@
    "company": "Mitratech",
    "rank": 11787,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "greenhouse - job board list (5 US jobs)",
    "details": ""
   },
@@ -82406,15 +82388,6 @@
    "details": ""
   },
   {
-   "company": "Nothing",
-   "rank": 12876,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "greenhouse nothing",
-   "details": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/nothing/jobs"
-  },
-  {
    "company": "Resolution Life Services (US)",
    "rank": 12877,
    "status": "OK",
@@ -83106,15 +83079,6 @@
    "role_matches": 0,
    "job_system": "greenhouse - job board list (3 US jobs)",
    "details": ""
-  },
-  {
-   "company": "Slingshot Aerospace",
-   "rank": 12954,
-   "status": "Removed (no access)",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "greenhouse slingshotaerospace",
-   "details": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/slingshotaerospace/jobs"
   },
   {
    "company": "SmarterDx",

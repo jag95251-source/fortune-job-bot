@@ -3371,6 +3371,12 @@
   "rank": 12979,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/thinkmarkets/jobs"
  },
+ "greenhouse:vaco": {
+  "date": "2026-10-22",
+  "name": "Vaco by Highspring",
+  "rank": 7216,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/vaco/jobs"
+ },
  "griddynamics.com": {
   "date": "2026-10-14",
   "name": "Grid Dynamics",
@@ -4378,6 +4384,12 @@
   "name": "Lennox International",
   "rank": 623,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://globalcareers-lennox.icims.com/jo)"
+ },
+ "lever:bpmcpa": {
+  "date": "2026-10-22",
+  "name": "Bpmcpa",
+  "rank": 7253,
+  "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)"
  },
  "lever:cogentanalytics": {
   "date": "2026-10-15",

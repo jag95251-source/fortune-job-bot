@@ -1,11 +1,11 @@
 2026-10-22
 Traceback (most recent call last):
-  File "/home/runner/work/fortune-job-bot/fortune-job-bot/job_bot.py", line 1413, in run
+  File "/home/runner/work/fortune-job-bot/fortune-job-bot/job_bot.py", line 1661, in run
     if send_email(path, new_jobs, kept, failed, today, ok, len(companies)) is False:
        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/fortune-job-bot/fortune-job-bot/job_bot.py", line 1147, in send_email
+  File "/home/runner/work/fortune-job-bot/fortune-job-bot/job_bot.py", line 1382, in send_email
     raise last_err
-  File "/home/runner/work/fortune-job-bot/fortune-job-bot/job_bot.py", line 1138, in send_email
+  File "/home/runner/work/fortune-job-bot/fortune-job-bot/job_bot.py", line 1373, in send_email
     s.login(sender, password)
   File "/opt/hostedtoolcache/Python/3.11.17/x64/lib/python3.11/smtplib.py", line 739, in login
     (code, resp) = self.auth(

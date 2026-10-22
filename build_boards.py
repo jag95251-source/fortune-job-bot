@@ -21,10 +21,10 @@ import requests
 
 import job_bot as jb
 
-TARGET_TOTAL = 10000          # companies on all lists together
+TARGET_TOTAL = 30000          # companies on all lists together (every board with US jobs fits under this)
 WORKERS = 96
-BUDGET_MINUTES = 40      # stop sizing after this long and keep what was sized (the job is killed at 60)
-SRC = "https://raw.githubusercontent.com/Feashliaa/job-board-aggregator/main/data/{}_companies.json"
+BUDGET_MINUTES = 70      # stop sizing after this long and keep what was sized (the job is killed at 90)
+SRC = "https://raw.githubusercontent.com/Feashliaa/job-board-aggregator/main/data/{}.json"
 OUT = jb.HERE / "ats_boards.json"
 
 _s = requests.Session()
@@ -91,7 +91,44 @@ def size_workday(entry):
             "jobs": total, "all_jobs": total}
 
 
-SIZERS = {"greenhouse": size_greenhouse, "lever": size_lever, "ashby": size_ashby, "workday": size_workday}
+def size_bamboohr(c):
+    r = _s.get(f"https://{c}.bamboohr.com/careers/list", timeout=15, allow_redirects=False)
+    if r.status_code != 200 or "json" not in r.headers.get("content-type", ""):
+        return None
+    jobs = r.json().get("result") or []
+    us = sum(1 for j in jobs if jb._us_country((j.get("atsLocation") or {}).get("country")))
+    return {"type": "bamboohr", "company": c, "name": pretty(c), "jobs": us, "all_jobs": len(jobs)}
+
+
+def size_paylocity(entry):
+    guid, name = entry
+    jobs = jb._paylocity_jobs(guid)
+    us = sum(1 for j in jobs if not j.get("IsInternal") and jb._us_country((j.get("JobLocation") or {}).get("Country")))
+    return {"type": "paylocity", "company": guid, "name": name or guid, "jobs": us, "all_jobs": len(jobs)}
+
+
+def size_icims(h):
+    """iCIMS pages are slow to read in full, so count marketing jobs only (one search)."""
+    host = f"https://{h}.icims.com"
+    r = _s.get(f"{host}/jobs/search?ss=1&searchKeyword=marketing&in_iframe=1", timeout=20,
+               headers={"Accept": "text/html"})
+    if r.status_code != 200 or "icims.com" not in r.url:
+        return None
+    n = len(set(re.findall(r"/jobs/(\d+)/", r.text)))
+    return {"type": "icims", "host": host, "company": h, "name": pretty(re.sub(r"^(?:careers|jobs|external|us)-", "", h)),
+            "jobs": n, "all_jobs": n}
+
+
+SIZERS = {"greenhouse": size_greenhouse, "lever": size_lever, "ashby": size_ashby, "workday": size_workday,
+          "bamboohr": size_bamboohr, "paylocity": size_paylocity, "icims": size_icims}
+SOURCE_FILE = {"paylocity": "paylocity_companies_clean"}
+
+
+def load_source(kind):
+    items = requests.get(SRC.format(SOURCE_FILE.get(kind, f"{kind}_companies")), timeout=60).json()
+    if kind == "paylocity":   # [{"guid", "name", "jobs"}]
+        return [(x["guid"], x.get("name", "")) for x in items if isinstance(x, dict) and x.get("guid")]
+    return [x for x in items if isinstance(x, str)]
 
 
 def board_id(b):
@@ -144,14 +181,22 @@ def main():
 
     groups = []
     for kind in SIZERS:
-        items = requests.get(SRC.format(kind), timeout=60).json()
+        try:
+            items = load_source(kind)
+        except Exception as e:
+            print(f"{kind}: list unavailable ({e.__class__.__name__})", flush=True)
+            continue
         print(f"{kind}: {len(items)} boards", flush=True)
         groups.append([(kind, x) for x in items])
     every = [x for g in __import__("itertools").zip_longest(*groups) for x in g if x]
 
     def item_id(item):
         kind, x = item
-        return f"workday:{x.split('|')[0]}".lower() if kind == "workday" else f"{kind}:{x}".lower()
+        if kind == "workday":
+            return f"workday:{x.split('|')[0]}".lower()
+        if kind == "paylocity":
+            return f"paylocity:{x[0]}".lower()
+        return f"{kind}:{x}".lower()
 
     new = [it for it in every if item_id(it) not in sizes]
     unnamed = [("name", k) for k, v in sizes.items() if v.get("type") == "workday" and v.get("jobs") and not v.get("named")]

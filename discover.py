@@ -21,6 +21,12 @@ ICIMS_RE = re.compile(r"https?://([\w-]+\.icims\.com)")
 GH_RE = re.compile(r"(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board(?:/js)?\?for=)?([\w-]+)")
 LEVER_RE = re.compile(r"jobs\.lever\.co/([\w-]+)")
 ASHBY_RE = re.compile(r"jobs\.ashbyhq\.com/([\w.-]+)", re.I)
+WORKABLE_RE = re.compile(r"apply\.workable\.com/(?!api|j/|static|oops)([a-z0-9][\w-]+)", re.I)
+RECRUITEE_RE = re.compile(r"https?://(?!www|app|api)([a-z0-9][\w-]+)\.recruitee\.com", re.I)
+BAMBOO_RE = re.compile(r"https?://(?!www|api|app)([a-z0-9][\w-]+)\.bamboohr\.com/(?:careers|jobs)", re.I)
+RIPPLING_RE = re.compile(r"ats\.rippling\.com/(?!api|internal|static)([a-z0-9][\w-]+)", re.I)
+JOBVITE_RE = re.compile(r"jobs\.jobvite\.com/(?!careers/|static|api)([a-z0-9][\w-]+)", re.I)
+PAYLOCITY_RE = re.compile(r"recruiting\.paylocity\.com/recruiting/jobs/(?:All|List)/([0-9a-f-]{36})", re.I)
 SR_RE = re.compile(r"(?:jobs|careers)\.smartrecruiters\.com/(?!oneclick|sr-|static|assets)([\w-]+)", re.I)
 TB_ORG_RE = re.compile(r"/search-jobs/[^\"'<>\s]*?/(\d{2,6})/\d+|data-org-id=[\"'](\d{2,6})[\"']|\"orgId\"\s*:\s*\"?(\d{2,6})")
 PHENOM_REF_RE = re.compile(r"\\?[\"']refNum\\?[\"']\s*:\s*\\?[\"']([\w-]+)")
@@ -151,6 +157,11 @@ def detect(url, html, get):
     m = ASHBY_RE.search(blob)
     if m and m.group(1).lower() not in ("api", "embed"):
         return {"type": "ashby", "company": m.group(1)}
+    for kind, rx in (("workable", WORKABLE_RE), ("recruitee", RECRUITEE_RE), ("bamboohr", BAMBOO_RE),
+                     ("rippling", RIPPLING_RE), ("jobvite", JOBVITE_RE), ("paylocity", PAYLOCITY_RE)):
+        m = rx.search(blob)
+        if m:
+            return {"type": kind, "company": m.group(1) if kind == "paylocity" else m.group(1).lower()}
     return None
 
 
@@ -169,7 +180,7 @@ def follow_links(url, html, limit=8):
             continue
         netloc = urlparse(full).netloc
         same_company = netloc.split(".")[-2:] == host
-        known_ats = re.search(r"myworkday|oraclecloud|icims|greenhouse|lever\.co|eightfold|successfactors|phenom|taleo|ultipro|adp|avature|smartrecruiters|ashbyhq", full)
+        known_ats = re.search(r"myworkday|oraclecloud|icims|greenhouse|lever\.co|eightfold|successfactors|phenom|taleo|ultipro|adp|avature|smartrecruiters|ashbyhq|workable|recruitee|bamboohr|rippling|jobvite|paylocity", full)
         clear_jobs_link = bool(JOB_SEARCH_WORDS.search(a.get_text(" ", strip=True) or ""))
         social = re.search(r"linkedin|facebook|twitter|x\.com|instagram|youtube|glassdoor|indeed|tiktok", netloc)
         if (same_company or known_ats or (clear_jobs_link and not social)) and full not in seen:
@@ -288,7 +299,19 @@ def guess(company, get, post):
         if isinstance(j, dict) and j.get("totalFound") and same_company(
                 ((j.get("content") or [{}])[0].get("company") or {}).get("name")):
             return {"type": "smartrecruiters", "company": slug}
+        j = ok_json(lambda: get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}"))
+        if isinstance(j, dict) and j.get("jobs") and same_company(j.get("name")):
+            return {"type": "workable", "company": slug}
         if slug == own and len(own) >= 4:
+            j = ok_json(lambda: get(f"https://{slug}.recruitee.com/api/offers/"))
+            if isinstance(j, dict) and j.get("offers") and same_company((j["offers"][0] or {}).get("company_name")):
+                return {"type": "recruitee", "company": slug}
+            j = ok_json(lambda: get(f"https://ats.rippling.com/api/v2/board/{slug}/jobs?page=0&pageSize=1"))
+            if isinstance(j, dict) and j.get("items"):
+                return {"type": "rippling", "company": slug}
+            j = ok_json(lambda: get(f"https://{slug}.bamboohr.com/careers/list"))
+            if isinstance(j, dict) and j.get("result"):
+                return {"type": "bamboohr", "company": slug}
             j = ok_json(lambda: get(f"https://api.lever.co/v0/postings/{slug}?mode=json&limit=1"))
             if isinstance(j, list) and j:
                 return {"type": "lever", "company": slug}

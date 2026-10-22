@@ -176,7 +176,7 @@ HEADERS = {
     "Accept": "application/json, text/html;q=0.9",
     "Accept-Language": "en-US,en;q=0.9",
 }
-PARALLEL_COMPANIES = 40   # how many companies to scan at the same time
+PARALLEL_COMPANIES = 60   # how many companies to scan at the same time
 REDISCOVER_DAYS = 14      # how often to re-check where each company's job system lives
 RETRY_UNKNOWN_DAYS = 3    # how often to retry companies whose job system wasn't found
 INCLUDE_FORTUNE_1000 = True   # also search Fortune ranks 501-1000 (set False for just the Fortune 500)
@@ -188,7 +188,7 @@ BROWSER_MINUTES = 20      # time limit for the browser step each run (the rest w
 RUN_MINUTES = 95          # the search + browser step must finish by this point (the job is killed at 120)
 INCLUDE_BOARDS = True     # also search the private companies in ats_boards.json (made by build_boards.py)
 REMOVE_NO_ACCESS = True   # drop a company for good the first time the bot can't get into its job listings
-DISCOVERY_VERSION = 6     # bump when discovery improves, so unknown companies are retried at once
+DISCOVERY_VERSION = 7     # bump when discovery improves, so unknown companies are retried at once
 
 HERE = Path(__file__).resolve().parent
 SEEN_FILE = HERE / "seen_jobs.json"
@@ -961,6 +961,216 @@ def scan_apple(c):
             for href, (t, text) in found.items()]
 
 
+# --- Hiring systems added Oct 2026: Workable, Recruitee, BambooHR, Rippling, Jobvite, Paylocity ---
+
+US_COUNTRY = {"us", "usa", "united states", "united states of america", "u.s.", "u.s.a."}
+
+
+def _us_country(country):
+    """True when a structured country field says US (or is empty, then the location text decides)."""
+    return not country or str(country).strip().lower() in US_COUNTRY
+
+
+def scan_workable(c):
+    """Company job pages hosted on Workable (apply.workable.com/<company>)."""
+    data = get(f"https://apply.workable.com/api/v1/widget/accounts/{c['company']}?details=true").json()
+    jobs = []
+    for j in data.get("jobs") or []:
+        title = j.get("title", "")
+        if not role_category(title):
+            continue
+        locs = j.get("locations") or [{"country": j.get("country"), "city": j.get("city"), "region": j.get("state"),
+                                        "countryCode": ""}]
+        us_locs = [l for l in locs if (l.get("countryCode") or "").upper() == "US" or _us_country(l.get("country"))]
+        if not us_locs:
+            continue
+        location = "; ".join(", ".join(x for x in (l.get("city"), l.get("region"), l.get("country")) if x) for l in us_locs)
+        if not is_us(location):
+            continue
+        desc = strip_html(j.get("description", ""))
+        setup = "Remote" if j.get("telecommuting") else work_setup(location, title, snippet(desc))
+        jobs.append(make_job(c, title, location, j.get("url") or j.get("shortlink", ""), setup,
+                             str(j.get("published_on") or j.get("created_at") or "")[:10], snippet(desc), desc))
+    return jobs
+
+
+def scan_recruitee(c):
+    """Company job pages hosted on Recruitee (<company>.recruitee.com)."""
+    data = get(f"https://{c['company']}.recruitee.com/api/offers/").json()
+    jobs = []
+    for j in data.get("offers") or []:
+        title = j.get("title", "")
+        if not role_category(title):
+            continue
+        locs = j.get("locations") or [{"country_code": j.get("country_code"), "country": j.get("country"),
+                                        "city": j.get("city"), "state": j.get("state_code")}]
+        us_locs = [l for l in locs if (l.get("country_code") or "").upper() == "US"
+                   or (not l.get("country_code") and _us_country(l.get("country")))]
+        if not us_locs:
+            continue
+        location = "; ".join(", ".join(x for x in (l.get("city"), l.get("state_code") or l.get("state"), "US") if x)
+                             for l in us_locs)
+        desc = strip_html((j.get("description") or "") + " " + (j.get("requirements") or ""))
+        if j.get("remote"):
+            setup = "Remote"
+        elif j.get("hybrid"):
+            setup = "Hybrid"
+        elif j.get("on_site"):
+            setup = "On-site"
+        else:
+            setup = work_setup(location, title, snippet(desc))
+        sal = j.get("salary") or {}
+        pay = f" ${sal['min']} - ${sal['max']}" if sal.get("min") and sal.get("max") and (sal.get("currency") or "USD") == "USD" else ""
+        jobs.append(make_job(c, title, location, j.get("careers_url") or j.get("careers_apply_url", ""), setup,
+                             str(j.get("published_at") or "")[:10], snippet(desc), desc + pay))
+    return jobs
+
+
+def scan_bamboohr(c):
+    """Company job pages hosted on BambooHR (<company>.bamboohr.com/careers)."""
+    base = f"https://{c['company']}.bamboohr.com/careers"
+    data = get(f"{base}/list").json()
+    jobs = []
+    for j in data.get("result") or []:
+        title = j.get("jobOpeningName", "")
+        if not role_category(title):
+            continue
+        ats = j.get("atsLocation") or {}
+        loc = j.get("location") or {}
+        if not _us_country(ats.get("country")):
+            continue
+        location = ", ".join(x for x in (ats.get("city") or loc.get("city"), ats.get("state") or loc.get("state"),
+                                         ats.get("country") or "") if x)
+        if not is_us(location):
+            continue
+        desc, posted = "", ""
+        try:
+            d = (get(f"{base}/{j['id']}/detail").json().get("result") or {}).get("jobOpening") or {}
+            desc = strip_html(d.get("description", "")) + " " + str(d.get("compensation") or "")
+            posted = str(d.get("datePosted") or "")[:10]
+        except Exception:
+            pass
+        if j.get("isRemote"):
+            setup = "Remote"
+        else:   # BambooHR's locationType code isn't documented, so read the posting's own words
+            setup = work_setup(location, title, snippet(desc))
+        jobs.append(make_job(c, title, location, f"{base}/{j['id']}", setup, posted, snippet(desc), desc))
+    return jobs
+
+
+def scan_rippling(c):
+    """Company job pages hosted on Rippling (ats.rippling.com/<company>)."""
+    rows, page = {}, 0
+    while page < 40:
+        data = get(f"https://ats.rippling.com/api/v2/board/{c['company']}/jobs?page={page}&pageSize=100").json()
+        for j in data.get("items") or []:   # one row per job and location: merge them
+            if j.get("id") in rows:
+                rows[j["id"]]["locations"] = (rows[j["id"]].get("locations") or []) + (j.get("locations") or [])
+            else:
+                rows[j.get("id")] = dict(j)
+        page += 1
+        if page >= int(data.get("totalPages") or 1):
+            break
+    jobs = []
+    if True:
+        for j in rows.values():
+            title = (j.get("name") or "").strip()
+            if not role_category(title):
+                continue
+            locs = j.get("locations") or []
+            us_locs = [l for l in locs if (l.get("countryCode") or "").upper() == "US"] if locs else [{}]
+            if not us_locs:
+                continue
+            location = "; ".join(l.get("name", "") for l in us_locs if l.get("name")) or "United States"
+            if not is_us(location):
+                continue
+            types = {str(l.get("workplaceType") or "").upper() for l in us_locs}
+            desc = ""
+            try:
+                d = get(f"https://ats.rippling.com/api/v2/board/{c['company']}/jobs/{j['id']}").json()
+                desc = strip_html(" ".join((d.get("description") or {}).values()))
+                pay = d.get("payRangeDetails") or []
+                if pay and isinstance(pay[0], dict):
+                    desc += f" ${pay[0].get('rangeStart', '')} - ${pay[0].get('rangeEnd', '')}"
+            except Exception:
+                pass
+            if "REMOTE" in types:
+                setup = "Remote"
+            elif "HYBRID" in types:
+                setup = "Hybrid"
+            elif "ON_SITE" in types:
+                setup = "On-site"
+            else:
+                setup = work_setup(location, title, snippet(desc))
+            jobs.append(make_job(c, title, location, j.get("url", ""), setup, "", snippet(desc), desc))
+    return jobs
+
+
+def scan_jobvite(c):
+    """Company job pages hosted on Jobvite (jobs.jobvite.com/<company>)."""
+    found = {}
+    for term in SEARCH_TERMS:
+        r = get(f"https://jobs.jobvite.com/{c['company']}/search?q={quote(term)}", headers={"Accept": "text/html"})
+        if "jobvite.com/support" in r.url:
+            raise RuntimeError("Jobvite page not found (the company may have moved)")
+        soup = BeautifulSoup(r.text, "html.parser")
+        for row in soup.select("table.jv-job-list tr"):
+            a = row.select_one("td.jv-job-list-name a")
+            if not a or not role_category(a.get_text(" ", strip=True)):
+                continue
+            loc = row.select_one("td.jv-job-list-location")
+            found[a["href"]] = (a.get_text(" ", strip=True), re.sub(r"\s+", " ", loc.get_text(" ", strip=True)) if loc else "")
+    jobs = []
+    for href, (title, loc) in found.items():
+        url = urljoin("https://jobs.jobvite.com", href)
+        desc = ""
+        if re.search(r"\d+ Locations", loc) or not loc:
+            try:
+                page = BeautifulSoup(get(url, headers={"Accept": "text/html"}).text, "html.parser")
+                meta = page.select_one(".jv-job-detail-meta")
+                loc = re.sub(r"\s+", " ", meta.get_text(" ", strip=True)) if meta else loc
+                body = page.select_one(".jv-job-detail-description")
+                desc = body.get_text(" ", strip=True) if body else ""
+            except Exception:
+                pass
+        if not is_us(loc) or not is_us(title):
+            continue
+        jobs.append(make_job(c, title, loc, url, work_setup(title, loc, snippet(desc)), "", snippet(desc), desc))
+    return jobs
+
+
+def _paylocity_jobs(guid):
+    text = get(f"https://recruiting.paylocity.com/recruiting/jobs/All/{guid}/", headers={"Accept": "text/html"}).text
+    i = text.find("window.pageData = ")
+    if i < 0:
+        raise RuntimeError("Paylocity page had no job data")
+    data, _ = json.JSONDecoder().raw_decode(text[i + len("window.pageData = "):])
+    return data.get("Jobs") or []
+
+
+def scan_paylocity(c):
+    """Company job pages hosted on Paylocity (recruiting.paylocity.com/recruiting/jobs/All/<id>)."""
+    jobs = []
+    for j in _paylocity_jobs(c["company"]):
+        title = j.get("JobTitle", "")
+        if not role_category(title) or j.get("IsInternal"):
+            continue
+        jl = j.get("JobLocation") or {}
+        if not _us_country(jl.get("Country")):
+            continue
+        location = ", ".join(x for x in (jl.get("City"), jl.get("State")) if x) or j.get("LocationName") or ""
+        if not is_us(location):
+            continue
+        desc = strip_html(j.get("Description") or "")
+        if j.get("IsRemote"):
+            setup = "Remote"
+        else:
+            setup = work_setup(location, title, snippet(desc))
+        jobs.append(make_job(c, title, location, f"https://recruiting.paylocity.com/recruiting/Jobs/Details/{j.get('JobId')}",
+                             setup, str(j.get("PublishedDate") or "")[:10], snippet(desc), desc))
+    return jobs
+
+
 SCANNERS = {
     "workday": scan_workday,
     "oracle": scan_oracle,
@@ -980,6 +1190,12 @@ SCANNERS = {
     "smartrecruiters": scan_smartrecruiters,
     "ashby": scan_ashby,
     "apple": scan_apple,
+    "workable": scan_workable,
+    "recruitee": scan_recruitee,
+    "bamboohr": scan_bamboohr,
+    "rippling": scan_rippling,
+    "jobvite": scan_jobvite,
+    "paylocity": scan_paylocity,
 }
 
 
@@ -1167,6 +1383,16 @@ def load_removed():
         return {}
 
 
+# Companies dropped before the new hiring systems were added (Workable, Recruitee, BambooHR,
+# Rippling, Jobvite, Paylocity) get one more try; if they still can't be read they're dropped again.
+RETRY_REMOVED_BEFORE = "2026-10-23"
+
+
+def retry_once(entry):
+    return entry.get("date", "") < RETRY_REMOVED_BEFORE and entry.get("why", "").startswith(("Job system not recognized",
+                                                                                            "Couldn't read"))
+
+
 def clean_board_name(name):
     """Workday gives legal names like '23-2942737 Fisher Scientific Company L.L.C.' or '100 Panera, LLC'."""
     n = re.sub(r"^\s*(\d{2}-\d{7}|\d{1,4})\s+", "", name or "")
@@ -1216,7 +1442,8 @@ def build_company_list(include_boards=None, include_removed=False):
             out.append({**f, **explicit[f["rank"]], "source": "hand-checked"})
         else:
             out.append({**f, "type": "auto", "careers_url": CAREERS_URL_OVERRIDES.get(f["rank"], "")})
-    removed = load_removed() if REMOVE_NO_ACCESS and not include_removed else {}
+    removed = {k: v for k, v in load_removed().items() if not retry_once(v)} \
+        if REMOVE_NO_ACCESS and not include_removed else {}
     out = [c for c in out if company_key(c) not in removed and not is_not_employer(c)]
     if INCLUDE_BOARDS if include_boards is None else include_boards:
         def nk(x):
@@ -1355,6 +1582,8 @@ def run(companies=None, send=True):
                 row, kept, bad = [c["name"], c["rank"], "Error", 0, 0, "", str(e)[:300]], [], True
             if row[2] in ("OK", "Job system not recognized", "Couldn't read", "Skipped", "Recruiter or job site"):
                 last[company_key(c)] = today
+            if row[2] == "OK" and company_key(c) in removed:   # a dropped company that can be read again
+                removed.pop(company_key(c), None)
             if REMOVE_NO_ACCESS and (bad or row[2] == "Skipped"):
                 removed[company_key(c)] = {"name": c["name"], "rank": c["rank"], "date": today,
                                            "why": f"{row[2]}: {row[6] or row[5]}"[:200]}

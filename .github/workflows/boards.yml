@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
-      - name: Size every job board and keep the biggest (Greenhouse, Lever, Ashby, Workday, BambooHR, Paylocity, iCIMS)
+      - name: Size every job board and keep the biggest (Greenhouse, Lever, Ashby, Workday, BambooHR, Paylocity)
         run: python build_boards.py
       - name: Save the list
         run: |

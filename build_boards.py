@@ -96,7 +96,12 @@ def size_bamboohr(c):
     if r.status_code != 200 or "json" not in r.headers.get("content-type", ""):
         return None
     jobs = r.json().get("result") or []
-    us = sum(1 for j in jobs if jb._us_country((j.get("atsLocation") or {}).get("country")))
+    def us_job(j):
+        a = j.get("atsLocation") or {}
+        if a.get("country"):
+            return jb._us_country(a["country"])
+        return str(a.get("state") or (j.get("location") or {}).get("state") or "").strip().lower() in jb.US_STATES
+    us = sum(1 for j in jobs if us_job(j))
     return {"type": "bamboohr", "company": c, "name": pretty(c), "jobs": us, "all_jobs": len(jobs)}
 
 
@@ -120,7 +125,8 @@ def size_icims(h):
 
 
 SIZERS = {"greenhouse": size_greenhouse, "lever": size_lever, "ashby": size_ashby, "workday": size_workday,
-          "bamboohr": size_bamboohr, "paylocity": size_paylocity, "icims": size_icims}
+          "bamboohr": size_bamboohr, "paylocity": size_paylocity}
+# iCIMS (size_icims) is left out: in testing it refused every automated search (Oct 22, 2026)
 SOURCE_FILE = {"paylocity": "paylocity_companies_clean"}
 
 

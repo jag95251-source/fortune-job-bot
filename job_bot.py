@@ -966,6 +966,18 @@ def scan_apple(c):
 US_COUNTRY = {"us", "usa", "united states", "united states of america", "u.s.", "u.s.a."}
 
 
+US_STATES = {
+    "alabama", "alaska", "arizona", "arkansas", "california", "colorado", "connecticut", "delaware", "florida",
+    "georgia", "hawaii", "idaho", "illinois", "indiana", "iowa", "kansas", "kentucky", "louisiana", "maine",
+    "maryland", "massachusetts", "michigan", "minnesota", "mississippi", "missouri", "montana", "nebraska", "nevada",
+    "new hampshire", "new jersey", "new mexico", "new york", "north carolina", "north dakota", "ohio", "oklahoma",
+    "oregon", "pennsylvania", "rhode island", "south carolina", "south dakota", "tennessee", "texas", "utah",
+    "vermont", "virginia", "washington", "west virginia", "wisconsin", "wyoming", "district of columbia",
+    "al", "ak", "az", "ar", "ca", "co", "ct", "de", "fl", "ga", "hi", "id", "il", "in", "ia", "ks", "ky", "la", "me",
+    "md", "ma", "mi", "mn", "ms", "mo", "mt", "ne", "nv", "nh", "nj", "nm", "ny", "nc", "nd", "oh", "ok", "or", "pa",
+    "ri", "sc", "sd", "tn", "tx", "ut", "vt", "va", "wa", "wv", "wi", "wy", "dc"}
+
+
 def _us_country(country):
     """True when a structured country field says US (or is empty, then the location text decides)."""
     return not country or str(country).strip().lower() in US_COUNTRY
@@ -1037,7 +1049,11 @@ def scan_bamboohr(c):
             continue
         ats = j.get("atsLocation") or {}
         loc = j.get("location") or {}
-        if not _us_country(ats.get("country")):
+        state = str(ats.get("state") or loc.get("state") or "").strip().lower()
+        # the country is often left blank, so a blank country needs a US state
+        if ats.get("country") and not _us_country(ats.get("country")):
+            continue
+        if not ats.get("country") and state not in US_STATES and not j.get("isRemote"):
             continue
         location = ", ".join(x for x in (ats.get("city") or loc.get("city"), ats.get("state") or loc.get("state"),
                                          ats.get("country") or "") if x)
@@ -1050,9 +1066,12 @@ def scan_bamboohr(c):
             posted = str(d.get("datePosted") or "")[:10]
         except Exception:
             pass
-        if j.get("isRemote"):
+        lt = str(j.get("locationType") or "")   # checked against postings: 1 = remote, 2 = hybrid, 0 = on-site
+        if j.get("isRemote") or lt == "1":
             setup = "Remote"
-        else:   # BambooHR's locationType code isn't documented, so read the posting's own words
+        elif lt == "2":
+            setup = "Hybrid"
+        else:
             setup = work_setup(location, title, snippet(desc))
         jobs.append(make_job(c, title, location, f"{base}/{j['id']}", setup, posted, snippet(desc), desc))
     return jobs

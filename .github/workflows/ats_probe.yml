@@ -22,7 +22,7 @@ jobs:
           python-version: "3.11"
       - run: pip install requests
       - name: Probe
-        run: if [ "${{ inputs.kinds }}" = round2 ]; then python ats_probe2.py; elif [ "${{ inputs.kinds }}" = round3 ]; then python ats_probe3.py; else python ats_probe.py "${{ inputs.kinds }}"; fi
+        run: if [ "${{ inputs.kinds }}" = round2 ]; then python ats_probe2.py; elif [ "${{ inputs.kinds }}" = round3 ]; then python ats_probe3.py; elif [ "${{ inputs.kinds }}" = round4 ]; then python ats_probe4.py; else python ats_probe.py "${{ inputs.kinds }}"; fi
       - name: Save results to the probe-ats branch
         if: always()
         run: |

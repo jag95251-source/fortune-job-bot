@@ -759,11 +759,16 @@
   "v": 7
  },
  "1065|Zillow": {
-  "careers_url": "",
-  "config": null,
+  "careers_url": "https://www.zillow.com/careers/",
+  "config": {
+   "host": "https://zillow.wd5.myworkdayjobs.com",
+   "site": "Zillow_Group_External",
+   "tenant": "zillow",
+   "type": "workday"
+  },
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.zillow.com: ConnectionError; https://jobs.zillow.com: ConnectionError; https://www.zillow.com/careers: HTTPError)",
+  "reason": "found on careers page",
   "v": 7
  },
  "1066|Redfin": {
@@ -4762,11 +4767,11 @@
   "v": 6
  },
  "2065|Yesway": {
-  "careers_url": "",
+  "careers_url": "https://www.yesway.com/careers",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.yesway.com: ConnectionError; https://jobs.yesway.com: ConnectionError; https://www.yesway.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2066|Bally's": {
@@ -4994,7 +4999,7 @@
   "v": 6
  },
  "2086|Century Aluminum": {
-  "careers_url": "https://centuryaluminum.com/",
+  "careers_url": "https://centuryaluminum.com/careers/",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
@@ -6294,11 +6299,11 @@
   "v": 6
  },
  "2199|Red Rock Resorts": {
-  "careers_url": "",
+  "careers_url": "https://redrockresorts.com/",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.redrockresorts.com: ConnectionError; https://jobs.redrockresorts.com: ConnectionError; https://www.redrockresorts.com/careers: HTTPError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "219|Intuit": {
@@ -7698,7 +7703,7 @@
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.blue-bird.com: ConnectionError; https://jobs.blue-bird.com: SSLError; https://www.blue-bird.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2321|Hillman Solutions": {
@@ -8707,7 +8712,7 @@
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.rljlodgingtrust.com: ConnectionError; https://jobs.rljlodgingtrust.com: ConnectionError; https://www.rljlodgingtrust.com/careers: HTTPError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2409|Axos Financial": {
@@ -9224,7 +9229,7 @@
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "careers page found, but its job system wasn't recognized",
+  "reason": "no careers page reachable (https://careers.safetyinsurance.com: ConnectionError; https://jobs.safetyinsurance.com: ConnectionError; https://www.safetyinsurance.com/careers: ConnectTimeout)",
   "v": 7
  },
  "2456|Madrigal Pharmaceuticals": {
@@ -9619,7 +9624,7 @@
   },
   "date": "2026-10-22",
   "failed": true,
-  "reason": "found 1 click in",
+  "reason": "found on careers page",
   "v": 7
  },
  "2490|Delek Logistics Partners": {
@@ -10254,7 +10259,7 @@
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.pennantgroup.com: ConnectionError; https://jobs.pennantgroup.com: ConnectionError; https://www.pennantgroup.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2544|Home BancShares": {
@@ -11054,7 +11059,7 @@
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.altoingredients.com: ConnectionError; https://jobs.altoingredients.com: ConnectionError; https://www.altoingredients.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2619|Astronics": {
@@ -11474,11 +11479,11 @@
   "v": 7
  },
  "2655|Ecovyst": {
-  "careers_url": "",
+  "careers_url": "https://www.ecovyst.com/careers",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.ecovyst.com: ConnectionError; https://jobs.ecovyst.com: ConnectionError; https://www.ecovyst.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2656|Photronics": {
@@ -12159,7 +12164,7 @@
   "v": 6
  },
  "2717|Tredegar": {
-  "careers_url": "https://tredegar.com/",
+  "careers_url": "https://tredegar.com/careers/",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
@@ -12383,11 +12388,11 @@
   "v": 7
  },
  "2737|First Industrial Realty Trust": {
-  "careers_url": "",
+  "careers_url": "https://www.firstindustrial.com/careers",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.firstindustrial.com: ConnectionError; https://jobs.firstindustrial.com: ConnectionError; https://www.firstindustrial.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2738|Beacon Financial": {
@@ -12790,11 +12795,11 @@
   "v": 7
  },
  "2774|Hornbeck Offshore Services": {
-  "careers_url": "",
+  "careers_url": "https://www.hornbeckoffshore.com/careers",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.hornbeckoffshore.com: SSLError; https://jobs.hornbeckoffshore.com: SSLError; https://www.hornbeckoffshore.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2775|Accelevation Holdings": {
@@ -14533,11 +14538,11 @@
   "v": 7
  },
  "2936|St. Joe": {
-  "careers_url": "",
+  "careers_url": "https://www.joe.com/careers",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.joe.com: ConnectionError; https://jobs.joe.com: ConnectionError; https://www.joe.com/careers: HTTPError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2937|Stratasys": {
@@ -14747,7 +14752,7 @@
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.ramacoresources.com: ConnectionError; https://jobs.ramacoresources.com: ConnectionError; https://www.ramacoresources.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2956|Teamshares": {
@@ -15283,7 +15288,7 @@
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.freightcaramerica.com: SSLError; https://jobs.freightcaramerica.com: SSLError; https://www.freightcaramerica.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "3005|CorMedix": {
@@ -15469,11 +15474,11 @@
   "v": 7
  },
  "3023|Lyntris": {
-  "careers_url": "https://www.lyntris.com/careers",
+  "careers_url": "",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "careers page found, but its job system wasn't recognized",
+  "reason": "no careers page reachable (https://careers.lyntris.com: ConnectTimeout; https://jobs.lyntris.com: ConnectTimeout; https://www.lyntris.com/careers: HTTPError)",
   "v": 7
  },
  "3024|PowerFleet": {
@@ -15636,7 +15641,7 @@
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.aviatnetworks.com: ConnectionError; https://jobs.aviatnetworks.com: ConnectionError; https://www.aviatnetworks.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "303|LKQ": {
@@ -16283,7 +16288,7 @@
    "type": "paylocity"
   },
   "date": "2026-10-22",
-  "failed": true,
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -16690,11 +16695,11 @@
   "v": 6
  },
  "3169|Amerisafe": {
-  "careers_url": "",
+  "careers_url": "https://www.amerisafe.com/careers",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.amerisafe.com: ConnectionError; https://jobs.amerisafe.com: ConnectionError; https://www.amerisafe.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "316|Unum Group": {
@@ -17222,11 +17227,11 @@
   "v": 6
  },
  "3223|NPK International": {
-  "careers_url": "",
+  "careers_url": "https://www.npki.com/careers",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.npki.com: ConnectionError; https://jobs.npki.com: ConnectionError; https://www.npki.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "3224|Adaptive Biotechnologies": {
@@ -17265,11 +17270,11 @@
   "v": 7
  },
  "3229|Cohen & Company": {
-  "careers_url": "",
+  "careers_url": "https://www.cohenandcompany.com/careers",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.cohenandcompany.com: ConnectionError; https://jobs.cohenandcompany.com: ConnectionError; https://www.cohenandcompany.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "322|Assurant": {
@@ -17299,19 +17304,19 @@
   "v": 6
  },
  "3231|Vitesse Energy": {
-  "careers_url": "",
+  "careers_url": "https://www.vitesse-vts.com/careers",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.vitesse-vts.com: ConnectionError; https://jobs.vitesse-vts.com: ConnectionError; https://www.vitesse-vts.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "3232|Core Molding Technologies": {
-  "careers_url": "",
+  "careers_url": "https://www.coremt.com/careers",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.coremt.com: ConnectionError; https://jobs.coremt.com: ConnectionError; https://www.coremt.com/careers: HTTPError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "3233|Centerspace": {
@@ -17416,7 +17421,7 @@
   "v": 6
  },
  "3245|Ligand Pharmaceuticals": {
-  "careers_url": "",
+  "careers_url": "https://www.ligand.com/careers",
   "config": {
    "company": "ligand",
    "type": "bamboohr"
@@ -18424,7 +18429,7 @@
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.aemetis.com: HTTPError; https://jobs.aemetis.com: HTTPError; https://www.aemetis.com/careers: HTTPError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "3348|McEWEN": {
@@ -18936,7 +18941,7 @@
   "v": 6
  },
  "3398|Ouster": {
-  "careers_url": "https://ouster.com/company/careers?cacheBuster=1792703505380",
+  "careers_url": "https://ouster.com/company/careers?cacheBuster=1792707201480",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
@@ -19519,7 +19524,7 @@
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.quanterix.com: ConnectionError; https://jobs.quanterix.com: ConnectionError; https://www.quanterix.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "3456|Apartment Investment and Management Company": {
@@ -21071,7 +21076,7 @@
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.comfortsystemsusa.com: ConnectionError; https://jobs.comfortsystemsusa.com: ConnectionError; https://www.comfortsystemsusa.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "415|JetBlue Airways": {
@@ -21442,7 +21447,7 @@
   "v": 6
  },
  "445|Insight Enterprises": {
-  "careers_url": "https://login.microsoftonline.com/6c637512-c417-4e78-9d62-b61258e4b619/saml2?SAMLRequest=fVJNj9sgFLznV1i%2B2wbijxjFqdLNto2UJtYm7aGXFYshQbLB5eFt%2B%2B9rvE23e2i4IB4z894MLIF1bU%2FXg7voB%2FF9EOBmQfCzazXQ6aoKB6upYaCAatYJoI7T4%2FrzjpIY0d4aZ7hpwzek2xwGIKxTRnvSdlOFh%2F397vBxu39EWckRzuRCliVfFKiZS95IhlHJ5zzLUSMLWaJUeuJXYWHUqMJR0p%2BDoLbmWTXC7seOVXivzhcnTdtMXQAGsdXgmHYjA5E8wigi5EQQTTHN5t88ajOaV5q5SfbiXA80SVpzVjruFLcGjHRGt0qLmJsuyXk%2BLzJMIp7iIkpFsYjKJifRU45JthDpuJeJj4N48fpPUu%2BVbpQ%2B347o6QUE9NPpVEf14XjyEutrcHdGw9AJexT2WXHx5WH3Oq%2FS4J3H4uo%2FZioBMI9sfOJ3jEN1RYwewtWU3NJPSaeQ7OqW0DL5F%2FnK7akPfbupTav4r6nu1wdjO%2Bb%2BbxXHeKqoJpITlA4aesGVVKIJ%2F8qs29b8uLOCufFdnR1EGCSr2exlmLd%2Fd%2FUb&RelayState=https%3A%2F%2Fcareers.insight.com%2Fhome",
+  "careers_url": "https://login.microsoftonline.com/6c637512-c417-4e78-9d62-b61258e4b619/saml2?SAMLRequest=fVLLbtswELz7KwTd9SCl6EHYLtw4bQ24thC7PfQS0NTKJiCRKpdK27%2BvqNRNc6h5Ibicmd0Zco68a3u2GuxFPcL3AdDOPO9n1ypk09XCH4ximqNEpngHyKxgh9XnLaNhzHqjrRa69d%2BQbnM4IhgrtXKkzXrh73cP2%2F3Hze4pIWWe06RMoUnLUjQEclpQXjQJSeNTTLKCQ1ycEkf8CgZHjYU%2FSrqz51VGP8sazG7suPAf5PliG93WUxfEATYKLVd2ZMQ0C0gcUHqkhKUxS4pvDrUezUvF7SR7sbZHFkWtPksVdlIYjbqxWrVSQSh0F2UiS%2FI7QgORkjxIIS%2BCss5ocMoIvSsgHfcycnFQJ179Seq9VLVU59sRnV5AyD4dj1VQ7Q9HJ7G6BnevFQ4dmAOYZyngy%2BP2dV6p0DkP4eo%2F5DJC1E98fOJ3XODiihg9%2BMspubmbkk0hmeUtoXn0L%2FKV2zMX%2BmZd6VaKX1PdrQ%2FadNz%2B3yoJyVSRddBMUDYo7EHIRkLt%2F5VZta3%2BcW%2BA2%2FFdrRnA96LlbPYyzNu%2Fu%2FwN&RelayState=https%3A%2F%2Fcareers.insight.com%2Fhome",
   "config": null,
   "date": "2026-10-22",
   "failed": false,
@@ -21789,7 +21794,7 @@
   "config": null,
   "date": "2026-10-22",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.knight-swift.com: ConnectionError; https://jobs.knight-swift.com: ConnectionError; https://www.knight-swift.com/careers: ConnectionError)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "473|Par Pacific Holdings": {
@@ -24447,7 +24452,7 @@
    "type": "workday"
   },
   "date": "2026-10-18",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 6
  },

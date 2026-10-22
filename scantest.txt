@@ -1,0 +1,248 @@
+===== workable
+  huggingface: 3 US jobs parsed, 0 marketing
+  zego: 0 US jobs parsed, 0 marketing
+  cognism: 0 US jobs parsed, 0 marketing
+  remote: 0 US jobs parsed, 0 marketing
+  toggl: 0 US jobs parsed, 0 marketing
+  theorg: ERROR HTTPError: 404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/theorg?details=true
+  doist: 0 US jobs parsed, 0 marketing
+  hotjar: 0 US jobs parsed, 0 marketing
+  -> 7/8 read, 3 US jobs, 0 marketing jobs, kept by your rules: 0
+      Open-Source Machine Learning Engineer - US Remote | New York, New York, United States | Remote | 2026-05-29 |  | https://apply.workable.com/j/19A136F8E2
+      Senior Open-Source Python Engineer, ML Developer Tools  | United States | Remote | 2026-09-21 |  | https://apply.workable.com/j/F88446C814
+   setups: {'Remote': 2}
+===== recruitee
+  bunq: 0 US jobs parsed, 0 marketing
+  personio: 0 US jobs parsed, 0 marketing
+  mollie: ERROR HTTPError: 404 Client Error: Not Found for url: https://mollie.recruitee.com/api/offers/
+  hellofresh: ERROR HTTPError: 404 Client Error: Not Found for url: https://hellofresh.recruitee.com/api/offers/
+  vinted: ERROR HTTPError: 403 Client Error: Forbidden for url: https://vinted.recruitee.com/api/offers/
+  -> 2/5 read, 0 US jobs, 0 marketing jobs, kept by your rules: 0
+   setups: {}
+===== rippling
+  rippling: 209 US jobs parsed, 12 marketing
+  eightsleep: ERROR HTTPError: 404 Client Error: Not Found for url: https://ats.rippling.com/api/v2/board/eightsleep/jobs?page=0&pageSize=100
+  mercury: ERROR HTTPError: 404 Client Error: Not Found for url: https://ats.rippling.com/api/v2/board/mercury/jobs?page=0&pageSize=100
+  hightouch: ERROR HTTPError: 404 Client Error: Not Found for url: https://ats.rippling.com/api/v2/board/hightouch/jobs?page=0&pageSize=100
+  whatnot: ERROR HTTPError: 404 Client Error: Not Found for url: https://ats.rippling.com/api/v2/board/whatnot/jobs?page=0&pageSize=100
+  -> 1/5 read, 209 US jobs, 12 marketing jobs, kept by your rules: 2
+      Business Operations Manager | New York, NY; San Francisco, CA | On-site |  |  | https://ats.rippling.com/rippling/jobs/84d388b6-7656-434c-8862-0312eb6b97ac
+      Director, Business Operations | San Francisco, CA | On-site |  |  | https://ats.rippling.com/rippling/jobs/13bf8b65-fb2d-4740-b0a4-34046e5529cc
+      Channel Marketing Manager, Demand Generation | San Francisco, CA; New York, NY | On-site |  |  | https://ats.rippling.com/rippling/jobs/d8b8f2c7-9a97-4475-bd57-bec0d5878986
+      Customer Marketing Manager | New York, NY; San Francisco, CA | On-site |  |  | https://ats.rippling.com/rippling/jobs/ce6431d7-73b0-45a4-b04c-5692991283f5
+      Demand Generation Manager | San Francisco, CA; New York, NY | On-site |  |  | https://ats.rippling.com/rippling/jobs/c040830a-7e3d-44b1-9c5b-461870388e67
+      Event Marketing Manager | San Francisco, CA; New York, NY | On-site |  |  | https://ats.rippling.com/rippling/jobs/cab28dd7-794f-4479-a628-4ed80fe7cbb4
+      Field Marketing Manager | San Francisco, CA; New York, NY | On-site |  |  | https://ats.rippling.com/rippling/jobs/80c4caeb-aceb-4db0-b75e-b70f667e6db9
+      Head of Field Marketing | San Francisco, CA; New York, NY | On-site |  |  | https://ats.rippling.com/rippling/jobs/6a72eb72-3c3a-4eaa-a1c8-b0ba2750af1d
+      Senior Growth Manager, Demand Generation | Hybrid (New York, New York, US); Hybrid (San  | Hybrid |  |  | https://ats.rippling.com/rippling/jobs/dfc80f83-5c44-4bee-a14d-01ef05fe8412
+      Senior Growth Manager, Rippling AI Adoption | Hybrid (San Francisco, California, US); Hybri | Hybrid |  |  | https://ats.rippling.com/rippling/jobs/28117867-f2b2-46cb-9f2e-b5a26e48834f
+   setups: {'On-site': 12, 'Hybrid': 2}
+===== jobvite
+  nutanix: 0 US jobs parsed, 0 marketing
+  egnyte: 0 US jobs parsed, 2 marketing
+  logitech: ERROR RuntimeError: Jobvite page not found (the company may have moved)
+  zscaler: ERROR RuntimeError: Jobvite page not found (the company may have moved)
+  trimble: ERROR RuntimeError: Jobvite page not found (the company may have moved)
+  unitedrentals: ERROR RuntimeError: Jobvite page not found (the company may have moved)
+  xylem: ERROR RuntimeError: Jobvite page not found (the company may have moved)
+  -> 2/7 read, 0 US jobs, 2 marketing jobs, kept by your rules: 1
+      Senior Demand Generation Manager | Marketing Mountain View, California Draper, U | Hybrid |  | $ 145 k - $ 185 k | https://jobs.jobvite.com/egnyte/job/ojEBAfwS
+      Senior Field Marketing Specialist | Remote, United States | Remote |  |  | https://jobs.jobvite.com/egnyte/job/oPAlAfw4
+   setups: {'Hybrid': 1, 'Remote': 1}
+===== bamboohr
+  itcompany: 0 US jobs parsed, 0 marketing
+  corinexcom: 4 US jobs parsed, 0 marketing
+  mfgsci: 1 US jobs parsed, 0 marketing
+  venn: 3 US jobs parsed, 0 marketing
+  asimo: 5 US jobs parsed, 0 marketing
+  bhrrc: 2 US jobs parsed, 0 marketing
+  savoyassociates: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  buildertrend: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  lmeb: 0 US jobs parsed, 0 marketing
+  stretchshapes: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  axya: ERROR HTTPError: 401 Client Error: Unauthorized for url: https://axya.bamboohr.com/login.php
+  rdcnc: 1 US jobs parsed, 0 marketing
+  ewcompass: 0 US jobs parsed, 0 marketing
+  antare: 0 US jobs parsed, 0 marketing
+  boxtobox: 1 US jobs parsed, 0 marketing
+  norskrenewables: 1 US jobs parsed, 0 marketing
+  nationalbank: 2 US jobs parsed, 0 marketing
+  bernardowills: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  freshroots: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  brighttax: 2 US jobs parsed, 0 marketing
+  shiplake: 0 US jobs parsed, 0 marketing
+  neumeistercpa: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  babyscripts: 3 US jobs parsed, 0 marketing
+  solon: 8 US jobs parsed, 0 marketing
+  childcareaware: 0 US jobs parsed, 0 marketing
+  fenerum: 1 US jobs parsed, 0 marketing
+  triggerise: 3 US jobs parsed, 0 marketing
+  trafficorp: 15 US jobs parsed, 0 marketing
+  strigo: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  bandsintown: 0 US jobs parsed, 0 marketing
+  starkandpartners: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  sullivanstanley: 6 US jobs parsed, 0 marketing
+  midsuncassociation: 0 US jobs parsed, 0 marketing
+  associatedambulance: 36 US jobs parsed, 6 marketing
+  fatiguescience: 0 US jobs parsed, 0 marketing
+  artworxla: 0 US jobs parsed, 0 marketing
+  sivanaspirit: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  clearwaygroup: 2 US jobs parsed, 0 marketing
+  hocsinc: 0 US jobs parsed, 0 marketing
+  navint: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  compassdevco: 1 US jobs parsed, 0 marketing
+  seabirdisland: 29 US jobs parsed, 0 marketing
+  ceox: 5 US jobs parsed, 0 marketing
+  speakup: 0 US jobs parsed, 0 marketing
+  incisivemedia: 0 US jobs parsed, 0 marketing
+  smartacre: 1 US jobs parsed, 0 marketing
+  xmartlabs: 0 US jobs parsed, 0 marketing
+  diversifiedcd: 14 US jobs parsed, 0 marketing
+  canadianfeedthechildren: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  storeforcesolutions: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  specteraerospace: 37 US jobs parsed, 0 marketing
+  tymusbeverlypllc: 3 US jobs parsed, 0 marketing
+  dupont: 12 US jobs parsed, 0 marketing
+  luxaviation: 11 US jobs parsed, 0 marketing
+  bzoecare: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  sfmservice: ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  base: 3 US jobs parsed, 0 marketing
+  softube: 1 US jobs parsed, 0 marketing
+  baileyharris: 3 US jobs parsed, 0 marketing
+  thrillworks: 0 US jobs parsed, 0 marketing
+  -> 45/60 read, 216 US jobs, 6 marketing jobs, kept by your rules: 0
+      DevOps Engineer | Valencia, Valencia | Unclear - check posting | 2026-03-27 |  | https://corinexcom.bamboohr.com/careers/168
+      Director, Strategic Accounts- Germany | Mannheim, Baden-Württemberg | Unclear - check posting | 2026-05-11 |  | https://corinexcom.bamboohr.com/careers/173
+      Chemist -100094 | Oak Ridge, Tennessee | Unclear - check posting | 2026-10-15 |  | https://mfgsci.bamboohr.com/careers/68
+      General Application | Washington, District of Columbia | Unclear - check posting | 2024-05-14 |  | https://venn.bamboohr.com/careers/40
+      Outreach Associate - Contract | Washington, District of Columbia, United Stat | Unclear - check posting | 2026-09-17 |  | https://venn.bamboohr.com/careers/71
+      General Application | Granby, Missouri | Unclear - check posting | 2018-03-20 |  | https://asimo.bamboohr.com/careers/6
+      26-034- (2) PRIMARY CARE PARAMEDICS- THORHILD- PERMANEN | Thorhild, Alberta | Unclear - check posting | 2026-03-16 |  | https://associatedambulance.bamboohr.com/careers/662
+      26-037- PRIMARY CARE PARAMEDIC- SMOKY LAKE-PERMANENT FU | Smoky Lake , Alberta | Unclear - check posting | 2026-03-31 |  | https://associatedambulance.bamboohr.com/careers/665
+      26-051 - ADVANCED CARE PARAMEDIC- WESTLOCK- PERMANENT F | Westlock, Alberta | Unclear - check posting | 2026-05-13 |  | https://associatedambulance.bamboohr.com/careers/679
+      26-053 PRIMARY CARE PARAMEDIC- BOYLE-PERMANENT FULL TIM | Boyle, Alberta | Unclear - check posting | 2026-05-20 |  | https://associatedambulance.bamboohr.com/careers/681
+      26-072 -PRIMARY CARE PARAMEDIC - LAC LA BICHE - PERMANE | Lac La Biche, Alberta | Unclear - check posting | 2026-06-29 |  | https://associatedambulance.bamboohr.com/careers/701
+      26-090- PRIMARY CARE PARAMEDICS- THORHILD- PERMANENT FU | Thorhild, Alberta | Unclear - check posting | 2026-09-04 |  | https://associatedambulance.bamboohr.com/careers/721
+   setups: {'Unclear': 40, 'Remote': 5, 'Hybrid': 7, 'On-site': 6}
+===== paylocity
+  827604ee-7709-44ca-8860-04069ee91579: 8 US jobs parsed, 0 marketing
+  2074484a-c303-44c9-97fa-af0ffcf585cd: 2 US jobs parsed, 0 marketing
+  86e9adf2-dcdd-4fc4-85e1-32c16b73a4f7: 0 US jobs parsed, 0 marketing
+  c67b8759-1ae9-4a85-8915-269893503666: 4 US jobs parsed, 0 marketing
+  24111577-a973-4b76-af1a-fa7504835d5c: 59 US jobs parsed, 0 marketing
+  18172b91-59dd-4ad4-a7b6-7f30f4222557: 4 US jobs parsed, 0 marketing
+  deda3b60-934c-408c-b56d-46dc95e6e6ce: 3 US jobs parsed, 0 marketing
+  6d0d1a31-e60b-404a-bc6f-57204c3234a1: 2 US jobs parsed, 0 marketing
+  ac6c3f4a-f152-4edc-86b0-072093bbc473: 7 US jobs parsed, 0 marketing
+  bbffe3b4-676e-4392-ac8c-f3e7a0330a6c: 0 US jobs parsed, 0 marketing
+  8af28acf-51e9-491f-9c36-3adddf7cda62: 15 US jobs parsed, 0 marketing
+  c7c9b6aa-0ebe-421e-b94c-cadf41b066c6: 4 US jobs parsed, 0 marketing
+  40f53eae-26c1-4dd6-b308-505b1edcb9ac: 8 US jobs parsed, 0 marketing
+  cf7b76bf-cd6a-4435-9fc1-eb32a8f662c9: 13 US jobs parsed, 0 marketing
+  1c23d9e8-1862-4a6a-8031-1cd104ddab56: 6 US jobs parsed, 0 marketing
+  81e3ebf7-eedd-4b88-a46a-fba0f8b62ced: 9 US jobs parsed, 0 marketing
+  03d1c1bd-f2bc-46fd-830f-a7391819b8b7: 33 US jobs parsed, 0 marketing
+  ff29c9f0-7a48-44b6-b3ba-437708ceb651: 16 US jobs parsed, 0 marketing
+  73134dbf-0ac2-42c5-9c5d-ba3d9ec031b5: 19 US jobs parsed, 0 marketing
+  58ba2d67-3ab0-4257-9279-cae58cc616bf: 4 US jobs parsed, 0 marketing
+  54877fb3-62ee-4154-90c3-e1f3f7d0d6df: 14 US jobs parsed, 0 marketing
+  90a762c5-2b10-40b9-bdfc-295e7a3aca41: 3 US jobs parsed, 0 marketing
+  8b80596d-e0fe-4b9b-b338-38c089d306f4: 8 US jobs parsed, 0 marketing
+  38938007-c83f-444d-90b6-53efaf298ed3: 0 US jobs parsed, 0 marketing
+  143a4002-70af-4a35-8938-45232fd0ba4b: 14 US jobs parsed, 0 marketing
+  2611e2d4-c236-4903-925a-89e32d865ea0: 4 US jobs parsed, 0 marketing
+  bb5fb5f2-6241-4f11-99fe-95346c32eee9: 51 US jobs parsed, 0 marketing
+  1ac2f97f-384a-4c7c-b3c6-fb171dea1c73: 11 US jobs parsed, 0 marketing
+  97cd95ba-245a-4b93-ace1-22a680a679d5: 7 US jobs parsed, 0 marketing
+  a8ee937a-1ae2-49b5-bf75-38f8bd9a389c: 5 US jobs parsed, 0 marketing
+  0395e80c-2395-45d7-b41e-586b12196f1f: 16 US jobs parsed, 0 marketing
+  832ea9b9-e8a5-4316-8d09-3fa8c6bd8ecd: 16 US jobs parsed, 0 marketing
+  ebcb606d-82d2-4bd4-9cb7-0cbf0d00a16b: 6 US jobs parsed, 0 marketing
+  74032e5f-2cfc-42bc-a1a2-a28b17f4a5b6: 9 US jobs parsed, 0 marketing
+  29319c73-14ed-4e7f-a920-bae9a5750a64: 2 US jobs parsed, 0 marketing
+  97936e15-749b-45ce-8144-79526f8999e6: 0 US jobs parsed, 0 marketing
+  a3c2d2e3-59ef-45a8-aebc-bbe9824eb259: 9 US jobs parsed, 0 marketing
+  84d73518-a6dc-4cef-bf80-6a2b8e455d8b: 15 US jobs parsed, 0 marketing
+  f16b7427-a81a-4282-ae08-a61db7553f6f: 13 US jobs parsed, 0 marketing
+  d703308f-d7cb-40b8-af8e-597439de061b: 4 US jobs parsed, 0 marketing
+  -> 40/40 read, 423 US jobs, 0 marketing jobs, kept by your rules: 0
+      Sales Director - Group, Meetings and Incentive Programs | Oshkosh, WI | Remote | 2026-10-20 |  | https://recruiting.paylocity.com/recruiting/Jobs/Details/4594099
+      Marketing Manager | Oshkosh, WI | Unclear - check posting | 2026-10-16 |  | https://recruiting.paylocity.com/recruiting/Jobs/Details/4587249
+      Associate Portfolio Manager | Remote | Remote | 2026-10-07 |  | https://recruiting.paylocity.com/recruiting/Jobs/Details/4486916
+      Sales Development Representative | Idaho Falls, ID | Unclear - check posting | 2026-10-07 |  | https://recruiting.paylocity.com/recruiting/Jobs/Details/3836045
+      Human Resource Generalist | Remote Worker - United States | Remote | 2026-10-15 |  | https://recruiting.paylocity.com/recruiting/Jobs/Details/4590736
+      HR Operations Supervisor - Benefits | Remote Worker - United States | Remote | 2026-10-08 |  | https://recruiting.paylocity.com/recruiting/Jobs/Details/4570459
+   setups: {'Remote': 9, 'Unclear': 56, 'Hybrid': 1, 'On-site': 6}
+===== icims
+  careers-canada-secure: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-canada-secure.icims.com/j)
+  careersind-concentrixcatalyst: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careersind-concentrixcatalyst.ici)
+  mwt-heb: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://mwt-heb.icims.com/jobs/search?ss=)
+  careers-acuity: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-acuity.icims.com/jobs/sea)
+  carbonlighthouse: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://carbonlighthouse.icims.com/jobs/s)
+  de-emeacareers-trinseo: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://de-emeacareers-trinseo.icims.com/)
+  tricoac: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://tricoac.icims.com/jobs/search?ss=)
+  latam-idg: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://latam-idg.icims.com/jobs/search?s)
+  chsli: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://chsli.icims.com/jobs/search?ss=1&)
+  ho-chunk: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://ho-chunk.icims.com/jobs/search?ss)
+  fbmsales: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://fbmsales.icims.com/jobs/search?ss)
+  aprilhousing: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://aprilhousing.icims.com/jobs/searc)
+  mec: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://mec.icims.com/jobs/search?ss=1&se)
+  fr-fr: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://fr-fr.icims.com/jobs/search?ss=1&)
+  careers-legacyhospice: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-legacyhospice.icims.com/j)
+  wkasiachn-cecoenviro: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://wkasiachn-cecoenviro.icims.com/jo)
+  careers-dnata: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-dnata.icims.com/jobs/sear)
+  outreachlegal: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://outreachlegal.icims.com/jobs/sear)
+  canadacareers-shriners: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://canadacareers-shriners.icims.com/)
+  careers-seldin: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-seldin.icims.com/jobs/sea)
+  clinics-midlandhealth: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://clinics-midlandhealth.icims.com/j)
+  careers-firstrust: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-firstrust.icims.com/jobs/)
+  careers-usta: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-usta.icims.com/jobs/searc)
+  imaginecommunications: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://imaginecommunications.icims.com/j)
+  hovione: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://hovione.icims.com/jobs/search?ss=)
+  parkdental: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://parkdental.icims.com/jobs/search?)
+  careers-bancroft: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-bancroft.icims.com/jobs/s)
+  careers-l2tllc: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-l2tllc.icims.com/jobs/sea)
+  lifewayhub-lifeway: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://lifewayhub-lifeway.icims.com/jobs)
+  innovasolutions: ERROR RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://innovasolutions.icims.com/jobs/se)
+  -> 0/30 read, 0 US jobs, 0 marketing jobs, kept by your rules: 0
+   setups: {}
+===== smartrecruiters
+  BoschGroup: 189 US jobs parsed, 2 marketing
+  Visa: 0 US jobs parsed, 0 marketing
+  Ubisoft2: 1 US jobs parsed, 0 marketing
+  ServiceNow: 207 US jobs parsed, 4 marketing
+  Wix2: 18 US jobs parsed, 0 marketing
+  -> 5/5 read, 415 US jobs, 6 marketing jobs, kept by your rules: 2
+      Applications Engineer | Lincolnshire, IL, US | Unclear - check posting | 2026-10-22 |  | https://jobs.smartrecruiters.com/BoschGroup/744000157192969
+      Outside Sales Engineer (Direct Channel) - Linear Techno | Austin, TX, US | Remote | 2026-10-22 |  | https://jobs.smartrecruiters.com/BoschGroup/744000157171239
+      Development Executive, Film and Television | Los Angeles, CA, US | Unclear - check posting | 2026-10-16 | $95,000 - $115,000 | https://jobs.smartrecruiters.com/Ubisoft2/744000156048035
+      Director of Engineering - AI Control Tower | Santa Clara, California, US | Hybrid | 2026-10-22 | $221,200 - $387,100 | https://jobs.smartrecruiters.com/ServiceNow/744000157212959
+      Senior Manager, Partner Technology Architecture | New York, New York, US | Remote | 2026-10-22 |  | https://jobs.smartrecruiters.com/ServiceNow/744000157202629
+      Creator Partnerships Lead, Technology | Remote, OR, US | Remote | 2026-10-20 | $150,000 - $200,000 | https://jobs.smartrecruiters.com/Wix2/744000156589110
+      Digital Marketing Coordinator | Lincolnshire, IL, US | Hybrid | 2026-10-05 | $65,000 to $80,000 | https://jobs.smartrecruiters.com/BoschGroup/744000153546489
+      Hubspot Marketing Automation Specialist | Pineville, NC, US | Hybrid | 2026-10-05 |  | https://jobs.smartrecruiters.com/BoschGroup/744000153489638
+      Federal Field  Marketing Manager | Vienna, VIRGINIA, US | Hybrid | 2026-10-19 | $126,800 - $221,900 | https://jobs.smartrecruiters.com/ServiceNow/744000156376629
+      Sr Manager, Product Marketing - CRM | Boston, Massachusetts, US | Remote | 2026-10-16 |  | https://jobs.smartrecruiters.com/ServiceNow/744000156077549
+      Senior Product Designer, CRM & Industries Workflows (Te | San Diego, CALIFORNIA, US | Hybrid | 2026-10-20 | $128,900 - $219,100 | https://jobs.smartrecruiters.com/ServiceNow/744000156671559
+      Sr CRM Account Executive - Financial Services | New York, New York, US | Remote | 2026-09-14 | $137,000 - $185,050 | https://jobs.smartrecruiters.com/ServiceNow/744000149436283
+   setups: {'Unclear': 2, 'Remote': 5, 'Hybrid': 6}
+===== codes
+   ('bamboo', '0', 'None', 'Hybrid') 2
+   ('bamboo', '0', 'None', 'On-site') 4
+   ('bamboo', '0', 'None', 'Unclear') 50
+   ('bamboo', '1', 'None', 'Hybrid') 5
+   ('bamboo', '1', 'None', 'Remote') 8
+   ('bamboo', '1', 'None', 'Unclear') 9
+   ('bamboo', '2', 'None', 'Hybrid') 7
+   ('bamboo', '2', 'None', 'On-site') 1
+   ('bamboo', '2', 'None', 'Unclear') 8
+   ('paylocity', '1', 'True', 'Unclear') 3
+   ('paylocity', '2', 'False', 'Hybrid') 2
+   ('paylocity', '2', 'False', 'On-site') 7
+   ('paylocity', '2', 'False', 'Unclear') 114
+   ('paylocity', '2', 'True', 'Remote') 2
+   ('paylocity', '2', 'True', 'Unclear') 9
+   ('paylocity', 'None', 'False', 'Unclear') 2
+detect https://apply.workable.com/huggingface/ {'type': 'workable', 'company': 'huggingface'}
+detect https://gitkraken.bamboohr.com/careers {'type': 'bamboohr', 'company': 'gitkraken'}
+detect https://jobs.jobvite.com/nutanix/jobs {'type': 'jobvite', 'company': 'nutanix'}

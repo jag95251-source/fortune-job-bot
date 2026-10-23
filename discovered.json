@@ -466,7 +466,7 @@
    "host": "https://jobs.northropgrumman.com",
    "type": "pcsx"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -518,7 +518,7 @@
    "host": "https://api.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7
@@ -529,7 +529,7 @@
    "host": "https://api.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7
@@ -614,7 +614,7 @@
    "token": "grammarly",
    "type": "greenhouse"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -753,7 +753,7 @@
    "host": "https://www.yelp.careers",
    "type": "jibe"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -2125,7 +2125,7 @@
    "token": "g2crowd",
    "type": "greenhouse"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -2166,7 +2166,7 @@
    "company": "Jasper",
    "type": "ashby"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -2539,7 +2539,7 @@
    "company": "toggl",
    "type": "ashby"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -3382,7 +3382,7 @@
    "host": "https://careers-quanta.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -4270,7 +4270,7 @@
    "host": "https://careers.gf.com",
    "type": "pcsx"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -4363,7 +4363,7 @@
    "host": "https://amr-careers-gmr.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -4408,7 +4408,7 @@
    "tenant": "axalta",
    "type": "workday"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -4531,7 +4531,7 @@
    "host": "https://careers-reynoldsconsumerproducts.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -5254,7 +5254,7 @@
    "host": "https://careers-srcx.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found 2 click in",
   "v": 7
@@ -5595,7 +5595,7 @@
    "host": "https://careers-titanmachinery.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -5683,7 +5683,7 @@
    "host": "https://www.concentra.com",
    "type": "jibe"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -5961,7 +5961,7 @@
    "host": "https://china-careers-mineralstech.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -6162,7 +6162,7 @@
    "host": "https://allcareers-ticsolutions.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -6181,7 +6181,7 @@
    "host": "https://careers-gatx.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7
@@ -6437,7 +6437,7 @@
    "host": "https://careers-greenbrickpartners.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -6477,7 +6477,7 @@
    "host": "https://careers-casella.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -6520,7 +6520,7 @@
    "host": "https://mednax.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -6816,7 +6816,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -7129,7 +7129,7 @@
    "host": "https://apply-jobs-osi-systems.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -7140,7 +7140,7 @@
    "host": "https://uscareeropenings-alliancelaundry.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -7343,7 +7343,7 @@
    "host": "https://careers-vulcan.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -8628,7 +8628,7 @@
    "host": "https://careers-suburbanpropane.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -8934,7 +8934,7 @@
    "host": "https://careers-naturalgrocers.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -9617,12 +9617,12 @@
   "v": 6
  },
  "248|EMCOR Group": {
-  "careers_url": "https://emcorgroup.com/",
+  "careers_url": "https://emcorgroup.com/careers",
   "config": {
    "host": "https://careers-emcorgroup.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -9993,7 +9993,7 @@
    "host": "https://apply.keurigdrpepper.com",
    "type": "pcsx"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -11222,7 +11222,7 @@
    "host": "https://careers-janusintl.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -11352,7 +11352,7 @@
    "host": "https://careers-iridium.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -11740,7 +11740,7 @@
    "tenant": "liveramp",
    "type": "workday"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -11860,7 +11860,7 @@
    "host": "https://jobs-trustmark.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -11882,8 +11882,8 @@
    "company": "atec-spine",
    "type": "workable"
   },
-  "date": "2026-10-22",
-  "failed": true,
+  "date": "2026-10-23",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -12059,7 +12059,7 @@
    "tenant": "vhr-genband",
    "type": "workday"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -12366,7 +12366,7 @@
    "host": "https://careers-wafd.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -12431,7 +12431,7 @@
    "host": "https://careers-rambus.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -12666,7 +12666,7 @@
    "tenant": "osv-rubicon",
    "type": "workday"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -13049,7 +13049,7 @@
    "tenant": "osv-enterprise",
    "type": "workday"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -13213,7 +13213,7 @@
    "host": "https://careers-pennymac.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7
@@ -13332,7 +13332,7 @@
    "host": "https://careers-wd40company.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -13727,7 +13727,7 @@
    "host": "https://careers-berkley.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -14052,7 +14052,7 @@
    "host": "https://careers-cpicardgroup.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -14172,7 +14172,7 @@
    "tenant": "osv-bioventus",
    "type": "workday"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -14199,7 +14199,7 @@
    "host": "https://careers-strattec.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -14367,7 +14367,7 @@
    "host": "https://careersus-maxlinear.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -14389,7 +14389,7 @@
    "host": "https://careers-exponent.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -15030,7 +15030,7 @@
    "host": "https://careers-noodles.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7
@@ -15719,8 +15719,8 @@
    "company": "527e3b88-3b65-4508-8ead-fd6fcc071b38",
    "type": "paylocity"
   },
-  "date": "2026-10-22",
-  "failed": true,
+  "date": "2026-10-23",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -17045,7 +17045,7 @@
    "tenant": "osv-a10networks",
    "type": "workday"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -17665,7 +17665,7 @@
    "host": "https://careers-lemaitre.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7
@@ -17943,7 +17943,7 @@
    "company": "playstudios-inc",
    "type": "jobvite"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -18339,7 +18339,7 @@
    "host": "https://careers-flanigans.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -18492,8 +18492,8 @@
    "company": "lifemdcareers",
    "type": "workable"
   },
-  "date": "2026-10-22",
-  "failed": true,
+  "date": "2026-10-23",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -18781,8 +18781,8 @@
    "company": "tat-technologies-ltd",
    "type": "workable"
   },
-  "date": "2026-10-22",
-  "failed": true,
+  "date": "2026-10-23",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -18835,8 +18835,8 @@
    "company": "phathompharma",
    "type": "workable"
   },
-  "date": "2026-10-22",
-  "failed": true,
+  "date": "2026-10-23",
+  "failed": false,
   "reason": "found 1 click in",
   "v": 7
  },
@@ -19081,7 +19081,7 @@
    "host": "https://external-array.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -19425,7 +19425,7 @@
    "host": "https://careers-karyopharm.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -19492,7 +19492,7 @@
    "host": "https://careers-bank-cffc.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -19535,7 +19535,7 @@
    "tenant": "aimcodevco",
    "type": "workday"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -19719,7 +19719,7 @@
    "company": "xencor",
    "type": "bamboohr"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -19749,7 +19749,7 @@
    "host": "https://careers-monterosatx.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -19841,7 +19841,7 @@
    "host": "https://careers-atarabio.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7
@@ -20062,7 +20062,7 @@
    "host": "https://careers-kvh.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -20220,8 +20220,8 @@
    "company": "owlet-baby-care-1",
    "type": "workable"
   },
-  "date": "2026-10-22",
-  "failed": true,
+  "date": "2026-10-23",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -20427,22 +20427,20 @@
    "type": "bamboohr"
   },
   "date": "2026-10-22",
-  "failed": false,
+  "failed": true,
   "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "360|Burlington Stores": {
   "careers_url": "https://www.burlington.com/careers",
   "config": {
-   "host": "https://burlington.wd5.myworkdayjobs.com",
-   "site": "burlingtoncareers",
-   "tenant": "burlington",
-   "type": "workday"
+   "company": "burlington",
+   "type": "bamboohr"
   },
-  "date": "2026-10-09",
+  "date": "2026-10-23",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
-  "v": 6
+  "v": 7
  },
  "361|Caesars Entertainment": {
   "careers_url": "https://www.caesars.com/careers",
@@ -22567,7 +22565,7 @@
    "host": "https://careers-stifel.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -22637,7 +22635,7 @@
    "host": "https://careers-kbhome.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -22687,7 +22685,7 @@
    "host": "https://hub-urbn.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -22884,7 +22882,7 @@
    "host": "https://careers-mercuryinsurance.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -23137,7 +23135,7 @@
    "tenant": "nglenergypartners",
    "type": "workday"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found via link (2 click)",
   "v": 7
@@ -23615,7 +23613,7 @@
    "host": "https://careers-americas.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7
@@ -23626,7 +23624,7 @@
    "host": "https://globalcareers-lennox.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -23648,7 +23646,7 @@
    "host": "https://careers-snapon.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -24298,7 +24296,7 @@
    "host": "https://careers-eastwestbank.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -24353,7 +24351,7 @@
    "host": "https://careers-agnc.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -24451,10 +24449,10 @@
    "tenant": "ttc",
    "type": "workday"
   },
-  "date": "2026-10-18",
-  "failed": true,
+  "date": "2026-10-23",
+  "failed": false,
   "reason": "found on careers page",
-  "v": 6
+  "v": 7
  },
  "68|Delta Air Lines": {
   "careers_url": "https://www.delta.com/us/en/careers/overview",
@@ -25193,7 +25191,7 @@
    "host": "https://careerhub-itt-inc.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -25474,7 +25472,7 @@
    "host": "https://careers-oldnational.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -25896,7 +25894,7 @@
    "host": "https://worldwidecareers-bruker.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -25974,7 +25972,7 @@
    "host": "https://sanjac-kirbycorp.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -26118,7 +26116,7 @@
    "host": "https://external-corp-teldta.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -26182,7 +26180,7 @@
    "host": "https://careers-gbrx.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -26376,7 +26374,7 @@
    "tenant": "vhr-unither",
    "type": "workday"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -26453,7 +26451,7 @@
    "host": "https://ukcareers-msci.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -26503,7 +26501,7 @@
    "tenant": "sallie-mae",
    "type": "workday"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -26514,7 +26512,7 @@
    "host": "https://careers-cedarfair.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -26535,7 +26533,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -26995,7 +26993,7 @@
    "host": "https://careers-stagwellglobal.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7
@@ -27014,7 +27012,7 @@
    "host": "https://careers-adspipe.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -27523,7 +27521,7 @@
    "host": "https://careers.deere.com",
    "type": "pcsx"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -27612,7 +27610,7 @@
    "host": "https://explore.jobs.netflix.net",
    "type": "pcsx"
   },
-  "date": "2026-10-22",
+  "date": "2026-10-23",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7

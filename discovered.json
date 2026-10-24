@@ -21201,18 +21201,12 @@
   "v": 6
  },
  "426|Franklin Resources": {
-  "browser": true,
   "careers_url": "https://www.franklintempleton.com/corporate/careers",
-  "config": {
-   "host": "https://franklintempleton.wd5.myworkdayjobs.com",
-   "site": "Primary-External-1",
-   "tenant": "franklintempleton",
-   "type": "workday"
-  },
-  "date": "2026-10-10",
+  "config": null,
+  "date": "2026-10-24",
   "failed": false,
-  "reason": "found by opening the careers page in a browser (1 click)",
-  "v": 6
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 7
  },
  "427|Eastman Chemical": {
   "careers_url": "https://jobs.eastman.com/",
@@ -21345,18 +21339,12 @@
   "v": 6
  },
  "438|Hertz Global Holdings": {
-  "browser": true,
-  "careers_url": "https://jobs.hertzcareers.com/?#en/sites/CX_1",
-  "config": {
-   "host": "https://fa-evlf-saasfaprod1.fa.ocs.oraclecloud.com",
-   "site_number": "CX_2001",
-   "site_path": "CX_2001",
-   "type": "oracle"
-  },
-  "date": "2026-10-10",
+  "careers_url": "https://www.hertz.com/careers/",
+  "config": null,
+  "date": "2026-10-24",
   "failed": false,
-  "reason": "found by opening the careers page in a browser",
-  "v": 6
+  "reason": "careers page found, but its job system wasn't recognized",
+  "v": 7
  },
  "439|Ameren": {
   "careers_url": "https://www.ameren.com/career",

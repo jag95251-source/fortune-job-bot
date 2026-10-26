@@ -378,6 +378,8 @@ def is_not_employer(c):
 
 def keep(job):
     """Your rule: remote anywhere in the US, or hybrid in one of your CA cities."""
+    if not is_us(job["title"]):   # e.g. "Regional Marketing Manager - South Europe"
+        return False
     setup = job["work_setup"]
     if setup.startswith("Remote"):
         return True
@@ -1669,6 +1671,14 @@ def run(companies=None, send=True):
 
     # de-duplicate (same posting can appear under several search terms)
     unique = {j["url"]: j for j in all_jobs}
+    # the same posting on a company's second board (e.g. "Rithum" and "Rithum LinkedIn Board"): keep one
+    same = {}
+    for u, j in list(unique.items()):
+        k = (j["title"].lower(), j["location"].lower(), j.get("pay", ""))
+        if k in same and j["company"].split()[0].lower() == unique[same[k]]["company"].split()[0].lower():
+            unique.pop(u)
+        else:
+            same[k] = u
     for j in unique.values():
         j["fit"], j["fit_why"] = fit_score(j)
     kept = sorted(unique.values(), key=lambda j: (-j["fit"], j["rank"], j["title"]))

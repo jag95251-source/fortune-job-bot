@@ -37,6 +37,8 @@ jobs:
           today=$(date -u +%F)
           # a search started by hand earlier today replaces today's scheduled one
           failed=$(head -1 last_error.txt 2>/dev/null || echo "")
+          # an email-only failure doesn't mean the search failed, so it never triggers a second full search
+          if grep -q "send_email" last_error.txt 2>/dev/null; then failed=""; fi
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$last" = "$today" ] && [ "$failed" != "$today" ]; then
             echo "go=false" >> "$GITHUB_OUTPUT"; echo "Already searched today ($last)."; exit 0
           fi

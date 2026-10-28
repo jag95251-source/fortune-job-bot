@@ -185,6 +185,12 @@
   "rank": 2336,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.advansix.com/people-careers/"
  },
+ "advantagesolutions.net": {
+  "date": "2026-10-28",
+  "name": "Advantage Solutions",
+  "rank": 800,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://cds-uscareers.icims.com/jobs/sear)"
+ },
  "aecom.com": {
   "date": "2026-10-23",
   "name": "AECOM",
@@ -683,6 +689,12 @@
   "rank": 20220,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/hyperspell?includeCompensation=true"
  },
+ "ashby:mintmcp": {
+  "date": "2026-10-28",
+  "name": "Mintmcp",
+  "rank": 13358,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/mintmcp?includeCompensation=true"
+ },
  "ashby:nava-benefits": {
   "date": "2026-10-23",
   "name": "Nava Benefits",
@@ -712,6 +724,12 @@
   "name": "Tailwind",
   "rank": 15002,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/tailwind?includeCompensation=true"
+ },
+ "ashby:ventuals": {
+  "date": "2026-10-28",
+  "name": "Ventuals",
+  "rank": 20486,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/ventuals?includeCompensation=true"
  },
  "ashbyhq.com": {
   "date": "2026-10-23",
@@ -922,6 +940,12 @@
   "name": "Montclairhospitality",
   "rank": 11208,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://montclairhospitality.bamboohr.com/settings/account/suspended"
+ },
+ "bamboohr:somamedicalcenter": {
+  "date": "2026-10-28",
+  "name": "Somamedicalcenter",
+  "rank": 16739,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://somamedicalcenter.bamboohr.com/login.php"
  },
  "bancfirst.bank": {
   "date": "2026-10-23",
@@ -1960,6 +1984,12 @@
   "name": "Custom Truck One Source",
   "rank": 2193,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://online.adp.com/olp/olplanding.html?APPID=WFNPORTAL"
+ },
+ "cvgrp.com": {
+  "date": "2026-10-28",
+  "name": "Commercial Vehicle Group",
+  "rank": 2824,
+  "why": "Job system not recognized: no careers page reachable (https://careers.cvgrp.com: HTTPError; https://jobs.cvgrp.com: HTTPError; https://www.cvgrp.com/careers: HTTPError)"
  },
  "cvrenergy.com": {
   "date": "2026-10-23",
@@ -3107,6 +3137,12 @@
   "rank": 13947,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/amdaris/jobs"
  },
+ "greenhouse:andurilindustries": {
+  "date": "2026-10-28",
+  "name": "Anduril Industries",
+  "rank": 5016,
+  "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Read timed out. (read timeout=25)"
+ },
  "greenhouse:bayada": {
   "date": "2026-10-23",
   "name": "BAYADA Home Health Care",
@@ -3124,6 +3160,12 @@
   "name": "Carbon Robotics",
   "rank": 12731,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/carbonrobotics/jobs"
+ },
+ "greenhouse:cycles": {
+  "date": "2026-10-28",
+  "name": "Cycles",
+  "rank": 15934,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cycles/jobs"
  },
  "greenhouse:fundraiseup": {
   "date": "2026-10-23",
@@ -3148,6 +3190,12 @@
   "name": "Isidor",
   "rank": 16066,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/isidor/jobs"
+ },
+ "greenhouse:kurosbiosciencesinc": {
+  "date": "2026-10-28",
+  "name": "Kuros Biosciences",
+  "rank": 17311,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/kurosbiosciencesinc/jobs"
  },
  "greenhouse:navierai": {
   "date": "2026-10-23",
@@ -3209,11 +3257,23 @@
   "rank": 17441,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/slingshotaerospace/jobs"
  },
+ "greenhouse:sonyhondamobilityofamerica": {
+  "date": "2026-10-28",
+  "name": "Sony Honda Mobility of America",
+  "rank": 16178,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/sonyhondamobilityofamerica/jobs"
+ },
  "greenhouse:thinkmarkets": {
   "date": "2026-10-23",
   "name": "ThinkMarkets",
   "rank": 17466,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/thinkmarkets/jobs"
+ },
+ "greenhouse:undeadlabsllc": {
+  "date": "2026-10-28",
+  "name": "Undead Labs",
+  "rank": 20838,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/undeadlabsllc/jobs"
  },
  "greenhouse:vaco": {
   "date": "2026-10-23",
@@ -3496,6 +3556,12 @@
   "name": "HubSpot",
   "rank": 861,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.hubspot.com/careers"
+ },
+ "hudsonpacificproperties.com": {
+  "date": "2026-10-28",
+  "name": "Hudson Pacific Properties",
+  "rank": 2691,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.hudsonpacificproperties.com/careers"
  },
  "hudsontech.com": {
   "date": "2026-10-23",
@@ -4205,6 +4271,18 @@
   "rank": 15076,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/infstones?mode=json"
  },
+ "lever:paytmpayments": {
+  "date": "2026-10-28",
+  "name": "Paytmpayments",
+  "rank": 5155,
+  "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)"
+ },
+ "lever:technexus": {
+  "date": "2026-10-28",
+  "name": "Technexus",
+  "rank": 20557,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/technexus?mode=json"
+ },
  "li.me": {
   "date": "2026-10-23",
   "name": "Neutron Holdings",
@@ -4757,6 +4835,12 @@
   "rank": 860,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://ukcareers-msci.icims.com/jobs/sea)"
  },
+ "msgsports.com": {
+  "date": "2026-10-28",
+  "name": "Madison Square Garden Sports",
+  "rank": 2512,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.msgknicks.com:443/"
+ },
  "muellerindustries.com": {
   "date": "2026-10-23",
   "name": "Mueller Industries",
@@ -4864,6 +4948,12 @@
   "name": "NBT Bancorp",
   "rank": 2777,
   "why": "Job system not recognized: no careers page reachable (https://careers.nbtbancorp.com: ConnectionError; https://jobs.nbtbancorp.com: ConnectionError; https://www.nbtbancorp.com/careers: HTTPError) (wil"
+ },
+ "ncino.com": {
+  "date": "2026-10-28",
+  "name": "nCino",
+  "rank": 2860,
+  "why": "Job system not recognized: no careers page reachable (https://careers.ncino.com: ConnectionError; https://jobs.ncino.com: ConnectionError; https://www.ncino.com/careers: RateLimited)"
  },
  "nclhltd.com": {
   "date": "2026-10-23",
@@ -5369,173 +5459,11 @@
   "rank": 1087,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.paylocity.com/careers/"
  },
- "paylocity:0124870f-67fe-4add-a384-983dab6d3db2": {
-  "date": "2026-10-22",
-  "name": "Store Capital Advisors",
-  "rank": 19679,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/0124870f-67fe-4add-a384-983dab6d3db2/"
- },
- "paylocity:0360405f-9754-4262-8374-c2a2b81475b2": {
-  "date": "2026-10-22",
-  "name": "Stocker Chevrolet",
-  "rank": 19676,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/0360405f-9754-4262-8374-c2a2b81475b2/"
- },
- "paylocity:042c61bc-d22c-4791-8d26-d555d60b4931": {
-  "date": "2026-10-22",
-  "name": "South Hills Interfaith Movement",
-  "rank": 19633,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/042c61bc-d22c-4791-8d26-d555d60b4931/"
- },
- "paylocity:05c6d8f3-b420-464d-b1f8-80666b038125": {
-  "date": "2026-10-22",
-  "name": "POLYTEK DEVELOPMENT",
-  "rank": 21625,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/05c6d8f3-b420-464d-b1f8-80666b038125/"
- },
- "paylocity:05e58d44-4291-48a9-8693-436a64a757c0": {
-  "date": "2026-10-22",
-  "name": "Stratacomm",
-  "rank": 19683,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/05e58d44-4291-48a9-8693-436a64a757c0/"
- },
- "paylocity:09486bff-bcf4-4574-8088-a0d1dfa10a4e": {
-  "date": "2026-10-22",
-  "name": "TELYRX",
-  "rank": 19720,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/09486bff-bcf4-4574-8088-a0d1dfa10a4e/"
- },
- "paylocity:0955774e-d520-4a0e-8145-02f77b09100a": {
-  "date": "2026-10-22",
-  "name": "Barton Group",
-  "rank": 19732,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/0955774e-d520-4a0e-8145-02f77b09100a/"
- },
- "paylocity:0acb21f9-a779-4ccf-8fba-9d9bc3a24316": {
-  "date": "2026-10-22",
-  "name": "Oakmont Sterling",
-  "rank": 19424,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/0acb21f9-a779-4ccf-8fba-9d9bc3a24316/"
- },
- "paylocity:0ba9b4b5-89b6-48e2-921b-a6e4325cdd10": {
-  "date": "2026-10-22",
-  "name": "Bolton Partners",
-  "rank": 16868,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/0ba9b4b5-89b6-48e2-921b-a6e4325cdd10/"
- },
- "paylocity:13d1ec63-7227-4a52-ab94-222244403728": {
-  "date": "2026-10-22",
-  "name": "Powelton Club of Newburgh",
-  "rank": 19764,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/13d1ec63-7227-4a52-ab94-222244403728/"
- },
- "paylocity:2611b514-711d-48be-b48f-1fb61affc553": {
-  "date": "2026-10-22",
-  "name": "Tacoma Country &amp; Golf Club",
-  "rank": 19704,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/2611b514-711d-48be-b48f-1fb61affc553/"
- },
  "paylocity:289a564a-b83c-4460-becf-587c08604eda": {
   "date": "2026-10-22",
   "name": "State Bar of Arizona",
   "rank": 21848,
   "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/289a564a-b83c-4460-becf-587c08604eda/"
- },
- "paylocity:36f722cc-5c55-462c-a3c9-8f4be62582b3": {
-  "date": "2026-10-22",
-  "name": "University Academy",
-  "rank": 18141,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/36f722cc-5c55-462c-a3c9-8f4be62582b3/"
- },
- "paylocity:37e4dcf2-e17d-4794-9b1e-941f62def72f": {
-  "date": "2026-10-22",
-  "name": "Lehigh Country Club",
-  "rank": 19309,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/37e4dcf2-e17d-4794-9b1e-941f62def72f/"
- },
- "paylocity:3bb40afe-feb4-439c-bf24-647c51a7827a": {
-  "date": "2026-10-22",
-  "name": "MIDWEST COMPRESSOR SYSTEMS",
-  "rank": 19365,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/3bb40afe-feb4-439c-bf24-647c51a7827a/"
- },
- "paylocity:400ba4a7-28fd-4ea2-8647-1ea19f56b45e": {
-  "date": "2026-10-22",
-  "name": "Semler Scientific",
-  "rank": 21766,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/400ba4a7-28fd-4ea2-8647-1ea19f56b45e/"
- },
- "paylocity:40abd052-872a-4e59-9eb6-5f14262d121c": {
-  "date": "2026-10-22",
-  "name": "Team Enterprises",
-  "rank": 19714,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/40abd052-872a-4e59-9eb6-5f14262d121c/"
- },
- "paylocity:42582ac6-5fe0-43a7-bd74-77d059ba9c4b": {
-  "date": "2026-10-22",
-  "name": "Textape",
-  "rank": 21915,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/42582ac6-5fe0-43a7-bd74-77d059ba9c4b/"
- },
- "paylocity:483727e6-654b-45ca-855b-64999a79c19d": {
-  "date": "2026-10-22",
-  "name": "Selden&#39;s Interior Furnishings",
-  "rank": 16641,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/483727e6-654b-45ca-855b-64999a79c19d/"
- },
- "paylocity:4adb0d52-546c-43b0-932c-1fe170df2eaa": {
-  "date": "2026-10-22",
-  "name": "Children&#39;s Learning Center",
-  "rank": 16715,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/4adb0d52-546c-43b0-932c-1fe170df2eaa/"
- },
- "paylocity:4b25bffb-72b1-4417-832a-7ce3adbdc795": {
-  "date": "2026-10-22",
-  "name": "Southwest Iowa Renewable Energy",
-  "rank": 19638,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/4b25bffb-72b1-4417-832a-7ce3adbdc795/"
- },
- "paylocity:4ba56b0f-e246-4a72-9045-4759e5759d16": {
-  "date": "2026-10-22",
-  "name": "Savers Cooperative Bank",
-  "rank": 16636,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/4ba56b0f-e246-4a72-9045-4759e5759d16/"
- },
- "paylocity:52a7003d-c7f2-4659-ad2a-2b130083caae": {
-  "date": "2026-10-22",
-  "name": "Braun Home",
-  "rank": 19734,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/52a7003d-c7f2-4659-ad2a-2b130083caae/"
- },
- "paylocity:57d5d743-698a-4c85-a21d-5a89dcf64a51": {
-  "date": "2026-10-22",
-  "name": "Pastini",
-  "rank": 21589,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/57d5d743-698a-4c85-a21d-5a89dcf64a51/"
- },
- "paylocity:57d94509-37cd-4dc9-8878-697fcbaacc3b": {
-  "date": "2026-10-22",
-  "name": "St. Louis Brewery",
-  "rank": 21838,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/57d94509-37cd-4dc9-8878-697fcbaacc3b/"
- },
- "paylocity:5e729846-df36-4715-9ee0-ed2e4decef67": {
-  "date": "2026-10-22",
-  "name": "Austin Bouldering Project",
-  "rank": 19729,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/5e729846-df36-4715-9ee0-ed2e4decef67/"
- },
- "paylocity:6429bf8b-f3b4-4d3b-b670-9280f0527752": {
-  "date": "2026-10-22",
-  "name": "Maui Resort Rentals",
-  "rank": 21447,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/6429bf8b-f3b4-4d3b-b670-9280f0527752/"
- },
- "paylocity:66ba5840-2cee-475b-a14b-13bf94eeb6eb": {
-  "date": "2026-10-22",
-  "name": "Meals on Wheels of RI",
-  "rank": 21452,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/66ba5840-2cee-475b-a14b-13bf94eeb6eb/"
  },
  "paylocity:70d4379b-a2ae-436b-ab62-10328b78d9fe": {
   "date": "2026-10-22",
@@ -5543,59 +5471,11 @@
   "rank": 21911,
   "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/70d4379b-a2ae-436b-ab62-10328b78d9fe/"
  },
- "paylocity:71700e37-0ddf-4289-820a-d206677dc6b7": {
-  "date": "2026-10-22",
-  "name": "Story Cottage Living",
-  "rank": 19680,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/71700e37-0ddf-4289-820a-d206677dc6b7/"
- },
- "paylocity:78e77f48-f37d-4ed3-a756-c5c03fe23bdf": {
-  "date": "2026-10-22",
-  "name": "Stevens Cooperative School",
-  "rank": 19674,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/78e77f48-f37d-4ed3-a756-c5c03fe23bdf/"
- },
- "paylocity:7cdf9839-21d6-4248-8a9f-bca1a88c0775": {
-  "date": "2026-10-22",
-  "name": "STRATEGIC SECURITY SERVICES TX",
-  "rank": 19684,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/7cdf9839-21d6-4248-8a9f-bca1a88c0775/"
- },
- "paylocity:7ce3933d-c936-460a-8595-eadb929bc94b": {
-  "date": "2026-10-22",
-  "name": "TechTown Detroit",
-  "rank": 19717,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/7ce3933d-c936-460a-8595-eadb929bc94b/"
- },
- "paylocity:8625f26c-fa97-4a6e-be57-45d03092bdcd": {
-  "date": "2026-10-22",
-  "name": "Legacy Electric Contractors",
-  "rank": 19988,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/8625f26c-fa97-4a6e-be57-45d03092bdcd/"
- },
- "paylocity:8b88473b-1830-4ddb-9421-ac392da1d40e": {
-  "date": "2026-10-22",
-  "name": "Growers Transplanting",
-  "rank": 19195,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/8b88473b-1830-4ddb-9421-ac392da1d40e/"
- },
  "paylocity:8e855a42-3e72-4b6b-b0b7-78229f766f88": {
   "date": "2026-10-22",
   "name": "NW Priority Credit Union",
   "rank": 21531,
   "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/8e855a42-3e72-4b6b-b0b7-78229f766f88/"
- },
- "paylocity:907a9df0-b8e9-4f27-982d-5ed17205ffc9": {
-  "date": "2026-10-22",
-  "name": "Zacks &amp; Freedman, PC",
-  "rank": 19917,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/907a9df0-b8e9-4f27-982d-5ed17205ffc9/"
- },
- "paylocity:92f517fc-d1f3-47fb-bbd2-bc016a1ad958": {
-  "date": "2026-10-22",
-  "name": "Luxe Life Senior Living and Memory Care",
-  "rank": 21423,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/92f517fc-d1f3-47fb-bbd2-bc016a1ad958/"
  },
  "paylocity:947fb209-d033-4845-8b2f-0554021ab563": {
   "date": "2026-10-23",
@@ -5603,149 +5483,11 @@
   "rank": 15286,
   "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='recruiting.paylocity.com', port=443): Read timed out. (read timeout=25)"
  },
- "paylocity:989bd500-cfa5-43b3-8f63-c198bd614eac": {
-  "date": "2026-10-22",
-  "name": "States United Democracy Center",
-  "rank": 21853,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/989bd500-cfa5-43b3-8f63-c198bd614eac/"
- },
- "paylocity:992a7f0a-d8a0-40eb-b272-7e9aca1e3ac6": {
-  "date": "2026-10-22",
-  "name": "NOSSA FAMILIA COFFEE",
-  "rank": 21528,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/992a7f0a-d8a0-40eb-b272-7e9aca1e3ac6/"
- },
- "paylocity:9e54b72d-c234-4feb-8488-2e2a45a54fdc": {
-  "date": "2026-10-22",
-  "name": "Securityplus Federal Credit Union",
-  "rank": 21760,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/9e54b72d-c234-4feb-8488-2e2a45a54fdc/"
- },
  "paylocity:a45821f4-67ab-4f49-a414-2f8ae4e5d116": {
   "date": "2026-10-22",
   "name": "O&#39;Brien Industries",
   "rank": 21533,
   "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/a45821f4-67ab-4f49-a414-2f8ae4e5d116/"
- },
- "paylocity:acc80442-ae16-4245-9f6d-7f271d464cbe": {
-  "date": "2026-10-22",
-  "name": "Doran Group",
-  "rank": 19743,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/acc80442-ae16-4245-9f6d-7f271d464cbe/"
- },
- "paylocity:b2099ccc-f491-4e79-9387-825c4e175804": {
-  "date": "2026-10-22",
-  "name": "St. Charles Coach House Hotel",
-  "rank": 21837,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/b2099ccc-f491-4e79-9387-825c4e175804/"
- },
- "paylocity:b7a0e140-d118-458f-b194-c616d992a71d": {
-  "date": "2026-10-22",
-  "name": "RNB State Bank",
-  "rank": 21707,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/b7a0e140-d118-458f-b194-c616d992a71d/"
- },
- "paylocity:bb493b3c-033f-4ab1-9c49-1a94bd22ff01": {
-  "date": "2026-10-22",
-  "name": "Rook Room",
-  "rank": 17960,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/bb493b3c-033f-4ab1-9c49-1a94bd22ff01/"
- },
- "paylocity:bc78a40f-3c9a-45b6-b188-1e5265d21538": {
-  "date": "2026-10-22",
-  "name": "Derby Academy Trustees",
-  "rank": 16874,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/bc78a40f-3c9a-45b6-b188-1e5265d21538/"
- },
- "paylocity:c0b0e17c-7478-41c4-b9b5-15e70393be30": {
-  "date": "2026-10-22",
-  "name": "ST ROSE OF LIMA CHURCH",
-  "rank": 21836,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/c0b0e17c-7478-41c4-b9b5-15e70393be30/"
- },
- "paylocity:cd8d9b21-6372-45cd-b133-903d7a6f20ba": {
-  "date": "2026-10-22",
-  "name": "St. Patrick Roman Catholic Parish Scottsdale",
-  "rank": 21839,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/cd8d9b21-6372-45cd-b133-903d7a6f20ba/"
- },
- "paylocity:d02fb4b0-b19b-4d66-b728-ffdafe5a67f0": {
-  "date": "2026-10-22",
-  "name": "Reinvestment Fund",
-  "rank": 19538,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/d02fb4b0-b19b-4d66-b728-ffdafe5a67f0/"
- },
- "paylocity:d34253a2-eb61-4282-b935-3b1cc082c0ae": {
-  "date": "2026-10-22",
-  "name": "Parent Child Center of Tulsa,",
-  "rank": 19762,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/d34253a2-eb61-4282-b935-3b1cc082c0ae/"
- },
- "paylocity:d485b764-59f6-4882-a99e-1cd9e168e407": {
-  "date": "2026-10-22",
-  "name": "State Bar of Wisconsin",
-  "rank": 21850,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/d485b764-59f6-4882-a99e-1cd9e168e407/"
- },
- "paylocity:d50063e1-9a77-41a1-91b5-c477cf556c70": {
-  "date": "2026-10-22",
-  "name": "TBK Bank Sports Complex",
-  "rank": 19711,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/d50063e1-9a77-41a1-91b5-c477cf556c70/"
- },
- "paylocity:dca7f41a-f1db-438c-9d45-23d808be896a": {
-  "date": "2026-10-22",
-  "name": "St. Francis Winery and Vineyards",
-  "rank": 19659,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/dca7f41a-f1db-438c-9d45-23d808be896a/"
- },
- "paylocity:dce66106-dbba-464c-a8a4-b9135ff6c255": {
-  "date": "2026-10-22",
-  "name": "Rapids Wholesale Equipment",
-  "rank": 19525,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/dce66106-dbba-464c-a8a4-b9135ff6c255/"
- },
- "paylocity:dd0060ca-a118-4e31-8f99-e25a9bf407d4": {
-  "date": "2026-10-22",
-  "name": "Ted Britt Lincoln",
-  "rank": 21908,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/dd0060ca-a118-4e31-8f99-e25a9bf407d4/"
- },
- "paylocity:dd5a5d98-a63a-4b69-80d5-a0a31fc027c3": {
-  "date": "2026-10-22",
-  "name": "Precision Valve &amp; Automation",
-  "rank": 19484,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/dd5a5d98-a63a-4b69-80d5-a0a31fc027c3/"
- },
- "paylocity:dece6b49-fe58-4202-9a2d-52023faba3ec": {
-  "date": "2026-10-22",
-  "name": "Upstate Thermo King",
-  "rank": 18145,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/dece6b49-fe58-4202-9a2d-52023faba3ec/"
- },
- "paylocity:e01d02e4-6829-4427-a2aa-bcf43a00a0d1": {
-  "date": "2026-10-22",
-  "name": "St. George&#39;s Episcopal School",
-  "rank": 19660,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/e01d02e4-6829-4427-a2aa-bcf43a00a0d1/"
- },
- "paylocity:e5f1d34e-3132-4cf1-9c49-8dcdca4de134": {
-  "date": "2026-10-22",
-  "name": "RS Medical",
-  "rank": 17963,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/e5f1d34e-3132-4cf1-9c49-8dcdca4de134/"
- },
- "paylocity:f7d8b5b3-58f1-4b92-87f7-7b56cf6cb194": {
-  "date": "2026-10-22",
-  "name": "TGI Direct",
-  "rank": 21917,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/f7d8b5b3-58f1-4b92-87f7-7b56cf6cb194/"
- },
- "paylocity:f9664f81-fc77-4a10-907a-3938e1ef0007": {
-  "date": "2026-10-22",
-  "name": "SweatHouz Upper Dublin",
-  "rank": 21882,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/f9664f81-fc77-4a10-907a-3938e1ef0007/"
  },
  "paymentus.com": {
   "date": "2026-10-23",
@@ -6934,6 +6676,12 @@
   "name": "Tidewater",
   "rank": 2426,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.tdw.com/"
+ },
+ "teads.com": {
+  "date": "2026-10-28",
+  "name": "Teads Holding",
+  "rank": 2480,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.teads.com/"
  },
  "techtarget.com": {
   "date": "2026-10-23",

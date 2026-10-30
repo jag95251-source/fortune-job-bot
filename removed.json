@@ -563,6 +563,12 @@
   "rank": 1234,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.appcues.com/careers"
  },
+ "appfolio.com": {
+  "date": "2026-10-29",
+  "name": "AppFolio",
+  "rank": 2573,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/13a892fa-5b4f-4539-a264-3a0452bbead3?includeCompensation=true"
+ },
  "applied-ad.com": {
   "date": "2026-10-23",
   "name": "Applied Aerospace & Defense",
@@ -940,6 +946,12 @@
   "name": "Montclairhospitality",
   "rank": 11208,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://montclairhospitality.bamboohr.com/settings/account/suspended"
+ },
+ "bamboohr:oomphinc": {
+  "date": "2026-10-29",
+  "name": "Oomphinc",
+  "rank": 19493,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://oomphinc.bamboohr.com/login.php"
  },
  "bamboohr:somamedicalcenter": {
   "date": "2026-10-28",
@@ -3178,6 +3190,12 @@
   "name": "Giga Energy",
   "rank": 6962,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/gigaenergy/jobs"
+ },
+ "greenhouse:immunefi": {
+  "date": "2026-10-29",
+  "name": "Immunefi",
+  "rank": 20543,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/immunefi/jobs"
  },
  "greenhouse:irradianttechnologies": {
   "date": "2026-10-23",
@@ -5459,35 +5477,23 @@
   "rank": 1087,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.paylocity.com/careers/"
  },
- "paylocity:289a564a-b83c-4460-becf-587c08604eda": {
-  "date": "2026-10-22",
-  "name": "State Bar of Arizona",
-  "rank": 21848,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/289a564a-b83c-4460-becf-587c08604eda/"
- },
- "paylocity:70d4379b-a2ae-436b-ab62-10328b78d9fe": {
-  "date": "2026-10-22",
-  "name": "Teton Honda of Pocatello",
-  "rank": 21911,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/70d4379b-a2ae-436b-ab62-10328b78d9fe/"
- },
- "paylocity:8e855a42-3e72-4b6b-b0b7-78229f766f88": {
-  "date": "2026-10-22",
-  "name": "NW Priority Credit Union",
-  "rank": 21531,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/8e855a42-3e72-4b6b-b0b7-78229f766f88/"
- },
  "paylocity:947fb209-d033-4845-8b2f-0554021ab563": {
   "date": "2026-10-23",
   "name": "Cypressbrook Management",
   "rank": 15286,
   "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='recruiting.paylocity.com', port=443): Read timed out. (read timeout=25)"
  },
- "paylocity:a45821f4-67ab-4f49-a414-2f8ae4e5d116": {
-  "date": "2026-10-22",
-  "name": "O&#39;Brien Industries",
-  "rank": 21533,
-  "why": "Couldn't read: HTTPError: 429 Client Error: Too Many Requests for url: https://recruiting.paylocity.com/recruiting/jobs/All/a45821f4-67ab-4f49-a414-2f8ae4e5d116/"
+ "paylocity:9af67471-b21b-4ca0-a77e-26097706920e": {
+  "date": "2026-10-29",
+  "name": "Ritchie Industries",
+  "rank": 21698,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
+ "paylocity:cc3bb74b-7803-4a9c-b880-2efbbcf4f06e": {
+  "date": "2026-10-29",
+  "name": "Vantage Aging",
+  "rank": 19840,
+  "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://recruiting.paylocity.com/recruiting/jobs/All/cc3bb74b-7803-4a9c-b880-2efbbcf4f06e/"
  },
  "paymentus.com": {
   "date": "2026-10-23",
@@ -7456,6 +7462,12 @@
   "name": "B.C.A.A. Holdings",
   "rank": 7482,
   "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://bcaa.wd3.myworkdayjobs.com/wday/cxs/bcaa/bcaacareers/jobs"
+ },
+ "workday:gensler": {
+  "date": "2026-10-29",
+  "name": "Gensler",
+  "rank": 20446,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://gensler.wd1.myworkdayjobs.com/wday/cxs/gensler/genslercareers/jobs"
  },
  "workday:hedgeserv": {
   "date": "2026-10-24",

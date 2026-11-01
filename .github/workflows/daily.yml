@@ -1,16 +1,15 @@
 name: Daily Job Scanner
 
 on:
-  # PAUSED until Nov 1, 2026 (GitHub free minutes used up for October). Remove the # marks to restart.
-#  schedule:
-#    # Once a day at about 11 AM Pacific. GitHub schedules use UTC and ignore daylight saving,
-#    # so there are two entries (11 AM PDT = 18:00 UTC, 11 AM PST = 19:00 UTC) and the run
-#    # below only continues for the one that lands at 11 AM Pacific.
-#    - cron: "3 18 * * *"
-#    - cron: "3 19 * * *"
-#    # Backup: if GitHub failed to start today's run, try again a couple of hours later
-#    # (it does nothing when today's search already finished).
-#    - cron: "3 21 * * *"
+  schedule:
+    # Once a day at about 11 AM Pacific. GitHub schedules use UTC and ignore daylight saving,
+    # so there are two entries (11 AM PDT = 18:00 UTC, 11 AM PST = 19:00 UTC) and the run
+    # below only continues for the one that lands at 11 AM Pacific.
+    - cron: "3 18 * * *"
+    - cron: "3 19 * * *"
+    # Backup: if GitHub failed to start today's run, try again a couple of hours later
+    # (it does nothing when today's search already finished).
+    - cron: "3 21 * * *"
   workflow_dispatch: # lets you run it any time from the Actions tab
 
 # never let two runs overlap (the second waits for the first to finish)

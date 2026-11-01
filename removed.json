@@ -545,6 +545,12 @@
   "rank": 2830,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.apei.com/overview/default.aspx"
  },
+ "apigroupinc.com": {
+  "date": "2026-11-01",
+  "name": "APi Group",
+  "rank": 459,
+  "why": "Job system not recognized: no careers page reachable (https://careers.apigroupinc.com: HTTPError; https://jobs.apigroupinc.com: ConnectionError; https://www.apigroupinc.com/careers: HTTPError)"
+ },
  "apog.com": {
   "date": "2026-10-23",
   "name": "Apogee Enterprises",
@@ -677,11 +683,29 @@
   "rank": 2274,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.arxis.com/careers"
  },
+ "ashby:appliedlabs": {
+  "date": "2026-11-01",
+  "name": "Appliedlabs",
+  "rank": 17492,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/appliedlabs?includeCompensation=true"
+ },
  "ashby:cybret": {
   "date": "2026-10-23",
   "name": "Cybret",
   "rank": 20109,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cybret?includeCompensation=true"
+ },
+ "ashby:firetiger": {
+  "date": "2026-11-01",
+  "name": "Firetiger",
+  "rank": 16365,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/firetiger?includeCompensation=true"
+ },
+ "ashby:gorilla": {
+  "date": "2026-11-01",
+  "name": "Gorilla",
+  "rank": 20969,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/gorilla?includeCompensation=true"
  },
  "ashby:hivesmart-consulting": {
   "date": "2026-10-24",
@@ -719,6 +743,12 @@
   "rank": 14950,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/pryzm?includeCompensation=true"
  },
+ "ashby:servedwithhonor": {
+  "date": "2026-11-01",
+  "name": "Servedwithhonor",
+  "rank": 14512,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/servedwithhonor?includeCompensation=true"
+ },
  "ashby:stargate-foundation": {
   "date": "2026-10-23",
   "name": "Stargate Foundation",
@@ -730,6 +760,12 @@
   "name": "Tailwind",
   "rank": 15002,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/tailwind?includeCompensation=true"
+ },
+ "ashby:tilderesearch": {
+  "date": "2026-11-01",
+  "name": "Tilderesearch",
+  "rank": 17795,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/tilderesearch?includeCompensation=true"
  },
  "ashby:ventuals": {
   "date": "2026-10-28",
@@ -929,6 +965,12 @@
   "rank": 2066,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.ballys.com/"
  },
+ "bamboohr:atlasgroupcos": {
+  "date": "2026-11-01",
+  "name": "Atlasgroupcos",
+  "rank": 11026,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://atlasgroupcos.bamboohr.com/settings/account/suspended"
+ },
  "bamboohr:covu": {
   "date": "2026-10-24",
   "name": "Covu",
@@ -952,6 +994,12 @@
   "name": "Oomphinc",
   "rank": 19493,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://oomphinc.bamboohr.com/login.php"
+ },
+ "bamboohr:robertsoncontractors": {
+  "date": "2026-11-01",
+  "name": "Robertsoncontractors",
+  "rank": 16039,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://robertsoncontractors.bamboohr.com/login.php"
  },
  "bamboohr:somamedicalcenter": {
   "date": "2026-10-28",
@@ -1294,6 +1342,12 @@
   "name": "The Buckle",
   "rank": 2434,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://corporate.buckle.com/careers/stores/default.aspx"
+ },
+ "buffer.com": {
+  "date": "2026-11-01",
+  "name": "Buffer",
+  "rank": 1169,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://buffer.com/journey"
  },
  "buildabear.com": {
   "date": "2026-10-23",
@@ -1948,6 +2002,12 @@
   "name": "California Resources",
   "rank": 788,
   "why": "Job system not recognized: no careers page reachable (https://careers.crc.com: ConnectionError; https://jobs.crc.com: ConnectionError; https://www.crc.com/careers: ReadTimeout) (will retry)"
+ },
+ "crocs.com": {
+  "date": "2026-11-01",
+  "name": "Crocs",
+  "rank": 738,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://careers.crocs.com/"
  },
  "crossamericapartners.com": {
   "date": "2026-10-23",
@@ -3137,6 +3197,12 @@
   "rank": 19993,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/143studiosinc/jobs"
  },
+ "greenhouse:aiven36": {
+  "date": "2026-11-01",
+  "name": "Aiven",
+  "rank": 12463,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/aiven36/jobs"
+ },
  "greenhouse:akoya": {
   "date": "2026-10-23",
   "name": "Akoya",
@@ -3179,6 +3245,18 @@
   "rank": 15934,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cycles/jobs"
  },
+ "greenhouse:dnsfilter": {
+  "date": "2026-11-01",
+  "name": "DNSFilter",
+  "rank": 14494,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/dnsfilter/jobs"
+ },
+ "greenhouse:everstreamanalytics": {
+  "date": "2026-11-01",
+  "name": "Everstream Analytics",
+  "rank": 19312,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/everstreamanalytics/jobs"
+ },
  "greenhouse:fundraiseup": {
   "date": "2026-10-23",
   "name": "Fundraise Up",
@@ -3191,11 +3269,23 @@
   "rank": 6962,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/gigaenergy/jobs"
  },
+ "greenhouse:godfreydadichpartners": {
+  "date": "2026-11-01",
+  "name": "Godfrey Dadich Partners",
+  "rank": 21283,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/godfreydadichpartners/jobs"
+ },
  "greenhouse:immunefi": {
   "date": "2026-10-29",
   "name": "Immunefi",
   "rank": 20543,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/immunefi/jobs"
+ },
+ "greenhouse:insightassurance": {
+  "date": "2026-11-01",
+  "name": "Insight Assurance",
+  "rank": 16581,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/insightassurance/jobs"
  },
  "greenhouse:irradianttechnologies": {
   "date": "2026-10-23",
@@ -3208,6 +3298,12 @@
   "name": "Isidor",
   "rank": 16066,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/isidor/jobs"
+ },
+ "greenhouse:kenjyatrusantgroup": {
+  "date": "2026-11-01",
+  "name": "Kenjya-Trusant Group",
+  "rank": 12650,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/kenjyatrusantgroup/jobs"
  },
  "greenhouse:kurosbiosciencesinc": {
   "date": "2026-10-28",
@@ -3232,6 +3328,18 @@
   "name": "Old Mission",
   "rank": 7679,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/oldmissioncapital/jobs"
+ },
+ "greenhouse:onnitlabs": {
+  "date": "2026-11-01",
+  "name": "Onnit Labs",
+  "rank": 17964,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/onnitlabs/jobs"
+ },
+ "greenhouse:outpostspace": {
+  "date": "2026-11-01",
+  "name": "Outpost",
+  "rank": 10191,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/outpostspace/jobs"
  },
  "greenhouse:primerai": {
   "date": "2026-10-23",
@@ -3281,6 +3389,12 @@
   "rank": 16178,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/sonyhondamobilityofamerica/jobs"
  },
+ "greenhouse:sorellalabs": {
+  "date": "2026-11-01",
+  "name": "Sorella Labs",
+  "rank": 21569,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/sorellalabs/jobs"
+ },
  "greenhouse:thinkmarkets": {
   "date": "2026-10-23",
   "name": "ThinkMarkets",
@@ -3298,6 +3412,12 @@
   "name": "Vaco by Highspring",
   "rank": 7459,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/vaco/jobs"
+ },
+ "greenhouse:valtech": {
+  "date": "2026-11-01",
+  "name": "Valtech",
+  "rank": 7574,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/valtech/jobs"
  },
  "greenhouse:welcomelend": {
   "date": "2026-10-23",
@@ -3334,6 +3454,12 @@
   "name": "Guardant Health",
   "rank": 2499,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.guardanthealth.com/careers/"
+ },
+ "gusto.com": {
+  "date": "2026-11-01",
+  "name": "Gusto",
+  "rank": 1081,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://support.recruitee.com/api/offers/"
  },
  "gyretx.com": {
   "date": "2026-10-23",
@@ -4300,6 +4426,12 @@
   "name": "Technexus",
   "rank": 20557,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/technexus?mode=json"
+ },
+ "levistrauss.com": {
+  "date": "2026-11-01",
+  "name": "Levi Strauss",
+  "rank": 528,
+  "why": "Job system not recognized: no careers page reachable (https://careers.levistrauss.com: ConnectionError; https://jobs.levistrauss.com: ConnectionError; https://www.levistrauss.com/careers: HTTPError)"
  },
  "li.me": {
   "date": "2026-10-23",
@@ -5608,6 +5740,12 @@
   "name": "Pinnacle West Capital",
   "rank": 609,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.pinnaclewest.com/Home/default.aspx"
+ },
+ "pipedrive.com": {
+  "date": "2026-11-01",
+  "name": "Pipedrive",
+  "rank": 1094,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://careers.pipedrive.com/auth/login?return_url=https%3A%2F%2Fcareers.pipedrive.com%2F"
  },
  "pipersandler.com": {
   "date": "2026-10-23",
@@ -7457,11 +7595,29 @@
   "rank": 2742,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.wlfc.global/careers"
  },
+ "workday:aer": {
+  "date": "2026-11-01",
+  "name": "Alberta Energy Regulator",
+  "rank": 15238,
+  "why": "Couldn't read: HTTPError: 422 Client Error: Unprocessable Entity for url: https://aer.wd3.myworkdayjobs.com/wday/cxs/aer/aer/jobs"
+ },
+ "workday:audubon": {
+  "date": "2026-11-01",
+  "name": "National Audubon Society",
+  "rank": 8031,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://audubon.wd503.myworkdayjobs.com/wday/cxs/audubon/audubon/jobs"
+ },
  "workday:bcaa": {
   "date": "2026-10-26",
   "name": "B.C.A.A. Holdings",
   "rank": 7482,
   "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://bcaa.wd3.myworkdayjobs.com/wday/cxs/bcaa/bcaacareers/jobs"
+ },
+ "workday:eriks": {
+  "date": "2026-11-01",
+  "name": "ERIKS BV",
+  "rank": 14497,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://eriks.wd3.myworkdayjobs.com/wday/cxs/eriks/careers/jobs"
  },
  "workday:gensler": {
   "date": "2026-10-29",
@@ -7474,6 +7630,12 @@
   "name": "HedgeServ (Bulgaria) EOOD",
   "rank": 6689,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:ivyrehab": {
+  "date": "2026-11-01",
+  "name": "NY001 IVYREHAB PHYSICAL THERAPY OT & SLP PLLC",
+  "rank": 5129,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://ivyrehab.wd5.myworkdayjobs.com/wday/cxs/ivyrehab/ivy_rehab/jobs"
  },
  "workday:johngore": {
   "date": "2026-10-26",
@@ -7492,6 +7654,12 @@
   "name": "Revature",
   "rank": 13497,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://revature.wd1.myworkdayjobs.com/wday/cxs/revature/revaturecareers/jobs"
+ },
+ "workday:slcgov": {
+  "date": "2026-11-01",
+  "name": "Salt Lake City",
+  "rank": 7079,
+  "why": "Couldn't read: HTTPError: 422 Client Error: Unprocessable Entity for url: https://slcgov.wd1.myworkdayjobs.com/wday/cxs/slcgov/slc/jobs"
  },
  "workday:thisisglobal": {
   "date": "2026-10-24",

@@ -2564,12 +2564,12 @@
   "careers_url": "https://hubstaff.com/",
   "config": {
    "company": "hubstaff",
-   "type": "ashby"
+   "type": "bamboohr"
   },
-  "date": "2026-10-19",
+  "date": "2026-11-02",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
-  "v": 6
+  "v": 7
  },
  "121|AMD": {
   "careers_url": "https://careers.amd.com/careers-home/jobs",
@@ -22093,7 +22093,7 @@
    "type": "jobvite"
   },
   "date": "2026-10-22",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },

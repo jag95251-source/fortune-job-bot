@@ -719,6 +719,12 @@
   "rank": 20220,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/hyperspell?includeCompensation=true"
  },
+ "ashby:legend-xyz": {
+  "date": "2026-11-02",
+  "name": "Legend Xyz",
+  "rank": 19161,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/legend-xyz?includeCompensation=true"
+ },
  "ashby:mintmcp": {
   "date": "2026-10-28",
   "name": "Mintmcp",
@@ -3239,6 +3245,12 @@
   "rank": 12731,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/carbonrobotics/jobs"
  },
+ "greenhouse:coverahealth": {
+  "date": "2026-11-02",
+  "name": "Covera Health",
+  "rank": 12042,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/coverahealth/jobs"
+ },
  "greenhouse:cycles": {
   "date": "2026-10-28",
   "name": "Cycles",
@@ -3250,6 +3262,12 @@
   "name": "DNSFilter",
   "rank": 14494,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/dnsfilter/jobs"
+ },
+ "greenhouse:doctolib": {
+  "date": "2026-11-02",
+  "name": "Doctolib",
+  "rank": 8625,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/doctolib/jobs"
  },
  "greenhouse:everstreamanalytics": {
   "date": "2026-11-01",
@@ -4714,6 +4732,12 @@
   "name": "Marten Transport",
   "rank": 2664,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.marten.com/careers/"
+ },
+ "martinmarietta.com": {
+  "date": "2026-11-02",
+  "name": "Martin Marietta Materials",
+  "rank": 502,
+  "why": "Couldn't read: RuntimeError: Jobvite page not found (the company may have moved)"
  },
  "mastercraft.com": {
   "date": "2026-10-23",
@@ -7613,6 +7637,12 @@
   "rank": 7482,
   "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://bcaa.wd3.myworkdayjobs.com/wday/cxs/bcaa/bcaacareers/jobs"
  },
+ "workday:crowncommercialservice": {
+  "date": "2026-11-02",
+  "name": "Government Commercial Agency",
+  "rank": 19169,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:eriks": {
   "date": "2026-11-01",
   "name": "ERIKS BV",
@@ -7666,6 +7696,12 @@
   "name": "Global Media Group Services",
   "rank": 7542,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:vantage": {
+  "date": "2026-11-02",
+  "name": "0VP Vantage Specialty Ingredients",
+  "rank": 10200,
+  "why": "Couldn't read: HTTPError: 520 Server Error: <none> for url: https://vantage.wd1.myworkdayjobs.com/wday/cxs/vantage/vantage_careers/jobs"
  },
  "wpcarey.com": {
   "date": "2026-10-23",

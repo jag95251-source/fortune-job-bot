@@ -1,0 +1,34 @@
+name: Strategic Alliances Search (one-off)
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: job-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Search for VP / Director of Strategic Alliances (remote US)
+        run: python alliances_bot.py
+      - name: Save the spreadsheet to the "reports" branch
+        if: always()
+        run: |
+          f=$(ls output/strategic_alliances_jobs_*.xlsx 2>/dev/null | head -1 || true)
+          [ -n "$f" ] || exit 0
+          git config user.name "job-bot"; git config user.email "job-bot@users.noreply.github.com"
+          git fetch origin reports
+          git worktree add -B reports /tmp/reports origin/reports
+          cp "$f" /tmp/reports/
+          cd /tmp/reports && git add -A && git commit -m "Strategic alliances search $(date -u +%F)" && git push origin reports

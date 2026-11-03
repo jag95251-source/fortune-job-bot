@@ -683,6 +683,12 @@
   "rank": 2274,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.arxis.com/careers"
  },
+ "ashby:anything": {
+  "date": "2026-11-03",
+  "name": "Anything",
+  "rank": 16276,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/anything?includeCompensation=true"
+ },
  "ashby:appliedlabs": {
   "date": "2026-11-01",
   "name": "Appliedlabs",
@@ -970,6 +976,12 @@
   "name": "Bally's",
   "rank": 2066,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.ballys.com/"
+ },
+ "bamboohr:alaskaspca": {
+  "date": "2026-11-03",
+  "name": "Alaskaspca",
+  "rank": 18110,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "bamboohr:atlasgroupcos": {
   "date": "2026-11-01",
@@ -2771,6 +2783,12 @@
   "rank": 3027,
   "why": "Job system not recognized: no careers page reachable (https://careers.firstsuncb.com: ConnectTimeout; https://jobs.firstsuncb.com: ConnectTimeout; https://www.firstsuncb.com/careers: ConnectTimeout) ("
  },
+ "firstwatch.com": {
+  "date": "2026-11-03",
+  "name": "First Watch Restaurant Group",
+  "rank": 2437,
+  "why": "Couldn't read: ConnectionError: HTTPSConnectionPool(host='jobs.firstwatch.com', port=443): Max retries exceeded with url: /api/jobs?keywords=lifecycle%20marketing&page=1&limit=100 (Caused by NameResol"
+ },
  "fivepoint.com": {
   "date": "2026-10-23",
   "name": "Five Point",
@@ -3329,6 +3347,12 @@
   "rank": 17311,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/kurosbiosciencesinc/jobs"
  },
+ "greenhouse:nansen": {
+  "date": "2026-11-03",
+  "name": "Nansen.ai",
+  "rank": 21436,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/nansen/jobs"
+ },
  "greenhouse:navierai": {
   "date": "2026-10-23",
   "name": "Navier AI",
@@ -3358,6 +3382,12 @@
   "name": "Outpost",
   "rank": 10191,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/outpostspace/jobs"
+ },
+ "greenhouse:overstory": {
+  "date": "2026-11-03",
+  "name": "Overstory",
+  "rank": 21467,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/overstory/jobs"
  },
  "greenhouse:primerai": {
   "date": "2026-10-23",
@@ -4426,6 +4456,12 @@
   "name": "Cogentanalytics",
   "rank": 5827,
   "why": "Recruiter or job site: 4 of 5 matching jobs are posted for clients"
+ },
+ "lever:docsumo": {
+  "date": "2026-11-03",
+  "name": "Docsumo",
+  "rank": 16373,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/docsumo?mode=json"
  },
  "lever:infstones": {
   "date": "2026-10-23",
@@ -5633,6 +5669,12 @@
   "rank": 1087,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.paylocity.com/careers/"
  },
+ "paylocity:5684005f-2da0-483d-9ead-7e753fe763ff": {
+  "date": "2026-11-03",
+  "name": "Teaching Tree Early Childhood Learning Center",
+  "rank": 22681,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
  "paylocity:947fb209-d033-4845-8b2f-0554021ab563": {
   "date": "2026-10-23",
   "name": "Cypressbrook Management",
@@ -5650,6 +5692,12 @@
   "name": "Vantage Aging",
   "rank": 19840,
   "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://recruiting.paylocity.com/recruiting/jobs/All/cc3bb74b-7803-4a9c-b880-2efbbcf4f06e/"
+ },
+ "paylocity:fb5bb75b-4aa4-4c09-923a-81ccd59a56c5": {
+  "date": "2026-11-03",
+  "name": "UBH Burger Shop 2",
+  "rank": 20500,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
  "paymentus.com": {
   "date": "2026-10-23",
@@ -7690,6 +7738,12 @@
   "name": "Salt Lake City",
   "rank": 7079,
   "why": "Couldn't read: HTTPError: 422 Client Error: Unprocessable Entity for url: https://slcgov.wd1.myworkdayjobs.com/wday/cxs/slcgov/slc/jobs"
+ },
+ "workday:theirc": {
+  "date": "2026-11-03",
+  "name": "International Rescue Committee",
+  "rank": 5421,
+  "why": "Couldn't read: HTTPError: 520 Server Error: <none> for url: https://theirc.wd1.myworkdayjobs.com/wday/cxs/theirc/external_careers/jobs"
  },
  "workday:thisisglobal": {
   "date": "2026-10-24",

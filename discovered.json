@@ -9026,7 +9026,7 @@
    "type": "jibe"
   },
   "date": "2026-10-28",
-  "failed": false,
+  "failed": true,
   "reason": "found by trying likely job-system addresses",
   "v": 7
  },
@@ -13394,10 +13394,10 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-20",
+  "date": "2026-11-03",
   "failed": false,
   "reason": "found on careers page",
-  "v": 6
+  "v": 7
  },
  "2830|American Public Education": {
   "careers_url": "https://www.apei.com/overview/default.aspx",
@@ -21602,10 +21602,10 @@
    "tenant": "kbr",
    "type": "workday"
   },
-  "date": "2026-10-20",
+  "date": "2026-11-03",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
-  "v": 6
+  "v": 7
  },
  "462|Sonoco Products": {
   "careers_url": "https://www.sonoco.com/careers",
@@ -25396,10 +25396,10 @@
    "tenant": "hpinc",
    "type": "workday"
   },
-  "date": "2026-10-20",
+  "date": "2026-11-03",
   "failed": false,
   "reason": "found on careers page",
-  "v": 6
+  "v": 7
  },
  "776|Instacart": {
   "careers_url": "https://www.instacart.careers/",

@@ -2095,10 +2095,10 @@
    "tenant": "usertesting",
    "type": "workday"
   },
-  "date": "2026-10-21",
+  "date": "2026-11-04",
   "failed": false,
   "reason": "found on careers page",
-  "v": 6
+  "v": 7
  },
  "117|Warner Bros. Discovery": {
   "careers_url": "https://careers.wbd.com/global/en",
@@ -23001,7 +23001,7 @@
    "type": "workday"
   },
   "date": "2026-11-01",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },
@@ -24015,10 +24015,10 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-21",
+  "date": "2026-11-04",
   "failed": false,
   "reason": "found 1 click in",
-  "v": 6
+  "v": 7
  },
  "65|Eli Lilly": {
   "careers_url": "",
@@ -25017,10 +25017,10 @@
    "tenant": "wynd",
    "type": "workday"
   },
-  "date": "2026-10-21",
+  "date": "2026-11-04",
   "failed": false,
   "reason": "found on careers page",
-  "v": 6
+  "v": 7
  },
  "743|Charles River Laboratories": {
   "careers_url": "https://careers.criver.com/",
@@ -25162,17 +25162,17 @@
   "v": 7
  },
  "756|MKS": {
-  "careers_url": "https://www.mks.com/",
+  "careers_url": "https://www.mks.com/careers",
   "config": {
    "host": "https://mksinst.wd1.myworkdayjobs.com",
    "site": "MKSCareersAmericas",
    "tenant": "mksinst",
    "type": "workday"
   },
-  "date": "2026-10-21",
+  "date": "2026-11-04",
   "failed": false,
-  "reason": "found 1 click in",
-  "v": 6
+  "reason": "found on careers page",
+  "v": 7
  },
  "757|Evercore": {
   "careers_url": "https://www.evercore.com/careers/",

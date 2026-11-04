@@ -7199,6 +7199,12 @@
   "rank": 2856,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://ufpt.com/careers/"
  },
+ "uhaul.com": {
+  "date": "2026-11-04",
+  "name": "U-Haul Holding",
+  "rank": 577,
+  "why": "Couldn't read: HTTPError: 502 Server Error: Bad Gateway for url: https://uhaul.wd1.myworkdayjobs.com/wday/cxs/uhaul/UhaulJobs/jobs"
+ },
  "ultralifecorporation.com": {
   "date": "2026-10-23",
   "name": "Ultralife",

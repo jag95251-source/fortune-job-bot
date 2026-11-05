@@ -3299,6 +3299,12 @@
   "rank": 12042,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/coverahealth/jobs"
  },
+ "greenhouse:crescendohealth": {
+  "date": "2026-11-05",
+  "name": "Crescendo Health",
+  "rank": 17704,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/crescendohealth/jobs"
+ },
  "greenhouse:cycles": {
   "date": "2026-10-28",
   "name": "Cycles",
@@ -3478,6 +3484,12 @@
   "name": "ThinkMarkets",
   "rank": 17466,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/thinkmarkets/jobs"
+ },
+ "greenhouse:tripwireinteractive": {
+  "date": "2026-11-05",
+  "name": "Tripwire Interactive",
+  "rank": 21608,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/tripwireinteractive/jobs"
  },
  "greenhouse:undeadlabsllc": {
   "date": "2026-10-28",
@@ -3784,6 +3796,12 @@
   "name": "HubSpot",
   "rank": 861,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.hubspot.com/careers"
+ },
+ "hubstaff.com": {
+  "date": "2026-11-05",
+  "name": "Hubstaff",
+  "rank": 1219,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "hudsonpacificproperties.com": {
   "date": "2026-10-28",
@@ -5699,6 +5717,12 @@
   "rank": 2745,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://pathwardfinancial.com/careers/opportunities/default.aspx"
  },
+ "pattern.com": {
+  "date": "2026-11-05",
+  "name": "Pattern Group",
+  "rank": 2064,
+  "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)"
+ },
  "paycom.com": {
   "date": "2026-10-23",
   "name": "Paycom Software",
@@ -6713,6 +6737,12 @@
   "rank": 1119,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.springhealth.com/"
  },
+ "sprouts.com": {
+  "date": "2026-11-05",
+  "name": "Sprouts Farmers Market",
+  "rank": 424,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://distributioncenter-sprouts.icims.)"
+ },
  "sprucepower.com": {
   "date": "2026-10-23",
   "name": "Spruce Power Holding",
@@ -7451,6 +7481,12 @@
   "rank": 2338,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.vcm.com/careers"
  },
+ "veeva.com": {
+  "date": "2026-11-05",
+  "name": "Veeva Systems",
+  "rank": 849,
+  "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)"
+ },
  "venturegloballng.com": {
   "date": "2026-10-23",
   "name": "Venture Global",
@@ -7781,6 +7817,18 @@
   "rank": 12843,
   "why": "Couldn't read: HTTPError: 504 Server Error: Gateway Timeout for url: https://johngore.wd1.myworkdayjobs.com/wday/cxs/johngore/careers/jobs"
  },
+ "workday:mercy": {
+  "date": "2026-11-05",
+  "name": "MHM Support Services",
+  "rank": 5040,
+  "why": "Couldn't read: HTTPError: 502 Server Error: Bad Gateway for url: https://mercy.wd1.myworkdayjobs.com/wday/cxs/mercy/mercycareers/jobs"
+ },
+ "workday:mes": {
+  "date": "2026-11-05",
+  "name": "Maryland Environmental Service",
+  "rank": 8548,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:reddyice": {
   "date": "2026-10-24",
   "name": "Reddy Ice",
@@ -7816,6 +7864,12 @@
   "name": "0VP Vantage Specialty Ingredients",
   "rank": 10200,
   "why": "Couldn't read: HTTPError: 520 Server Error: <none> for url: https://vantage.wd1.myworkdayjobs.com/wday/cxs/vantage/vantage_careers/jobs"
+ },
+ "workday:virtua": {
+  "date": "2026-11-05",
+  "name": "Virtua Medical Group, PA",
+  "rank": 5193,
+  "why": "Couldn't read: HTTPError: 502 Server Error: Bad Gateway for url: https://virtua.wd1.myworkdayjobs.com/wday/cxs/virtua/virtua_health_external_career_site/jobs"
  },
  "wpcarey.com": {
   "date": "2026-10-23",

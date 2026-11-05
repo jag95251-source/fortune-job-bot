@@ -2567,7 +2567,7 @@
    "type": "bamboohr"
   },
   "date": "2026-11-02",
-  "failed": false,
+  "failed": true,
   "reason": "found by trying likely job-system addresses",
   "v": 7
  },
@@ -4752,7 +4752,7 @@
    "type": "lever"
   },
   "date": "2026-10-28",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },
@@ -21146,7 +21146,7 @@
    "type": "icims"
   },
   "date": "2026-11-01",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },
@@ -26252,7 +26252,7 @@
    "type": "lever"
   },
   "date": "2026-11-01",
-  "failed": false,
+  "failed": true,
   "reason": "found by trying likely job-system addresses",
   "v": 7
  },

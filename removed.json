@@ -695,6 +695,12 @@
   "rank": 17492,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/appliedlabs?includeCompensation=true"
  },
+ "ashby:breakmark": {
+  "date": "2026-11-05",
+  "name": "Breakmark",
+  "rank": 11562,
+  "why": "Recruiter or job site: 3 of 3 matching jobs are posted for clients"
+ },
  "ashby:cybret": {
   "date": "2026-10-23",
   "name": "Cybret",
@@ -754,6 +760,12 @@
   "name": "Pryzm",
   "rank": 14950,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/pryzm?includeCompensation=true"
+ },
+ "ashby:revic": {
+  "date": "2026-11-05",
+  "name": "Revic",
+  "rank": 16490,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/revic?includeCompensation=true"
  },
  "ashby:servedwithhonor": {
   "date": "2026-11-01",
@@ -994,6 +1006,18 @@
   "name": "Covu",
   "rank": 19081,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://covu.bamboohr.com/settings/account/suspended"
+ },
+ "bamboohr:ems": {
+  "date": "2026-11-05",
+  "name": "Ems",
+  "rank": 6455,
+  "why": "Recruiter or job site: 2 of 3 matching jobs are posted for clients"
+ },
+ "bamboohr:hardenberghgroup": {
+  "date": "2026-11-05",
+  "name": "Hardenberghgroup",
+  "rank": 18302,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "bamboohr:hixardt": {
   "date": "2026-10-24",
@@ -3233,6 +3257,12 @@
   "rank": 15783,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/akoya/jobs"
  },
+ "greenhouse:allencontrolsystems": {
+  "date": "2026-11-05",
+  "name": "Allen Control Systems",
+  "rank": 6715,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/allencontrolsystems/jobs"
+ },
  "greenhouse:amdaris": {
   "date": "2026-10-23",
   "name": "Amdaris",
@@ -3454,6 +3484,12 @@
   "name": "Undead Labs",
   "rank": 20838,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/undeadlabsllc/jobs"
+ },
+ "greenhouse:urbansportsclub": {
+  "date": "2026-11-05",
+  "name": "Urban Sports Club",
+  "rank": 18072,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/urbansportsclub/jobs"
  },
  "greenhouse:vaco": {
   "date": "2026-10-23",
@@ -4397,6 +4433,12 @@
   "rank": 663,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.landstar.com/"
  },
+ "lantheus.com": {
+  "date": "2026-11-05",
+  "name": "Lantheus Holdings",
+  "rank": 2339,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.lantheus.com/careers/"
+ },
  "lantronix.com": {
   "date": "2026-10-23",
   "name": "Lantronix",
@@ -4636,6 +4678,12 @@
   "name": "Luxfer",
   "rank": 3099,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.luxfer.com/careers"
+ },
+ "lxp.com": {
+  "date": "2026-11-05",
+  "name": "Lxp Industrial Trust",
+  "rank": 3125,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.lxp.com/"
  },
  "lyntris.com": {
   "date": "2026-10-23",
@@ -7690,6 +7738,12 @@
   "name": "B.C.A.A. Holdings",
   "rank": 7482,
   "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://bcaa.wd3.myworkdayjobs.com/wday/cxs/bcaa/bcaacareers/jobs"
+ },
+ "workday:becu": {
+  "date": "2026-11-05",
+  "name": "Boeing Employees' Credit Union",
+  "rank": 8931,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:crowncommercialservice": {
   "date": "2026-11-02",

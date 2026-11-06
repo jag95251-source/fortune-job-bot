@@ -3275,6 +3275,12 @@
   "rank": 5016,
   "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Read timed out. (read timeout=25)"
  },
+ "greenhouse:arive": {
+  "date": "2026-11-06",
+  "name": "ARIVE",
+  "rank": 15276,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/arive/jobs"
+ },
  "greenhouse:bayada": {
   "date": "2026-10-23",
   "name": "BAYADA Home Health Care",
@@ -7803,6 +7809,12 @@
   "date": "2026-10-24",
   "name": "HedgeServ (Bulgaria) EOOD",
   "rank": 6689,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:ielfreight": {
+  "date": "2026-11-06",
+  "name": "Ielfreight",
+  "rank": 9960,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:ivyrehab": {

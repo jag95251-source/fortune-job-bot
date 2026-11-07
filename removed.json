@@ -3431,6 +3431,12 @@
   "rank": 21467,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/overstory/jobs"
  },
+ "greenhouse:parloa": {
+  "date": "2026-11-07",
+  "name": "Parloa",
+  "rank": 7810,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/parloa/jobs"
+ },
  "greenhouse:primerai": {
   "date": "2026-10-23",
   "name": "primer.ai",
@@ -3520,6 +3526,12 @@
   "name": "Valtech",
   "rank": 7574,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/valtech/jobs"
+ },
+ "greenhouse:voter": {
+  "date": "2026-11-07",
+  "name": "Vot-ER",
+  "rank": 14720,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/voter/jobs"
  },
  "greenhouse:welcomelend": {
   "date": "2026-10-23",
@@ -7799,6 +7811,12 @@
   "rank": 14497,
   "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://eriks.wd3.myworkdayjobs.com/wday/cxs/eriks/careers/jobs"
  },
+ "workday:frenckengroup": {
+  "date": "2026-11-07",
+  "name": "Juken Uniproducts Limited",
+  "rank": 6573,
+  "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://frenckengroup.wd103.myworkdayjobs.com/wday/cxs/frenckengroup/external/jobs"
+ },
  "workday:gensler": {
   "date": "2026-10-29",
   "name": "Gensler",
@@ -7839,6 +7857,18 @@
   "date": "2026-11-05",
   "name": "Maryland Environmental Service",
   "rank": 8548,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:ppdigital": {
+  "date": "2026-11-07",
+  "name": "iSi Automotive Austria GmbH",
+  "rank": 10691,
+  "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://ppdigital.wd103.myworkdayjobs.com/wday/cxs/ppdigital/isiexternal/jobs"
+ },
+ "workday:rand": {
+  "date": "2026-11-07",
+  "name": "RAND The RAND",
+  "rank": 9244,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:reddyice": {

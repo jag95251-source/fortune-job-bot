@@ -2831,7 +2831,7 @@
    "type": "recruitee"
   },
   "date": "2026-11-01",
-  "failed": false,
+  "failed": true,
   "reason": "found by trying likely job-system addresses",
   "v": 7
  },
@@ -10380,7 +10380,7 @@
    "type": "greenhouse"
   },
   "date": "2026-10-28",
-  "failed": false,
+  "failed": true,
   "reason": "found 1 click in",
   "v": 7
  },

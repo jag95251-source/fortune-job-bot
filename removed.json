@@ -863,6 +863,12 @@
   "rank": 2772,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.atlanticus.com/careers/"
  },
+ "atlas.energy": {
+  "date": "2026-11-08",
+  "name": "Atlas Energy Solutions",
+  "rank": 2557,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/atlassand/jobs"
+ },
  "atlassian.com": {
   "date": "2026-10-23",
   "name": "Atlassian",
@@ -1025,6 +1031,12 @@
   "rank": 21285,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://hixardt.bamboohr.com/settings/account/suspended"
  },
+ "bamboohr:meirshr": {
+  "date": "2026-11-08",
+  "name": "Meirshr",
+  "rank": 17022,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://meirshr.bamboohr.com/settings/account/suspended"
+ },
  "bamboohr:montclairhospitality": {
   "date": "2026-10-24",
   "name": "Montclairhospitality",
@@ -1048,6 +1060,12 @@
   "name": "Somamedicalcenter",
   "rank": 16739,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://somamedicalcenter.bamboohr.com/login.php"
+ },
+ "bamboohr:stengelhill": {
+  "date": "2026-11-08",
+  "name": "Stengelhill",
+  "rank": 17277,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://stengelhill.bamboohr.com/login.php"
  },
  "bancfirst.bank": {
   "date": "2026-10-23",
@@ -3185,6 +3203,12 @@
   "rank": 3450,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://goodtimesburgers.com/"
  },
+ "gorgias.com": {
+  "date": "2026-11-08",
+  "name": "Gorgias",
+  "rank": 1240,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://gorgias.recruitee.com/api/offers/"
+ },
  "gormanrupp.com": {
   "date": "2026-10-23",
   "name": "The Gorman-Rupp",
@@ -3526,6 +3550,12 @@
   "name": "Valtech",
   "rank": 7574,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/valtech/jobs"
+ },
+ "greenhouse:viseai": {
+  "date": "2026-11-08",
+  "name": "Vise",
+  "rank": 11756,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/viseai/jobs"
  },
  "greenhouse:voter": {
   "date": "2026-11-07",
@@ -7775,6 +7805,12 @@
   "rank": 2742,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.wlfc.global/careers"
  },
+ "workday:aah": {
+  "date": "2026-11-08",
+  "name": "Advocate Health and Hospitals",
+  "rank": 5021,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:aer": {
   "date": "2026-11-01",
   "name": "Alberta Energy Regulator",
@@ -7858,6 +7894,12 @@
   "name": "Maryland Environmental Service",
   "rank": 8548,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:nxp": {
+  "date": "2026-11-08",
+  "name": "AT61 NXP Semiconductors Austria GmbH & Co KG",
+  "rank": 5163,
+  "why": "Couldn't read: HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
  },
  "workday:ppdigital": {
   "date": "2026-11-07",

@@ -749,6 +749,12 @@
   "rank": 15917,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/nava-benefits?includeCompensation=true"
  },
+ "ashby:payabli": {
+  "date": "2026-11-09",
+  "name": "Payabli",
+  "rank": 12570,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/payabli?includeCompensation=true"
+ },
  "ashby:polaranalytics": {
   "date": "2026-10-23",
   "name": "Polaranalytics",
@@ -1013,11 +1019,23 @@
   "rank": 19081,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://covu.bamboohr.com/settings/account/suspended"
  },
+ "bamboohr:cprankin": {
+  "date": "2026-11-09",
+  "name": "Cprankin",
+  "rank": 9602,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://cprankin.bamboohr.com/login.php"
+ },
  "bamboohr:ems": {
   "date": "2026-11-05",
   "name": "Ems",
   "rank": 6455,
   "why": "Recruiter or job site: 2 of 3 matching jobs are posted for clients"
+ },
+ "bamboohr:firststepsports": {
+  "date": "2026-11-09",
+  "name": "Firststepsports",
+  "rank": 21970,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://firststepsports.bamboohr.com/settings/account/suspended"
  },
  "bamboohr:hardenberghgroup": {
   "date": "2026-11-05",
@@ -1252,6 +1270,12 @@
   "name": "Black Hills",
   "rank": 2139,
   "why": "Job system not recognized: no careers page reachable (https://careers.blackhillscorp.com: HTTPError; https://jobs.blackhillscorp.com: ConnectionError; https://www.blackhillscorp.com/careers: ReadTimeo"
+ },
+ "blackstone.com": {
+  "date": "2026-11-09",
+  "name": "Blackstone",
+  "rank": 289,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs"
  },
  "bloominbrands.com": {
   "date": "2026-10-23",
@@ -3359,6 +3383,18 @@
   "rank": 19312,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/everstreamanalytics/jobs"
  },
+ "greenhouse:focusfinancialpartners": {
+  "date": "2026-11-09",
+  "name": "Focus Financial Partners",
+  "rank": 13139,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/focusfinancialpartners/jobs"
+ },
+ "greenhouse:focuspartnerswealth": {
+  "date": "2026-11-09",
+  "name": "Focus Partners Wealth",
+  "rank": 17794,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/focuspartnerswealth/jobs"
+ },
  "greenhouse:fundraiseup": {
   "date": "2026-10-23",
   "name": "Fundraise Up",
@@ -4576,6 +4612,12 @@
   "name": "Infstones",
   "rank": 15076,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/infstones?mode=json"
+ },
+ "lever:matrixpartners": {
+  "date": "2026-11-09",
+  "name": "Matrixpartners",
+  "rank": 21164,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/matrixpartners?mode=json"
  },
  "lever:paytmpayments": {
   "date": "2026-10-28",
@@ -6413,6 +6455,12 @@
   "rank": 2103,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.royaltypharma.com/"
  },
+ "rtx.com": {
+  "date": "2026-11-09",
+  "name": "RTX",
+  "rank": 48,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://careers.rtx.com/widgets"
+ },
  "rubrik.com": {
   "date": "2026-10-23",
   "name": "Rubrik",
@@ -7865,6 +7913,12 @@
   "rank": 6689,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "workday:hntb": {
+  "date": "2026-11-09",
+  "name": "HNTB",
+  "rank": 5236,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:ielfreight": {
   "date": "2026-11-06",
   "name": "Ielfreight",
@@ -7941,6 +7995,12 @@
   "date": "2026-10-24",
   "name": "Global Media Group Services",
   "rank": 7542,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:tucsonaz": {
+  "date": "2026-11-09",
+  "name": "City of Tucson",
+  "rank": 8988,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:vantage": {

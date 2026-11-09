@@ -14118,7 +14118,7 @@
    "type": "workday"
   },
   "date": "2026-11-01",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },
@@ -21937,7 +21937,7 @@
    "type": "phenom"
   },
   "date": "2026-11-01",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },

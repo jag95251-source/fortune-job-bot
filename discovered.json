@@ -13392,7 +13392,7 @@
    "type": "oracle"
   },
   "date": "2026-11-03",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },

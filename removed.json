@@ -683,6 +683,12 @@
   "rank": 2274,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.arxis.com/careers"
  },
+ "ashby:ameba": {
+  "date": "2026-11-10",
+  "name": "Ameba",
+  "rank": 18984,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/ameba?includeCompensation=true"
+ },
  "ashby:anything": {
   "date": "2026-11-03",
   "name": "Anything",
@@ -802,6 +808,12 @@
   "name": "Ventuals",
   "rank": 20486,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/ventuals?includeCompensation=true"
+ },
+ "ashby:vidrush": {
+  "date": "2026-11-10",
+  "name": "Vidrush",
+  "rank": 16538,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/vidrush?includeCompensation=true"
  },
  "ashbyhq.com": {
   "date": "2026-10-23",
@@ -1048,6 +1060,12 @@
   "name": "Hixardt",
   "rank": 21285,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://hixardt.bamboohr.com/settings/account/suspended"
+ },
+ "bamboohr:mboone": {
+  "date": "2026-11-10",
+  "name": "Mboone",
+  "rank": 20073,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "bamboohr:meirshr": {
   "date": "2026-11-08",
@@ -2441,6 +2459,12 @@
   "rank": 677,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-eastwestbank.icims.com/jo)"
  },
+ "echostar.com": {
+  "date": "2026-11-10",
+  "name": "EchoStar",
+  "rank": 282,
+  "why": "Couldn't read: HTTPError: 503 Server Error: Service Unavailable for url: https://efgz-dev2.fa.us6.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisiti"
+ },
  "ecovyst.com": {
   "date": "2026-10-23",
   "name": "Ecovyst",
@@ -3413,6 +3437,12 @@
   "rank": 21283,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/godfreydadichpartners/jobs"
  },
+ "greenhouse:greenirony": {
+  "date": "2026-11-10",
+  "name": "Green Irony",
+  "rank": 17842,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/greenirony/jobs"
+ },
  "greenhouse:immunefi": {
   "date": "2026-10-29",
   "name": "Immunefi",
@@ -3598,6 +3628,12 @@
   "name": "Vot-ER",
   "rank": 14720,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/voter/jobs"
+ },
+ "greenhouse:weights_and_biases": {
+  "date": "2026-11-10",
+  "name": "Weights & Biases",
+  "rank": 12720,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/weights_and_biases/jobs"
  },
  "greenhouse:welcomelend": {
   "date": "2026-10-23",
@@ -4606,6 +4642,12 @@
   "name": "Docsumo",
   "rank": 16373,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/docsumo?mode=json"
+ },
+ "lever:groupbyinc": {
+  "date": "2026-11-10",
+  "name": "Groupbyinc",
+  "rank": 21054,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/groupbyinc?mode=json"
  },
  "lever:infstones": {
   "date": "2026-10-23",
@@ -7853,6 +7895,12 @@
   "rank": 2742,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.wlfc.global/careers"
  },
+ "workday:23andme": {
+  "date": "2026-11-10",
+  "name": "23andMe Research Institute",
+  "rank": 12446,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://23andme.wd5.myworkdayjobs.com/wday/cxs/23andme/23/jobs"
+ },
  "workday:aah": {
   "date": "2026-11-08",
   "name": "Advocate Health and Hospitals",
@@ -7930,6 +7978,12 @@
   "name": "NY001 IVYREHAB PHYSICAL THERAPY OT & SLP PLLC",
   "rank": 5129,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://ivyrehab.wd5.myworkdayjobs.com/wday/cxs/ivyrehab/ivy_rehab/jobs"
+ },
+ "workday:jacksonhealthcare": {
+  "date": "2026-11-10",
+  "name": "Jackson & Coker Locumtenens",
+  "rank": 7423,
+  "why": "Recruiter or job site: 2 of 3 matching jobs are posted for clients"
  },
  "workday:johngore": {
   "date": "2026-10-26",

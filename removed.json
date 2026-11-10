@@ -1019,6 +1019,12 @@
   "rank": 18110,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "bamboohr:aoasis": {
+  "date": "2026-11-10",
+  "name": "Aoasis",
+  "rank": 16762,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://aoasis.bamboohr.com/login.php"
+ },
  "bamboohr:atlasgroupcos": {
   "date": "2026-11-01",
   "name": "Atlasgroupcos",
@@ -1036,6 +1042,12 @@
   "name": "Cprankin",
   "rank": 9602,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://cprankin.bamboohr.com/login.php"
+ },
+ "bamboohr:cypfer": {
+  "date": "2026-11-10",
+  "name": "Cypfer",
+  "rank": 12224,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "bamboohr:ems": {
   "date": "2026-11-05",
@@ -3359,6 +3371,12 @@
   "rank": 5015,
   "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Read timed out. (read timeout=25)"
  },
+ "greenhouse:buncha": {
+  "date": "2026-11-10",
+  "name": "Buncha",
+  "rank": 9909,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/buncha/jobs"
+ },
  "greenhouse:carbon": {
   "date": "2026-10-23",
   "name": "Carbon",
@@ -3640,6 +3658,12 @@
   "name": "WelcomeLend",
   "rank": 16212,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/welcomelend/jobs"
+ },
+ "greenhouse:zam": {
+  "date": "2026-11-10",
+  "name": "ZAM",
+  "rank": 19633,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/zam/jobs"
  },
  "griffon.com": {
   "date": "2026-10-23",
@@ -7990,6 +8014,12 @@
   "name": "CO9727 Theatre Central Business Unit",
   "rank": 12843,
   "why": "Couldn't read: HTTPError: 504 Server Error: Gateway Timeout for url: https://johngore.wd1.myworkdayjobs.com/wday/cxs/johngore/careers/jobs"
+ },
+ "workday:loganhealth": {
+  "date": "2026-11-10",
+  "name": "Logan Health Medical Center",
+  "rank": 5314,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://loganhealth.wd1.myworkdayjobs.com/wday/cxs/loganhealth/logan_careers/jobs"
  },
  "workday:mercy": {
   "date": "2026-11-05",

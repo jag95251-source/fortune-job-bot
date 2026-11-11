@@ -1013,6 +1013,12 @@
   "rank": 2066,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.ballys.com/"
  },
+ "bamboohr:ahcmo": {
+  "date": "2026-11-11",
+  "name": "Ahcmo",
+  "rank": 7531,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://ahcmo.bamboohr.com/settings/account/suspended"
+ },
  "bamboohr:alaskaspca": {
   "date": "2026-11-03",
   "name": "Alaskaspca",
@@ -1432,6 +1438,12 @@
   "name": "Brink's",
   "rank": 619,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://us.brinks.com/"
+ },
+ "brixmor.com": {
+  "date": "2026-11-11",
+  "name": "Brixmor Property Group",
+  "rank": 2399,
+  "why": "Job system not recognized: no careers page reachable (https://careers.brixmor.com: ConnectionError; https://jobs.brixmor.com: ConnectionError; https://www.brixmor.com/careers: HTTPError)"
  },
  "broadcom.com": {
   "date": "2026-10-23",
@@ -2278,6 +2290,12 @@
   "name": "Dime Commercial Bancshares",
   "rank": 3040,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.dime.com/careers"
+ },
+ "dinebrands.com": {
+  "date": "2026-11-11",
+  "name": "Dine Brands Global",
+  "rank": 2634,
+  "why": "Job system not recognized: no careers page reachable (https://careers.dinebrands.com: ConnectionError; https://jobs.dinebrands.com: ConnectionError; https://www.dinebrands.com/careers: HTTPError)"
  },
  "diodes.com": {
   "date": "2026-10-23",
@@ -4697,6 +4715,12 @@
   "rank": 20557,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/technexus?mode=json"
  },
+ "lever:tryriot": {
+  "date": "2026-11-11",
+  "name": "Tryriot",
+  "rank": 8971,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/tryriot?mode=json"
+ },
  "levistrauss.com": {
   "date": "2026-11-01",
   "name": "Levi Strauss",
@@ -6209,6 +6233,12 @@
   "rank": 2821,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://psiengines.com/careers"
  },
+ "pwpartners.com": {
+  "date": "2026-11-11",
+  "name": "Perella Weinberg Partners",
+  "rank": 2804,
+  "why": "Job system not recognized: no careers page reachable (https://careers.pwpartners.com: ConnectionError; https://jobs.pwpartners.com: ConnectionError; https://www.pwpartners.com/careers: HTTPError)"
+ },
  "quad.com": {
   "date": "2026-10-23",
   "name": "Quad/Graphics",
@@ -7049,6 +7079,12 @@
   "rank": 2913,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://superiorgroupofcompanies.com/"
  },
+ "supermicro.com": {
+  "date": "2026-11-11",
+  "name": "Super Micro Computer",
+  "rank": 197,
+  "why": "Couldn't read: ConnectionError: HTTPSConnectionPool(host='jobs.supermicro.com', port=443): Max retries exceeded with url: /search/?q=lifecycle%20marketing&sortColumn=referencedate&sortDirection=desc ("
+ },
  "supernus.com": {
   "date": "2026-10-23",
   "name": "Supernus Pharmaceuticals",
@@ -7342,6 +7378,12 @@
   "name": "Triumph Financial",
   "rank": 3015,
   "why": "Couldn't read: HTTPError: 504 Server Error: Gateway Timeout for url: https://tbkbank.wd1.myworkdayjobs.com/wday/cxs/tbkbank/tfin/jobs"
+ },
+ "trupanion.com": {
+  "date": "2026-11-11",
+  "name": "Trupanion",
+  "rank": 2349,
+  "why": "Job system not recognized: no careers page reachable (https://careers.trupanion.com: ConnectionError; https://jobs.trupanion.com: ConnectionError; https://www.trupanion.com/careers: HTTPError)"
  },
  "trustmark.com": {
   "date": "2026-10-23",
@@ -7823,6 +7865,12 @@
   "rank": 699,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.websterbank.com/webster-bank-careers/?_ga=2.242800194.1759806723.1631627972-296609041.16171"
  },
+ "webtoon.com": {
+  "date": "2026-11-11",
+  "name": "WEBTOON Entertainment",
+  "rank": 2415,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://careers.webtoon.com/"
+ },
  "webullcorp.com": {
   "date": "2026-10-23",
   "name": "Webull",
@@ -7907,6 +7955,12 @@
   "rank": 928,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.winnebagoind.com/careers"
  },
+ "wisdomtree.com": {
+  "date": "2026-11-11",
+  "name": "WisdomTree",
+  "rank": 2870,
+  "why": "Job system not recognized: no careers page reachable (https://careers.wisdomtree.com: ConnectionError; https://jobs.wisdomtree.com: ConnectionError; https://www.wisdomtree.com/careers: HTTPError)"
+ },
  "wix.com": {
   "date": "2026-10-23",
   "name": "Wix",
@@ -7948,6 +8002,12 @@
   "name": "B.C.A.A. Holdings",
   "rank": 7482,
   "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://bcaa.wd3.myworkdayjobs.com/wday/cxs/bcaa/bcaacareers/jobs"
+ },
+ "workday:bcbsnc": {
+  "date": "2026-11-11",
+  "name": "NC Health Affiliates LLC DBA Blue Cross NC",
+  "rank": 7322,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:becu": {
   "date": "2026-11-05",

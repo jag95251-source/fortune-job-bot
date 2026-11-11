@@ -3972,7 +3972,7 @@
    "type": "rmk"
   },
   "date": "2026-11-01",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },
@@ -4005,7 +4005,7 @@
    "tenant": "tmobile",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4016,7 +4016,7 @@
    "host": "https://jobs.bunge.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4045,7 +4045,7 @@
    "tenant": "flextronics",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4056,7 +4056,7 @@
    "company": "skydance",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -4069,7 +4069,7 @@
    "org_id": "8858",
    "type": "talentbrew"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -4135,7 +4135,7 @@
    "tenant": "smithfieldfoods",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4148,7 +4148,7 @@
    "tenant": "cna",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -4167,7 +4167,7 @@
    "host": "https://careers.anglogoldashanti.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4180,7 +4180,7 @@
    "tenant": "sunbeltrentals",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4193,7 +4193,7 @@
    "tenant": "cw",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4227,7 +4227,7 @@
    "ref_num": "RBINGLOBAL",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4240,7 +4240,7 @@
    "ref_num": "FTGFTMUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4273,7 +4273,7 @@
    "org_id": "47204",
    "type": "talentbrew"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4286,7 +4286,7 @@
    "tenant": "invesco",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4297,7 +4297,7 @@
    "company": "my-applications",
    "type": "smartrecruiters"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4308,7 +4308,7 @@
    "token": "fidelityguarantylife",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -4321,7 +4321,7 @@
    "ref_num": "SCZSCCUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4364,7 +4364,7 @@
    "token": "fubotv",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -4377,7 +4377,7 @@
    "tenant": "wwecorp",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4411,7 +4411,7 @@
    "site_path": "CX_2",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4424,7 +4424,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4444,7 +4444,7 @@
    "host": "https://jobs.amdocs.com",
    "type": "pcsx"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4476,7 +4476,7 @@
    "host": "https://jobs.erieinsurance.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4489,7 +4489,7 @@
    "site_path": "SolsticeAdvanced",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4510,7 +4510,7 @@
    "tenant": "brookfield",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -4532,7 +4532,7 @@
    "host": "https://careers.leonardodrs.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4561,7 +4561,7 @@
    "tenant": "talenenergy",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -4572,7 +4572,7 @@
    "company": "uniti",
    "type": "ashby"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -4596,7 +4596,7 @@
    "host": "https://careers.gates.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4615,7 +4615,7 @@
    "host": "https://careers.modine.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4626,7 +4626,7 @@
    "token": "ubiquiti",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4639,7 +4639,7 @@
    "tenant": "mdtkangaroo",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4652,7 +4652,7 @@
    "tenant": "solvenergy",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -4671,7 +4671,7 @@
    "host": "https://careers.elementsolutionsinc.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4684,7 +4684,7 @@
    "tenant": "bloomenergy",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4719,7 +4719,7 @@
    "host": "https://jobs.tronox.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4740,7 +4740,7 @@
    "tenant": "lumentum",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4786,7 +4786,7 @@
    "company": "allegiantair",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -4799,7 +4799,7 @@
    "tenant": "noblecorp",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4823,7 +4823,7 @@
    "host": "https://jobs.lionsgate.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4842,7 +4842,7 @@
    "host": "https://careers-geogroup.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4871,7 +4871,7 @@
    "ref_num": "WEXWEXUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4882,7 +4882,7 @@
    "host": "https://coloradocareers-medpace.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4903,7 +4903,7 @@
    "tenant": "brightview",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -4932,7 +4932,7 @@
    "tenant": "acushnetgolf",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4943,20 +4943,20 @@
    "token": "natera",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
  "2082|Rackspace Technology": {
-  "careers_url": "https://rackspace.wd1.myworkdayjobs.com/External",
+  "careers_url": "https://www.rackspace.com/careers",
   "config": {
    "host": "https://rackspace.wd1.myworkdayjobs.com",
    "site": "External",
    "tenant": "rackspace",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -4983,7 +4983,7 @@
    "host": "https://jobs.spireenergy.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5012,7 +5012,7 @@
    "tenant": "fluenceenergy",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5025,7 +5025,7 @@
    "tenant": "gentex",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5062,7 +5062,7 @@
    "site_path": "CX_6001",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5091,7 +5091,7 @@
    "tenant": "cranecompany",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5120,7 +5120,7 @@
    "tenant": "morningstar",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -5165,7 +5165,7 @@
    "tenant": "parkhotelsandresorts",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5186,7 +5186,7 @@
    "tenant": "ncr",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5207,7 +5207,7 @@
    "tenant": "hl",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5220,7 +5220,7 @@
    "tenant": "strideinc",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5233,7 +5233,7 @@
    "site_path": "MovingYouForward",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5284,7 +5284,7 @@
    "ref_num": "CCRCUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5303,7 +5303,7 @@
    "host": "https://careers.spx.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5316,7 +5316,7 @@
    "tenant": "bobsdf",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5329,7 +5329,7 @@
    "tenant": "seic",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5340,7 +5340,7 @@
    "token": "eplusinc",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5369,7 +5369,7 @@
    "tenant": "exelixis",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -5399,7 +5399,7 @@
    "host": "https://jobs.stepan.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5436,7 +5436,7 @@
    "tenant": "fico",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -5449,7 +5449,7 @@
    "tenant": "meredith",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5470,18 +5470,18 @@
    "ref_num": "HOHUUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
  "2128|Privia Health Group": {
-  "careers_url": "https://www.priviahealth.com/",
+  "careers_url": "https://www.priviahealth.com/careers",
   "config": {
    "company": "priviahealth",
    "type": "smartrecruiters"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -5492,7 +5492,7 @@
    "host": "https://jobs.kennametal.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5532,7 +5532,7 @@
    "host": "https://careers.suncommunities.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5561,7 +5561,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5574,7 +5574,7 @@
    "site_path": "ONEGas-Careers",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5598,7 +5598,7 @@
    "tenant": "itron",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5638,7 +5638,7 @@
    "tenant": "enovis",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5649,7 +5649,7 @@
    "host": "https://careers.willscot.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5662,7 +5662,7 @@
    "tenant": "greendotcorp",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5692,7 +5692,7 @@
    "host": "https://careers-radnet.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5705,7 +5705,7 @@
    "tenant": "graco",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5718,7 +5718,7 @@
    "tenant": "amcn",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5729,7 +5729,7 @@
    "host": "https://careers.edgewell.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5751,7 +5751,7 @@
    "company": "realremaxgroup",
    "type": "ashby"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -5764,7 +5764,7 @@
    "site_path": "CX_2",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5785,7 +5785,7 @@
    "ref_num": "ALIGUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5814,7 +5814,7 @@
    "tenant": "modernatx",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5827,7 +5827,7 @@
    "ref_num": "MACMUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5929,7 +5929,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5940,7 +5940,7 @@
    "host": "https://jobs.dormanproducts.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5996,7 +5996,7 @@
    "site_path": "CX_1008",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6015,7 +6015,7 @@
    "host": "https://careers-mheducation.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6044,7 +6044,7 @@
    "tenant": "lazboy",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6057,7 +6057,7 @@
    "tenant": "materion",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6083,7 +6083,7 @@
    "tenant": "evolent",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6107,7 +6107,7 @@
    "host": "https://careers-beazer.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6120,7 +6120,7 @@
    "tenant": "daveandbusters",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6211,7 +6211,7 @@
    "company": "ttec",
    "type": "smartrecruiters"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -6238,7 +6238,7 @@
    "company": "NationalVision1",
    "type": "smartrecruiters"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -6251,7 +6251,7 @@
    "tenant": "unitytech",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -6264,7 +6264,7 @@
    "tenant": "ameresco",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6283,7 +6283,7 @@
    "token": "stepstone",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -6317,7 +6317,7 @@
    "tenant": "avav",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6336,7 +6336,7 @@
    "host": "https://careers.mativ.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6365,7 +6365,7 @@
    "tenant": "hexcel",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6395,7 +6395,7 @@
    "tenant": "rlicorp",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6408,7 +6408,7 @@
    "tenant": "sarepta",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6440,7 +6440,7 @@
    "tenant": "papajohns",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -6486,7 +6486,7 @@
    "company": "covista",
    "type": "smartrecruiters"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -6499,7 +6499,7 @@
    "tenant": "wwwinc",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6521,7 +6521,7 @@
    "host": "https://careers-msasafety.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6547,7 +6547,7 @@
    "tenant": "unisys",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6558,7 +6558,7 @@
    "host": "https://careers.div.energy",
    "type": "jibe"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6569,7 +6569,7 @@
    "host": "https://jobs.kronosww.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6606,7 +6606,7 @@
    "tenant": "outfrontmedia",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6619,7 +6619,7 @@
    "tenant": "aaon",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6632,7 +6632,7 @@
    "ref_num": "DBJDBNUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6643,7 +6643,7 @@
    "host": "https://careers-marzetti.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6667,7 +6667,7 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6696,7 +6696,7 @@
    "tenant": "encore",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6709,7 +6709,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6730,7 +6730,7 @@
    "tenant": "koppers",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6751,7 +6751,7 @@
    "tenant": "pjtpartners",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6785,7 +6785,7 @@
    "ref_num": "DUTDBCUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6827,7 +6827,7 @@
    "tenant": "pitneybowes",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -6856,7 +6856,7 @@
    "ref_num": "COBAUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6869,7 +6869,7 @@
    "tenant": "integer",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6933,7 +6933,7 @@
    "token": "tripadvisor",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6954,7 +6954,7 @@
    "ref_num": "GPINUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6975,7 +6975,7 @@
    "ref_num": "IIIIIIUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7045,7 +7045,7 @@
    "tenant": "remitly",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -7074,7 +7074,7 @@
    "tenant": "rpcinc",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7095,7 +7095,7 @@
    "tenant": "elkay",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7143,7 +7143,7 @@
    "tenant": "huron",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7175,7 +7175,7 @@
    "host": "https://careers.senecafoods.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7194,7 +7194,7 @@
    "company": "elfbeauty",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -7213,7 +7213,7 @@
    "company": "PrecoatMetals",
    "type": "smartrecruiters"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7245,7 +7245,7 @@
    "tenant": "fnbcorp",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -7282,7 +7282,7 @@
    "tenant": "baldwin",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7303,7 +7303,7 @@
    "tenant": "skywardinsurance",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7322,7 +7322,7 @@
    "host": "https://careers.penguinsolutions.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7376,7 +7376,7 @@
    "token": "verisign",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -7389,7 +7389,7 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7400,7 +7400,7 @@
    "host": "https://jobs.armstrong.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7411,7 +7411,7 @@
    "token": "enova",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7484,7 +7484,7 @@
    "company": "lgihomes",
    "type": "workable"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -7497,7 +7497,7 @@
    "tenant": "coal",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7510,7 +7510,7 @@
    "tenant": "clearchanneloutdoor",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7523,7 +7523,7 @@
    "tenant": "wiley",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -7536,7 +7536,7 @@
    "tenant": "halozyme",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7549,7 +7549,7 @@
    "tenant": "firstadvantage",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -7605,7 +7605,7 @@
    "tenant": "compass",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7618,7 +7618,7 @@
    "tenant": "integralife",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -7645,7 +7645,7 @@
    "host": "https://careers.octave.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7664,7 +7664,7 @@
    "host": "https://careers-selectquoteinc.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7718,12 +7718,14 @@
  "2323|LifeStance Health Group": {
   "careers_url": "https://careers.lifestance.com/",
   "config": {
-   "company": "lifestance",
-   "type": "lever"
+   "host": "https://lifestance.wd5.myworkdayjobs.com",
+   "site": "Careers",
+   "tenant": "lifestance",
+   "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "found on careers page",
   "v": 7
  },
  "2324|Kosmos Energy": {
@@ -7742,7 +7744,7 @@
    "tenant": "ezcorp",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -7755,7 +7757,7 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7766,7 +7768,7 @@
    "host": "https://careers.gentherm.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7779,7 +7781,7 @@
    "tenant": "merit",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7824,7 +7826,7 @@
    "tenant": "scholastic",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7843,7 +7845,7 @@
    "token": "zetaglobal",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7856,7 +7858,7 @@
    "tenant": "equitylifestyleproperties",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7869,7 +7871,7 @@
    "tenant": "bristow",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7927,7 +7929,7 @@
    "tenant": "associatedbank",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -7951,14 +7953,12 @@
  "2343|Shake Shack": {
   "careers_url": "https://careers.shakeshack.com/",
   "config": {
-   "host": "https://shakeshack.wd5.myworkdayjobs.com",
-   "site": "External",
-   "tenant": "shakeshack",
-   "type": "workday"
+   "company": "shakeshack",
+   "type": "smartrecruiters"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "2344|Lucid Group": {
@@ -7991,7 +7991,7 @@
    "token": "icee",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8005,14 +8005,11 @@
   "v": 7
  },
  "2349|Trupanion": {
-  "careers_url": "https://www.trupanion.com/about/careers",
-  "config": {
-   "company": "Trupanion1",
-   "type": "smartrecruiters"
-  },
-  "date": "2026-10-28",
+  "careers_url": "",
+  "config": null,
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "no careers page reachable (https://careers.trupanion.com: ConnectionError; https://jobs.trupanion.com: ConnectionError; https://www.trupanion.com/careers: HTTPError)",
   "v": 7
  },
  "234|Vistra": {
@@ -8044,7 +8041,7 @@
    "tenant": "viavisolutions",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -8055,7 +8052,7 @@
    "host": "https://jobs.pahc.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8082,7 +8079,7 @@
    "company": "penumbrainc",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8095,7 +8092,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8162,7 +8159,7 @@
    "tenant": "sonos",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8173,7 +8170,7 @@
    "host": "https://careers.cmco.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8207,7 +8204,7 @@
    "tenant": "muellerwaterproducts",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8234,17 +8231,16 @@
   "v": 7
  },
  "2369|Guidewire Software": {
-  "careers_url": "https://www.guidewire.com/about/careers",
+  "careers_url": "",
   "config": {
-   "host": "https://wd5.myworkdaysite.com",
-   "public_base": "https://wd5.myworkdaysite.com/recruiting/guidewire/external",
-   "site": "external",
+   "host": "https://guidewire.wd5.myworkdayjobs.com",
+   "site": "External",
    "tenant": "guidewire",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found 1 click in",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "236|MGM Resorts International": {
@@ -8274,7 +8270,7 @@
    "tenant": "excelerateenergy",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8287,7 +8283,7 @@
    "tenant": "oxford",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8337,7 +8333,7 @@
    "tenant": "foxfactory",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8350,7 +8346,7 @@
    "tenant": "guardianpharmacy",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8383,7 +8379,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8412,7 +8408,7 @@
    "tenant": "interface",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8431,7 +8427,7 @@
    "host": "https://careers.globalindustrial.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8450,7 +8446,7 @@
    "host": "https://bjsrestaurants.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8463,7 +8459,7 @@
    "tenant": "tempus",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -8476,7 +8472,7 @@
    "tenant": "kei",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -8524,7 +8520,7 @@
    "site_path": "CX_2001",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8543,7 +8539,7 @@
    "host": "https://careers.wyndhamhotels.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8556,7 +8552,7 @@
    "tenant": "hagerty",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8569,7 +8565,7 @@
    "tenant": "hancockwhitney",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8583,16 +8579,11 @@
   "v": 7
  },
  "2399|Brixmor Property Group": {
-  "careers_url": "https://www.brixmor.com/careers",
-  "config": {
-   "host": "https://brixmor.wd504.myworkdayjobs.com",
-   "site": "External_Career",
-   "tenant": "brixmor",
-   "type": "workday"
-  },
-  "date": "2026-10-28",
+  "careers_url": "",
+  "config": null,
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "no careers page reachable (https://careers.brixmor.com: ConnectionError; https://jobs.brixmor.com: ConnectionError; https://www.brixmor.com/careers: HTTPError)",
   "v": 7
  },
  "239|PulteGroup": {
@@ -8627,7 +8618,7 @@
    "tenant": "lendingclub",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8640,7 +8631,7 @@
    "tenant": "kodiakgas",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8669,7 +8660,7 @@
    "tenant": "accelentertainment",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8677,10 +8668,10 @@
  "2406|Pagaya Technologies": {
   "careers_url": "https://pagaya.com/careers",
   "config": {
-   "token": "pagaya",
+   "token": "pagayais",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8709,7 +8700,7 @@
    "tenant": "axos",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -8749,7 +8740,7 @@
    "tenant": "nuskin",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -8770,20 +8761,17 @@
    "ref_num": "CONMGLOBAL",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
  "2415|WEBTOON Entertainment": {
   "careers_url": "https://careers.webtoon.com/",
-  "config": {
-   "company": "wattpad",
-   "type": "lever"
-  },
-  "date": "2026-10-28",
+  "config": null,
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found 1 click in",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2416|Rush Street Interactive": {
@@ -8792,7 +8780,7 @@
    "token": "rushstreetinteractive",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8821,7 +8809,7 @@
    "tenant": "gulfportenergy",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8861,7 +8849,7 @@
    "token": "sphereentertainment",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -8872,7 +8860,7 @@
    "host": "https://careers.dolby.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8893,7 +8881,7 @@
    "tenant": "haemonetics",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8961,7 +8949,7 @@
    "host": "https://careers.fultonbank.com",
    "type": "jibe"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8974,7 +8962,7 @@
    "tenant": "pra",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8987,7 +8975,7 @@
    "tenant": "indivior",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -9070,7 +9058,7 @@
    "tenant": "progyny",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9115,7 +9103,7 @@
    "tenant": "creditacceptance",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9128,7 +9116,7 @@
    "tenant": "planet",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -9166,7 +9154,7 @@
    "token": "quinstreet",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9203,7 +9191,7 @@
    "tenant": "strayer",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 2 click in",
   "v": 7
@@ -9237,7 +9225,7 @@
    "tenant": "extremenetworks",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9248,7 +9236,7 @@
    "company": "legendbiotech",
    "type": "smartrecruiters"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -9261,7 +9249,7 @@
    "tenant": "texascapitalbank",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9288,7 +9276,7 @@
    "token": "lendingtree",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -9317,7 +9305,7 @@
    "site_path": "crawco-jobs",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9357,7 +9345,7 @@
    "tenant": "gnw",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9370,7 +9358,7 @@
    "tenant": "hffoodsgroup",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9397,7 +9385,7 @@
    "token": "artisanpartners",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -9416,7 +9404,7 @@
    "host": "https://sales-bowlerocorp.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9437,7 +9425,7 @@
    "tenant": "taskus",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9448,7 +9436,7 @@
    "token": "mediaalpha",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9475,7 +9463,7 @@
    "host": "https://careers.metallus.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9515,7 +9503,7 @@
    "host": "https://jobs.tennantco.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9528,20 +9516,20 @@
    "tenant": "soterahealth",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
  "2484|Commvault Systems": {
-  "careers_url": "https://careers.commvault.com/",
+  "careers_url": "https://www.commvault.com/",
   "config": {
    "host": "https://commvault.wd1.myworkdayjobs.com",
    "site": "commvault",
    "tenant": "commvault",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -9554,7 +9542,7 @@
    "tenant": "biotechne",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -9575,7 +9563,7 @@
    "tenant": "waystar",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -9594,7 +9582,7 @@
    "token": "asteralabs",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9616,7 +9604,7 @@
    "host": "https://jobs.delekus.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9629,7 +9617,7 @@
    "tenant": "walkerdunlop",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9650,7 +9638,7 @@
    "tenant": "mgic",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9663,7 +9651,7 @@
    "tenant": "redrobin",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -9674,7 +9662,7 @@
    "host": "https://careers.ormat.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9780,7 +9768,7 @@
    "tenant": "semtech",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9801,7 +9789,7 @@
    "tenant": "hayward",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9814,7 +9802,7 @@
    "tenant": "sailpoint",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9828,16 +9816,16 @@
   "v": 7
  },
  "2509|Ingevity": {
-  "careers_url": "https://www.ingevity.com/careers/",
+  "careers_url": "",
   "config": {
    "host": "https://ingevity.wd1.myworkdayjobs.com",
-   "site": "Ingevity",
+   "site": "ingevity",
    "tenant": "ingevity",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "250|Consolidated Edison": {
@@ -9856,7 +9844,7 @@
    "tenant": "propetroservices",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9869,7 +9857,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9888,7 +9876,7 @@
    "host": "https://careers.kadant.com",
    "type": "jibe"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9909,7 +9897,7 @@
    "ref_num": "BLBBUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9922,7 +9910,7 @@
    "tenant": "healthcarerealty",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9935,7 +9923,7 @@
    "site_path": "Onity",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9948,7 +9936,7 @@
    "site_path": "Monro-Careers",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9961,7 +9949,7 @@
    "tenant": "gcu",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9992,7 +9980,7 @@
    "host": "https://careers.trulieve.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10003,7 +9991,7 @@
    "host": "https://careers.cubesmart.com",
    "type": "jibe"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10014,7 +10002,7 @@
    "token": "acadiapharmaceuticals",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -10027,7 +10015,7 @@
    "tenant": "adtran",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10040,7 +10028,7 @@
    "tenant": "insmed",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10059,7 +10047,7 @@
    "host": "https://careers.kodak.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10080,7 +10068,7 @@
    "tenant": "manh",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10115,7 +10103,7 @@
    "tenant": "onto",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10152,7 +10140,7 @@
    "tenant": "cccis",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10165,7 +10153,7 @@
    "tenant": "calix",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -10213,7 +10201,7 @@
    "company": "959e81c0-8e0a-48f3-8844-95b1929c91e5",
    "type": "paylocity"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10312,7 +10300,7 @@
    "tenant": "cognex",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -10422,12 +10410,12 @@
   "v": 7
  },
  "2561|Alarm.com Holdings": {
-  "careers_url": "https://alarm.com/careers",
+  "careers_url": "https://alarm.com/careers/",
   "config": {
    "token": "alarmcom",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -10438,7 +10426,7 @@
    "token": "msgentertainmentholdingsllc",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -10467,7 +10455,7 @@
    "tenant": "calwatergroup",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10520,7 +10508,7 @@
    "tenant": "methode",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10544,7 +10532,7 @@
    "tenant": "tandemdiabetes",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10584,7 +10572,7 @@
    "tenant": "novanta",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10629,7 +10617,7 @@
    "tenant": "embecta",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10666,7 +10654,7 @@
    "tenant": "ptcbio",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10685,7 +10673,7 @@
    "token": "verramobility",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10698,7 +10686,7 @@
    "tenant": "choicehotels",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10714,10 +10702,12 @@
  "2589|Smith Douglas Homes": {
   "careers_url": "https://www.smithdouglas.com/careers",
   "config": {
-   "token": "smithdouglashomes",
-   "type": "greenhouse"
+   "host": "https://geico.wd1.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "geico",
+   "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10749,7 +10739,7 @@
    "token": "clear",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10792,7 +10782,7 @@
    "company": "t1energy",
    "type": "ashby"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -10803,7 +10793,7 @@
    "host": "https://jobs.evertecinc.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10844,7 +10834,7 @@
    "host": "https://careers-innovage.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10858,7 +10848,7 @@
    "tenant": "carislifesciences",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10895,7 +10885,7 @@
    "site_path": "CX_1003",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10908,7 +10898,7 @@
    "tenant": "rayonier",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10921,7 +10911,7 @@
    "ref_num": "CABCARUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10934,7 +10924,7 @@
    "tenant": "workiva",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11016,7 +11006,7 @@
    "site_path": "CX_2005",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11029,7 +11019,7 @@
    "tenant": "allegromicro",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11048,7 +11038,7 @@
    "token": "astronicscorporation",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -11074,7 +11064,7 @@
    "tenant": "biocryst",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11144,7 +11134,7 @@
    "host": "https://andersentax.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11157,7 +11147,7 @@
    "tenant": "gogo",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11215,22 +11205,17 @@
    "tenant": "shutterstock",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
  "2634|Dine Brands Global": {
-  "careers_url": "https://www.dinebrands.com/en/careers",
-  "config": {
-   "host": "https://dinebrands.wd503.myworkdayjobs.com",
-   "site": "DineCareers",
-   "tenant": "dinebrands",
-   "type": "workday"
-  },
-  "date": "2026-10-28",
+  "careers_url": "",
+  "config": null,
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "no careers page reachable (https://careers.dinebrands.com: ConnectionError; https://jobs.dinebrands.com: ConnectionError; https://www.dinebrands.com/careers: HTTPError)",
   "v": 7
  },
  "2635|Inspire Medical Systems": {
@@ -11257,7 +11242,7 @@
    "tenant": "stoneridge",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11276,7 +11261,7 @@
    "host": "https://careers.provident.bank",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11316,14 +11301,12 @@
  "2642|Helios Technologies": {
   "careers_url": "https://www.heliostechnologies.com/careers",
   "config": {
-   "host": "https://helios.wd501.myworkdayjobs.com",
-   "site": "External",
-   "tenant": "helios",
-   "type": "workday"
+   "company": "a823f57c-b9a5-4ee3-95e0-35a6f1f00206",
+   "type": "paylocity"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "found on careers page",
   "v": 7
  },
  "2643|Iridium Communications": {
@@ -11345,7 +11328,7 @@
    "tenant": "neogen",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -11358,7 +11341,7 @@
    "tenant": "netscout",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11371,7 +11354,7 @@
    "site_path": "FHBCareers",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11437,7 +11420,7 @@
    "tenant": "applied",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -11482,7 +11465,7 @@
    "tenant": "axcelis",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11503,7 +11486,7 @@
    "tenant": "vareximaging",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11553,7 +11536,7 @@
    "tenant": "hamiltonlane",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11598,7 +11581,7 @@
    "tenant": "nutexhealth",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11611,7 +11594,7 @@
    "tenant": "q2ebanking",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11667,7 +11650,7 @@
    "tenant": "ibc",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11678,7 +11661,7 @@
    "host": "https://careers.rogerscorp.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11707,7 +11690,7 @@
    "tenant": "orthofix",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11744,7 +11727,7 @@
    "token": "corcepttherapeutics",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -11755,7 +11738,7 @@
    "company": "lindblad-expeditions",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11782,7 +11765,7 @@
    "token": "bandwidth",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11795,7 +11778,7 @@
    "tenant": "customersbank",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11808,7 +11791,7 @@
    "tenant": "irhythmtech",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11821,7 +11804,7 @@
    "tenant": "virtus",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11883,7 +11866,7 @@
    "tenant": "marcusmillichap",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11894,7 +11877,7 @@
    "token": "collegiumpharma",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11905,7 +11888,7 @@
    "token": "xometry",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11926,7 +11909,7 @@
    "site_path": "CX_2001",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11974,7 +11957,7 @@
    "token": "netskope",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -12046,7 +12029,7 @@
    "token": "appian",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -12094,7 +12077,7 @@
    "tenant": "interdigital",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12115,7 +12098,7 @@
    "tenant": "repligen",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12134,7 +12117,7 @@
    "company": "esrtreit",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12153,7 +12136,7 @@
    "host": "https://jobs.havertys.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12180,20 +12163,20 @@
    "host": "https://jobs.dfinsolutions.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
  "2721|Axsome Therapeutics": {
-  "careers_url": "https://www.axsome.com/careers/",
+  "careers_url": "https://www.axsome.com/careers",
   "config": {
    "token": "axsometherapeutics",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found 1 click in",
+  "reason": "found 2 click in",
   "v": 7
  },
  "2722|Onterris": {
@@ -12204,7 +12187,7 @@
    "tenant": "onterris",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12217,7 +12200,7 @@
    "tenant": "spscommerce",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12236,7 +12219,7 @@
    "host": "https://careers.emergentbiosolutions.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12255,7 +12238,7 @@
    "token": "rocketlab",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -12268,7 +12251,7 @@
    "tenant": "doubleverify",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12310,7 +12293,7 @@
    "token": "vitalfarms",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -12331,7 +12314,7 @@
    "tenant": "hmhw",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12418,7 +12401,7 @@
    "token": "everquote",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -12471,7 +12454,7 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12484,7 +12467,7 @@
    "tenant": "phillipsedison",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12497,7 +12480,7 @@
    "tenant": "waterbridge",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12531,7 +12514,7 @@
    "ref_num": "THYTRLUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12558,7 +12541,7 @@
    "host": "https://careers-pacira.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12595,7 +12578,7 @@
    "tenant": "plugpower",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12629,7 +12612,7 @@
    "tenant": "mechanicsbank",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12690,7 +12673,7 @@
    "tenant": "heartland",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -12738,7 +12721,7 @@
    "tenant": "blackline",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12749,7 +12732,7 @@
    "token": "nmi",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -12794,7 +12777,7 @@
    "tenant": "cars",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -12840,7 +12823,7 @@
    "host": "https://careers-arh.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12851,7 +12834,7 @@
    "token": "ultragenyxpharmaceutical",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -12864,7 +12847,7 @@
    "tenant": "flywire",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12883,7 +12866,7 @@
    "token": "bridgebio",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12918,7 +12901,7 @@
    "token": "figs15",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12945,7 +12928,7 @@
    "token": "thevitacococompany",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -12958,7 +12941,7 @@
    "tenant": "qualys",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12977,7 +12960,7 @@
    "token": "nurix",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -13012,7 +12995,7 @@
    "token": "aevexaerospace",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13036,7 +13019,7 @@
    "company": "netgear",
    "type": "ashby"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -13084,7 +13067,7 @@
    "tenant": "movadogroup",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13095,7 +13078,7 @@
    "company": "cricut",
    "type": "smartrecruiters"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -13109,17 +13092,11 @@
   "v": 7
  },
  "2804|Perella Weinberg Partners": {
-  "careers_url": "https://pwpartners.com/careers/",
-  "config": {
-   "host": "https://wd1.myworkdaysite.com",
-   "public_base": "https://wd1.myworkdaysite.com/recruiting/pwp/PWP_Experienced_Opportunities",
-   "site": "PWP_Experienced_Opportunities",
-   "tenant": "pwp",
-   "type": "workday"
-  },
-  "date": "2026-10-28",
+  "careers_url": "",
+  "config": null,
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "no careers page reachable (https://careers.pwpartners.com: ConnectionError; https://jobs.pwpartners.com: ConnectionError; https://www.pwpartners.com/careers: HTTPError)",
   "v": 7
  },
  "2805|Braemar Hotels & Resorts": {
@@ -13144,7 +13121,7 @@
    "token": "fastly",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -13165,7 +13142,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -13208,7 +13185,7 @@
    "host": "https://careers.veeco.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13227,7 +13204,7 @@
    "token": "sweetgreen",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -13238,7 +13215,7 @@
    "company": "cerebras",
    "type": "ashby"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -13257,7 +13234,7 @@
    "company": "cleanspark",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -13346,7 +13323,7 @@
    "company": "bannerbank",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -13357,7 +13334,7 @@
    "token": "arrowheadpharmacareers",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -13378,7 +13355,7 @@
    "tenant": "transmedics",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13412,7 +13389,7 @@
    "tenant": "ww",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13425,7 +13402,7 @@
    "tenant": "cree",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13479,12 +13456,12 @@
   "v": 7
  },
  "2839|Doximity": {
-  "careers_url": "",
+  "careers_url": "https://www.doximity.com/careers",
   "config": {
    "token": "doximity",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -13505,7 +13482,7 @@
    "tenant": "northwest",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13559,7 +13536,7 @@
    "host": "https://ibex.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13639,7 +13616,7 @@
    "host": "https://careers-enerpac.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13666,7 +13643,7 @@
    "host": "https://careers.lindsay.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13679,7 +13656,7 @@
    "tenant": "tanger",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13725,7 +13702,7 @@
    "token": "mirumpharmaceuticals",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -13778,7 +13755,7 @@
    "site_path": "CX_3001",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13806,13 +13783,10 @@
  },
  "2870|WisdomTree": {
   "careers_url": "",
-  "config": {
-   "company": "wisdomtree",
-   "type": "lever"
-  },
-  "date": "2026-10-28",
+  "config": null,
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "no careers page reachable (https://careers.wisdomtree.com: ConnectionError; https://jobs.wisdomtree.com: ConnectionError; https://www.wisdomtree.com/careers: HTTPError)",
   "v": 7
  },
  "2871|Park National": {
@@ -13837,7 +13811,7 @@
    "token": "tarsusrx",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13848,7 +13822,7 @@
    "company": "akabrands",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13869,7 +13843,7 @@
    "tenant": "digitalturbine",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13890,7 +13864,7 @@
    "ref_num": "EVERUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13935,7 +13909,7 @@
    "tenant": "travere",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13948,7 +13922,7 @@
    "tenant": "worldacceptance",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -14029,7 +14003,7 @@
    "token": "theoncologyinstitute",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14042,7 +14016,7 @@
    "tenant": "arlo",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14053,7 +14027,7 @@
    "token": "ethoslife",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14104,7 +14078,7 @@
    "token": "cohensteers",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -14186,7 +14160,7 @@
    "tenant": "intapp",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -14199,7 +14173,7 @@
    "tenant": "ruger",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14271,7 +14245,7 @@
    "token": "life360",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -14306,7 +14280,7 @@
    "token": "atricure",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -14344,7 +14318,7 @@
    "token": "goprojobs",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14366,7 +14340,7 @@
    "token": "gcmgrosvenor",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -14388,7 +14362,7 @@
    "host": "https://careers.ctscorp.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14399,7 +14373,7 @@
    "token": "reformation",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -14412,7 +14386,7 @@
    "tenant": "monarchcasino",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14423,7 +14397,7 @@
    "token": "veracyte",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -14455,7 +14429,7 @@
    "company": "protolabs",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -14482,7 +14456,7 @@
    "token": "intermexwiretransfer",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -14517,7 +14491,7 @@
    "host": "https://careers.stratasys.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14568,7 +14542,7 @@
    "host": "https://careers-n-able.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14579,7 +14553,7 @@
    "host": "https://careers.thebancorp.com",
    "type": "jibe"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14590,7 +14564,7 @@
    "token": "sezzle",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14609,7 +14583,7 @@
    "host": "https://careers-bowman.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14622,7 +14596,7 @@
    "tenant": "liveoakbancshares",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14643,7 +14617,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14656,7 +14630,7 @@
    "tenant": "corelab",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14727,7 +14701,7 @@
    "company": "teamshares",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14740,7 +14714,7 @@
    "tenant": "porch",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14759,7 +14733,7 @@
    "host": "https://careers.admabiologics.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14809,7 +14783,7 @@
    "tenant": "xpel",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14822,7 +14796,7 @@
    "tenant": "phreesia",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14865,7 +14839,7 @@
    "token": "skillsoft",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -14953,7 +14927,7 @@
    "company": "arbor",
    "type": "rippling"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -14964,7 +14938,7 @@
    "token": "groupon",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -15049,7 +15023,7 @@
    "tenant": "alkami",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15063,7 +15037,7 @@
    "site_path": "careers-liquidityservices",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15093,7 +15067,7 @@
    "token": "traegergrills",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -15112,7 +15086,7 @@
    "company": "pursuit",
    "type": "ashby"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -15139,7 +15113,7 @@
    "host": "https://careers.vicorpower.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15149,10 +15123,10 @@
   "config": {
    "host": "https://eese.fa.us8.oraclecloud.com",
    "site_number": "CX_1",
-   "site_path": "CX",
+   "site_path": "CentrusEnergyCareers",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15236,7 +15210,7 @@
    "token": "avepoint",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -15287,7 +15261,7 @@
    "token": "caredxinc",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15370,7 +15344,7 @@
    "token": "genedx",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -15391,7 +15365,7 @@
    "tenant": "purple",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15467,14 +15441,14 @@
   "v": 7
  },
  "3026|Brilliant Earth Group": {
-  "careers_url": "https://www.brilliantearth.com/careers/",
+  "careers_url": "",
   "config": {
    "token": "brilliantearth",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "3027|FirstSun Capital Bancorp": {
@@ -15491,7 +15465,7 @@
    "host": "https://careers-tompkinsfinancial.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15525,7 +15499,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15581,7 +15555,7 @@
    "tenant": "corescientific",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -15637,7 +15611,7 @@
    "token": "perionnetworkltd",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -15704,7 +15678,7 @@
    "token": "townsquaremedia",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -15736,7 +15710,7 @@
    "tenant": "riministreet",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15755,7 +15729,7 @@
    "host": "https://careers.certara.com",
    "type": "jibe"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15790,7 +15764,7 @@
    "host": "https://careers.burfordcapital.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15820,7 +15794,7 @@
    "token": "chargepoint",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -15841,7 +15815,7 @@
    "ref_num": "IMAIMAUS",
    "type": "phenom"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15860,7 +15834,7 @@
    "company": "hasi",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15897,7 +15871,7 @@
    "tenant": "blackriflecoffee",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15932,7 +15906,7 @@
    "token": "bark",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15977,7 +15951,7 @@
    "tenant": "ambarella",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15988,7 +15962,7 @@
    "token": "tucows",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -16017,7 +15991,7 @@
    "tenant": "medifastinc",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -16081,7 +16055,7 @@
    "token": "opploans",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -16092,7 +16066,7 @@
    "token": "twistbioscience",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -16143,7 +16117,7 @@
    "token": "phxpreview",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -16162,7 +16136,7 @@
    "company": "uei",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -16175,7 +16149,7 @@
    "tenant": "goosehead",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -16194,7 +16168,7 @@
    "token": "impinjexternal",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -16242,7 +16216,7 @@
    "tenant": "comscore",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -16261,7 +16235,7 @@
    "token": "consensuscloudservices",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -16317,7 +16291,7 @@
    "token": "riskified",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -16355,7 +16329,7 @@
    "token": "vianttechnology",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -16366,7 +16340,7 @@
    "company": "ibotta",
    "type": "ashby"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -16379,7 +16353,7 @@
    "tenant": "bigcommerce",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -16521,7 +16495,7 @@
    "token": "tactilemedical",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -16540,7 +16514,7 @@
    "host": "https://careers.univest.net",
    "type": "jibe"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -16580,7 +16554,7 @@
    "tenant": "docgo",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -16601,7 +16575,7 @@
    "tenant": "target",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -16612,7 +16586,7 @@
    "company": "angiodynamics",
    "type": "smartrecruiters"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -16639,7 +16613,7 @@
    "token": "agilysys",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -16652,7 +16626,7 @@
    "tenant": "domo",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -16702,7 +16676,7 @@
    "tenant": "healthcatalyst",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -16734,7 +16708,7 @@
    "tenant": "proceptbiorobotics",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -16742,14 +16716,12 @@
  "3178|Planet Labs PBC": {
   "careers_url": "https://www.planet.com/company/careers/",
   "config": {
-   "host": "https://planet.wd3.myworkdayjobs.com",
-   "site": "planet",
-   "tenant": "planet",
-   "type": "workday"
+   "token": "planetlabs",
+   "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "found on careers page",
   "v": 7
  },
  "317|Las Vegas Sands": {
@@ -16789,7 +16761,7 @@
    "site_path": "CX_6",
    "type": "oracle"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -16800,7 +16772,7 @@
    "token": "billiontoone",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -16931,7 +16903,7 @@
    "tenant": "northeastern",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -17019,7 +16991,7 @@
    "token": "mntn",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17086,12 +17058,12 @@
   "v": 7
  },
  "3212|Pubmatic": {
-  "careers_url": "",
+  "careers_url": "https://pubmatic.com/careers/home/",
   "config": {
    "token": "pubmatic",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -17142,7 +17114,7 @@
    "company": "quantum",
    "type": "ashby"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -17184,7 +17156,7 @@
    "tenant": "nacoal",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17203,7 +17175,7 @@
    "token": "adaptivebiotechnologies",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17261,7 +17233,7 @@
    "tenant": "beyondmeat",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17296,7 +17268,7 @@
    "token": "ooma",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17378,7 +17350,7 @@
    "tenant": "verabradley",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17408,7 +17380,7 @@
    "company": "system1",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -17438,7 +17410,7 @@
    "token": "iovancebiotherapeutics",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17465,7 +17437,7 @@
    "token": "arvinas",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -17542,7 +17514,7 @@
    "tenant": "cerence",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17561,7 +17533,7 @@
    "company": "innodata",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -17596,7 +17568,7 @@
    "token": "c3ascend",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17639,7 +17611,7 @@
    "token": "amwell",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -17698,7 +17670,7 @@
    "token": "tss",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -17746,7 +17718,7 @@
    "token": "keros",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -17765,7 +17737,7 @@
    "token": "onespan",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -17792,7 +17764,7 @@
    "token": "definitivehc",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -17819,7 +17791,7 @@
    "token": "vtex",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17846,7 +17818,7 @@
    "company": "weave",
    "type": "ashby"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17876,7 +17848,7 @@
    "token": "akebiatherapeutics",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17895,7 +17867,7 @@
    "token": "hut8",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -17933,7 +17905,7 @@
    "token": "cerus",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17946,7 +17918,7 @@
    "tenant": "cardlytics",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17973,7 +17945,7 @@
    "token": "keelinfrastructure",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18032,7 +18004,7 @@
    "tenant": "seacor",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -18051,7 +18023,7 @@
    "token": "axogen",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18070,7 +18042,7 @@
    "token": "cipherminingtechnologiesinc",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18089,7 +18061,7 @@
    "host": "https://careers-pdf.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18102,7 +18074,7 @@
    "tenant": "ideayabio",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18313,7 +18285,7 @@
    "company": "EnergyVault",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18409,7 +18381,7 @@
    "token": "stratacritical_logistics",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18625,7 +18597,7 @@
    "token": "maravailifesciences",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -18652,7 +18624,7 @@
    "token": "stoketherapeutics",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -18690,7 +18662,7 @@
    "company": "miteksystems-2",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18758,16 +18730,16 @@
   "v": 7
  },
  "3386|Cryoport": {
-  "careers_url": "https://cryoportinc.com/contact-us/careers/",
+  "careers_url": "https://careers.cryoportinc.com/",
   "config": {
    "host": "https://cryoport.wd12.myworkdayjobs.com",
-   "site": "external",
+   "site": "External",
    "tenant": "cryoport",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "3387|Heartflow": {
@@ -18776,7 +18748,7 @@
    "token": "heartflowinc",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18787,7 +18759,7 @@
    "company": "reservoir",
    "type": "ashby"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18822,7 +18794,7 @@
    "token": "grovecollaborative",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18833,7 +18805,7 @@
    "token": "syndaxpharmaceuticals",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -18846,7 +18818,7 @@
    "tenant": "ngsgi",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -18876,7 +18848,7 @@
    "company": "Altisource",
    "type": "smartrecruiters"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -18887,7 +18859,7 @@
    "company": "regenxbio",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -18898,7 +18870,7 @@
    "token": "ginkgobioworks",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18952,7 +18924,7 @@
    "token": "mazetherapeutics",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -18963,7 +18935,7 @@
    "token": "voyagertechnologiesinc",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19001,7 +18973,7 @@
    "company": "better-mortgage",
    "type": "ashby"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19082,7 +19054,7 @@
    "token": "zevia",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19106,7 +19078,7 @@
    "tenant": "pacbio",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19186,7 +19158,7 @@
    "host": "https://careers.fuelcellenergy.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19205,7 +19177,7 @@
    "token": "disco",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19256,7 +19228,7 @@
    "token": "herontherapeutics",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19283,7 +19255,7 @@
    "token": "smartrent",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -19294,7 +19266,7 @@
    "token": "airsculpt",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19313,7 +19285,7 @@
    "token": "clearfield",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -19377,7 +19349,7 @@
    "company": "grailbio",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19407,7 +19379,7 @@
    "token": "backblaze",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19466,7 +19438,7 @@
    "token": "beamtherapeutics",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -19547,7 +19519,7 @@
    "company": "energyrecovery",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19558,7 +19530,7 @@
    "company": "634ab17e-1c9d-48b2-8b56-3d0ae616dd5f",
    "type": "paylocity"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19603,7 +19575,7 @@
    "tenant": "seaportdevelopmentholdings",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19614,7 +19586,7 @@
    "token": "ionq",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -19641,7 +19613,7 @@
    "company": "niagenbioscience",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19660,7 +19632,7 @@
    "token": "dhigroupinc",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -19671,7 +19643,7 @@
    "host": "https://careers-bigbearai.icims.com",
    "type": "icims"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19742,7 +19714,7 @@
    "token": "blend",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found 2 click in",
   "v": 7
@@ -19855,7 +19827,7 @@
    "token": "outsetmedical",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19906,7 +19878,7 @@
    "company": "dnagenotek",
    "type": "lever"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19953,7 +19925,7 @@
    "tenant": "eosenergystorage",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19990,7 +19962,7 @@
    "tenant": "nant",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -20153,7 +20125,7 @@
    "token": "blacksky",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -20231,7 +20203,7 @@
    "tenant": "blinkcharging",
    "type": "workday"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -20293,7 +20265,7 @@
    "token": "rumble",
    "type": "greenhouse"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -21633,7 +21605,7 @@
    "host": "https://jobs.cmc.com",
    "type": "rmk"
   },
-  "date": "2026-10-28",
+  "date": "2026-11-11",
   "failed": false,
   "reason": "found on careers page",
   "v": 7

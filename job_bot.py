@@ -59,6 +59,9 @@ SEARCH_TERMS = [
     "marketing manager",
     "marketing operations",
     "marketing analyst",
+    "marketing director",
+    "marketing automation",
+    "marketing programs",
 ]
 
 # A job title must match one of these to be kept.
@@ -68,10 +71,18 @@ ROLE_PATTERNS = {
     "Email": r"e-?mail|sms|messaging|marketing automation",
     "Field": r"field\b.*marketing|regional marketing|event marketing|experiential marketing|channel marketing|partner marketing",
     "Demand Gen": r"demand gen|demand generation|lead gen|pipeline market|\babm\b|account[- ]based",
-    "Marketing Ops": r"marketing op|marketing automation|marketing technolog|\bmartech\b|\bmops\b",
-    "Marketing Analyst": r"marketing (?:data |performance |insights? )?analy",
-    "Marketing Director": r"(?:director|head|vp|vice president),? (?:of |for )?(?:\w+ )?marketing|marketing director",
-    "Marketing Manager": r"marketing manager|manager,? (?:\w+ )?marketing\b",
+    "Marketing Ops": (r"marketing op|mktg op|marketing automation|marketing technolog|marketing tech\b|\bmartech\b|\bmops\b|"
+                      r"marketing systems|marketing platform|campaign op|marketing program|marketing campaign|"
+                      r"campaign manager|integrated marketing|marketing project|marketing enablement|marketing strateg"),
+    "Marketing Analyst": (r"marketing (?:data |performance |insights? |science |measurement |mix )?analy|"
+                          r"marketing insights|marketing science|marketing measurement|marketing data|"
+                          r"marketing intelligence|marketing effectiveness|\bmmm\b"),
+    "Marketing Director": (r"(?:director|head|vp|svp|avp|vice president|chief|officer)\b,?\s*(?:-\s*)?(?:of |for )?(?:[\w&/-]+ ){0,3}marketing|"
+                           r"marketing (?:director|leader|lead\b|head|executive|vp|vice president)|\bcmo\b|"
+                           r"(?:sr\.?|senior|associate|group|global|regional) director.*market"),
+    "Marketing Manager": (r"(?:marketing|mktg)\b.{0,25}\b(?:manager|mgr)\b|\b(?:manager|mgr)\b,?\s*(?:-\s*)?(?:of |for )?(?:[\w&/-]+ ){0,3}marketing|"
+                          r"marketing (?:&|and) communications|marcom|marketing specialist|marketing strategist|"
+                          r"marketing generalist|marketing partner\b|marketing consultant"),
 }
 
 # Titles containing any of these are dropped even if they match above.
@@ -79,7 +90,7 @@ EXCLUDE_TITLES = (
     r"intern\b|internship|co-op|engineer|developer|data scien|scientist|sales rep|"
     r"recruit|sourcing|trade lifecycle|payment lifecycle|product lifecycle|product manager(?!.*market)|"
     r"technical market|medical|clinical|pharmac|nurse|counsel|attorney|legal|paralegal|"
-    r"leadless|cardiac|rhythm|market insight|administrator|architect|"
+    r"leadless|cardiac|rhythm|market insight|administrator|(?<!automation )architect|"
     r"visual merchandis|experiential design|accountant|auditor|journeyman|crm sales|district service|service manager|clincial|"
     r"\bsales (?:director|executive|manager|rep)|account executive"
 )

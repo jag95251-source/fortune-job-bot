@@ -56,6 +56,9 @@ SEARCH_TERMS = [
     "demand generation",
     "CRM marketing",
     "marketing",
+    "marketing manager",
+    "marketing operations",
+    "marketing analyst",
 ]
 
 # A job title must match one of these to be kept.
@@ -65,6 +68,10 @@ ROLE_PATTERNS = {
     "Email": r"e-?mail|sms|messaging|marketing automation",
     "Field": r"field\b.*marketing|regional marketing|event marketing|experiential marketing|channel marketing|partner marketing",
     "Demand Gen": r"demand gen|demand generation|lead gen|pipeline market|\babm\b|account[- ]based",
+    "Marketing Ops": r"marketing op|marketing automation|marketing technolog|\bmartech\b|\bmops\b",
+    "Marketing Analyst": r"marketing (?:data |performance |insights? )?analy",
+    "Marketing Director": r"(?:director|head|vp|vice president),? (?:of |for )?(?:\w+ )?marketing|marketing director",
+    "Marketing Manager": r"marketing manager|manager,? (?:\w+ )?marketing\b",
 }
 
 # Titles containing any of these are dropped even if they match above.
@@ -129,6 +136,7 @@ LEVEL_POINTS = [
     ("Consultant", r"\bconsultant\b", 0.0),
 ]
 JUNIOR_TITLES = r"\b(?:intern|coordinator|assistant|apprentice|trainee|representative)\b"   # ranked lower
+MIN_PAY_TO_KEEP = 100000  # drop jobs whose posted pay tops out below this (jobs with no pay listed are kept)
 MIN_SALARY = 120000       # postings whose pay tops out below this rank lower; 0 = ignore pay
 FAVORITE_ROLE_TYPES = []  # e.g. ["Lifecycle", "Demand Gen"] to rank those higher. Empty = all equal.
 BONUS_KEYWORDS = ["b2b", "saas", "hubspot", "marketo", "salesforce", "braze", "iterable", "customer.io",
@@ -1680,6 +1688,12 @@ def run(companies=None, send=True):
             unique.pop(u)
         else:
             same[k] = u
+    for u, j in list(unique.items()):   # pay floor: drop postings whose range tops out under MIN_PAY_TO_KEEP
+        nums = [_money(x) for x in re.findall(r"\$\s?[\d,.]+\s?k?", j.get("pay", ""), re.I)]
+        nums = [n for n in nums if n >= 1000]
+        hourly = re.search(r"/\s*h(?:ou)?r|per hour|hourly", j.get("pay", ""), re.I)
+        if MIN_PAY_TO_KEEP and nums and not hourly and max(nums) < MIN_PAY_TO_KEEP:
+            unique.pop(u)
     for j in unique.values():
         j["fit"], j["fit_why"] = fit_score(j)
     kept = sorted(unique.values(), key=lambda j: (-j["fit"], j["rank"], j["title"]))

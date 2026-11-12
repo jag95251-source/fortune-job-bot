@@ -59,6 +59,10 @@ SEARCH_TERMS = [
     "marketing manager",
     "marketing operations",
     "marketing analyst",
+    "event marketing",
+    "regional marketing",
+    "partner marketing",
+    "events",
     "marketing director",
     "marketing automation",
     "marketing programs",
@@ -66,10 +70,15 @@ SEARCH_TERMS = [
 
 # A job title must match one of these to be kept.
 ROLE_PATTERNS = {
+    "Field": (r"field\b.{0,30}market|market\w*.{0,20}\bfield\b|regional marketing|regional market\w* manager|territory marketing|"
+              r"local marketing|area marketing|district marketing|event marketing|events marketing|marketing events?\b|"
+              r"field events?|event(?:s)? (?:manager|lead|director|strategist|program)|experiential|trade ?show|"
+              r"conference marketing|community marketing|channel marketing|partner marketing|alliance marketing|"
+              r"ecosystem marketing|reseller marketing|sales marketing|go-to-market (?:manager|lead)|\bgtm (?:manager|lead|marketing)|"
+              r"public sector marketing|federal marketing|segment marketing|vertical marketing|industry marketing|account marketing"),
     "Lifecycle": r"lifecycle|life cycle|retention|loyalty|journey|early life|onboarding market|engagement market|customer market|\bcrm\b",
-    "Growth": r"growth market|growth manager|acquisition market|performance market|user acquisition|digital market",
+    "Growth": r"growth market|growth manager|acquisition market|user acquisition|digital market",
     "Email": r"e-?mail|sms|messaging|marketing automation",
-    "Field": r"field\b.*marketing|regional marketing|event marketing|experiential marketing|channel marketing|partner marketing",
     "Demand Gen": r"demand gen|demand generation|lead gen|pipeline market|\babm\b|account[- ]based",
     "Marketing Ops": (r"marketing op|mktg op|marketing automation|marketing technolog|marketing tech\b|\bmartech\b|\bmops\b|"
                       r"marketing systems|marketing platform|campaign op|marketing program|marketing campaign|"
@@ -87,6 +96,7 @@ ROLE_PATTERNS = {
 
 # Titles containing any of these are dropped even if they match above.
 EXCLUDE_TITLES = (
+    r"product marketing|\bpmm\b|performance marketing|performance market|paid media|paid search|paid social|"
     r"intern\b|internship|co-op|engineer|developer|data scien|scientist|sales rep|"
     r"recruit|sourcing|trade lifecycle|payment lifecycle|product lifecycle|product manager(?!.*market)|"
     r"technical market|medical|clinical|pharmac|nurse|counsel|attorney|legal|paralegal|"
@@ -149,7 +159,7 @@ LEVEL_POINTS = [
 JUNIOR_TITLES = r"\b(?:intern|coordinator|assistant|apprentice|trainee|representative)\b"   # ranked lower
 MIN_PAY_TO_KEEP = 100000  # drop jobs whose posted pay tops out below this (jobs with no pay listed are kept)
 MIN_SALARY = 120000       # postings whose pay tops out below this rank lower; 0 = ignore pay
-FAVORITE_ROLE_TYPES = []  # e.g. ["Lifecycle", "Demand Gen"] to rank those higher. Empty = all equal.
+FAVORITE_ROLE_TYPES = ["Field"]  # e.g. ["Lifecycle", "Demand Gen"] to rank those higher. Empty = all equal.
 BONUS_KEYWORDS = ["b2b", "saas", "hubspot", "marketo", "salesforce", "braze", "iterable", "customer.io",
                   "klaviyo", "abm", "pipeline", "marketing automation", "segmentation", "a/b test",
                   "retention", "nurture", "attribution"]
@@ -1717,6 +1727,7 @@ def run(companies=None, send=True):
     err_file = HERE / "last_error.txt"
     try:
         path = build_excel(new_jobs, kept, log, seen, today)
+        save_seen(seen)   # saved even if the email fails, so tomorrow's "New today" sheet only has jobs not seen before
         print(f"Saved {path} | companies searched OK: {ok}/{len(companies)} | new: {len(new_jobs)} | "
               f"all kept: {len(kept)} | took {minutes:.1f} min")
         send_if_nothing = os.environ.get("SEND_IF_NOTHING_NEW", "true").lower() == "true"
@@ -1724,11 +1735,10 @@ def run(companies=None, send=True):
             if send_email(path, new_jobs, kept, failed, today, ok, len(companies)) is False:
                 raise RuntimeError("email settings missing")
     except Exception:
-        # don't mark today's jobs as sent, so the next run emails them; keep the error where it can be read
+        # keep the error where it can be read
         err_file.write_text(f"{today}\n{traceback.format_exc()}")
         print(traceback.format_exc(), flush=True)
         sys.exit(1)
-    save_seen(seen)   # only after the email went out
     if err_file.exists():
         err_file.unlink()
     if ok == 0:

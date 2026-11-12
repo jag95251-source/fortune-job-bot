@@ -707,6 +707,12 @@
   "rank": 11562,
   "why": "Recruiter or job site: 3 of 3 matching jobs are posted for clients"
  },
+ "ashby:cleric": {
+  "date": "2026-11-12",
+  "name": "Cleric",
+  "rank": 20861,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cleric?includeCompensation=true"
+ },
  "ashby:cybret": {
   "date": "2026-10-23",
   "name": "Cybret",
@@ -742,6 +748,12 @@
   "name": "Legend Xyz",
   "rank": 19161,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/legend-xyz?includeCompensation=true"
+ },
+ "ashby:maple": {
+  "date": "2026-11-12",
+  "name": "Maple",
+  "rank": 10615,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/maple?includeCompensation=true"
  },
  "ashby:mintmcp": {
   "date": "2026-10-28",
@@ -784,6 +796,12 @@
   "name": "Servedwithhonor",
   "rank": 14512,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/servedwithhonor?includeCompensation=true"
+ },
+ "ashby:shuttlelabs": {
+  "date": "2026-11-12",
+  "name": "Shuttlelabs",
+  "rank": 17758,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/shuttlelabs?includeCompensation=true"
  },
  "ashby:stargate-foundation": {
   "date": "2026-10-23",
@@ -1114,6 +1132,12 @@
   "name": "Robertsoncontractors",
   "rank": 16039,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://robertsoncontractors.bamboohr.com/login.php"
+ },
+ "bamboohr:sasso": {
+  "date": "2026-11-12",
+  "name": "Sasso",
+  "rank": 12364,
+  "why": "Recruiter or job site: 2 of 2 matching jobs are posted for clients"
  },
  "bamboohr:somamedicalcenter": {
   "date": "2026-10-28",
@@ -3971,6 +3995,12 @@
   "rank": 3448,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://hourloop.com/"
  },
+ "howardhughes.com": {
+  "date": "2026-11-12",
+  "name": "Howard Hughes Holdings",
+  "rank": 2127,
+  "why": "Couldn't read: TypeError: sequence item 0: expected str instance, dict found"
+ },
  "hubspot.com": {
   "date": "2026-10-23",
   "name": "HubSpot",
@@ -4600,6 +4630,12 @@
   "name": "L3Harris Technologies",
   "rank": 199,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.l3harris.com/en"
+ },
+ "labcorp.com": {
+  "date": "2026-11-12",
+  "name": "Labcorp",
+  "rank": 304,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://careers.labcorp.com/widgets"
  },
  "lakeland.com": {
   "date": "2026-10-23",
@@ -6232,6 +6268,12 @@
   "name": "Progressive",
   "rank": 50,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.progressive.com/"
+ },
+ "proofpoint.com": {
+  "date": "2026-11-12",
+  "name": "Proofpoint",
+  "rank": 1144,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "prospectstreet.com": {
   "date": "2026-10-23",
@@ -8039,6 +8081,12 @@
   "rank": 8931,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "workday:chas": {
+  "date": "2026-11-12",
+  "name": "Desert Sage Health Centers",
+  "rank": 10120,
+  "why": "Couldn't read: HTTPError: 520 Server Error: <none> for url: https://chas.wd1.myworkdayjobs.com/wday/cxs/chas/desertsage/jobs"
+ },
  "workday:claytonhomes": {
   "date": "2026-11-12",
   "name": "CMH Manufacturing",
@@ -8049,6 +8097,12 @@
   "date": "2026-11-02",
   "name": "Government Commercial Agency",
   "rank": 19169,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:energynorthwest": {
+  "date": "2026-11-12",
+  "name": "Internal Service Fund",
+  "rank": 10627,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:eriks": {
@@ -8147,6 +8201,12 @@
   "rank": 8548,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "workday:nshe": {
+  "date": "2026-11-12",
+  "name": "Western Nevada College",
+  "rank": 8731,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:nxp": {
   "date": "2026-11-08",
   "name": "AT61 NXP Semiconductors Austria GmbH & Co KG",
@@ -8182,6 +8242,18 @@
   "name": "Revature",
   "rank": 13497,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://revature.wd1.myworkdayjobs.com/wday/cxs/revature/revaturecareers/jobs"
+ },
+ "workday:simons": {
+  "date": "2026-11-12",
+  "name": "La Maison Simons",
+  "rank": 6602,
+  "why": "Couldn't read: HTTPError: 409 Client Error: Conflict for url: https://simons.wd10.myworkdayjobs.com/wday/cxs/simons/simons_site/jobs"
+ },
+ "workday:situsamc": {
+  "date": "2026-11-12",
+  "name": "SPLT SitusAMC Platforms",
+  "rank": 6938,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:slcgov": {
   "date": "2026-11-01",

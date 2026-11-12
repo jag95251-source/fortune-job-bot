@@ -73,7 +73,7 @@ EXCLUDE_TITLES = (
     r"recruit|sourcing|trade lifecycle|payment lifecycle|product lifecycle|product manager(?!.*market)|"
     r"technical market|medical|clinical|pharmac|nurse|counsel|attorney|legal|paralegal|"
     r"leadless|cardiac|rhythm|market insight|administrator|architect|"
-    r"visual merchandis|experiential design|accountant|auditor|journeyman|crm sales|"
+    r"visual merchandis|experiential design|accountant|auditor|journeyman|crm sales|district service|service manager|clin?ic?ial|"
     r"\bsales (?:director|executive|manager|rep)|account executive"
 )
 

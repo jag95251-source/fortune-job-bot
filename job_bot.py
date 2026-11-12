@@ -79,7 +79,7 @@ ROLE_PATTERNS = {
                           r"marketing intelligence|marketing effectiveness|\bmmm\b"),
     "Marketing Director": (r"(?:director|head|vp|svp|avp|vice president|chief|officer)\b,?\s*(?:-\s*)?(?:of |for )?(?:[\w&/-]+ ){0,3}marketing|"
                            r"marketing (?:director|leader|lead\b|head|executive|vp|vice president)|\bcmo\b|"
-                           r"(?:sr\.?|senior|associate|group|global|regional) director.*market"),
+                           r"(?:sr\.?|senior|associate|group|global|regional) director.*marketing"),
     "Marketing Manager": (r"(?:marketing|mktg)\b.{0,25}\b(?:manager|mgr)\b|\b(?:manager|mgr)\b,?\s*(?:-\s*)?(?:of |for )?(?:[\w&/-]+ ){0,3}marketing|"
                           r"marketing (?:&|and) communications|marcom|marketing specialist|marketing strategist|"
                           r"marketing generalist|marketing partner\b|marketing consultant"),

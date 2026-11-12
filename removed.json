@@ -8057,6 +8057,12 @@
   "rank": 14497,
   "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://eriks.wd3.myworkdayjobs.com/wday/cxs/eriks/careers/jobs"
  },
+ "workday:finning": {
+  "date": "2026-11-12",
+  "name": "Finning",
+  "rank": 6150,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:frenckengroup": {
   "date": "2026-11-07",
   "name": "Juken Uniproducts Limited",
@@ -8079,6 +8085,12 @@
   "date": "2026-11-09",
   "name": "HNTB",
   "rank": 5236,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:hytt": {
+  "date": "2026-11-12",
+  "name": "Highway Transport Logistics",
+  "rank": 9230,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:ielfreight": {

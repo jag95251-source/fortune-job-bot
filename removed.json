@@ -1037,6 +1037,12 @@
   "rank": 11026,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://atlasgroupcos.bamboohr.com/settings/account/suspended"
  },
+ "bamboohr:charadance": {
+  "date": "2026-11-12",
+  "name": "Charadance",
+  "rank": 14762,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://charadance.bamboohr.com/login.php"
+ },
  "bamboohr:covu": {
   "date": "2026-10-24",
   "name": "Covu",
@@ -3437,6 +3443,12 @@
   "rank": 8625,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/doctolib/jobs"
  },
+ "greenhouse:element451jobs": {
+  "date": "2026-11-12",
+  "name": "Element451",
+  "rank": 17745,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/element451jobs/jobs"
+ },
  "greenhouse:everstreamanalytics": {
   "date": "2026-11-01",
   "name": "Everstream Analytics",
@@ -3454,6 +3466,12 @@
   "name": "Focus Partners Wealth",
   "rank": 17794,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/focuspartnerswealth/jobs"
+ },
+ "greenhouse:forumone": {
+  "date": "2026-11-12",
+  "name": "Forum One",
+  "rank": 21243,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/forumone/jobs"
  },
  "greenhouse:fundraiseup": {
   "date": "2026-10-23",
@@ -4714,6 +4732,12 @@
   "name": "Technexus",
   "rank": 20557,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/technexus?mode=json"
+ },
+ "lever:trio": {
+  "date": "2026-11-12",
+  "name": "Trio",
+  "rank": 21351,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/trio?mode=json"
  },
  "lever:tryriot": {
   "date": "2026-11-11",
@@ -8015,6 +8039,12 @@
   "rank": 8931,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "workday:claytonhomes": {
+  "date": "2026-11-12",
+  "name": "CMH Manufacturing",
+  "rank": 5319,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:crowncommercialservice": {
   "date": "2026-11-02",
   "name": "Government Commercial Agency",
@@ -8075,11 +8105,23 @@
   "rank": 12843,
   "why": "Couldn't read: HTTPError: 504 Server Error: Gateway Timeout for url: https://johngore.wd1.myworkdayjobs.com/wday/cxs/johngore/careers/jobs"
  },
+ "workday:lbg": {
+  "date": "2026-11-12",
+  "name": "LLOYDS BANK",
+  "rank": 6527,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:loganhealth": {
   "date": "2026-11-10",
   "name": "Logan Health Medical Center",
   "rank": 5314,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://loganhealth.wd1.myworkdayjobs.com/wday/cxs/loganhealth/logan_careers/jobs"
+ },
+ "workday:manulife": {
+  "date": "2026-11-12",
+  "name": "Company 42 - PT Asuransi Jiwa Manulife Indonesia",
+  "rank": 5218,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:mercy": {
   "date": "2026-11-05",
@@ -8109,6 +8151,12 @@
   "date": "2026-11-07",
   "name": "RAND The RAND",
   "rank": 9244,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:rb": {
+  "date": "2026-11-12",
+  "name": "06F Federal Reserve Bank of Atlanta",
+  "rank": 5828,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:reddyice": {
@@ -8158,6 +8206,12 @@
   "name": "Virtua Medical Group, PA",
   "rank": 5193,
   "why": "Couldn't read: HTTPError: 502 Server Error: Bad Gateway for url: https://virtua.wd1.myworkdayjobs.com/wday/cxs/virtua/virtua_health_external_career_site/jobs"
+ },
+ "workday:worldmarket": {
+  "date": "2026-11-12",
+  "name": "World Market",
+  "rank": 5232,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "wpcarey.com": {
   "date": "2026-10-23",

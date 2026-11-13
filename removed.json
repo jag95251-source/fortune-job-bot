@@ -3437,6 +3437,12 @@
   "rank": 12731,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/carbonrobotics/jobs"
  },
+ "greenhouse:classpass": {
+  "date": "2026-11-13",
+  "name": "ClassPass",
+  "rank": 12033,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/classpass/jobs"
+ },
  "greenhouse:coverahealth": {
   "date": "2026-11-02",
   "name": "Covera Health",
@@ -3556,6 +3562,12 @@
   "name": "Kuros Biosciences",
   "rank": 17311,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/kurosbiosciencesinc/jobs"
+ },
+ "greenhouse:mindbody": {
+  "date": "2026-11-13",
+  "name": "Mindbody",
+  "rank": 10685,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/mindbody/jobs"
  },
  "greenhouse:nansen": {
   "date": "2026-11-03",
@@ -8135,6 +8147,12 @@
   "rank": 6689,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "workday:hendricks": {
+  "date": "2026-11-13",
+  "name": "Hendricks Regional Health",
+  "rank": 6154,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:hntb": {
   "date": "2026-11-09",
   "name": "HNTB",
@@ -8219,6 +8237,12 @@
   "rank": 10691,
   "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://ppdigital.wd103.myworkdayjobs.com/wday/cxs/ppdigital/isiexternal/jobs"
  },
+ "workday:quantiphi": {
+  "date": "2026-11-13",
+  "name": "Quantiphi",
+  "rank": 6492,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:rand": {
   "date": "2026-11-07",
   "name": "RAND The RAND",
@@ -8261,6 +8285,12 @@
   "rank": 7079,
   "why": "Couldn't read: HTTPError: 422 Client Error: Unprocessable Entity for url: https://slcgov.wd1.myworkdayjobs.com/wday/cxs/slcgov/slc/jobs"
  },
+ "workday:sralab": {
+  "date": "2026-11-13",
+  "name": "Shirley Ryan AbilityLab",
+  "rank": 5908,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:theirc": {
   "date": "2026-11-03",
   "name": "International Rescue Committee",
@@ -8290,6 +8320,12 @@
   "name": "Virtua Medical Group, PA",
   "rank": 5193,
   "why": "Couldn't read: HTTPError: 502 Server Error: Bad Gateway for url: https://virtua.wd1.myworkdayjobs.com/wday/cxs/virtua/virtua_health_external_career_site/jobs"
+ },
+ "workday:web": {
+  "date": "2026-11-13",
+  "name": "Hostgator Brasil Ltda.",
+  "rank": 15682,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:worldmarket": {
   "date": "2026-11-12",

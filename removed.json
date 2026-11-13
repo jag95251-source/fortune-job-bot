@@ -767,6 +767,12 @@
   "rank": 15917,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/nava-benefits?includeCompensation=true"
  },
+ "ashby:offstream": {
+  "date": "2026-11-13",
+  "name": "Offstream",
+  "rank": 21090,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/offstream?includeCompensation=true"
+ },
  "ashby:payabli": {
   "date": "2026-11-09",
   "name": "Payabli",
@@ -814,6 +820,12 @@
   "name": "Tailwind",
   "rank": 15002,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/tailwind?includeCompensation=true"
+ },
+ "ashby:tavily": {
+  "date": "2026-11-13",
+  "name": "Tavily",
+  "rank": 10942,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/tavily?includeCompensation=true"
  },
  "ashby:tilderesearch": {
   "date": "2026-11-01",
@@ -1055,6 +1067,12 @@
   "rank": 11026,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://atlasgroupcos.bamboohr.com/settings/account/suspended"
  },
+ "bamboohr:austinbenefits": {
+  "date": "2026-11-13",
+  "name": "Austinbenefits",
+  "rank": 16776,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://austinbenefits.bamboohr.com/login.php"
+ },
  "bamboohr:charadance": {
   "date": "2026-11-12",
   "name": "Charadance",
@@ -1102,6 +1120,12 @@
   "name": "Hixardt",
   "rank": 21285,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://hixardt.bamboohr.com/settings/account/suspended"
+ },
+ "bamboohr:hopefarm": {
+  "date": "2026-11-13",
+  "name": "Hopefarm",
+  "rank": 15833,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://hopefarm.bamboohr.com/login.php"
  },
  "bamboohr:mboone": {
   "date": "2026-11-10",
@@ -4763,6 +4787,12 @@
   "rank": 15076,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/infstones?mode=json"
  },
+ "lever:lexeotx": {
+  "date": "2026-11-13",
+  "name": "Lexeotx",
+  "rank": 17724,
+  "why": "Couldn't read: HTTPError: 502 Server Error: Bad Gateway for url: https://api.lever.co/v0/postings/lexeotx?mode=json"
+ },
  "lever:matrixpartners": {
   "date": "2026-11-09",
   "name": "Matrixpartners",
@@ -5992,6 +6022,12 @@
   "name": "Paylocity",
   "rank": 1087,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.paylocity.com/careers/"
+ },
+ "paylocity:04267ba2-be1e-4bf7-9635-8cd7c0ed9c37": {
+  "date": "2026-11-13",
+  "name": "Health Care Alliance NA",
+  "rank": 10554,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
  "paylocity:5684005f-2da0-483d-9ead-7e753fe763ff": {
   "date": "2026-11-03",
@@ -8069,6 +8105,12 @@
   "rank": 15238,
   "why": "Couldn't read: HTTPError: 422 Client Error: Unprocessable Entity for url: https://aer.wd3.myworkdayjobs.com/wday/cxs/aer/aer/jobs"
  },
+ "workday:aquilacapital": {
+  "date": "2026-11-13",
+  "name": "Aquila Capital Investmentgesellschaft mbH, Zweigniederlassung Luxemburg",
+  "rank": 16320,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:audubon": {
   "date": "2026-11-01",
   "name": "National Audubon Society",
@@ -8219,6 +8261,12 @@
   "rank": 8548,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "workday:mmsgroup": {
+  "date": "2026-11-13",
+  "name": "PT Mitra Informatika Gemilang",
+  "rank": 19450,
+  "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://mmsgroup.wd102.myworkdayjobs.com/wday/cxs/mmsgroup/biteracareers/jobs"
+ },
  "workday:nshe": {
   "date": "2026-11-12",
   "name": "Western Nevada College",
@@ -8230,6 +8278,12 @@
   "name": "AT61 NXP Semiconductors Austria GmbH & Co KG",
   "rank": 5163,
   "why": "Couldn't read: HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
+ },
+ "workday:point32health": {
+  "date": "2026-11-13",
+  "name": "P32HS Point32Health Services",
+  "rank": 7752,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:ppdigital": {
   "date": "2026-11-07",
@@ -8332,6 +8386,12 @@
   "name": "World Market",
   "rank": 5232,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:yanolja": {
+  "date": "2026-11-13",
+  "name": "YANOLJA",
+  "rank": 21651,
+  "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://yanolja.wd102.myworkdayjobs.com/wday/cxs/yanolja/external_yanolja/jobs"
  },
  "wpcarey.com": {
   "date": "2026-10-23",

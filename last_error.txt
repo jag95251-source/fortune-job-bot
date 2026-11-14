@@ -1,4 +1,4 @@
-2026-11-13
+2026-11-14
 Traceback (most recent call last):
   File "/home/runner/work/fortune-job-bot/fortune-job-bot/job_bot.py", line 1735, in run
     if send_email(path, new_jobs, kept, failed, today, ok, len(companies)) is False:

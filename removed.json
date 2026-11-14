@@ -827,6 +827,12 @@
   "rank": 20969,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/gorilla?includeCompensation=true"
  },
+ "ashby:hilberts": {
+  "date": "2026-11-14",
+  "name": "Hilberts",
+  "rank": 12521,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/hilberts?includeCompensation=true"
+ },
  "ashby:hivesmart-consulting": {
   "date": "2026-10-24",
   "name": "Hivesmart Consulting",
@@ -887,6 +893,12 @@
   "rank": 14950,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/pryzm?includeCompensation=true"
  },
+ "ashby:reprise": {
+  "date": "2026-11-14",
+  "name": "Reprise",
+  "rank": 21154,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/reprise?includeCompensation=true"
+ },
  "ashby:revic": {
   "date": "2026-11-05",
   "name": "Revic",
@@ -928,6 +940,12 @@
   "name": "Tilderesearch",
   "rank": 17795,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/tilderesearch?includeCompensation=true"
+ },
+ "ashby:umbrel": {
+  "date": "2026-11-14",
+  "name": "Umbrel",
+  "rank": 11657,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/umbrel?includeCompensation=true"
  },
  "ashby:ventuals": {
   "date": "2026-10-28",
@@ -1217,6 +1235,12 @@
   "rank": 21970,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://firststepsports.bamboohr.com/settings/account/suspended"
  },
+ "bamboohr:greatlifechurch": {
+  "date": "2026-11-14",
+  "name": "Greatlifechurch",
+  "rank": 12770,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://greatlifechurch.bamboohr.com/login.php"
+ },
  "bamboohr:hardenberghgroup": {
   "date": "2026-11-05",
   "name": "Hardenberghgroup",
@@ -1282,6 +1306,12 @@
   "name": "Stengelhill",
   "rank": 17277,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://stengelhill.bamboohr.com/login.php"
+ },
+ "bamboohr:wilsonmclain": {
+  "date": "2026-11-14",
+  "name": "Wilsonmclain",
+  "rank": 17378,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://wilsonmclain.bamboohr.com/login.php"
  },
  "bancfirst.bank": {
   "date": "2026-10-23",
@@ -12136,6 +12166,12 @@
   "name": "eHealthInsurance Services",
   "rank": 17699,
   "why": "Couldn't read: HTTPError: 521 Server Error: <none> for url: https://ehealthinsurance.wd5.myworkdayjobs.com/wday/cxs/ehealthinsurance/ehi/jobs"
+ },
+ "workday:eiffage": {
+  "date": "2026-11-14",
+  "name": "Eiffage",
+  "rank": 5032,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://eiffage.wd3.myworkdayjobs.com/wday/cxs/eiffage/eiffage_careers/jobs"
  },
  "workday:eisai": {
   "date": "2026-11-14",

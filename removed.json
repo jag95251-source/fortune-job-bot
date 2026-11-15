@@ -137,6 +137,12 @@
   "rank": 3357,
   "why": "Job system not recognized: no careers page reachable (https://careers.acnb.com: ConnectionError; https://jobs.acnb.com: ConnectionError; https://www.acnb.com/careers: HTTPError) (will retry)"
  },
+ "acuitybrands.com": {
+  "date": "2026-11-15",
+  "name": "Acuity",
+  "rank": 707,
+  "why": "Job system not recognized: no careers page reachable (https://careers.acuitybrands.com: HTTPError; https://jobs.acuitybrands.com: ConnectionError; https://www.acuitybrands.com/careers: HTTPError)"
+ },
  "acvauto.com": {
   "date": "2026-10-23",
   "name": "ACV Auctions",
@@ -1337,6 +1343,12 @@
   "rank": 2855,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://bankmerchants.com/careers/"
  },
+ "bankofamerica.com": {
+  "date": "2026-11-15",
+  "name": "Bank of America",
+  "rank": 20,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://about.bankofamerica.com/en?cm_mmc=EBZ-EnterpriseBrand-_-vanity-_-EB01VN009J_about-_-NA"
+ },
  "bankofhope.com": {
   "date": "2026-10-23",
   "name": "Hope Bancorp",
@@ -2453,6 +2465,12 @@
   "rank": 2713,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.copt.com/careers/"
  },
+ "coreandmain.com": {
+  "date": "2026-11-15",
+  "name": "Core & Main",
+  "rank": 467,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://jobs.coreandmain.com/p/coreandmain/home"
+ },
  "coremt.com": {
   "date": "2026-10-23",
   "name": "Core Molding Technologies",
@@ -2584,6 +2602,12 @@
   "name": "CSW Industrials",
   "rank": 2505,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://csw.com/careers/"
+ },
+ "csx.com": {
+  "date": "2026-11-15",
+  "name": "CSX",
+  "rank": 302,
+  "why": "Job system not recognized: no careers page reachable (https://careers.csx.com: HTTPError; https://jobs.csx.com: ConnectionError; https://www.csx.com/careers: HTTPError)"
  },
  "ctoreit.com": {
   "date": "2026-10-23",
@@ -2908,6 +2932,12 @@
   "name": "Duluth Holdings",
   "rank": 2935,
   "why": "Job system not recognized: no careers page reachable (https://careers.duluthtrading.com: ConnectionError; https://jobs.duluthtrading.com: ConnectionError; https://www.duluthtrading.com/careers: HTTPEr"
+ },
+ "dxc.com": {
+  "date": "2026-11-15",
+  "name": "DXC Technology",
+  "rank": 320,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://careers.dxc.com/"
  },
  "dxl.com": {
   "date": "2026-10-23",
@@ -3809,6 +3839,12 @@
   "rank": 3328,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.genkoreanbbq.com/"
  },
+ "genpt.com": {
+  "date": "2026-11-15",
+  "name": "Genuine Parts",
+  "rank": 177,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://jobs.genpt.com/"
+ },
  "gentex.com": {
   "date": "2026-11-14",
   "name": "Gentex",
@@ -4684,6 +4720,12 @@
   "name": "Hilltop Holdings",
   "rank": 2460,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.hilltop.com/careers"
+ },
+ "hims.com": {
+  "date": "2026-11-15",
+  "name": "Hims & Hers",
+  "rank": 1112,
+  "why": "Job system not recognized: no careers page reachable (https://careers.hims.com: ConnectionError; https://jobs.hims.com: ConnectionError; https://www.hims.com/careers: HTTPError)"
  },
  "hivedigitaltechnologies.com": {
   "date": "2026-10-23",
@@ -7209,6 +7251,12 @@
   "date": "2026-11-03",
   "name": "Teaching Tree Early Childhood Learning Center",
   "rank": 22681,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
+ "paylocity:5de4e51a-a35e-4d49-909f-6b49890b60da": {
+  "date": "2026-11-15",
+  "name": "Snappy Salads",
+  "rank": 9848,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
  "paylocity:947fb209-d033-4845-8b2f-0554021ab563": {
@@ -10750,6 +10798,12 @@
   "name": "Blue Diamond Growers",
   "rank": 8685,
   "why": "Couldn't read: HTTPError: 521 Server Error: <none> for url: https://bdgrowers.wd1.myworkdayjobs.com/wday/cxs/bdgrowers/external/jobs"
+ },
+ "workday:bdo": {
+  "date": "2026-11-15",
+  "name": "BDO Canada LLP",
+  "rank": 5527,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://bdo.wd3.myworkdayjobs.com/wday/cxs/bdo/bdo/jobs"
  },
  "workday:becu": {
   "date": "2026-11-05",

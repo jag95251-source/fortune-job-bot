@@ -395,6 +395,12 @@
   "rank": 62,
   "why": "Couldn't read: HTTPError: 521 Server Error: <none> for url: https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs"
  },
+ "ally.com": {
+  "date": "2026-11-16",
+  "name": "Ally Financial",
+  "rank": 275,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "alphametresources.com": {
   "date": "2026-10-23",
   "name": "Alpha Metallurgical Resources",
@@ -11428,6 +11434,12 @@
   "name": "Churchs",
   "rank": 5190,
   "why": "Couldn't read: HTTPError: 521 Server Error: <none> for url: https://churchs.wd1.myworkdayjobs.com/wday/cxs/churchs/field/jobs"
+ },
+ "workday:cigna": {
+  "date": "2026-11-16",
+  "name": "Evernorth Sales Operations",
+  "rank": 5267,
+  "why": "Couldn't read: HTTPError: 520 Server Error: <none> for url: https://cigna.wd5.myworkdayjobs.com/wday/cxs/cigna/cignacareers/jobs"
  },
  "workday:cincinnatichildrens": {
   "date": "2026-11-14",

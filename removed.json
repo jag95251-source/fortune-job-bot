@@ -305,6 +305,12 @@
   "rank": 3157,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://airt.com/company/careers/"
  },
+ "aka-brands.com": {
+  "date": "2026-11-17",
+  "name": "a.k.a. Brands Holding",
+  "rank": 2874,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/akabrands?mode=json"
+ },
  "akamai.com": {
   "date": "2026-10-23",
   "name": "Akamai Technologies",
@@ -5722,6 +5728,12 @@
   "name": "Lennox International",
   "rank": 623,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://globalcareers-lennox.icims.com/jo)"
+ },
+ "lever:bostonimaging": {
+  "date": "2026-11-17",
+  "name": "Bostonimaging",
+  "rank": 13904,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/bostonimaging?mode=json"
  },
  "lever:cogentanalytics": {
   "date": "2026-10-15",

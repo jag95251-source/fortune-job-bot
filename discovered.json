@@ -13811,7 +13811,7 @@
    "type": "lever"
   },
   "date": "2026-11-11",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },

@@ -1,0 +1,26 @@
+name: Fetch job descriptions (one-off)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python fetch_jds.py
+      - name: Save to the "reports" branch
+        run: |
+          git config user.name "job-bot"; git config user.email "job-bot@users.noreply.github.com"
+          git fetch origin reports
+          git worktree add -B reports /tmp/reports origin/reports
+          mkdir -p /tmp/reports/jds && cp output/jds/*.txt /tmp/reports/jds/
+          cd /tmp/reports && git add -A && git commit -m "Job descriptions $(date -u +%F)" && git push origin reports

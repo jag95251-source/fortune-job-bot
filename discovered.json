@@ -2092,7 +2092,7 @@
    "tenant": "usertesting",
    "type": "workday"
   },
-  "date": "2026-11-04",
+  "date": "2026-11-18",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -23954,7 +23954,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-11-04",
+  "date": "2026-11-18",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -25105,7 +25105,7 @@
    "tenant": "mksinst",
    "type": "workday"
   },
-  "date": "2026-11-04",
+  "date": "2026-11-18",
   "failed": false,
   "reason": "found on careers page",
   "v": 7

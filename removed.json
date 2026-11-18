@@ -821,6 +821,12 @@
   "rank": 11562,
   "why": "Recruiter or job site: 3 of 3 matching jobs are posted for clients"
  },
+ "ashby:browserbase": {
+  "date": "2026-11-18",
+  "name": "Browserbase",
+  "rank": 12651,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/browserbase?includeCompensation=true"
+ },
  "ashby:cleric": {
   "date": "2026-11-12",
   "name": "Cleric",
@@ -887,11 +893,23 @@
   "rank": 15917,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/nava-benefits?includeCompensation=true"
  },
+ "ashby:nectar-social": {
+  "date": "2026-11-18",
+  "name": "Nectar Social",
+  "rank": 8696,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/nectar-social?includeCompensation=true"
+ },
  "ashby:offstream": {
   "date": "2026-11-13",
   "name": "Offstream",
   "rank": 21090,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/offstream?includeCompensation=true"
+ },
+ "ashby:oso": {
+  "date": "2026-11-18",
+  "name": "Oso",
+  "rank": 13923,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/oso?includeCompensation=true"
  },
  "ashby:payabli": {
   "date": "2026-11-09",
@@ -4103,6 +4121,12 @@
   "rank": 13947,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/amdaris/jobs"
  },
+ "greenhouse:amount": {
+  "date": "2026-11-18",
+  "name": "FIS\u00ae Amount\u2122",
+  "rank": 17976,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/amount/jobs"
+ },
  "greenhouse:andurilindustries": {
   "date": "2026-10-28",
   "name": "Anduril Industries",
@@ -4235,6 +4259,18 @@
   "rank": 17842,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/greenirony/jobs"
  },
+ "greenhouse:headoutcareers": {
+  "date": "2026-11-18",
+  "name": "Headout",
+  "rank": 15744,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headoutcareers/jobs"
+ },
+ "greenhouse:headoutlinkedin": {
+  "date": "2026-11-18",
+  "name": "Headout LI",
+  "rank": 16840,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headoutlinkedin/jobs"
+ },
  "greenhouse:immunefi": {
   "date": "2026-10-29",
   "name": "Immunefi",
@@ -4330,6 +4366,12 @@
   "name": "primer.ai",
   "rank": 15146,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/primerai/jobs"
+ },
+ "greenhouse:quip": {
+  "date": "2026-11-18",
+  "name": "quip",
+  "rank": 15876,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/quip/jobs"
  },
  "greenhouse:realpha": {
   "date": "2026-10-23",

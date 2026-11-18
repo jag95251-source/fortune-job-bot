@@ -1,0 +1,2795 @@
+{
+ "Minerva": [
+  {
+   "board": "ashby:minerva",
+   "jobs": [
+    {
+     "t": "Founding Product Lead",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/825d1c48-961c-4e5d-83fa-87cd6aae4375",
+     "pay": "$234K \u2013 $262K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Senior Enterprise Account Executive",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/20bba7d5-f862-42db-afc6-d01d56f6bf1d",
+     "pay": "$176K \u2013 $197K \u2022 Offers Equity \u2022 Offers Commission \u2022 Offers Bonus"
+    },
+    {
+     "t": "General Application",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/03c28201-0212-4e33-87b4-3b343ee924ec",
+     "pay": "$150K \u2013 $250K \u2022 Offers Equity"
+    },
+    {
+     "t": "Staff Data Engineer",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/632fa6ea-fc58-4474-b361-73b9fbefc598",
+     "pay": "$237K \u2013 $265K \u2022 Offers Equity"
+    },
+    {
+     "t": "Data Scientist",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/d5f0d1de-5dcf-4e16-893f-2eda40c55b5e",
+     "pay": "$160K \u2013 $230K \u2022 Offers Equity"
+    },
+    {
+     "t": "Forward Deployed Engineer",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/5c0c0f22-6908-4780-9c04-3d135b8aedb9",
+     "pay": "$215K \u2013 $241K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Data Engineer, Data Products",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/dbfa0d14-3fdb-432d-bc03-c0364e313a39",
+     "pay": "$170K \u2013 $236K \u2022 Offers Equity"
+    },
+    {
+     "t": "Forward Deployed Marketer",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/d2d11ac5-09fb-43bc-b310-34161f16ee16",
+     "pay": "$200K \u2013 $240K \u2022 Offers Equity"
+    },
+    {
+     "t": "Strategic Finance Lead",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/59b2ff01-1fb7-41e7-9f67-974916980689",
+     "pay": "$175K \u2013 $300K \u2022 Offers Equity"
+    },
+    {
+     "t": "Senior Design Engineer",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/b06da930-2eac-4eb2-b8ba-78868cda2889",
+     "pay": "$237K \u2013 $265K \u2022 Offers Equity"
+    },
+    {
+     "t": "Lead Solutions Engineer",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/735ef16e-ff0a-4387-a869-34c0adafded8",
+     "pay": "$215K \u2013 $241K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Applied AI Engineer, Internal Systems",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/5edf818e-6dac-4ec4-8cd2-0659259249eb",
+     "pay": "$211K \u2013 $236K \u2022 Offers Equity"
+    },
+    {
+     "t": "Operations Associate",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/c6656168-ea57-4038-a276-54766dafc980",
+     "pay": "$95K \u2013 $121K \u2022 Offers Equity"
+    },
+    {
+     "t": "Backend Engineer, Data",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/d6927c86-f616-427d-9d42-d1fd6c83c223",
+     "pay": "$170K \u2013 $236K \u2022 Offers Equity"
+    },
+    {
+     "t": "Executive Assistant",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/85ca17d8-48ac-4e7a-ba45-bd307325fc82",
+     "pay": "$110K \u2013 $125K"
+    },
+    {
+     "t": "Data Platform Engineer, Ingestion",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/6ea8cc3e-cafb-4c3d-bcd9-49336b368988",
+     "pay": "$170K \u2013 $236K \u2022 Offers Equity"
+    },
+    {
+     "t": "Founding Customer Success Engineer",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/fe456931-ec73-4566-8b35-ee43e67e0e97",
+     "pay": "$149K \u2013 $189K \u2022 Offers Equity"
+    },
+    {
+     "t": "Mid-Market Account Executive",
+     "loc": "New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/minerva/93070e6f-8093-41a4-b238-04518bf17d8b",
+     "pay": "$135K \u2013 $151K \u2022 Offers Equity \u2022 Offers Commission \u2022 On-target earnings $270K\u2013$302K (50/50 base/variable), uncapped commission"
+    }
+   ]
+  }
+ ],
+ "Conversion": [
+  {
+   "board": "ashby:conversion",
+   "jobs": [
+    {
+     "t": "Forward Deployed Engineer",
+     "loc": "San Francisco Office remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/conversion/79dcefbf-b697-4089-8dc0-0133ee114c94",
+     "pay": "$175K \u2013 $250K \u2022 Offers Equity"
+    },
+    {
+     "t": "Brand Designer",
+     "loc": "San Francisco Office remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/conversion/322268e7-a407-43da-8f73-8ace70096cc4",
+     "pay": "$150K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Enterprise Account Executive",
+     "loc": "San Francisco Office remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/conversion/c472c380-8109-43d6-b2bf-261809c198de",
+     "pay": "$250K \u2013 $350K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Deployment Strategist",
+     "loc": "San Francisco Office remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/conversion/a1951f5f-4ef3-4c10-8a6f-631630b370f1",
+     "pay": "$150K \u2013 $225K \u2022 Offers Equity"
+    },
+    {
+     "t": "Founding Recruiter",
+     "loc": "San Francisco Office remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/conversion/af432d55-18ce-4a28-bf56-d6e1f5e18f54",
+     "pay": "$140K \u2013 $190K \u2022 Offers Equity"
+    },
+    {
+     "t": "Growth Marketer",
+     "loc": "San Francisco Office remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/conversion/9e8d2540-4a54-4346-bd92-d78fac75e6ff",
+     "pay": "$150K \u2013 $200K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Sales Development Representative",
+     "loc": "San Francisco Office remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/conversion/48d0b019-3c22-4875-87b8-2ee5ae28ff8d",
+     "pay": "$100K \u2013 $130K \u2022 Offers Equity"
+    },
+    {
+     "t": "Content Marketer",
+     "loc": "San Francisco Office remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/conversion/22878c24-0398-4981-9d0d-9df549ce0d08",
+     "pay": "$150K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Solutions Engineer",
+     "loc": "San Francisco Office remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/conversion/61501817-4bee-4c72-b6c0-8ba453031b69",
+     "pay": "$175K \u2013 $250K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Design Engineer",
+     "loc": "San Francisco Office remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/conversion/78633c73-fea4-4053-a193-44174f27a4f6",
+     "pay": "$175K \u2013 $250K \u2022 Offers Equity"
+    },
+    {
+     "t": "Software Engineer (Infra)",
+     "loc": "San Francisco Office remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/conversion/607e98df-430c-4eb6-a32a-261d988ca4e8",
+     "pay": "$175K \u2013 $250K \u2022 Offers Equity"
+    },
+    {
+     "t": "Product Engineer",
+     "loc": "San Francisco Office remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/conversion/831cc0e3-7888-4fcf-85e6-272b8028da81",
+     "pay": "$175K \u2013 $250K \u2022 Offers Equity"
+    }
+   ]
+  }
+ ],
+ "Netic": [
+  {
+   "board": "ashby:netic",
+   "jobs": [
+    {
+     "t": "Deployment Strategist",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/3aa8e841-6bf7-4801-a6c0-122964af10a3",
+     "pay": "$130K \u2013 $230K"
+    },
+    {
+     "t": "Forward Deployed Engineer",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/286a085a-2942-455a-a384-8c44ff5b7e85",
+     "pay": "$145K \u2013 $330K"
+    },
+    {
+     "t": "Founding Technical Recruiter",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/bc5460f6-8b7a-4e54-853b-794060c28def",
+     "pay": "$105K \u2013 $240K"
+    },
+    {
+     "t": "Forward Deployed Engineer (FDE) - New Grad - 2026-2027",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/f2d170eb-c4c3-4715-9d2e-84dd4fe857c8",
+     "pay": "$138K \u2013 $160K"
+    },
+    {
+     "t": "Agent Product Manager",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/110ec0f2-63bf-4399-b2ed-44cf99b3727b",
+     "pay": "$130K \u2013 $230K"
+    },
+    {
+     "t": "Content & Storytelling Wizard",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/d443f951-876d-42f7-aa72-3807f8b3940b",
+     "pay": "$100K \u2013 $225K"
+    },
+    {
+     "t": "Founding Field & Event Marketer",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/47034e2d-279a-41f7-ae4d-43c4c5da3787",
+     "pay": "$100K \u2013 $225K"
+    },
+    {
+     "t": "GTM Engineer",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/91731d28-28f2-4c35-a8de-ee382b0721d4",
+     "pay": "$145K \u2013 $330K"
+    },
+    {
+     "t": "Founding SDR",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/58acae5c-c9fe-49a5-86e2-c8dd858fffa3",
+     "pay": "$100K \u2013 $140K"
+    },
+    {
+     "t": "Product Designer",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/2b65d752-605f-4ccc-a25e-c7a8b18c191e",
+     "pay": "$137K \u2013 $275K"
+    },
+    {
+     "t": "Growth Manager | ABM",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/7d466001-fbc5-4e85-8b2e-5fc2fe823acb",
+     "pay": "$100K \u2013 $250K"
+    },
+    {
+     "t": "RevOps Lead",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/c2f9f7f7-7f87-4084-8547-3f9e85ecb1e8",
+     "pay": "$160K \u2013 $240K"
+    },
+    {
+     "t": "Technical Recruiter - New Grad",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/bea76c74-368b-455c-85e2-5f9764a0202b",
+     "pay": "$80K \u2013 $120K"
+    },
+    {
+     "t": "Forward Deployed Engineer (FDE) - Intern - 2026-2027",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/ffd6af1a-cebb-41f5-ac1d-e695adfd067c",
+     "pay": "$138K \u2013 $160K"
+    },
+    {
+     "t": "Full-Stack Software Engineer (Product) - New Grad - 2026-2027",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/bab5d1e5-e31b-42f0-9cef-334b1f17fed3",
+     "pay": "$138K \u2013 $160K"
+    },
+    {
+     "t": "Full-Stack Software Engineer (Product) - Intern - 2026-2027",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/f291394a-f3c5-4f46-9b87-77aea3d487ef",
+     "pay": "$138K \u2013 $160K"
+    },
+    {
+     "t": "Software Engineer (Agent Platform) - Intern - 2026-2027",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/b0ea7aab-8eea-4d31-96f9-278364180ae7",
+     "pay": "$138K \u2013 $160K"
+    },
+    {
+     "t": "Product Marketing",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/bb595b94-54df-4533-8bc4-17590d6225ed",
+     "pay": "$100K \u2013 $225K"
+    },
+    {
+     "t": "Software Engineer, Product",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/2ae2cae2-03cb-4bc7-986a-a93de10f46df",
+     "pay": "$145K \u2013 $330K"
+    },
+    {
+     "t": "Software Engineer, Infrastructure",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/178a50d3-f3e8-4031-829f-ce6d6f3ed245",
+     "pay": "$145K \u2013 $330K"
+    },
+    {
+     "t": "Executive Assistant to the CEO",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/8f443e10-6f12-44cb-9402-11653daf6754",
+     "pay": "$140K \u2013 $180K"
+    },
+    {
+     "t": "Software Engineer \u2013 Gap Year",
+     "loc": "SF or NYC remote=None ",
+     "url": "https://jobs.ashbyhq.com/netic/e645059a-a2e8-4cfd-84e8-085d92da6e62",
+     "pay": "$130K \u2013 $150K"
+    },
+    {
+     "t": "Founding Sales Recruiter",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/c1332449-5034-4049-8544-78733f01f860",
+     "pay": "$105K \u2013 $240K"
+    },
+    {
+     "t": "Recruiting Coordinator - New Grad",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/0815d91d-2655-43e9-b7de-8a4ecab65772",
+     "pay": "$88K \u2013 $125K"
+    },
+    {
+     "t": "Sales Enablement Lead",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/16810585-4eb4-4d1a-8f26-b97e90661698",
+     "pay": ""
+    },
+    {
+     "t": "GTM Data Analyst",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/21073800-6406-4c1d-ae5a-22b9f41c3a8d",
+     "pay": ""
+    },
+    {
+     "t": "Deal Desk Lead",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/3475b3e0-c691-46ce-b4d2-8c7cf014c1e6",
+     "pay": ""
+    },
+    {
+     "t": "Software Engineer, Sales Systems",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/7bd239ea-6d47-4363-929e-9928be32d3af",
+     "pay": ""
+    },
+    {
+     "t": "Founding Sales Operations",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/f8ba402c-200c-4b87-b31b-655dd67a91de",
+     "pay": ""
+    },
+    {
+     "t": "Account Executive, Mid-Market",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/e90c7acb-0799-4d98-a862-97b7f205e1df",
+     "pay": "$180K \u2013 $240K"
+    },
+    {
+     "t": "Account Executive, Enterprise",
+     "loc": "Remote remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/netic/dea5dd8b-a506-44bc-94fc-6e5e53ed56de",
+     "pay": "$280K \u2013 $340K"
+    },
+    {
+     "t": "Founding Strategic Partnerships Lead",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/netic/adba15f5-9022-4144-ae6f-4f7120cf0395",
+     "pay": ""
+    }
+   ]
+  }
+ ],
+ "Profound": [
+  {
+   "board": "ashby:profound",
+   "jobs": [
+    {
+     "t": "Head of Design",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/3f8fe7df-03cb-44ae-8ca2-ba5b8e81c175",
+     "pay": ""
+    },
+    {
+     "t": "GTM Operations Business Partner",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/467e6bb9-7343-47ec-8cd7-b43137e6541b",
+     "pay": "$160K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Member of Technical Staff, Frontend",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/40aeeeac-24fe-40b2-88d9-242a5ce9300b",
+     "pay": "$140K \u2013 $230K \u2022 Offers Equity"
+    },
+    {
+     "t": "Enterprise Account Executive ",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/9e241b8d-3f96-42ef-b24c-21157f4bf28a",
+     "pay": "$100K \u2013 $150K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Member of Technical Staff, Data Engineer",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/ea59c604-3a7d-445a-8a37-23252e240031",
+     "pay": "$160K \u2013 $250K \u2022 Offers Equity"
+    },
+    {
+     "t": "Member of Technical Staff, Data Science",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/26f3cb11-c67a-4534-adc6-13e404a883f7",
+     "pay": "$140K \u2013 $230K \u2022 Offers Equity"
+    },
+    {
+     "t": "GTM Engineer, Pre-Sales",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/eb407179-297d-4cd8-8e85-0b9bb8ab53d9",
+     "pay": "$130K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Member of Technical Staff, Backend",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/043bb5b3-3f78-45d8-a115-fb10f4ed3b09",
+     "pay": "$140K \u2013 $230K \u2022 Offers Equity"
+    },
+    {
+     "t": "Member of Technical Staff, Fullstack",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/9b429dfb-bb80-4bd6-b996-e5dd3a96908e",
+     "pay": "$140K \u2013 $260K \u2022 Offers Equity"
+    },
+    {
+     "t": "Technical Recruiter",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/be45dd0d-883e-44fa-99c8-c344985b162b",
+     "pay": "$130K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Member of Technical Staff, Product Design",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/02707973-c9c1-4b36-8974-0334ebb35f15",
+     "pay": "$120K \u2013 $250K \u2022 Offers Equity"
+    },
+    {
+     "t": "Member of Technical Staff, Analytics Engineer",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/a6a442ba-00b4-4c70-b7fd-6a27eca54d8e",
+     "pay": "$140K \u2013 $260K \u2022 Offers Equity"
+    },
+    {
+     "t": "GTM Recruiter",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/10f951f8-a495-428c-847a-eede0ff61474",
+     "pay": "$130K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Chief of Staff",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/52e2ff7b-1cff-42ba-9604-448eeb58d3d4",
+     "pay": "$150K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Mid-Market Sales Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/0612dfdd-4cf4-4188-b12c-65c43ebc19ea",
+     "pay": "$160K \u2013 $190K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Member of Technical Staff, Machine Learning",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/08484c30-121a-4d1f-961b-09518f14337a",
+     "pay": "$160K \u2013 $250K \u2022 Offers Equity"
+    },
+    {
+     "t": "Member of Technical Staff, Rust Agent Runtime",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/4c29c22e-c6fa-4bde-97ed-79edd5a96cea",
+     "pay": ""
+    },
+    {
+     "t": "Agency Account Executive ",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/0cdce451-6430-429f-8745-7450a045fab5",
+     "pay": "$110K \u2013 $150K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Strategic Operations",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/2182bd69-27bd-424f-b297-fe87b2ea9f50",
+     "pay": "$120K \u2013 $150K \u2022 Offers Equity"
+    },
+    {
+     "t": "People Operations Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/75bbb9cb-cb15-493c-944c-eb536fbe7f81",
+     "pay": "$130K \u2013 $190K \u2022 Offers Equity"
+    },
+    {
+     "t": "Mid-Market Account Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/dfb53d1d-0894-41cf-aa10-8f434826700e",
+     "pay": "$70K \u2013 $140K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Member of Technical Staff, Forward Deployed",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/b076c997-0ba3-4d3c-9dc9-ad0b3ed49b05",
+     "pay": "$140K \u2013 $260K \u2022 Offers Equity"
+    },
+    {
+     "t": "Member of Technical Staff, Infrastructure",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/ef3e3a00-c4cb-4332-811d-d3d024c6660d",
+     "pay": "$140K \u2013 $300K \u2022 Offers Equity"
+    },
+    {
+     "t": "GTM Strategy & Operations",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/3dac5de6-fa35-451f-885a-d564c28be42c",
+     "pay": "$120K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Solutions Consultant",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/c43192f0-1d55-4d18-9acf-73726bfcc522",
+     "pay": "$130K \u2013 $170K \u2022 Offers Equity"
+    },
+    {
+     "t": "Enterprise Sales Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/69fe8d13-926a-4683-9e61-974068252e2c",
+     "pay": "$150K \u2013 $200K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Field Marketer",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/079509c1-a67c-48ce-b886-43f74368b913",
+     "pay": ""
+    },
+    {
+     "t": "Member of Technical Staff, Researcher/Economist",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/dfa5c4b6-f1d1-4a38-bd79-c4087fbd41b5",
+     "pay": "$140K \u2013 $230K \u2022 Offers Equity"
+    },
+    {
+     "t": "Mid-Market Account Executive",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/d9b85406-5cad-4df2-9347-2b971e474137",
+     "pay": ""
+    },
+    {
+     "t": "Member of Technical Staff, Design Engineer",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/e98d1d1d-aeec-4b8d-aef8-ea9b61546639",
+     "pay": ""
+    },
+    {
+     "t": "Agent Engineer",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/1ae0c52c-e5ea-474c-860a-4f9b19dc676b",
+     "pay": ""
+    },
+    {
+     "t": "Member of Technical Staff, Data Platform",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/261793a4-1711-4c02-b58b-96b0f984b672",
+     "pay": ""
+    },
+    {
+     "t": "Enterprise Engagement Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/8b3eb149-6661-45d2-a8b5-765f5f7183e2",
+     "pay": "$85K \u2013 $160K \u2022 Offers Equity"
+    },
+    {
+     "t": "Mid-Market Engagement Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/f19954eb-4a10-4999-acf6-c0187e1aa170",
+     "pay": "$85K \u2013 $160K \u2022 Offers Equity"
+    },
+    {
+     "t": "Member of Technical Staff, Security",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/d3063f9e-bfa7-412c-812c-57401a697449",
+     "pay": ""
+    },
+    {
+     "t": "Strategic Finance & Operations",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/b2deecb1-38e0-477e-8628-2241f2bf2718",
+     "pay": ""
+    },
+    {
+     "t": "Manager, Mid-Market Account Management",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/58988e29-6ccf-4e87-a3d5-a0cb69f0fa8b",
+     "pay": "$130K \u2013 $195K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Manager, Enterprise Account Management",
+     "loc": "San Francisco, California remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/354d5049-d545-49dd-9299-17987d6c2c7b",
+     "pay": "$135K \u2013 $210K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Agency Account Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/fd1d322e-a6b2-4075-88f2-23eb69e9e43e",
+     "pay": "$70K \u2013 $140K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Marketing Engineer",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/94e80337-e541-4668-ad6d-eb7d25f50e92",
+     "pay": "$135K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Value Consultant",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/138c27bb-5da1-431f-a6a0-248f4c89e5fb",
+     "pay": ""
+    },
+    {
+     "t": "GTM Engineer, Post-Sales",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/89ac0747-8523-479e-bbdb-031b9b5fd4a5",
+     "pay": "$130K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Talent Engineer",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/d36f6229-0ab5-495d-86c5-c7458d2f1931",
+     "pay": "$130K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Manager, Implementation",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/cca811c9-d7ab-4eb7-bc1c-a0b527c2d6d9",
+     "pay": "$135K \u2013 $210K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Data Acquisition Lead",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/1f9e1d99-1d92-4cf2-bfed-45829b7595c7",
+     "pay": ""
+    },
+    {
+     "t": "Enterprise Account Executive",
+     "loc": "Remote remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/Profound/4c70f7cb-1a77-4f8f-b59c-afe19cc58ff5",
+     "pay": "$100K \u2013 $150K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Member of Technical Staff, Product, CMS ",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/7748f47c-ee2a-4381-8b0b-8cee934f8326",
+     "pay": ""
+    },
+    {
+     "t": "Manager, Recruiting Operations ",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/3ff8744e-3435-4a8d-bd2a-b805c152ff56",
+     "pay": ""
+    },
+    {
+     "t": "VP, Strategic Partnerships",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/816c2ab6-7398-4cd8-b1b5-695d4673b476",
+     "pay": ""
+    },
+    {
+     "t": "Member of Technical Staff, Web Design",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/7ffc652b-6cdc-44c0-8143-4c89229b7438",
+     "pay": ""
+    },
+    {
+     "t": "Marketing Operations",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/6d337d28-4d71-4396-b63e-0514edb76d37",
+     "pay": ""
+    },
+    {
+     "t": "Ads Solutions Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/dd5c25a2-1aa3-4c66-b38a-c6f1f5c6cc23",
+     "pay": ""
+    },
+    {
+     "t": "Brand Designer",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/b87295ec-7d64-4ab5-8a57-052f349099fc",
+     "pay": ""
+    },
+    {
+     "t": "Information Security Analyst",
+     "loc": "Buenos Aires, Argentina remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/86863e6b-05d1-4c82-b37b-a5cab68e5d75",
+     "pay": ""
+    },
+    {
+     "t": "Member of Technical Staff, Product, Core Product",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/adddabcb-5b53-481e-af11-27944c4aa907",
+     "pay": ""
+    },
+    {
+     "t": "Product Marketing Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/2556b749-dd5d-47f5-9c20-1e9dee6d9778",
+     "pay": "$145K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Head of Talent",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/675eb898-875b-41b0-b713-fa76b615fd30",
+     "pay": ""
+    },
+    {
+     "t": "Member of Technical Staff, TLM, Context Engineering",
+     "loc": "San Francisco, California remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/Profound/1e4063f7-e1dc-4f2d-aa56-9ab9c212baf0",
+     "pay": ""
+    },
+    {
+     "t": "Strategic Engagement Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/5a94fa55-a46b-457c-851c-db40f547b2e8",
+     "pay": ""
+    },
+    {
+     "t": "GTM Associate ",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/296d21bb-8c7a-451d-b745-46d0c850afbc",
+     "pay": "$80K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Implementation Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/7394c1b2-c62a-4fce-babc-6e85110370c0",
+     "pay": ""
+    },
+    {
+     "t": "People Partner, GTM",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/f86141ec-6248-4ec9-b29a-181f492c06da",
+     "pay": ""
+    },
+    {
+     "t": "Sales Development Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/08a95433-0398-45b6-b642-efeb33f2066a",
+     "pay": "$140K \u2013 $170K \u2022 Offers Equity"
+    },
+    {
+     "t": "Office Operations Manager ",
+     "loc": "London, England remote=None ",
+     "url": "https://jobs.ashbyhq.com/Profound/95efbfc5-b993-45b8-ae86-ea18ad18d60c",
+     "pay": "\u00a350K \u2013 \u00a375K \u2022 Offers Equity"
+    },
+    {
+     "t": "Manager, Forward Deployed Marketing Engineers",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/5c36e7d7-9cc7-4977-b5b5-48af04000a55",
+     "pay": ""
+    },
+    {
+     "t": "Manager, Scaled Engagement",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/911122d2-5879-4563-90d8-ea76cc86054b",
+     "pay": ""
+    },
+    {
+     "t": "Support Engineer",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/66ff240e-3133-4020-9b2e-ece06a3a94b1",
+     "pay": ""
+    },
+    {
+     "t": "Manager, Solutions Consulting",
+     "loc": "San Francisco, California remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/ac02ce88-9fdf-4961-b633-d0d1c6fa5107",
+     "pay": ""
+    },
+    {
+     "t": "Enterprise Account Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/601b6daa-5359-46fd-a94f-afe793cdd4bf",
+     "pay": "$100K \u2013 $150K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Marketing Engineer, Demand Generation",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/252d1638-c34b-4886-872a-a04093cf9616",
+     "pay": ""
+    },
+    {
+     "t": "Forward Deployed Marketing Engineer",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/0621c0d3-d4b2-41dd-8eaa-eeb5197d7ec8",
+     "pay": ""
+    },
+    {
+     "t": "Director of Accounting",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/3d519ea3-6465-466b-a3ce-8c30fbde0e92",
+     "pay": "$230K \u2013 $270K"
+    },
+    {
+     "t": "GTM Enablement Program Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/5e5604bd-a56d-4850-8995-a53eff452df8",
+     "pay": "$180K \u2013 $220K \u2022 Offers Equity"
+    },
+    {
+     "t": "G&A Recruiter",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/47aff786-3738-4705-8c3f-96009bf86e5e",
+     "pay": "$160K \u2013 $215K \u2022 Offers Equity"
+    },
+    {
+     "t": "Member of Technical Staff, Engineering Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/5c42e9e3-01c6-41ea-8d13-99a487716f37",
+     "pay": ""
+    },
+    {
+     "t": "AEO/SEO Lead",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/edeeb2ad-7eca-420a-8826-21249fb2409c",
+     "pay": ""
+    },
+    {
+     "t": "Strategic Partnerships Associate",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/fe66d0f7-9bc5-4d90-8b60-e3310f69ccbe",
+     "pay": "$90K \u2013 $115K \u2022 Offers Equity"
+    },
+    {
+     "t": "Member of Technical Staff, Evals and Post-Training",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/8f2dc9c1-82c1-4f9b-93f0-ebeabf053cd8",
+     "pay": ""
+    },
+    {
+     "t": "Member of Technical Staff, Internal Tooling",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/14da740f-151b-469a-b3f2-42c2599e22ed",
+     "pay": ""
+    },
+    {
+     "t": "Member of Technical Staff, TLM, Internal Tooling",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/c6b03943-4df7-4955-baee-fd0a6de59e7b",
+     "pay": ""
+    },
+    {
+     "t": "Principal GTM Enablement",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/e24a17eb-30fa-4e70-a330-3c89f487eecb",
+     "pay": "$180K \u2013 $220K \u2022 Offers Equity"
+    },
+    {
+     "t": "Corporate Development Lead",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/fe75d206-59f0-4def-b959-244ef79d8ea1",
+     "pay": ""
+    },
+    {
+     "t": "Member of Technical Staff, Program Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/12da0010-02af-4f81-9b7e-7d88119c247b",
+     "pay": ""
+    },
+    {
+     "t": "GTM, Compensation Manager",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/a39177a5-48f8-40d9-afee-eedc6c52902c",
+     "pay": ""
+    },
+    {
+     "t": "Manager, Mid-Market Account Management",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/89fa377d-8f94-4627-9aca-9a96816bddce",
+     "pay": "$130K \u2013 $195K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "GTM, Compensation Manager",
+     "loc": "Remote remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/Profound/c9aede2e-6626-4ae3-8227-02f5c296fafb",
+     "pay": ""
+    },
+    {
+     "t": "Revenue Architect",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/40c648fd-98c3-4807-beca-bafd77d7022d",
+     "pay": ""
+    },
+    {
+     "t": "PE Partnerships Lead",
+     "loc": "New York, New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Profound/c418a26c-d5d4-4d2a-aaa6-471e2293a109",
+     "pay": ""
+    }
+   ]
+  },
+  {
+   "board": "greenhouse:profound",
+   "jobs": [
+    {
+     "t": "Associate Director, Accounting",
+     "loc": "Watertown, MA USA",
+     "url": "https://www.profoundtx.com/jobs?gh_jid=8903778002&gh_jid=8903778002",
+     "pay": ""
+    }
+   ]
+  }
+ ],
+ "Coframe": [
+  {
+   "board": "ashby:coframe",
+   "jobs": [
+    {
+     "t": "GTM Engineer",
+     "loc": "SF Bay Area remote=None ",
+     "url": "https://jobs.ashbyhq.com/Coframe/eb0ed362-083a-4fcf-8df2-e934ada9a7dc",
+     "pay": "$190K \u2013 $230K \u2022 Offers Equity"
+    },
+    {
+     "t": "Account Executive",
+     "loc": "SF Bay Area remote=None ",
+     "url": "https://jobs.ashbyhq.com/Coframe/0e810d06-c325-4edf-833b-16300e09057c",
+     "pay": "$200K \u2013 $435K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Applied Scientist, Experimentation ",
+     "loc": "SF Bay Area remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Coframe/828ec154-4ccb-4766-8d3f-9e34e665ee50",
+     "pay": "$180K \u2013 $300K \u2022 Offers Equity"
+    },
+    {
+     "t": "Customer Success Manager",
+     "loc": "SF Bay Area remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Coframe/02587c31-8d97-4432-ad60-e2b616888444",
+     "pay": "$150K \u2013 $275K \u2022 Offers Equity"
+    },
+    {
+     "t": "Product Engineer",
+     "loc": "SF Bay Area remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Coframe/81984673-a150-476a-afa1-e6bbc11594ff",
+     "pay": "$180K \u2013 $300K \u2022 Offers Equity"
+    },
+    {
+     "t": "Agent Engineer",
+     "loc": "SF Bay Area remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Coframe/c20a12c1-0aa6-4e37-80ef-63b3fbd48d47",
+     "pay": "$180K \u2013 $300K \u2022 Offers Equity"
+    },
+    {
+     "t": "Agent Platform Engineer",
+     "loc": "SF Bay Area remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Coframe/9edc35b8-e381-4c93-b9d9-ed6ac5c578de",
+     "pay": "$180K \u2013 $300K \u2022 Offers Equity"
+    },
+    {
+     "t": "Integrations Engineer",
+     "loc": "SF Bay Area remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Coframe/1936a74e-a475-49b7-a90f-343a24427a33",
+     "pay": "$180K \u2013 $300K \u2022 Offers Equity"
+    },
+    {
+     "t": "Backend System Architect",
+     "loc": "SF Bay Area remote=None ",
+     "url": "https://jobs.ashbyhq.com/Coframe/b5c2acd7-3aca-4c83-865a-3ff10e841687",
+     "pay": "$180K \u2013 $300K \u2022 Offers Equity"
+    },
+    {
+     "t": "GTM Recruiter",
+     "loc": "SF Bay Area remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Coframe/e499e9fe-2f62-4d76-8d5a-50a1eaca6f4a",
+     "pay": "$155K \u2013 $175K \u2022 Offers Equity"
+    },
+    {
+     "t": "Business Development Representative",
+     "loc": "SF Bay Area remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Coframe/4b0c07e8-577a-4851-98ec-778407b52602",
+     "pay": "$90K \u2013 $130K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Accountant",
+     "loc": "SF Bay Area remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Coframe/cef8f6d3-07f7-4695-beea-64c820128f53",
+     "pay": "$80K \u2013 $100K"
+    },
+    {
+     "t": "Finance and Operations Lead",
+     "loc": "SF Bay Area remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Coframe/53533e73-cc16-483a-8abe-b46153f0adda",
+     "pay": "$145K \u2013 $190K \u2022 Offers Equity"
+    },
+    {
+     "t": "Growth Marketing Lead",
+     "loc": "SF Bay Area remote=None ",
+     "url": "https://jobs.ashbyhq.com/Coframe/c4caf9f0-86ea-4a44-9794-2463487322e5",
+     "pay": "$150K \u2013 $300K \u2022 Offers Equity"
+    },
+    {
+     "t": "Business Development Representative (EMEA)",
+     "loc": "London, Barcelona remote=None ",
+     "url": "https://jobs.ashbyhq.com/Coframe/88270df9-4199-4a8b-bd67-a5a02cb366d0",
+     "pay": "\u00a340K \u2013 \u00a380K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Account Executive (EMEA)",
+     "loc": "London, Barcelona remote=None ",
+     "url": "https://jobs.ashbyhq.com/Coframe/b7e7fdf5-fb69-4c1d-8e30-90d932fbece8",
+     "pay": "\u00a3140K \u2013 \u00a3250K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Machine Learning Engineer",
+     "loc": "SF Bay Area remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Coframe/e58e6bae-73bb-47e1-ba80-c0a3f51c048b",
+     "pay": "$180K \u2013 $300K \u2022 Offers Equity"
+    }
+   ]
+  }
+ ],
+ "Owner.com": [
+  {
+   "board": "ashby:owner",
+   "jobs": [
+    {
+     "t": "Senior Software Engineer, Backend",
+     "loc": "Remote remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/0b373b8f-ca11-4a4a-ad68-76ffd79a35d6",
+     "pay": ""
+    },
+    {
+     "t": "Senior Associate, Product Analytics & Applied AI",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/afeed50a-1b63-4b6f-a050-24160ce5dfed",
+     "pay": ""
+    },
+    {
+     "t": "Customer Support Representative (Colombia) - January Start Date",
+     "loc": "Remote - Colombia remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/e1cc058e-a08f-445b-89f1-afdb65dd6573",
+     "pay": ""
+    },
+    {
+     "t": "General Future Opportunities",
+     "loc": "Remote remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/2d9e3ee1-c552-43c7-b199-501b84f71aba",
+     "pay": ""
+    },
+    {
+     "t": "Staff Software Engineer, Full-Stack",
+     "loc": "Remote - United States or Canada remote=None ",
+     "url": "https://jobs.ashbyhq.com/owner/bae9c3e1-7f5f-4ea1-8ee3-0856a73165d3",
+     "pay": ""
+    },
+    {
+     "t": "Senior Software Engineer, Full-Stack",
+     "loc": "Remote remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/e4940721-89fd-4859-9f50-f245f04086f8",
+     "pay": ""
+    },
+    {
+     "t": "Account Executive",
+     "loc": "Toronto remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/owner/ced98e73-f1dd-4df3-8243-05103152a4af",
+     "pay": ""
+    },
+    {
+     "t": "Short Form Content Manager",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/owner/198497d4-167b-4213-b48f-8ef2aba3a682",
+     "pay": ""
+    },
+    {
+     "t": "Staff Product Designer",
+     "loc": "Remote - United States or Canada remote=None ",
+     "url": "https://jobs.ashbyhq.com/owner/14876095-0e3c-485b-871a-bc8d0e316e9a",
+     "pay": ""
+    },
+    {
+     "t": "Customer Support Representative (Costa Rica) - January Start Date",
+     "loc": "Remote - Costa Rica remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/155984a8-2879-4f8b-b919-09de4c01e29d",
+     "pay": ""
+    },
+    {
+     "t": "Staff Software Engineer, Backend (Grader)",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/03e2288e-b2dc-4430-ac02-af1731630c93",
+     "pay": ""
+    },
+    {
+     "t": "Manager, Business Development Representatives",
+     "loc": "Toronto remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/owner/58629883-c075-4169-bfc4-5188d5c3b8e3",
+     "pay": ""
+    },
+    {
+     "t": "Outbound Account Executive",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/dd235cab-1f3d-4f67-9b5c-f21c19fda2fb",
+     "pay": ""
+    },
+    {
+     "t": "Senior Software Engineer, Guest Acquisition",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/24d84705-5c07-4ceb-8cbd-cc1cb24db851",
+     "pay": ""
+    },
+    {
+     "t": "Senior Talent Partner, Engineering Recruiting ",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/8b7df59d-b04d-4c87-8828-ad5b7ca51b0b",
+     "pay": ""
+    },
+    {
+     "t": "Talent Sourcer, Engineering",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/0366c3d6-4688-4d2d-a670-4d0d2ab9d1f8",
+     "pay": ""
+    },
+    {
+     "t": " Manager, Account Executives  ",
+     "loc": "Toronto remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/owner/1a1a22d3-7443-41b8-bebf-b2748127e172",
+     "pay": ""
+    },
+    {
+     "t": "Senior Product Designer",
+     "loc": "Remote - United States or Canada remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/0ab7a1e4-0164-499e-9b2f-b10d8b2fae41",
+     "pay": ""
+    },
+    {
+     "t": "Staff Software Engineer, Identity and Access Management",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/2fa4d97f-2bc3-4963-88cb-6b95a8412b23",
+     "pay": ""
+    },
+    {
+     "t": "POS Customer Success Manager, LATAM",
+     "loc": "Remote - Colombia remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/a631a8ac-1dae-4551-acd1-4de48681a27d",
+     "pay": ""
+    },
+    {
+     "t": "Senior Manager of Customer Success (Enterprise)",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/29efc81c-acaa-437b-8d7f-f2038272085d",
+     "pay": ""
+    },
+    {
+     "t": "Account Executive",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/2fb33570-f8ec-4b10-9637-e52a64ae4557",
+     "pay": ""
+    },
+    {
+     "t": "Principal Product Manager, Lighthouse",
+     "loc": "Remote - United States or Canada remote=None ",
+     "url": "https://jobs.ashbyhq.com/owner/e2e99b83-8820-4946-b169-51c429b1059c",
+     "pay": ""
+    },
+    {
+     "t": "Product Marketing Manager, GTM ",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/6733e842-b846-4a31-bc9f-4d3b67d2e94a",
+     "pay": ""
+    },
+    {
+     "t": "Customer Success Manager, Strategic (US/Canada)",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/6eaa2c02-9647-41b4-a730-ae308e089fd4",
+     "pay": ""
+    },
+    {
+     "t": "Youtube Manager",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/owner/420e8c89-713e-4ea3-840d-e4f14fba1970",
+     "pay": ""
+    },
+    {
+     "t": "Talent Sourcer, Engineering (12 Month Contract)",
+     "loc": "Remote remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/305ff831-6acc-4fac-9135-97f36af432cb",
+     "pay": ""
+    },
+    {
+     "t": "Engineering Manager, PLG",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/500e72b8-429f-4a37-95ba-fa5ad2aa2191",
+     "pay": ""
+    },
+    {
+     "t": "Sales Enablement Manager, Account Executives",
+     "loc": "Toronto remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/owner/675d6f1e-5c25-4a9a-a3cb-d588d511b4d3",
+     "pay": ""
+    },
+    {
+     "t": "Senior Counsel, Product & AI",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/4f6f5b30-685b-4757-bda5-3be869379748",
+     "pay": ""
+    },
+    {
+     "t": "Sales Development Representative ",
+     "loc": "Toronto remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/owner/70ffa91f-8bee-4dd6-9797-02127030c4a7",
+     "pay": ""
+    },
+    {
+     "t": "Customer Success Manager - Colombia",
+     "loc": "Remote - Colombia remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/b5aad9f9-2ad0-49df-acce-b9a74f977741",
+     "pay": ""
+    },
+    {
+     "t": "Customer Success Manager - Mexico",
+     "loc": "Remote - Mexico remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/526c09ea-9325-4d18-9595-1b084fd8b1b0",
+     "pay": ""
+    },
+    {
+     "t": "Customer Success Manager - Costa Rica",
+     "loc": "Remote - Costa Rica remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/f1fa9fcd-86b7-4908-86c0-239a814bda58",
+     "pay": ""
+    },
+    {
+     "t": "Head of Global Enablement",
+     "loc": "Remote remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/29be6e45-8e0e-4433-a268-936738294582",
+     "pay": ""
+    },
+    {
+     "t": "Director, Business Development",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/035ac5a7-617a-445a-83be-063d072ff36b",
+     "pay": ""
+    },
+    {
+     "t": "Senior Engineering Manager, OLO",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/6fc75536-7e6c-4a18-bdd4-1c2169a96b14",
+     "pay": ""
+    },
+    {
+     "t": "Lead, GTM Analytics & Applied AI",
+     "loc": "Remote - United States or Canada remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/6b3a22e1-3477-420d-8515-9ed17eafdfe0",
+     "pay": ""
+    },
+    {
+     "t": "Workforce Manager, Support",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/922653c5-f590-44ed-99c8-7a7b9eb98c44",
+     "pay": ""
+    },
+    {
+     "t": "Sales Enablement Specialist, Sales Development Program ",
+     "loc": "Toronto remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/owner/68f1a777-5130-4ad8-a04c-e4779153947e",
+     "pay": ""
+    },
+    {
+     "t": "Growth Marketing Manager",
+     "loc": "Remote remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/d3353cb0-8fed-41db-919f-477a1747695d",
+     "pay": ""
+    },
+    {
+     "t": "QA, Customer Success Manager,  LATAM",
+     "loc": "Remote - Colombia remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/d3b1d57e-7e96-4ba3-b174-74429c67a7c9",
+     "pay": ""
+    },
+    {
+     "t": "Head of Design, Consumer",
+     "loc": "Hybrid- San Francisco remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/owner/9310d865-9789-4513-ad9f-f3bf3fa44e64",
+     "pay": ""
+    },
+    {
+     "t": "Staff Product Manager, In Store Offerings",
+     "loc": "Remote - United States or Canada remote=None ",
+     "url": "https://jobs.ashbyhq.com/owner/d60e4146-81e8-43ba-8893-254e4c8804e4",
+     "pay": ""
+    },
+    {
+     "t": "Staff Software Engineer, Orders Platform",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/8e9cb0dc-12e3-4554-b5f9-5238f4ef4280",
+     "pay": ""
+    },
+    {
+     "t": "Staff Software Engineer - Guest App Platform",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/owner/18297583-f554-45c5-a68f-ae3e58523311",
+     "pay": ""
+    }
+   ]
+  }
+ ],
+ "ZyG": [],
+ "Gradial": [
+  {
+   "board": "greenhouse:gradial",
+   "jobs": [
+    {
+     "t": "Agentic Transformation Manager",
+     "loc": "Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4485256009",
+     "pay": ""
+    },
+    {
+     "t": "Business Development Representative",
+     "loc": "Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4316070009",
+     "pay": ""
+    },
+    {
+     "t": "Enterprise Account Executive",
+     "loc": "Remote USA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4507775009",
+     "pay": ""
+    },
+    {
+     "t": "Forward Deployed Product Analyst",
+     "loc": "New York City, NY; San Francisco, CA; Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4465296009",
+     "pay": ""
+    },
+    {
+     "t": " Forward Deployed Product Manager ",
+     "loc": "Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4060298009",
+     "pay": ""
+    },
+    {
+     "t": "Forward Deployed Product Manager ",
+     "loc": "Remote USA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4061386009",
+     "pay": ""
+    },
+    {
+     "t": "Recruiting Coordinator",
+     "loc": "Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4511863009",
+     "pay": ""
+    },
+    {
+     "t": "Senior Community Manager",
+     "loc": "Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4507416009",
+     "pay": ""
+    },
+    {
+     "t": "Senior Demand Generation Manager",
+     "loc": "Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4421013009",
+     "pay": ""
+    },
+    {
+     "t": "Senior Forward Deployed Engineer",
+     "loc": "Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4338055009",
+     "pay": ""
+    },
+    {
+     "t": "Senior Product Marketing Manager",
+     "loc": "Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4504392009",
+     "pay": ""
+    },
+    {
+     "t": "Software Engineer",
+     "loc": "Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4459656009",
+     "pay": ""
+    },
+    {
+     "t": "Staff Forward Deployed Engineer",
+     "loc": "Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4471805009",
+     "pay": ""
+    },
+    {
+     "t": "Staff Security Engineer, AI",
+     "loc": "Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4459355009",
+     "pay": ""
+    },
+    {
+     "t": "Staff Software Engineer, Backend",
+     "loc": "Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4438080009",
+     "pay": ""
+    },
+    {
+     "t": " Staff Software Engineer, Data",
+     "loc": "Seattle, WA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4188021009",
+     "pay": ""
+    },
+    {
+     "t": "Strategic Account Executive",
+     "loc": "Remote USA",
+     "url": "https://job-boards.greenhouse.io/gradial/jobs/4507780009",
+     "pay": ""
+    }
+   ]
+  }
+ ],
+ "Agentio": [
+  {
+   "board": "ashby:agentio",
+   "jobs": [
+    {
+     "t": "Software Engineer",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/d22f7e19-cf51-4b48-9e5c-0e663dcfd389",
+     "pay": "$195K \u2013 $400K \u2022 Offers Equity"
+    },
+    {
+     "t": "Product Designer",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/add1f39c-ca77-4af1-aa38-e8eb188cc0d4",
+     "pay": "$195K \u2013 $350K \u2022 Offers Equity"
+    },
+    {
+     "t": "Shape Your Role at Agentio",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/5d925950-cbe7-4fe6-acec-d586d3548021",
+     "pay": ""
+    },
+    {
+     "t": "Technical Recruiter",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/eb89501a-6955-45c9-8d1b-9eb166b78da2",
+     "pay": "$150K \u2013 $225K \u2022 Offers Equity"
+    },
+    {
+     "t": "Recruiter\u2014 GTM, G&A",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/fac68094-87fc-4de4-9e12-acb51ef34f16",
+     "pay": "$135K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Account Executive, Strategic Partnerships \u2014 Creators",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/e36407dc-3b8c-46b0-bb3b-a451cb895fd9",
+     "pay": "$100K \u2013 $150K"
+    },
+    {
+     "t": "Founding Brand Designer",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/21a5c9c9-ae77-4a2c-bafd-c572d1e7e854",
+     "pay": "$115K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Creator Partnerships Intern",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/1ae32fca-4105-4eb2-ba19-483d59ade14e",
+     "pay": "$20 per hour"
+    },
+    {
+     "t": "Founding Research Engineer, Applied AI",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/44c76e2d-2d86-4f13-8598-3365dd3129d1",
+     "pay": "$195K \u2013 $400K \u2022 Offers Equity"
+    },
+    {
+     "t": "Growth Marketing Lead",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/0b7e543e-4d12-4f1c-b603-8bf0c44b927d",
+     "pay": "$115K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Brand Communications & Events Lead",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/07130e40-4ce1-4553-bb58-ff8fec187041",
+     "pay": "$115K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Video Content Producer",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/5687b2ec-3b2b-4f85-b9e6-afb9e3cc1367",
+     "pay": "$120K \u2013 $170K \u2022 Offers Equity"
+    },
+    {
+     "t": "Sales Director",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/35ec2c9d-1d8a-4e5e-8b8c-77da7943ca06",
+     "pay": "$190K \u2013 $300K \u2022 Offers Equity \u2022 Accelerators in Place & Uncapped Commission"
+    },
+    {
+     "t": "Strategy & Operations, Creator Supply",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/1e194d80-399d-4cf9-a9ea-7a0fd50e8100",
+     "pay": "$200K \u2013 $255K \u2022 Offers Equity"
+    },
+    {
+     "t": "Senior Sales Director",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/8ad3a9ce-548f-4533-9b31-13becce5dd91",
+     "pay": "$280K \u2013 $400K \u2022 Offers Equity"
+    },
+    {
+     "t": "Client Growth Director",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/50846fc1-7ff0-4f51-ac68-80f915ff4611",
+     "pay": "$180K \u2013 $230K \u2022 Offers Equity"
+    },
+    {
+     "t": "Client Growth Manager",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/9570062b-d967-499b-a9d5-3dadc55c53c6",
+     "pay": "$150K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Head of Creator Growth",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/306e9285-9a00-424a-9842-aab069d1393a",
+     "pay": "$250K \u2013 $400K \u2022 Offers Equity"
+    },
+    {
+     "t": "Founding Research Scientist, Applied AI",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/8d96cb9b-24bd-4655-98f6-3adcf993494e",
+     "pay": "$195K \u2013 $400K \u2022 Offers Equity"
+    },
+    {
+     "t": "Product Marketing Manager, Narrative",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/7517960a-ccce-4ac5-9ad6-b5cef478e274",
+     "pay": "$150K \u2013 $250K \u2022 Offers Equity"
+    },
+    {
+     "t": "Strategy and Operations, Revenue",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/43039c49-bfa4-4cd2-bf04-f1253cee64af",
+     "pay": "$145K \u2013 $165K \u2022 Offers Equity"
+    },
+    {
+     "t": "Founding Sales Enablement Manager",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/e25eda58-5498-47ee-96f7-1438dcdc0459",
+     "pay": "$100K \u2013 $200K \u2022 Offers Equity"
+    },
+    {
+     "t": "Head of Creator Media",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/eb301f87-d9e2-4e9a-8dc7-871afc12164e",
+     "pay": "$250K \u2013 $350K \u2022 Offers Equity"
+    },
+    {
+     "t": "Workplace Experience Associate",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/35f39d60-b0aa-47aa-90fe-9fb6bfc30753",
+     "pay": "$70K \u2013 $80K \u2022 Offers Equity"
+    },
+    {
+     "t": "Sales Development Manager",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/3a703df0-03f3-45a7-bf61-9fe10286adfc",
+     "pay": "$200K \u2013 $275K \u2022 Offers Equity"
+    },
+    {
+     "t": "Sales Development Representative, GTM Leadership",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/1e60dd8f-303c-4c21-8d16-77b4c09abd92",
+     "pay": "$130K \u2013 $150K \u2022 Offers Equity"
+    },
+    {
+     "t": "Creator in Residence",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/b03c721a-d79a-49d2-a9af-35b38e828b49",
+     "pay": "$100K \u2013 $115K \u2022 Offers Equity"
+    },
+    {
+     "t": "Senior Director of Sales, Mid-Market",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/6e9a6d8a-1440-41b5-884d-b5cfcc636210",
+     "pay": "$320K \u2013 $420K \u2022 Offers Equity"
+    },
+    {
+     "t": "Creator Partnerships (Independent Contractor Engagement)",
+     "loc": "London, UK remote=None ",
+     "url": "https://jobs.ashbyhq.com/agentio/d6b3b0ce-645e-498b-a51c-0d35ad8972d8",
+     "pay": "\u00a320 \u2013 \u00a345 per hour"
+    },
+    {
+     "t": "Product Manager, Core",
+     "loc": "New York, NY remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/agentio/c3600d09-61b4-4fb0-b2e4-64a52c500321",
+     "pay": "$225K \u2013 $350K \u2022 Offers Equity"
+    }
+   ]
+  }
+ ],
+ "Rokt": [
+  {
+   "board": "workable:rokt",
+   "jobs": [
+    {
+     "t": "Account Manager, Rokt Ads Japan",
+     "loc": "Tokyo Japan telecommute=False",
+     "url": "https://apply.workable.com/j/361B100E01",
+     "pay": ""
+    },
+    {
+     "t": "AI Operations - Rokt Residency",
+     "loc": "New York United States telecommute=False",
+     "url": "https://apply.workable.com/j/6D9BD8CE22",
+     "pay": ""
+    },
+    {
+     "t": "Business Development Manager, Rokt Ads Japan",
+     "loc": "Tokyo Japan telecommute=False",
+     "url": "https://apply.workable.com/j/011BF9FA87",
+     "pay": ""
+    },
+    {
+     "t": "Enterprise Account Manager - Strategic Key Accounts",
+     "loc": "Sydney Australia telecommute=False",
+     "url": "https://apply.workable.com/j/78589A4D7B",
+     "pay": ""
+    },
+    {
+     "t": "Junior Software Engineer - Rokt Residency",
+     "loc": "New York United States telecommute=False",
+     "url": "https://apply.workable.com/j/616F2D0286",
+     "pay": ""
+    },
+    {
+     "t": "Senior Independent Sales Consultant - Rokt Ads, Germany (Independent Contractor)",
+     "loc": "Berlin Germany telecommute=True",
+     "url": "https://apply.workable.com/j/72725EC857",
+     "pay": ""
+    },
+    {
+     "t": "Strategic Account Manager, EMEA",
+     "loc": "London United Kingdom telecommute=False",
+     "url": "https://apply.workable.com/j/8C792C8AC9",
+     "pay": ""
+    },
+    {
+     "t": "Strategic Customer Success Manager, Customer Data Platform (CDP)",
+     "loc": "New York United States telecommute=False",
+     "url": "https://apply.workable.com/j/465765951E",
+     "pay": ""
+    },
+    {
+     "t": "Technical Operation Manager",
+     "loc": "Tokyo Japan telecommute=False",
+     "url": "https://apply.workable.com/j/B17D213BA6",
+     "pay": ""
+    }
+   ]
+  }
+ ],
+ "Nectar": [
+  {
+   "board": "ashby:nectar",
+   "jobs": [
+    {
+     "t": "Senior Product Marketing Manager",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/3cf8816c-a13f-4d84-a1f6-d38af87b6758",
+     "pay": "$175K \u2013 $200K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Member of Technical Staff",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/e8afacc5-eb64-4961-9ecb-1fad5d45e8f6",
+     "pay": "$200K \u2013 $300K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Visa sponsorship available"
+    },
+    {
+     "t": "Staff Product Manager, AI ",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/13fe18ab-1548-4984-9f07-462343dda990",
+     "pay": "$200K \u2013 $275K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Visa sponsorship available"
+    },
+    {
+     "t": "Member of Technical Staff, Mobile (React Native)",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/192caa1d-8f36-472f-b9b4-6804b6957233",
+     "pay": "$200K \u2013 $300K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Visa sponsorship available"
+    },
+    {
+     "t": "Account Executive, Enterprise ",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/d4b58502-add3-4463-8f7f-79a836f1d013",
+     "pay": "$150K \u2013 $300K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Account Executive, Mid Market",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/50abec80-dba1-4d8a-82e1-489bb8c2e275",
+     "pay": "$150K \u2013 $250K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Senior Engineering Manager",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/93868160-e676-4add-8bd9-a2ea39e37512",
+     "pay": "$250K \u2013 $300K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Visa sponsorship available"
+    },
+    {
+     "t": "Member of Technical Staff, Mobile (React Native)",
+     "loc": "Remote - USA remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/nectar/81462c5a-84f4-406b-9ceb-e34c6cc10b4b",
+     "pay": "$200K \u2013 $300K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Visa sponsorship available"
+    },
+    {
+     "t": "Member of Technical Staff, Infrastructure",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/15c13af5-b0bc-4144-aa67-42f1e2cbc8f4",
+     "pay": "$200K \u2013 $300K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Visa sponsorship available"
+    },
+    {
+     "t": "Revenue Strategy & Operations Manager",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/f052780c-a772-4066-b7bd-5e5a280c16cb",
+     "pay": "$150K \u2013 $185K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Senior Sales & GTM Recruiter",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/76101f7f-9083-4fc5-8148-a5e8711df1a8",
+     "pay": "$150K \u2013 $180K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Strategic Account Executive",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/25c22851-f384-4733-9a56-c00d9cb7a56f",
+     "pay": "$150K \u2013 $250K \u2022 Offers Equity \u2022 $150K \u2013 $250K Commission"
+    },
+    {
+     "t": "Recruiting Coordinator",
+     "loc": "Remote - Pakistan remote=None ",
+     "url": "https://jobs.ashbyhq.com/nectar/e8b78f1c-e567-4908-b661-faf3beb2be77",
+     "pay": ""
+    },
+    {
+     "t": "Member of Technical Staff, Lead",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/140731f0-7faf-4aca-9c55-5e8199151b36",
+     "pay": "$200K \u2013 $300K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Visa sponsorship available"
+    },
+    {
+     "t": "Senior Product Designer, Agent Products ",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/5d319997-5e92-43f4-8833-4c0f6e1af6b6",
+     "pay": "$175K \u2013 $230K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Visa sponsorship available"
+    },
+    {
+     "t": "Founding Data Scientist ",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/d97fb7f3-227a-4d0f-807e-8edfab627b10",
+     "pay": "$200K \u2013 $250K \u2022 Offers Equity \u2022 Offers Commission \u2022 Visa sponsorship available"
+    },
+    {
+     "t": "GTM Engineer",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/e1f14da6-3db4-40fe-b518-b7da26049d16",
+     "pay": "$150K \u2013 $200K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Sales Enablement Manager",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/e117073c-0ed3-4e23-955b-aaa08013bb7a",
+     "pay": "$160K \u2013 $200K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Strategic Finance & Operations Lead",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/69752a21-e67b-4160-b969-c76e3ec9f584",
+     "pay": "$150K \u2013 $185K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Senior AI Strategist",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/e96531a7-3414-4853-a833-6bdd012f1d55",
+     "pay": "$110K \u2013 $160K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Member of Product Staff",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/30bd1c3d-021c-4488-81e6-97537df37560",
+     "pay": "$200K \u2013 $275K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Visa sponsorship available"
+    },
+    {
+     "t": "Technical Recruiter (Contract)",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/df476cd7-035a-4361-b02d-d23f9f5a39b3",
+     "pay": "$60 \u2013 $85 per hour"
+    },
+    {
+     "t": "Senior Growth / Demand Generation Manager",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/040eb4a2-8197-408a-af29-0e4a957b55e9",
+     "pay": "$165K \u2013 $215K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Research & Insights Manager",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/0494aa00-8113-4552-9e6f-05dc242cbc70",
+     "pay": "$175K \u2013 $225K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Member of Technical Staff, Engineering Leader",
+     "loc": "Palo Alto, CA remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/nectar/e7f26e86-b06f-4edf-9367-e4289d2e0aec",
+     "pay": "$250K \u2013 $300K \u2022 Offers Equity \u2022 Offers Bonus \u2022 Visa sponsorship available"
+    }
+   ]
+  }
+ ],
+ "Audion": [],
+ "Sett": [],
+ "Levanta": [
+  {
+   "board": "greenhouse:levanta",
+   "jobs": [
+    {
+     "t": "Account Executive ",
+     "loc": "New York (Remote), Washington (Remote), California (Remote), Florida (Remote), Ohio (Remote), Utah (Remote), Michigan (Remote), Texas (Remote), Pennsylvania (Remote), DC (Remote), North Carolina (Remote), Maryland (Remote), Colorado (Remote) ",
+     "url": "https://job-boards.greenhouse.io/levanta/jobs/5445638008",
+     "pay": ""
+    },
+    {
+     "t": "Agency Enablement Manager",
+     "loc": "New York (Remote), Washington (Remote), California (Remote), Florida (Remote), Utah (Remote), Ohio (Remote), Texas (Remote), Michigan (Remote), North Carolina (Remote), Pennsylvania (Remote), DC (Remote), Maryland (Remote), Colorado (Remote)",
+     "url": "https://job-boards.greenhouse.io/levanta/jobs/5456884008",
+     "pay": ""
+    },
+    {
+     "t": "Business Development Manager, EMEA",
+     "loc": "United Kingdom (Remote), Netherlands (Remote)",
+     "url": "https://job-boards.greenhouse.io/levanta/jobs/5436993008",
+     "pay": ""
+    },
+    {
+     "t": "Customer Success Manager, APAC (China Based, Mandarin & English Fluent)",
+     "loc": "Asia (Remote) ",
+     "url": "https://job-boards.greenhouse.io/levanta/jobs/5421875008",
+     "pay": ""
+    },
+    {
+     "t": "Director, Customer Success, APAC ",
+     "loc": "Asia (Remote) ",
+     "url": "https://job-boards.greenhouse.io/levanta/jobs/5480650008",
+     "pay": ""
+    },
+    {
+     "t": "Manager, Business Development (China Based)",
+     "loc": "Shenzhen, China ",
+     "url": "https://job-boards.greenhouse.io/levanta/jobs/5205464008",
+     "pay": ""
+    },
+    {
+     "t": "Publisher Development Manager, EMEA",
+     "loc": "London, United Kingdom (Remote)",
+     "url": "https://job-boards.greenhouse.io/levanta/jobs/5440319008",
+     "pay": ""
+    },
+    {
+     "t": "Sales Development Representative ",
+     "loc": "North Carolina (Remote), New York (Remote), Washington (Remote), California (Remote), Florida (Remote), Texas (Remote), Ohio (Remote), Utah (Remote), Michigan (Remote), DC (Remote), Maryland (Remote), Pennsylvania (Remote), Colorado (Remote)",
+     "url": "https://job-boards.greenhouse.io/levanta/jobs/5449319008",
+     "pay": ""
+    },
+    {
+     "t": "Sales Enablement Manager",
+     "loc": "New York (Remote), Washington (Remote), California (Remote), Florida (Remote), Ohio (Remote), Utah (Remote), Michigan (Remote), Texas (Remote), Pennsylvania (Remote), DC (Remote), North Carolina (Remote), Maryland (Remote), Colorado (Remote) ",
+     "url": "https://job-boards.greenhouse.io/levanta/jobs/5477584008",
+     "pay": ""
+    }
+   ]
+  }
+ ],
+ "Gamma": [
+  {
+   "board": "ashby:gamma",
+   "jobs": [
+    {
+     "t": "Software Engineer, Backend",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/a546c0a8-4c8b-471c-909c-9c7b34d1f64d",
+     "pay": ""
+    },
+    {
+     "t": "Software Engineer, Data Systems",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/4b2c97d1-b12b-46b7-9e24-1fcd248e28a3",
+     "pay": ""
+    },
+    {
+     "t": "Senior Lifecycle Marketing Manager",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/5f2501c3-90d4-4385-b0fa-ed3a09269fbc",
+     "pay": ""
+    },
+    {
+     "t": "Senior Product Designer",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/72632694-2a83-4418-bb8e-9d026618d3dd",
+     "pay": ""
+    },
+    {
+     "t": "AI Engineer ",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/6ed26f6b-bb17-41a5-8f63-f1901554cb6b",
+     "pay": ""
+    },
+    {
+     "t": "Customer Success Manager",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/171f040a-dec1-4129-b0a0-e0e96be8a703",
+     "pay": ""
+    },
+    {
+     "t": "Site Reliability Engineer",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/365c8133-e9c1-4bcb-b8f1-975d96115503",
+     "pay": ""
+    },
+    {
+     "t": "Customer Success Manager",
+     "loc": "New York remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/b9ab4e64-af4c-44b5-aa50-23a3115121af",
+     "pay": ""
+    },
+    {
+     "t": "Software Engineer, Platform",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/fb12356a-e868-4a4a-801c-882a6b0ac83f",
+     "pay": ""
+    },
+    {
+     "t": "Security Engineer",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/79b3efcd-0380-41bc-9556-bc7c681adc43",
+     "pay": ""
+    },
+    {
+     "t": "Software Engineer, Distributed Systems - Infra",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/5902d0ff-c12b-4506-8ef4-ac441a1a156e",
+     "pay": ""
+    },
+    {
+     "t": "Growth Marketing Manager",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/a709c69b-eff6-4dbb-a8fa-07cd9be874bf",
+     "pay": ""
+    },
+    {
+     "t": "AI Creative Strategist",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/ec461546-f994-46ec-a4b1-659dce3e4703",
+     "pay": ""
+    },
+    {
+     "t": "Sr. Product Manager, B2B",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/623482be-52fd-464a-901f-8687f50a0f8b",
+     "pay": ""
+    },
+    {
+     "t": "Software Engineer, Distributed Systems - Trust & Safety",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/1d76bf68-c948-4594-a6f5-b836eaf33c4b",
+     "pay": ""
+    },
+    {
+     "t": "Software Engineer, Trust & Safety",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/76767d60-e375-456d-a195-984854b256ce",
+     "pay": ""
+    },
+    {
+     "t": "Engineering Manager, Growth",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/4b2c8b10-acd5-4cbc-923f-488cb8282cf1",
+     "pay": ""
+    },
+    {
+     "t": "UI Engineer",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/48508f9a-06e6-4394-b97d-b69bab2a5485",
+     "pay": ""
+    },
+    {
+     "t": "Software Engineer, Frontend",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/fa99107a-c458-45fa-b856-add887b0a255",
+     "pay": ""
+    },
+    {
+     "t": "Software Engineer, Growth",
+     "loc": "San Francisco remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/gamma/71009abf-dff3-44a9-b347-95e3362bffef",
+     "pay": ""
+    }
+   ]
+  }
+ ],
+ "Mico": [],
+ "HeyGen": [
+  {
+   "board": "greenhouse:heygen",
+   "jobs": [
+    {
+     "t": "AI Video Creator",
+     "loc": "Los Angeles, San Francisco",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/5265289007",
+     "pay": ""
+    },
+    {
+     "t": "Applied AI Engineer, Video Agent",
+     "loc": "San Francisco, Palo Alto, Los Angeles, Toronto",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/5255664007",
+     "pay": ""
+    },
+    {
+     "t": "Backend Engineer",
+     "loc": "San Francisco, Palo Alto, Los Angeles, Toronto",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/4172070007",
+     "pay": ""
+    },
+    {
+     "t": "Backend Engineer - Infrastructure",
+     "loc": "Los Angeles, San Francisco, Palo Alto, Toronto",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/4352234007",
+     "pay": ""
+    },
+    {
+     "t": "Commercial Account Executive, New Business",
+     "loc": "San Francisco, Los Angeles, Remote - Europe",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/5140290007",
+     "pay": ""
+    },
+    {
+     "t": "Creator In Residence (Instagram)",
+     "loc": "Los Angeles, San Francisco",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/5285224007",
+     "pay": ""
+    },
+    {
+     "t": "Enterprise Account Executive",
+     "loc": "San Francisco, Los Angeles, Remote - Europe",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/5255066007",
+     "pay": ""
+    },
+    {
+     "t": "Frontend Software Engineer",
+     "loc": "San Francisco, Palo Alto, Los Angeles, Toronto",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/4225179007",
+     "pay": ""
+    },
+    {
+     "t": "Fullstack Software Engineer",
+     "loc": "San Francisco, Palo Alto, Los Angeles, Toronto",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/4172075007",
+     "pay": ""
+    },
+    {
+     "t": "Head of Enterprise Marketing",
+     "loc": "San Francisco / Los Angeles",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/5229132007",
+     "pay": ""
+    },
+    {
+     "t": "Head of Strategic Partnerships",
+     "loc": "San francisco, Los Angeles",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/5255976007",
+     "pay": ""
+    },
+    {
+     "t": "Mid-Market Account Executive",
+     "loc": "San Francisco, Los Angeles, Remote - Europe",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/5255169007",
+     "pay": ""
+    },
+    {
+     "t": "Research Engineer",
+     "loc": "Los Angeles, Toronto, Singapore",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/4188314007",
+     "pay": ""
+    },
+    {
+     "t": "Revenue Operations Lead",
+     "loc": "San Francisco, Los Angeles",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/5177667007",
+     "pay": ""
+    },
+    {
+     "t": "Sales Development Representative",
+     "loc": "Los Angeles, California, United States, San Francisco, California, United States",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/5288025007",
+     "pay": ""
+    },
+    {
+     "t": "Software Engineer, GPU Performance",
+     "loc": "Los Angeles, Palo Alto, San Francisco, Toronto, Singapore",
+     "url": "https://job-boards.greenhouse.io/heygen/jobs/5250979007",
+     "pay": ""
+    }
+   ]
+  }
+ ],
+ "Rentable": [],
+ "Wati": [],
+ "Archive": [
+  {
+   "board": "ashby:archive",
+   "jobs": [
+    {
+     "t": "Head of Product",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/archive/cb7678cf-44db-4aec-9c6e-5891a1e7be12",
+     "pay": "$250K \u2013 $300K \u2022 Offers Equity"
+    },
+    {
+     "t": "Brand Growth Director",
+     "loc": "Remote - United States remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/archive/6b913463-31d0-4c17-ba84-22254d1f523b",
+     "pay": "$150K \u2013 $185K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Business Development Representative",
+     "loc": "Austin or Remote remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/archive/8ef4825a-3205-449a-85b8-332a2203904e",
+     "pay": "$60K \u2013 $80K \u2022 Offers Equity \u2022 Offers Commission"
+    }
+   ]
+  }
+ ],
+ "Hightouch": [
+  {
+   "board": "ashby:hightouch",
+   "jobs": [
+    {
+     "t": "Backend Engineer, Platform",
+     "loc": "San Francisco remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/hightouch/7f302222-2e06-4e37-8766-87b3bf6068e6",
+     "pay": ""
+    }
+   ]
+  }
+ ],
+ "Positive": [],
+ "CreatorIQ": [
+  {
+   "board": "ashby:creatoriq",
+   "jobs": [
+    {
+     "t": "Product Manager, Safety & Compliance",
+     "loc": "Warsaw remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/creatoriq/b8fd967e-9773-4ba4-8ff7-f251f9e1da5d",
+     "pay": "PLN\u00a0231K \u2013 PLN\u00a0289K \u2022 Offers Equity"
+    },
+    {
+     "t": "Manager, Platform Services",
+     "loc": "New York remote=None ",
+     "url": "https://jobs.ashbyhq.com/creatoriq/5a2a3fee-92f6-4bfa-8491-28f75dda1e58",
+     "pay": "$121K \u2013 $145K \u2022 Offers Equity"
+    },
+    {
+     "t": " Applied Analytics Analyst ",
+     "loc": "Warsaw remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/creatoriq/f2def404-ab77-4132-932f-9e3a3e269aa4",
+     "pay": "PLN\u00a0144K \u2013 PLN\u00a0172K \u2022 Offers Equity"
+    },
+    {
+     "t": "Instructional Designer, Customer Education & Enablement",
+     "loc": "New York remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/creatoriq/a47a1d2a-9944-4918-a8ae-5c0ade1ef2cf",
+     "pay": "$82K \u2013 $98K \u2022 Offers Equity"
+    },
+    {
+     "t": "GTM Operations Manager, CRM & Systems",
+     "loc": "S\u00e3o Paulo remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/creatoriq/8a833755-43e9-4ddb-a71d-0665004271c8",
+     "pay": "R$385K \u2013 R$482K"
+    },
+    {
+     "t": "MLOps / DevOps Engineer \u2013 AI Infrastructure",
+     "loc": "New York remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/creatoriq/e88a2ed2-52d8-45c7-9c6c-e372fec21cfb",
+     "pay": "$121K \u2013 $155K"
+    },
+    {
+     "t": "Senior Manager, Customer Success",
+     "loc": "Los Angeles remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/creatoriq/17bf6016-bb87-4c84-a2f3-23ae1b06b257",
+     "pay": "$130K \u2013 $150K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Vice President of Revenue Marketing",
+     "loc": "Los Angeles remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/creatoriq/f935e2c5-3e12-4716-a494-abec11d22ffd",
+     "pay": "$214K \u2013 $278K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Vice President of Product Marketing",
+     "loc": "Los Angeles remote=None ",
+     "url": "https://jobs.ashbyhq.com/creatoriq/af166b87-a970-41c3-bbb8-36da4f839c7b",
+     "pay": "$214K \u2013 $278K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Analytics Engineer",
+     "loc": "Manila remote=None ",
+     "url": "https://jobs.ashbyhq.com/creatoriq/e00aaa8a-e312-4f16-af74-8020bd778586",
+     "pay": "\u20b11.8M \u2013 \u20b12.2M"
+    },
+    {
+     "t": "Senior Salesforce Developer",
+     "loc": "S\u00e3o Paulo remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/creatoriq/496a8650-efe2-44b5-968a-46428497293e",
+     "pay": "R$338K \u2013 R$423K"
+    },
+    {
+     "t": "Senior Salesforce Developer",
+     "loc": "Manila remote=None ",
+     "url": "https://jobs.ashbyhq.com/creatoriq/a3a1d6c5-8df3-4f65-9911-c801034020bf",
+     "pay": "\u20b11,800,000 \u2013 \u20b12,160,000"
+    },
+    {
+     "t": "Technical Product Manager, Metrics & Measurement",
+     "loc": "California remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/creatoriq/af7ce639-26aa-429d-a811-6b0470ed890f",
+     "pay": "$139K \u2013 $157K \u2022 Offers Equity"
+    },
+    {
+     "t": "Director of Enterprise Sales, East ",
+     "loc": "New York remote=None ",
+     "url": "https://jobs.ashbyhq.com/creatoriq/5211f9f7-f433-45ad-b621-354b318c147e",
+     "pay": "$150K \u2013 $188K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Senior FP&A Manager, Technology (Product & Engineering)",
+     "loc": "Los Angeles remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/creatoriq/05bc862f-d7e6-436b-ba3e-4c88599143dc",
+     "pay": "$150K \u2013 $188K \u2022 Offers Equity"
+    },
+    {
+     "t": "Customer Success Partner",
+     "loc": "New York remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/creatoriq/1ff6c23b-c4d7-4f70-a5a9-6a9d9a1bf2d8",
+     "pay": "$90K \u2013 $100K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Product Manager, Safety & Compliance",
+     "loc": "London remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/creatoriq/117ed59b-74ca-4cde-b28c-c9db6c2310af",
+     "pay": "\u00a370K \u2013 \u00a391K \u2022 Offers Equity"
+    },
+    {
+     "t": "Director of Engineering, Agentic AI and Architecture",
+     "loc": "Los Angeles remote=None ",
+     "url": "https://jobs.ashbyhq.com/creatoriq/51eee9e4-d336-4151-ae87-7358b5af01c7",
+     "pay": "$171K \u2013 $214K \u2022 Offers Equity"
+    },
+    {
+     "t": "Customer Success Partner (Paris)",
+     "loc": "Paris remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/creatoriq/f4118b2b-c1cc-4c2f-9de8-af1f9aaf4090",
+     "pay": "\u20ac63K \u2013 \u20ac75K \u2022 Offers Bonus"
+    },
+    {
+     "t": "Backend Software Engineer (Python / Go)",
+     "loc": "Warsaw remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/creatoriq/db2c1016-e927-45e8-aced-5010660faad5",
+     "pay": "PLN\u00a0231K \u2013 PLN\u00a0289K \u2022 Offers Equity"
+    },
+    {
+     "t": "Enterprise Account Executive ",
+     "loc": "New York remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/creatoriq/9083af38-6bea-4b97-b63f-6bdbf4ed465c",
+     "pay": "$120K \u2013 $130K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Enterprise Account Executive - Agency",
+     "loc": "New York remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/creatoriq/91450622-234d-4add-858f-8dc5fa72d404",
+     "pay": "$121K \u2013 $145K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Enterprise Account Executive",
+     "loc": "Atlanta remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/creatoriq/cc45b195-6014-4581-aba6-d101bdd59dfd",
+     "pay": "$120K \u2013 $130K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Enterprise Account Executive",
+     "loc": "Boston remote=None ",
+     "url": "https://jobs.ashbyhq.com/creatoriq/ce50a415-ad32-46fa-af6c-d8fffa4e9a8a",
+     "pay": "$120K \u2013 $130K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Director of Enterprise Sales, West",
+     "loc": "Los Angeles remote=None ",
+     "url": "https://jobs.ashbyhq.com/creatoriq/1c4714b8-f946-4ad1-b7a7-9512313053d7",
+     "pay": "$150K \u2013 $188K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Director, Creator Marketing Services",
+     "loc": "New York remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/creatoriq/41cacd82-dea0-4931-a235-4e55c3d41445",
+     "pay": "$171K \u2013 $214K \u2022 Offers Equity \u2022 Offers Commission"
+    },
+    {
+     "t": "Director, Strategic Intelligence",
+     "loc": "London remote=None ",
+     "url": "https://jobs.ashbyhq.com/creatoriq/b18997a9-2f4f-4969-bffc-cbe61550e8f5",
+     "pay": "\u00a398K \u2013 \u00a3128K \u2022 Offers Equity"
+    },
+    {
+     "t": "Product Manager, Messaging",
+     "loc": "London remote=None ",
+     "url": "https://jobs.ashbyhq.com/creatoriq/1b7f76e8-ae91-4d18-b9b9-895212209e1c",
+     "pay": "\u00a370K \u2013 \u00a391K \u2022 Offers Equity"
+    },
+    {
+     "t": "Product Manager, Messaging",
+     "loc": "Warsaw remote=None ",
+     "url": "https://jobs.ashbyhq.com/creatoriq/2cf9766c-f196-4352-915f-998b945a14fe",
+     "pay": "PLN\u00a0231K \u2013 PLN\u00a0289K \u2022 Offers Equity"
+    },
+    {
+     "t": "Commission Specialist",
+     "loc": "Manila remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/creatoriq/963211fe-c3d6-4d51-9a8f-83b3047e8be9",
+     "pay": "\u20b1671K \u2013 \u20b1810K"
+    },
+    {
+     "t": "Staff Accountant",
+     "loc": "Manila remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/creatoriq/fdb376ad-c101-43d5-9a16-1465eb1b71d2",
+     "pay": "\u20b1777K \u2013 \u20b1941K"
+    },
+    {
+     "t": "Director, Strategic Intelligence",
+     "loc": "New York remote=None ",
+     "url": "https://jobs.ashbyhq.com/creatoriq/0666115e-5f36-4cbd-abbd-abe0e12d4b52",
+     "pay": "$150K \u2013 $188K \u2022 Offers Equity"
+    },
+    {
+     "t": "Customer Success Partner (EMEA)",
+     "loc": "London remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/creatoriq/4224b7c4-3364-4581-bcd2-b01deac5ac70",
+     "pay": "\u00a357K \u2013 \u00a374K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Recruiter",
+     "loc": "Warsaw remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/creatoriq/c43a281d-9a17-450b-a0d5-d867317df867",
+     "pay": "PLN\u00a0186K \u2013 PLN\u00a0222K"
+    },
+    {
+     "t": "Customer Success Partner (New York)",
+     "loc": "New York remote=True Hybrid",
+     "url": "https://jobs.ashbyhq.com/creatoriq/d453681f-6a7d-47ce-81e9-0b9785bbde2a",
+     "pay": "$90K \u2013 $100K \u2022 Offers Equity \u2022 Offers Bonus"
+    },
+    {
+     "t": "Instructional Designer, Customer Education & Enablement (Manila)",
+     "loc": "Manila remote=True Remote",
+     "url": "https://jobs.ashbyhq.com/creatoriq/7575c9bc-e125-4f5c-9ee7-7640c1889b35",
+     "pay": "\u20b11,619,000 \u2013 \u20b11,981,000"
+    }
+   ]
+  }
+ ],
+ "Dreamdata": [
+  {
+   "board": "workable:dreamdata",
+   "jobs": [
+    {
+     "t": "Deployment Strategist - Forward Deployed Engineering",
+     "loc": "Copenhagen Denmark telecommute=False",
+     "url": "https://apply.workable.com/j/F6E15A2C50",
+     "pay": ""
+    },
+    {
+     "t": "Deployment Strategist - Forward Deployed Engineering",
+     "loc": "New York United States telecommute=False",
+     "url": "https://apply.workable.com/j/CA669E5CE4",
+     "pay": ""
+    },
+    {
+     "t": "RevOps Manager",
+     "loc": "New York United States telecommute=False",
+     "url": "https://apply.workable.com/j/497E870DCF",
+     "pay": ""
+    },
+    {
+     "t": "Sales Development Representative EMEA",
+     "loc": "Copenhagen Denmark telecommute=False",
+     "url": "https://apply.workable.com/j/94C3752709",
+     "pay": ""
+    }
+   ]
+  }
+ ],
+ "Anyword": [],
+ "bsport": [],
+ "Mutiny": [
+  {
+   "board": "ashby:mutiny",
+   "jobs": [
+    {
+     "t": "Social Media Creator",
+     "loc": "In person in New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Mutiny/6cd2f53a-5865-4f69-836d-07bc3751643d",
+     "pay": "$100K \u2013 $130K \u2022 Offers Equity"
+    },
+    {
+     "t": "Enterprise Account Executive",
+     "loc": "In person in New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Mutiny/13d38c51-7bdf-44c5-ab92-4ee876933913",
+     "pay": "$250K \u2013 $300K \u2022 Offers Equity \u2022 50/50 base and variable"
+    },
+    {
+     "t": "AI Strategist Lead",
+     "loc": "In person in New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Mutiny/c152fd1d-1f53-468b-923c-d29a3afaec0c",
+     "pay": "$150K \u2013 $220K \u2022 Offers Equity"
+    },
+    {
+     "t": "Staff Product Designer",
+     "loc": "In person in New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Mutiny/c676aecb-8d8b-469f-8afa-057834dee11b",
+     "pay": "$200K \u2013 $260K \u2022 Offers Equity"
+    },
+    {
+     "t": "Senior Software Engineer (AI Products)",
+     "loc": "In person in New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Mutiny/abe9348f-b758-4456-a8e7-31bd4710dce4",
+     "pay": ""
+    },
+    {
+     "t": "Enterprise Sales Manager",
+     "loc": "In person in New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Mutiny/ceda815a-f5c3-46cb-a043-87e427aeb5e2",
+     "pay": "$250K \u2013 $350K \u2022 Offers Equity"
+    },
+    {
+     "t": "Head of GTM (Path to COO)",
+     "loc": "In person in New York City remote=False OnSite",
+     "url": "https://jobs.ashbyhq.com/Mutiny/b1d69184-0117-432d-96bf-3fafd6bf26f2",
+     "pay": "$250K \u2013 $350K \u2022 Offers Equity"
+    }
+   ]
+  }
+ ],
+ "FirmPilot": [],
+ "BrightEdge": [
+  {
+   "board": "lever:brightedge",
+   "jobs": [
+    {
+     "t": "Account Executive",
+     "loc": "New York, New York onsite",
+     "url": "https://jobs.lever.co/brightedge/29d269f1-fa9a-4755-8fb2-7f8733532714",
+     "pay": "{'min': 140000, 'max': 160000, 'currency': 'USD', 'interval': 'per-year-salary'}"
+    },
+    {
+     "t": "Account Executive",
+     "loc": "San Mateo, California onsite",
+     "url": "https://jobs.lever.co/brightedge/f018f8ca-5883-47e0-8cfb-f9415f8975e4",
+     "pay": "{'min': 140000, 'max': 150000, 'currency': 'USD', 'interval': 'per-year-salary'}"
+    },
+    {
+     "t": "AE Manager",
+     "loc": "Cleveland, Ohio onsite",
+     "url": "https://jobs.lever.co/brightedge/0b671530-e7ec-4be5-84f3-fb020843139d",
+     "pay": ""
+    },
+    {
+     "t": "AE Manager, Chicago",
+     "loc": "Chicago, Illinois hybrid",
+     "url": "https://jobs.lever.co/brightedge/8dba8421-764a-4148-8d83-ede0b27dec92",
+     "pay": ""
+    },
+    {
+     "t": "Chicago Sales Development Representative",
+     "loc": "Chicago, Illinois onsite",
+     "url": "https://jobs.lever.co/brightedge/e876bd4c-078e-4a36-bbce-67b1530a6fb4",
+     "pay": "{'min': 72000, 'max': 95000, 'currency': 'USD', 'interval': 'per-year-salary'}"
+    },
+    {
+     "t": "Cleveland Sales Development Representative",
+     "loc": "Cleveland, Ohio onsite",
+     "url": "https://jobs.lever.co/brightedge/f4c44e34-a784-4e04-b8c7-72db04def79c",
+     "pay": "{'min': 68000, 'max': 85000, 'currency': 'USD', 'interval': 'per-year-salary'}"
+    },
+    {
+     "t": "Customer Success Manager - Search Marketing Analytics",
+     "loc": "Cleveland, Ohio onsite",
+     "url": "https://jobs.lever.co/brightedge/ecc427f0-b210-482a-a27d-7de7c9f0f8e2",
+     "pay": "{'min': 80000, 'max': 90000, 'currency': 'USD', 'interval': 'per-year-salary'}"
+    },
+    {
+     "t": "Customer Success Manager, Digital",
+     "loc": "Cleveland, Ohio onsite",
+     "url": "https://jobs.lever.co/brightedge/61f54301-31af-4565-aa76-9370fe2d1d02",
+     "pay": "{'min': 60000, 'max': 72000, 'currency': 'USD', 'interval': 'per-year-salary'}"
+    },
+    {
+     "t": "Customer Success Manager, OmniChannel",
+     "loc": "Cleveland, Ohio onsite",
+     "url": "https://jobs.lever.co/brightedge/ffc1af46-55ab-4514-8702-4792eb74d7d4",
+     "pay": "{'min': 80000, 'max': 97000, 'currency': 'USD', 'interval': 'per-year-salary'}"
+    },
+    {
+     "t": "Customer Success Manager, Search Marketing Analytics- Birmingham, UK",
+     "loc": "Birmingham onsite",
+     "url": "https://jobs.lever.co/brightedge/2ae393af-01a0-4245-8ca9-0b5ed40c4e9c",
+     "pay": ""
+    },
+    {
+     "t": "Devops Engineer",
+     "loc": "Remote remote",
+     "url": "https://jobs.lever.co/brightedge/f0f18ff1-bf64-4a24-8521-1030cd05adcd",
+     "pay": ""
+    },
+    {
+     "t": "Engineering Manager",
+     "loc": "Remote remote",
+     "url": "https://jobs.lever.co/brightedge/9fa7079e-2fe4-4d3f-a0c3-0795243e692b",
+     "pay": ""
+    },
+    {
+     "t": "Inbound Sales Representative",
+     "loc": "Cleveland, Ohio onsite",
+     "url": "https://jobs.lever.co/brightedge/3c2f746b-bbfc-4554-864d-952d8dfdb6ae",
+     "pay": "{'min': 41000, 'currency': 'USD', 'interval': 'per-year-salary', 'max': 52000}"
+    },
+    {
+     "t": "London Sales Development Representative",
+     "loc": "London onsite",
+     "url": "https://jobs.lever.co/brightedge/142bc6ad-4a84-4b3b-bc2e-4637af9a7c04",
+     "pay": ""
+    },
+    {
+     "t": "New York Sales Development Representative",
+     "loc": "New York, New York onsite",
+     "url": "https://jobs.lever.co/brightedge/38e071f1-7f8c-48ac-a15e-523827b54b81",
+     "pay": "{'min': 78000, 'max': 100000, 'currency': 'USD', 'interval': 'per-year-salary'}"
+    },
+    {
+     "t": "Software Development Manager",
+     "loc": "Remote remote",
+     "url": "https://jobs.lever.co/brightedge/13bc1322-7505-494e-9ccc-e2396224a3e8",
+     "pay": ""
+    },
+    {
+     "t": "Sr. Account Executive",
+     "loc": "Cleveland, Ohio onsite",
+     "url": "https://jobs.lever.co/brightedge/161318f5-e406-4ad6-9a7d-a293cf9fd71b",
+     "pay": "{'min': 150000, 'max': 160000, 'currency': 'USD', 'interval': 'per-year-salary'}"
+    },
+    {
+     "t": "Sr. Accountant",
+     "loc": "Chicago, Illinois onsite",
+     "url": "https://jobs.lever.co/brightedge/5714de34-5d68-470c-a6f5-94c81aa79dc7",
+     "pay": "{'min': 100000, 'max': 120000, 'currency': 'USD', 'interval': 'per-year-salary'}"
+    },
+    {
+     "t": "Sr. Analyst- Revenue Operations",
+     "loc": "Chicago, Illinois onsite",
+     "url": "https://jobs.lever.co/brightedge/dfbff3eb-0bd4-48a4-83c3-11212735bb37",
+     "pay": "{'min': 100000, 'max': 130000, 'currency': 'USD', 'interval': 'per-year-salary'}"
+    },
+    {
+     "t": "Staff Engineer",
+     "loc": "Remote remote",
+     "url": "https://jobs.lever.co/brightedge/f5c88394-e2b7-4136-bb54-3df8ff6c4d4b",
+     "pay": ""
+    }
+   ]
+  }
+ ],
+ "Wyng": [],
+ "Levitate": [
+  {
+   "board": "greenhouse:levitate",
+   "jobs": [
+    {
+     "t": "Accounting Coordinator",
+     "loc": "Raleigh, NC",
+     "url": "https://job-boards.greenhouse.io/levitate/jobs/5479211008",
+     "pay": ""
+    },
+    {
+     "t": "Manager, Account Executive",
+     "loc": "Raleigh",
+     "url": "https://job-boards.greenhouse.io/levitate/jobs/5379687008",
+     "pay": ""
+    },
+    {
+     "t": "Revenue Insights Coordinator",
+     "loc": "Raleigh, NC",
+     "url": "https://job-boards.greenhouse.io/levitate/jobs/5473509008",
+     "pay": ""
+    },
+    {
+     "t": "Sales Development Representative",
+     "loc": "Raleigh, NC",
+     "url": "https://job-boards.greenhouse.io/levitate/jobs/4415096008",
+     "pay": ""
+    },
+    {
+     "t": "Sales Development Representative",
+     "loc": "Toronto, Ontario ",
+     "url": "https://job-boards.greenhouse.io/levitate/jobs/5209244008",
+     "pay": ""
+    },
+    {
+     "t": "Sales Development Representative \u2013 Tampa Office (fast track to AE)",
+     "loc": "Tampa, FL",
+     "url": "https://job-boards.greenhouse.io/levitate/jobs/5160690008",
+     "pay": ""
+    }
+   ]
+  }
+ ],
+ "Bria AI": [],
+ "Customer.io": [
+  {
+   "board": "greenhouse:customerio",
+   "jobs": [
+    {
+     "t": "Account Manager, AMER (Remote)",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8353711",
+     "pay": ""
+    },
+    {
+     "t": "Account Manager, UK & Ireland - Remote",
+     "loc": "EMEA Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8393058",
+     "pay": ""
+    },
+    {
+     "t": "Associate Account Executive, UK & Ireland",
+     "loc": "EMEA Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8353047",
+     "pay": ""
+    },
+    {
+     "t": "Director, GTM Finance",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8097481",
+     "pay": ""
+    },
+    {
+     "t": "Engineering Manager",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8104418",
+     "pay": ""
+    },
+    {
+     "t": "Global Controller",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8171856",
+     "pay": ""
+    },
+    {
+     "t": "Mid-Market Account Executive, Americas",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8227145",
+     "pay": ""
+    },
+    {
+     "t": "Mid-Market Account Executive, UK & Ireland",
+     "loc": "EMEA Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8350744",
+     "pay": ""
+    },
+    {
+     "t": "Senior Brand Designer",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8329338",
+     "pay": ""
+    },
+    {
+     "t": "Senior Customer Success Manager, Strategic",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8384953",
+     "pay": ""
+    },
+    {
+     "t": "Senior Developer Experience Engineer, Integrations",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8076081",
+     "pay": ""
+    },
+    {
+     "t": "Senior Product Manager, Workflows",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8357735",
+     "pay": ""
+    },
+    {
+     "t": "Senior Software Engineer, Backend",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/7778289",
+     "pay": ""
+    },
+    {
+     "t": "Senior Software Engineer, Backend",
+     "loc": "EMEA Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/7778291",
+     "pay": ""
+    },
+    {
+     "t": "Senior Software Engineer - Backend Platform",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8055585",
+     "pay": ""
+    },
+    {
+     "t": "Senior Software Engineer, Product/AI",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/7776591",
+     "pay": ""
+    },
+    {
+     "t": "Senior Software Engineer, Product/AI",
+     "loc": "EMEA Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/7776635",
+     "pay": ""
+    },
+    {
+     "t": "Sr Account Manager, EMEA ",
+     "loc": "EMEA Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8121617",
+     "pay": ""
+    },
+    {
+     "t": "Sr Sales Manager, Mid-Market - UK & Ireland (Remote)",
+     "loc": "EMEA Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8350358",
+     "pay": ""
+    },
+    {
+     "t": "Staff Software Engineer, Backend",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8191498",
+     "pay": ""
+    },
+    {
+     "t": "Staff Software Engineer, Product/AI",
+     "loc": "Americas Remote",
+     "url": "https://job-boards.greenhouse.io/customerio/jobs/8224814",
+     "pay": ""
+    }
+   ]
+  }
+ ],
+ "Motion": []
+}

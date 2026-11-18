@@ -1,0 +1,26 @@
+name: Probe company job boards (one-off)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python probe_list.py
+      - name: Save to the "reports" branch
+        run: |
+          git config user.name "job-bot"; git config user.email "job-bot@users.noreply.github.com"
+          git fetch origin reports
+          git worktree add -B reports /tmp/reports origin/reports
+          cp output/probe_list.json /tmp/reports/
+          cd /tmp/reports && git add -A && git commit -m "Board probe $(date -u +%F)" && git push origin reports

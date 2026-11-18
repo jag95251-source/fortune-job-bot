@@ -1,65 +1,69 @@
-CyberSheath | Demand Generation Manager
-https://job-boards.greenhouse.io/cybersheath/jobs/5456548008
+Conversion | Growth Marketer
+https://jobs.ashbyhq.com/conversion/9e8d2540-4a54-4346-bd92-d78fac75e6ff
 
-HTTP 200
-page_title
-Current openings at CyberSheath
-About CyberSheath
-Founded in 2012, CyberSheath staff members have been working with the DOD on DFARS- and cybersecurity-related issues since 2008, initially as part of the Defense Industrial Base — Cyber Security Initiative (DIB-CSI). 
-As a leader of that initiative, CyberSheath CEO Eric Noonan helped draft the first DFARS clause issued in 2013 and influenced every subsequent update.
-From the start, we have worked to build one of the industry’s few one-stop cybersecurity compliance service providers, going beyond assessment and software licensing to solve the whole problem. We’re here to help our clients achieve and maintain full compliance with DOD requirements at the appropriate level while minimizing the pain to get — and stay — there.
-Cybersecurity compliance is all we do. We work to help DOD contractors and suppliers cut through the complexity and confusion to protect their businesses, suppliers/partners, the U.S. Department of Defense and this nation from the ever-present, always-changing threat of cyberattacks.
-CyberSheath at a glance
-Involved in the first and every version of DOD cybersecurity initiatives since 2008
-Services hundreds of U.S. Defense Industrial Base (DIB) customers across manufacturing, engineering, construction, architecture and design and more
-Many successful DOD and Prime audits of our services
-Thousands of NIST SP 800-171 assessments and implementations completed
-12+ years of NIST SP 800-171/DFARS/CMMC cybersecurity solutions
-12+ years servicing Foreign Ownership, Control or Influence (FOCI) customers
-AOS-G member/GCC High license eligible
-Cyber-AB RPO
-Create a Job Alert
-Level-up your career by having opportunities at CyberSheath sent directly to your inbox.
-Create alert
-Search
-Department
-Select...
-10 jobs
-Finance
-Job
-IT Procurement Specialist 
-Remote - United States
-Marketing
-Job
-Director of Marketing
-Remote - USA
-Operations
-Job
-Cloud Operations Engineer
-United States - Remote
-Manager, IT Engineering
-United States
-Sales
-Job
-Enterprise Account Executive
-Remote - United States
-Install Base Account Executive
-Remote - United States
-Sales
-Customer Success
-Job
-Customer Success Manager
-United States - Remote
-Security Operations
-Job
-Cyber Security Analyst I 
-United States - Remote
-Security Operations
-Helpdesk
-Job
-Helpdesk Technician II (2nd Shift Hawaiian Standard Time)
-United States - Remote
-Service Dispatch Coordinator
-United States - Remote
-Powered by
-Greenhouse
+Growth Marketer
+San Francisco Office remote=False
+$150K – $200K • Offers Equity • Offers Commission
+ABOUT CONVERSION
+
+Conversion is the agentic marketing automation platform for modern enterprises such as Plaid, ClickHouse, Webflow, and Productboard. Our platform lets growth teams run their entire go-to-market motion in one place, from acquisition through retention, with AI agents doing the work that legacy tools like Marketo, HubSpot, and Pardot can't.
+
+
+
+We've raised $28M+ from Abstract Ventures, True Ventures, and HOF Capital. The team is based in San Francisco and includes engineers, designers, and operators from Airbnb, Palantir, Pinterest, IMC, Shopify, LinkedIn, and Microsoft.
+
+
+
+
+ABOUT THE ROLE
+
+We're hiring a Growth Marketer to help scale Conversion's go-to-market from the ground up.
+
+You'll own and build out our demand generation motion: running experiments across channels, creating campaigns, and handling events with customers and leads. You'll be a key early GTM hire and will define our growth playbook, channel strategy, and campaign execution from day one.
+
+This role is in-person 5 days/week in San Francisco.
+
+
+
+
+RESPONSIBILITIES
+
+ - Plan and execute field events and executive dinners that create high-quality pipeline
+
+ - Own paid acquisition across channels, running experiments to drive efficient growth
+
+ - Launch and manage webinar programs that educate prospects and generate demand
+
+ - Build and scale our SEO presence to capture high-intent organic traffic
+
+ - Help shape growth collateral, tools, and systems as we scale
+
+
+
+
+YOU MIGHT BE A GOOD FIT IF YOU
+
+ - Have experience working at an early-stage startup
+
+ - Experience hosting events and dinners for high-end executives and stakeholders
+
+ - Enjoy posting LinkedIn content and writing blog posts to attract ICP
+
+ - Are comfortable running campaigns end-to-end, from ideation through execution
+
+ - Are excited to experiment across channels and build pipeline from scratch
+
+ - Enjoy collaborating with sales, product, and design teams to drive results
+
+Bonus Points If
+
+ - You've worked at a high-growth startup and have seen what it looks like to scale a growth motion quickly
+   
+   
+
+
+USEFUL LINKS
+
+ - Website: https://conversion.ai/
+
+ - Learn more about our company culture here: https://conversion.ai/careers

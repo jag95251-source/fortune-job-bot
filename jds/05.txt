@@ -1,71 +1,87 @@
-VulnCheck | Director of Field Marketing
-https://job-boards.greenhouse.io/vulncheck/jobs/4409253009
+Coframe | Growth Marketing Lead
+https://jobs.ashbyhq.com/Coframe/c4caf9f0-86ea-4a44-9794-2463487322e5
 
-Director of Field Marketing (US)
-Remote US 
-Director of Field Marketing
-Location:
- Remote US (preference for Austin, TX or Boston, MA)
-Team:
- Marketing
-Reports to:
- CMO
-About VulnCheck
-Exploitation prevention is only as strong as the intelligence driving those efforts, and most of the industry is still running on intelligence that lacks exploit context. VulnCheck, The Exploit Intelligence Company, delivers structured exploit intelligence on what is actively weaponized in the wild, purpose-built for the data lakes, ETL pipelines, automation, and AI and LLM workflows your infrastructure already runs on, raising the capability of everything it powers.
-About the Role
-VulnCheck is seeking a Director of Field Marketing to own the strategy and execution of regional marketing across the U.S. and international markets. This is a strategic, revenue-facing role that partners directly with regional sales leaders and territory owners to build and run integrated marketing plans tailored to each region's target accounts.
-Working hand-in-hand with sales, you'll craft regional plans that blend events, account-based marketing, digital campaigns and other marketing tactics to drive on-the-ground success. Part of the regional program mix will include the execution of partner-related activities as well. You will also drive the planning, and execution of major standalone events that sit outside any single region. You'll also lead a small but growing team.
-The ideal candidate is equal parts strategist and operator: someone who can sit at the table with sales, translate territory goals into marketing plans, and then make them happen.
-What You'll Do
-Regional Marketing Strategy & Sales Partnership
-Partner directly with regional sales leaders and territory owners to build integrated marketing plans mapped to each region's target account list
-Design region-specific program mixes spanning events, ABM, social, and direct mail to drive pipeline and accelerate deals
-Roll regional plans up into the broader company marketing plan, aligning priorities, budget, and measurement
-Own regional pipeline and revenue contribution as a shared goal with sales
-Program Execution
-Drive end-to-end execution of regional plans, coordinating across marketing, sales, and operations
-Manage the ABM motion in partnership with sales, including targeting, orchestration, and follow-through on priority accounts
-Partner Marketing
-Own the planning and execution of partner marketing activities as part of regional and company plans
-Coordinate with partners on joint programs, events, and demand generation
-Flagship & Standalone Events
-Lead the strategy and planning of major events that fall outside regional plans, directing execution through your team
-Key events include VulnCheck’s THREATCON1 conference, RSAC, Black Hat, and ISAC summits, among others
-Own event objectives, experience, budget, and measurable outcomes end to end
-Team Leadership
-Hire, manage, and develop an events and field marketing specialist focused on event logistics, swag, and execution
-Set priorities and delegate execution across regional, partner, and flagship programs
-Grow the team as regional marketing scales
-Measurement & Operations
-Define and report on the metrics that matter: pipeline, influenced revenue, and program ROI by region
-Build the playbooks, calendars, and processes that let regional marketing scale
-What You'll Bring
-7+ years in field marketing, regional marketing, or integrated demand generation, including time in a strategic or leadership capacity
-Proven track record building marketing plans in close partnership with sales and driving measurable pipeline
-Experience across the full program mix (events, ABM, social, direct mail) and partner marketing
-Experience owning large-scale events end to end
-Experience hiring, managing, and developing direct reports
-Strong strategic thinking paired with hands-on execution
-Ability to support U.S. and international programs across multiple time zones
-Excellent communication and cross-functional leadership skills
-Experience in B2B tech, cybersecurity, or SaaS environments
-What We Offer
-We believe people do their best work when they feel supported, trusted, and valued. VulnCheck offers benefits designed to meet a wide range of needs and lifestyles.
-Benefits and Perks
-Unlimited PTO
-401k plan with company match
-Comprehensive healthcare coverage
-Generous paid parental leave
-Remote friendly environment with flexibility
-Expense reimbursement for cell phone and internet
-Ongoing professional development, coaching, and learning resources
-Opportunities for career advancement within a fast-growing team
-Compensation 
-VulnCheck is committed to fair and equitable compensation practices. Where an individual  lands in the range depends on experience,  skills, and/or applicable certifications. The base salary range for this position is $200,000 – $220,000 per year, with eligibility for bonuses, equity grants, and a comprehensive benefits package that includes health insurance, 401k and paid time off. 
-Expected application close date: December 31, 2026 (approximate; may change).
-Why Join Us
-Built on over two decades of cybersecurity experience, our team of experts understands the intricacies of vulnerabilities, their exploitation in the wild, and how to leverage this data to build more effective cybersecurity products that produce better outcomes for organizations.
-VulnCheck gives organizations a tactical advantage by providing best-in-class exploit and vulnerability intelligence. We have a sense of duty to protect the critical infrastructure we rely on, including medical devices, power grids, and telecommunication networks. We were founded in 2021 in Lexington, Massachusetts.
-VulnCheck has a transparent, collaborative, and supportive culture. We are looking for people who have a growth mindset and are curious and innovative. Our team is smart but humble, hardworking, and supportive.
-VulnCheck is proud to be an Equal Opportunity Employer. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. VulnCheck is committed to working with and providing reasonable accommodations to applicants with physical and mental disabilities.
-Even if your experience doesn't perfectly align with the job description, we encourage you to apply. We value potential just as much as a perfect resume.
+Growth Marketing Lead
+SF Bay Area remote=None
+$150K – $300K • Offers Equity
+ABOUT COFRAME:
+
+At Coframe, we are building a future where user and agent interfaces can adapt, evolve, and personalize themselves. We are generating revenue, growing rapidly, and trusted by companies you definitely know.
+
+
+
+Coframe is a primarily in-person company based in San Francisco, well-capitalized with backing from Khosla Ventures, Nat Friedman, the founder of Android, and others. Our team is small and talent-dense, consisting of competitive programmers, former founders (including our founder who previously co-founded a unicorn), and AI researchers from top institutions who have created some of the most popular open-source code generation projects.
+
+
+
+
+ABOUT THE ROLE
+
+We’re looking for a Growth Marketing Lead to help bring Coframe to market as we enter our next stage of growth. You’ll work across launches, campaigns, customer stories, events, partnerships, and whatever else helps the right companies discover and understand what we’re building.
+
+This is a broad, hands-on role for someone who likes making things happen. One week, you might turn a customer result into a campaign; the next, you might coordinate a product launch, improve a landing page, or bring an event from idea to execution. You’ll work closely with our founders, sales team, Growth Strategists, product team, and customers to decide what matters most and get it shipped.
+
+
+
+
+WHAT YOU’LL DO
+
+Run launches. Bring product announcements, new capabilities, customer stories, and campaigns to market. Own the plan and execution across messaging, assets, landing pages, distribution, and follow-up.
+
+Turn customer results into stories. Work with customers and internal teams to find compelling examples of Coframe’s impact. Create case studies, content, and campaigns that make our product and its value easy to understand.
+
+Build programs that create demand. Test channels and ideas that put Coframe in front of the right buyers, from targeted campaigns and partnerships to events and organic content. Learn what generates interest and qualified opportunities, then build on it.
+
+Make our website work harder. Improve key pages and conversion paths through better messaging, clearer proof, and thoughtful experiments. Use Coframe’s own product to help us learn and iterate.
+
+Turn opportunities into action. When a partnership, event, customer milestone, or timely industry conversation creates an opening, figure out what we should do and bring the right people together to make it happen.
+
+Get your hands dirty. Draft copy, brief a designer, QA a page, prepare a launch, analyze results, follow up with a partner, or take on something we haven’t done before.
+
+Help us get better at shipping. Build lightweight systems for planning campaigns, managing assets, tracking results, and keeping projects moving as the company grows.
+
+
+
+
+WHAT WE’RE LOOKING FOR
+
+ - 4–10+ years of experience in growth marketing, demand generation, product marketing, or a similarly broad marketing role at a B2B technology company.
+
+ - Deep proficiency with AI and a track record of using it to meaningfully improve the speed, quality, and effectiveness of your marketing.
+
+ - Experience taking marketing projects from idea to launch, with examples of work you personally drove and the results it produced.
+
+ - A generalist who can set direction, coordinate across teams, and execute the work yourself.
+
+ - Strong writing and creative instincts, with the ability to explain a technical product through clear, concrete examples.
+
+ - Excellent organization and follow-through across multiple fast-moving projects.
+
+ - Comfort working closely with sales, product, engineering, customers, and external partners.
+
+Experience marketing to growth, ecommerce, digital, or product teams is a plus. You don’t need to have owned every channel listed above. We care most about your judgment, ownership, ability to learn quickly, and record of getting strong work into the world.
+
+
+
+
+WHY COFRAME:
+
+Elite Team: Our founder is a serial entrepreneur who previously co-founded a $2B+ unicorn with Tom Brady and guest lectures AI at Stanford. Our team includes researchers from top institutions who created some of the world's most popular open-source code generation projects.
+
+OpenAI: We’re the only marketing technology company officially partnered with OpenAI. Our engineers and researchers work directly with their team to co-train a model specifically for our use case, which is a differentiator, and a testament to the technical caliber of our team.
+
+Inbound Leads: We’re currently growing at 120% QoQ with a consistent flood of inbound demand. We’re looking for the right saleshumans to capture this demand and market opportunity.
+
+Top VCs: We’re backed by tier-1 investors including Khosla Ventures, Nat Friedman (former GitHub CEO), and Rich Miner (Android co-founder). Joining now means getting a seat on the rocket ship before our Series A: a once-in-a-lifetime opportunity to join in the early innings.
+
+Already Crushing It: For our first product, we built proprietary generative AI technology that enables our Agents to autonomously design, code, debug, and deploy A/B tests, Landing Pages, and Personalization experiences. We effectively 10x testing velocity, replacing agencies, legacy tools, and the need to pull in-house designers and engineers for testing. In the last 6 months, we have already driven $221.4M in incremental revenue for our customers like Dropbox, Replit, and Intuit.
+
+
+
+“You guys are insane.” - OpenAI team
+
+“Coframe makes you feel like you have a team of 100 people.” - Replit team
+
+
+
+Coframe is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other characteristic protected by applicable federal, state, or local law.

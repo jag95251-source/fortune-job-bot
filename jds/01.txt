@@ -1,357 +1,179 @@
-Abnormal | Senior Manager, Demand Generation Operations
-https://abnormal.ai/careers/jobs/8036604003?gh_jid=8036604003
+Owner.com | Growth Marketing Manager
+https://jobs.ashbyhq.com/owner/d3353cb0-8fed-41db-919f-477a1747695d
 
-HTTP 200
-Senior Manager, Demand Generation Operations | Careers | Abnormal AI
-Skip to main content
-Why Abnormal
-Platform
-Behavioral Security Platform Overview
-Demo Videos
-What's New
-Email Security
-Inbound Email Security
-AI Security Mailbox
-AI Phishing Coach
-Email Productivity
-Misdirected Email
-Email DLP Rules
-Identity Security
-Account Takeover Protection
-Identity Threat Protection
-Infiltration Prevention
-Posture Management
-AI Security
-AI Governance
-AI Cloud Security
-AI Employee Guardrails
-AI Agent Security
-AI Security Workbench
-Platform
-Attune
-Integrations
-AI Data Analyst
-Solutions
-Solutions Overview
-By Industry
-Financial Services
-Prevent fraud & protect customers
-Healthcare
-Secure patient data & care delivery
-Manufacturing
-Protect production from cyber threats
-Retail / Hospitality
-Stop fraud across every transaction
-Technology / IT
-Protect users & critical systems
-Public Sector
-Defend agencies from modern threats
-Education
-Secure campuses, students, & staff
-By Use Case
-Prevent BEC & Impersonation
-Stop executive fraud
-Detect QR Code Attacks
-Block quishing threats
-Stop Generative AI Attacks
-Defeat AI-crafted threats
-Prevent Account Takeover
-Protect cloud apps
-Displace Your SEG
-Modern email security
-Automate SOC Operations
-Reduce analyst workload
-Mitigate Cybercrime Losses
-Protect the bottom line
-Customers
-Customers
-Customer Stories
-Learn how leading organizations win with Abnormal.
-Customer Love
-See what customers are saying about Abnormal
-Support
-Support Portal
-Get help & submit tickets
-Featured
-CUSTOMER STORY
-Valvoline Replaces SEG with Autonomous AI to Stop Evolving Threats
-Resources
-Resources
-Resource Center
-Analyst Reports
-White Papers
-Data Sheets
-On-Demand Webinars
-Industry Briefs
-Thought Leadership
-Abnormal Blog
-Stay ahead of emerging cyber threats & security trends.
-Learning Center
-Find deep dives & technical education
-Cybersecurity Glossary
-Understand cybersecurity concepts, terminology, & attack techniques.
-SOC Unlocked Podcast
-Weekly SOC practitioner interviews
-Abnormal Intelligence
-Threat Intelligence Digest
-Explore original research, threat insights, & expert analysis.
-Featured
-BLOG
-“There Is No Plan”: What 525 Security Leaders Told Us About Securing AI Agent Behavior
-Company
-Company Overview
-Company
-About Us
-Our mission & story
-Careers
-Join our team
-Team
-Meet our leadership
-AI Transformation
-Transforming the future with AI
-Contact Us
-Get in touch
-News & Events
-News & Press
-Latest announcements
-Upcoming Events
-Conferences & webinars
-Partner Programs
-Partner Portal
-Access partner resources
-Channel Partners
-Reseller program
-Abnormal + CrowdStrike
-Unified endpoint security
-Microsoft Partnership
-Strategic alliance
-Abnormal AI + OpenAI
-Enterprise AI security
-Featured
-VIDEO
-Preparing for the Next Generation of AI-Powered Cyber Threats
-⌘
-K
-EN
-Request a Demo
-Careers
-/
-Open Roles
-/
-Senior Manager, Demand Generation Operations
-Senior Manager, Demand Generation Operations
-Remote - USA
-Marketing Operations
-R-101357
-Apply Now
-About the Role
-Every closed-won deal starts as a signal. Your job is to make sure none of them get lost.
-As Senior Manager, Demand Generation Operations, you'll be the strategic business partner to Abnormal's Revenue Marketing and Digital Marketing leaders, and the person who connects marketing activity to revenue outcomes. Reporting to Ted Noble, VP of GTM Operations, you'll translate ARR and pipeline targets into operational demand generation strategies and execution roadmaps, then ensure we are exceeding our plan for full funnel from MQL to Closed Won. When conversion stalls, a handoff breaks, or a stage gets stuck, you'll find out why and fix it. This is a role for someone who is energized by funnel math, cross-functional alignment, and turning messy data into clear decisions, and who wants to help make Abnormal the #1 AI-native company.
-Abnormal is growing quickly with more than 5,000 customers and over 30% of the Fortune 500 trusting us to protect their people. As we expand from email security into the Abnormal Behavioral AI platform, the funnel gets more complex: more products, more buying committees, and more paths from first touch to closed-won. Hitting our growth goals depends on a demand engine that is measured clearly, managed tightly, and improved every quarter. You'll build and run that engine.
-What You Will Do
-Turn targets into plans.
- Translate ARR and pipeline targets into operational demand generation strategies, funnel models, and execution roadmaps, working back from revenue goals to the volume, conversion, and velocity needed at every stage.
-Be the strategic partner to marketing leadership.
- Serve as the operational business partner to the leaders of Revenue Marketing and Digital Marketing, helping them plan, prioritize, and invest where the funnel says it will matter most.
-Own the lead lifecycle model.
- Establish and refine the end-to-end lead lifecycle model (MQL, GP, SAL, QP, POV, Closed Won), conversion benchmarks, and Sales-Marketing Service Level Agreements (SLAs).
-Run the funnel reviews.
- Lead regular pipeline velocity and campaign performance reviews with Sales, Business Development (BDR/SDR), and Marketing executives to identify funnel bottlenecks and optimize conversion paths.
-Solve bottlenecks from MQL to Closed Won.
- Diagnose where and why pipeline stalls, whether in lead quality, speed-to-lead, handoffs, stage progression, or win rates, and drive the fixes with the teams that own them.
-Hold the line on SLAs.
- Monitor SLA adherence and stage latency across Marketing, SDR, and Sales teams, and make performance visible so accountability is shared and gaps get closed quickly.
-Connect programs to pipeline.
- Partner with Marketing Operations and Revenue Analytics to measure campaign and channel performance against pipeline and revenue, so investment decisions are grounded in real outcomes.
-Plan for a multi-product funnel.
- Help evolve the funnel model, targeting, and account-based planning as we sell more products into more buying committees across the platform.
-Use AI to see problems sooner.
- Bring an AI-first mindset to funnel monitoring, using automation and AI-driven insights to surface early warning signs and recommended actions before they become missed quarters.
-Partner across GTM.
- Work closely with Marketing Operations, Sales Operations, Revenue Systems & Analytics, Sales, and SDR leadership so systems, definitions, and reporting stay aligned across the funnel.
-Must Haves
-7+ years of experience in demand generation operations, marketing operations, revenue operations, or a related analytical GTM role at a high-growth B2B SaaS company.
-Proven track record translating revenue and pipeline targets into demand generation plans and funnel models.
-Deep experience designing and managing lead lifecycle models, stage definitions, conversion benchmarks, and Sales-Marketing SLAs.
-Experience leading pipeline and campaign performance reviews with senior Sales and Marketing leaders, and driving action from the findings.
-Strong analytical skills and comfort working with funnel, attribution, and pipeline data across Salesforce, marketing automation, and BI tools.
-Working knowledge of lead scoring, routing, and marketing attribution, and how they affect funnel performance.
-Exceptional cross-functional communication skills, with the credibility to align Marketing, SDR, and Sales leaders around shared definitions and goals.
-Nice to Haves
-Experience with tools in our ecosystem, such as Salesforce, Marketo, 6sense, Snowflake, and Sigma.
-Experience supporting account-based marketing and multi-product or platform GTM motions.
-Background in cybersecurity or another technical, enterprise-focused category.
-#LI-ML2
-Actual compensation will be determined based on several non-discriminatory factors including skills, experience, qualifications, and geographic location.
-In addition to base salary, this role may be eligible for bonus or incentive compensation, equity, and a comprehensive benefits package.
-Base salary range:
-$153,000
-—
-$220,000 USD
-A note on AI in our process: 
-Abnormal AI uses AI-assisted tools to help our recruiting team prepare for candidate interviews. These tools analyze resume content and role requirements to suggest interview questions and areas for the interviewer to explore.They do not make hiring decisions or screen candidates automatically. Every decision about a candidacy is made by a person. Further, if your application is successful and Abnormal AI makes a conditional offer of employment, we will carry out pre-employment checks which must be successfully completed to progress to a final offer. All processes and pre-employment checks are in line with prevailing legislation and Abnormal AI's policies relevant to our security and privacy standards.
-Abnormal AI is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, protected veteran status or other characteristics protected by law. For our EEO policy statement please 
-click here
-. If you would like more information on your EEO rights under the law, please 
-click here
-.
-About Abnormal
-Abnormal protects the humans behind the world's most critical organizations from AI-powered cybercrime. 5,000 enterprises trust our behavioral AI platform.
-Learn More
-Imposter Alert
-Please be aware of individuals fraudulently posing as Abnormal recruiters. All official recruiting communication comes from an
-@abnormal.ai
- email address, and we will never request payment or sensitive financial information during the hiring process. If something feels off, verify the role on this careers site before responding.
-AI in Our Hiring Process
-Abnormal AI uses AI-assisted tools to help our recruiting team prepare for candidate interviews. These tools analyze resume content and role requirements to suggest interview questions and areas for the interviewer to explore. They do not make hiring decisions or screen candidates automatically. Every decision about a candidacy is made by a person.
-As part of Abnormal AI's secure hiring practices, we conduct video interviews and validate applicants at various stages through our recruitment process. Further, if your application is successful and Abnormal AI makes a conditional offer of employment, we will carry out pre-employment checks which must be successfully completed to progress to a final offer. All processes and pre-employment checks are in line with prevailing legislation and Abnormal AI's policies relevant to our security and privacy standards.
-Abnormal AI is committed to protecting your privacy. Please review our 
-Abnormal AI Applicant Privacy Policy
- for full information about how Abnormal AI uses your personal information. By submitting an application you confirm that you have read and understand the 
-Abnormal AI Applicant Privacy Policy
-.
-Apply for 
-Senior Manager, Demand Generation Operations
-Submit your application below. We review every submission and typically respond within two weeks.
-Compensation Disclaimer:
-The base salary range for this position is dependent on the candidate's experience, skills, qualifications, and location. The actual offer may vary. In addition to base salary, this role is eligible for equity, annual bonus, and benefits.
-Equal Employment Opportunity:
-Abnormal Security is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status, or any other protected characteristic.
-Privacy:
- By submitting your application, you agree to the processing of your personal data in accordance with our
-Privacy Policy
-.
-Back to Open Roles
-Site footer
-Behavioral AI for email, identity, and AI security.
-Request a Demo
-Platform
-Email Security
-Identity Security
-AI Security
-Platform Overview
-Solutions
-Solutions by Use Case
-Solutions by Industry
-Customers
-Customer Stories
-Customer Love
-Support Portal
-Resources
-Blog
-Learning Center
-Abnormal Intelligence
-Glossary
-Company
-About Us
-Leadership Team
-Careers
-News & Press
-© 2026 Abnormal AI, Inc. All rights reserved.
-English
-Reduce visual effects
-Privacy
-Terms
-Trust Center
-Modern Slavery Statement
-Legal
-0
-D
-Q
-%
-7
-K
-X
-?
-E
-R
-&
-0
-L
-Y
-/
-7
-S
-*
-1
-E
-Z
-|
-8
-L
-+
-2
-F
-S
-[
-9
-M
-Z
-3
-G
-T
-+
-A
-N
-@
-[
-H
-U
-=
-3
-O
-#
-]
-A
-V
-<
-4
-H
-$
-{
-B
-O
->
-5
-I
-V
-}
-C
-P
-$
-6
-J
-W
->
-D
-Q
-%
-}
-K
-X
-?
-6
-R
-&
-0
-D
-Y
-/
-7
-K
-*
-1
-E
-R
-|
-8
-L
-Y
-2
-F
-S
-*
-SOCIAL
-ENGINEERING
-SOCIAL
-ENGINEERING
+Growth Marketing Manager
+Remote remote=True
+
+About Owner
+
+Owner is the AI-native system local business owners use to succeed, starting with restaurants.
+
+We’re building the system that replaces the many tools owners use to run their business.
+
+It powers everything from the restaurant’s website, online ordering, CRM, POS, and more.
+
+
+
+Product philosophy
+
+Most small business software makes owners do the work to get what they want: sales growth and profit growth. Owner does the work for them agentically.
+
+Our system drives demand, converts it, and helps operators run their business day to day. As it improves, the business improves with it.
+
+Using Owner should feel like having a team of great operators, engineers, and marketers working for you.
+
+
+
+Our vision
+
+
+
+We’re starting by helping independent restaurants succeed online.
+
+
+
+But it’s not just restaurants that need our help. Most local businesses are struggling with these same problems. Huge technology corporations are taking their customers, bleeding their profits, and making it hard for them to survive.
+
+
+
+Once we nail the solution for restaurants – we’ll scale it into every other local business type.
+
+
+
+In the future we envision, tens of millions of local business owners will use our technology to succeed in the digital age.
+
+
+
+Our traction
+
+
+
+Since 2020, we've generated tens of millions in revenue and processed over a billion dollars of online orders. 1 in 5 Americans have used an Owner.com http://Owner.com website.
+
+
+
+More importantly, we’ve helped over 20,000 restaurant owners, and saved them nearly $200 million in fees.
+
+
+
+Our team
+
+
+
+Our team is now in the low hundreds. We’ve got top talent from the most successful companies in SMB software, including: Shopify, HubSpot, DoorDash, ServiceTitan, Rappi, Faire and Stripe.
+
+
+
+We’ll be scaling even faster in 2026 to keep pace with our customer growth.
+
+
+
+Where we work
+
+
+
+Owner is a remote-first, global company headquartered in San Francisco, with a sales hub in Toronto. For a few of our roles we prioritize in-person collaboration at one of our office locations. Most of our teammates are distributed throughout the globe. Please review the role description and discuss with your recruiter for more details on location!
+
+
+
+
+
+
+WHY WE'RE LOOKING FOR YOU
+
+We’re looking for an experienced Growth Marketing Manager to take our Meta and TikTok user acquisition campaigns to the next level. This high-impact media buying role is for someone who combines hands-on paid social expertise, a data-driven mindset, AI fluency, and strong creative judgment to scale and optimize these channels.
+
+You’ll drive efficient user acquisition, upsells, and rapid testing. You’ll also build strong processes and work cross-functionally to grow marketing-attributed revenue.
+
+The ideal candidate is customer-obsessed, experienced in using AI to work more efficiently, skilled in paid social, and comfortable managing large media budgets. You’ll partner with Analytics, Creative, Engineering, and other Marketing teams to drive rapid growth for Owner.com http://Owner.com.
+
+This is a fully remote role open to candidates anywhere in the U.S. or Canada.
+
+
+
+
+WHAT YOU’LL DO
+
+ - Own and scale paid social acquisition: Set the strategy and lead execution and optimization of our Meta and TikTok campaigns to drive efficient, scalable customer acquisition.
+
+ - Own full-funnel performance: Look beyond top-of-funnel metrics. Use lead quality, pipeline conversion, customer acquisition costs, and revenue outcomes to guide campaign strategy and investment decisions.
+
+ - Manage paid social budget allocation: Build a process for monitoring performance and allocating budget across channels, campaigns, and products.
+
+ - Build a rigorous experimentation roadmap: Develop and run structured tests across audiences, creative, bidding strategies, campaign structures, and landing pages to unlock incremental growth.
+
+ - Lead creative strategy and testing: Partner with Creative to develop high-potential ad concepts, iterate on winning ads, and share creative insights that improve performance.
+
+ - Identify new growth opportunities: Stay current on platform trends, emerging ad formats, and targeting capabilities to find new ways to reach and convert our audience.
+
+ - Collaborate cross-functionally: Work with external agencies and our Analytics, Marketing Operations, Creative, Engineering, and Sales teams to improve tracking, lead quality, and downstream conversion.
+
+ - Build AI-powered workflows: Identify and implement ways to use AI and automation to speed up creative testing, improve campaign management, and increase efficiency.
+
+ - Build scalable performance reporting: Create automated, easy-to-understand reporting that shares useful insights and learnings across the business.
+
+
+THE IMPACT YOU’LL HAVE
+
+ - Build a repeatable process for faster creative testing.
+
+ - Automate budget allocation decisions across paid social campaigns.
+
+ - Test landing page designs to improve conversion rates.
+
+ - Share creative learnings across teams to unlock cross-functional opportunities.
+
+ - In your first 30 days:
+   
+   - Drive an approximately 10% improvement in ROI across Meta and TikTok.
+   
+   - Develop five or more new concepts based on creative testing.
+
+
+WHO YOU’LL WORK WITH
+
+ - Senior Growth Marketing Managers
+
+ - Creative Strategists
+
+ - Creative agencies and creators
+
+
+WHAT WE’RE LOOKING FOR
+
+ - 5+ years of hands-on experience managing $MM budgets and optimizing Meta and TikTok campaigns, including campaign structure, bidding, audience targeting, creative testing, and conversion rate optimization.
+
+ - A track record of maintaining efficiency while scaling paid social spend and acquisition.
+
+ - Comfort working in a fast-moving, high-ownership, and ambiguous environment.
+
+ - Strong creative instincts and the ability to turn customer insights and performance data into effective paid social creative.
+
+ - A systems mindset and experience building scalable processes.
+
+ - Excellent communication skills, including the ability to turn data into actionable insights, engage a range of stakeholders, and influence business decisions.
+
+ - Experience using AI to improve marketing workflows, including performance analysis, reporting, and campaign optimization.
+
+
+PAY AND BENEFITS
+
+The estimated base salary range for this role is $140,000-$170,000, plus a generous pre-IPO equity package.
+
+Benefits include comprehensive health coverage, a remote-first workplace, unlimited PTO, and additional perks.
+
+
+
+
+
+Notice - Employment Scams
+
+Communication from our team regarding job opportunities will only be made by an Owner team member with an @owner.com email address.
+
+
+
+We do not conduct interviews over email or chat platforms, and we will never ask you to provide personal or financial information such as your mailing address, social security number, credit card numbers or banking information. If you believe you are being contacted by a scammer, please mark the communication as "phishing" or “spam” and do not respond.
+
+
+
+#LI-AB1

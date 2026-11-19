@@ -899,6 +899,12 @@
   "rank": 8696,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/nectar-social?includeCompensation=true"
  },
+ "ashby:norm-ai": {
+  "date": "2026-11-19",
+  "name": "Norm Ai",
+  "rank": 8911,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/norm-ai?includeCompensation=true"
+ },
  "ashby:offstream": {
   "date": "2026-11-13",
   "name": "Offstream",
@@ -1151,6 +1157,12 @@
   "rank": 2231,
   "why": "Job system not recognized: no careers page reachable (https://careers.avistacorp.com: ConnectionError; https://jobs.avistacorp.com: ConnectionError; https://www.avistacorp.com/careers: ReadTimeout) (w"
  },
+ "avnet.com": {
+  "date": "2026-11-19",
+  "name": "Avnet",
+  "rank": 195,
+  "why": "Job system not recognized: no careers page reachable (https://careers.avnet.com: ConnectionError; https://jobs.avnet.com: ConnectionError; https://www.avnet.com/careers: HTTPError)"
+ },
  "axalta.com": {
   "date": "2026-10-23",
   "name": "Axalta Coating Systems",
@@ -1294,6 +1306,12 @@
   "name": "Hopefarm",
   "rank": 15833,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://hopefarm.bamboohr.com/login.php"
+ },
+ "bamboohr:kidtownlearningacademy": {
+  "date": "2026-11-19",
+  "name": "Kidtownlearningacademy",
+  "rank": 18685,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://kidtownlearningacademy.bamboohr.com/login.php"
  },
  "bamboohr:mboone": {
   "date": "2026-11-10",
@@ -4097,6 +4115,12 @@
   "rank": 19993,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/143studiosinc/jobs"
  },
+ "greenhouse:accrue": {
+  "date": "2026-11-19",
+  "name": "Accrue",
+  "rank": 17891,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/accrue/jobs"
+ },
  "greenhouse:aiven36": {
   "date": "2026-11-01",
   "name": "Aiven",
@@ -4211,6 +4235,12 @@
   "rank": 17745,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/element451jobs/jobs"
  },
+ "greenhouse:engineeringatgigs": {
+  "date": "2026-11-19",
+  "name": "Builders at Gigs",
+  "rank": 13930,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/engineeringatgigs/jobs"
+ },
  "greenhouse:everstreamanalytics": {
   "date": "2026-11-01",
   "name": "Everstream Analytics",
@@ -4246,6 +4276,12 @@
   "name": "Giga Energy",
   "rank": 6962,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/gigaenergy/jobs"
+ },
+ "greenhouse:gigs": {
+  "date": "2026-11-19",
+  "name": "Gigs",
+  "rank": 9419,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/gigs/jobs"
  },
  "greenhouse:godfreydadichpartners": {
   "date": "2026-11-01",
@@ -4366,6 +4402,12 @@
   "name": "primer.ai",
   "rank": 15146,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/primerai/jobs"
+ },
+ "greenhouse:qualifieddigital": {
+  "date": "2026-11-19",
+  "name": "Qualified Digital",
+  "rank": 18330,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/qualifieddigital/jobs"
  },
  "greenhouse:quip": {
   "date": "2026-11-18",
@@ -5783,6 +5825,12 @@
   "rank": 5827,
   "why": "Recruiter or job site: 4 of 5 matching jobs are posted for clients"
  },
+ "lever:confluera": {
+  "date": "2026-11-19",
+  "name": "Confluera",
+  "rank": 12129,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/confluera?mode=json"
+ },
  "lever:docsumo": {
   "date": "2026-11-03",
   "name": "Docsumo",
@@ -5800,6 +5848,12 @@
   "name": "Infstones",
   "rank": 15076,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/infstones?mode=json"
+ },
+ "lever:jupe": {
+  "date": "2026-11-19",
+  "name": "Jupe",
+  "rank": 19621,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/jupe?mode=json"
  },
  "lever:lexeotx": {
   "date": "2026-11-13",
@@ -8182,6 +8236,12 @@
   "name": "Science Applications International (SAIC)",
   "rank": 484,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.saic.com/"
+ },
+ "salesforce.com": {
+  "date": "2026-11-19",
+  "name": "Salesforce",
+  "rank": 105,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.salesforce.com/company/careers/?bc=OTH"
  },
  "salliemae.com": {
   "date": "2026-10-23",

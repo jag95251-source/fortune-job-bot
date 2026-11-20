@@ -845,6 +845,12 @@
   "rank": 16365,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/firetiger?includeCompensation=true"
  },
+ "ashby:fitt": {
+  "date": "2026-11-20",
+  "name": "Fitt",
+  "rank": 12661,
+  "why": "Recruiter or job site: 2 of 2 matching jobs are posted for clients"
+ },
  "ashby:gorilla": {
   "date": "2026-11-01",
   "name": "Gorilla",
@@ -4193,6 +4199,12 @@
   "rank": 12731,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/carbonrobotics/jobs"
  },
+ "greenhouse:charliehealthinternalcandidates": {
+  "date": "2026-11-20",
+  "name": "Charlie Health Internal Candidates",
+  "rank": 21832,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/charliehealthinternalcandidates/jobs"
+ },
  "greenhouse:classpass": {
   "date": "2026-11-13",
   "name": "ClassPass",
@@ -4289,6 +4301,12 @@
   "rank": 21283,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/godfreydadichpartners/jobs"
  },
+ "greenhouse:goodjobgames": {
+  "date": "2026-11-20",
+  "name": "Good Job Games",
+  "rank": 21298,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/goodjobgames/jobs"
+ },
  "greenhouse:greenirony": {
   "date": "2026-11-10",
   "name": "Green Irony",
@@ -4336,6 +4354,12 @@
   "name": "Kenjya-Trusant Group",
   "rank": 12650,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/kenjyatrusantgroup/jobs"
+ },
+ "greenhouse:kunai": {
+  "date": "2026-11-20",
+  "name": "Kunai",
+  "rank": 13356,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/kunai/jobs"
  },
  "greenhouse:kurosbiosciencesinc": {
   "date": "2026-10-28",
@@ -4463,6 +4487,12 @@
   "rank": 21569,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/sorellalabs/jobs"
  },
+ "greenhouse:stackcommerce": {
+  "date": "2026-11-20",
+  "name": "StackCommerce",
+  "rank": 22069,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/stackcommerce/jobs"
+ },
  "greenhouse:thinkmarkets": {
   "date": "2026-10-23",
   "name": "ThinkMarkets",
@@ -4474,6 +4504,12 @@
   "name": "Tripwire Interactive",
   "rank": 21608,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/tripwireinteractive/jobs"
+ },
+ "greenhouse:tula": {
+  "date": "2026-11-20",
+  "name": "TULA Skincare",
+  "rank": 20029,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/tula/jobs"
  },
  "greenhouse:undeadlabsllc": {
   "date": "2026-10-28",
@@ -5422,6 +5458,12 @@
   "name": "Johnson & Johnson",
   "rank": 44,
   "why": "Couldn't read: HTTPError: 521 Server Error: <none> for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+ },
+ "jobs.apple.com": {
+  "date": "2026-11-20",
+  "name": "Apple",
+  "rank": 4,
+  "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='jobs.apple.com', port=443): Read timed out. (read timeout=25)"
  },
  "joe.com": {
   "date": "2026-10-23",
@@ -7395,6 +7437,12 @@
   "date": "2026-10-29",
   "name": "Ritchie Industries",
   "rank": 21698,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
+ "paylocity:abac4bc2-186b-43ec-9cc1-6bbf4e94e777": {
+  "date": "2026-11-20",
+  "name": "Burford",
+  "rank": 21135,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
  "paylocity:cc3bb74b-7803-4a9c-b880-2efbbcf4f06e": {

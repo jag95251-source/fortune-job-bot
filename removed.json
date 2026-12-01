@@ -725,6 +725,12 @@
   "rank": 889,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.are.com/"
  },
+ "aresmgmt.com": {
+  "date": "2026-12-01",
+  "name": "Ares Management",
+  "rank": 516,
+  "why": "Job system not recognized: no careers page reachable (https://careers.aresmgmt.com: ConnectTimeout; https://jobs.aresmgmt.com: ConnectTimeout; https://www.aresmgmt.com/careers: HTTPError)"
+ },
  "arganinc.com": {
   "date": "2026-10-23",
   "name": "Argan",
@@ -2519,6 +2525,12 @@
   "rank": 2649,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.cogentco.com/en/careers"
  },
+ "cognex.com": {
+  "date": "2026-12-01",
+  "name": "Cognex",
+  "rank": 2550,
+  "why": "Job system not recognized: no careers page reachable (https://careers.cognex.com: ConnectionError; https://jobs.cognex.com: RateLimited; https://www.cognex.com/careers: RateLimited)"
+ },
  "cognizant.com": {
   "date": "2026-10-23",
   "name": "Cognizant",
@@ -2656,6 +2668,12 @@
   "name": "Cooper-Standard Holdings",
   "rank": 939,
   "why": "Couldn't read: HTTPError: 521 Server Error: <none> for url: https://cooperstandard.wd1.myworkdayjobs.com/wday/cxs/cooperstandard/cooperstandard/jobs"
+ },
+ "copart.com": {
+  "date": "2026-12-01",
+  "name": "Copart",
+  "rank": 680,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.copart.com/content/us/en/careers?cid=vn_careers_copart_careers_hp"
  },
  "copt.com": {
   "date": "2026-10-23",
@@ -3047,6 +3065,12 @@
   "rank": 1229,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://careers.domo.com/auth/index?redirectUrl=%2F"
  },
+ "donaldson.com": {
+  "date": "2026-12-01",
+  "name": "Donaldson",
+  "rank": 785,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.donaldson.com/en/"
+ },
  "donegalgroup.com": {
   "date": "2026-10-23",
   "name": "Donegal Group",
@@ -3358,6 +3382,12 @@
   "name": "Enpro",
   "rank": 2477,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.enpro.com/"
+ },
+ "ensigngroup.net": {
+  "date": "2026-12-01",
+  "name": "Ensign Group",
+  "rank": 634,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://ensigngroup.net/careers/"
  },
  "entegris.com": {
   "date": "2026-11-14",
@@ -5039,6 +5069,12 @@
   "rank": 3185,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.healthstream.com/about/careers"
  },
+ "heartlandexpress.com": {
+  "date": "2026-12-01",
+  "name": "Heartland Express",
+  "rank": 2766,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.heartlandexpress.com/"
+ },
  "hecla.com": {
   "date": "2026-10-23",
   "name": "Hecla Mining",
@@ -5375,6 +5411,12 @@
   "rank": 3318,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.indie.inc/careers/"
  },
+ "indivior.com": {
+  "date": "2026-12-01",
+  "name": "Indivior Pharmaceuticals",
+  "rank": 2433,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.indivior.com/careers"
+ },
  "infinitynaturalresources.com": {
   "date": "2026-10-23",
   "name": "Infinity Natural Resources",
@@ -5398,6 +5440,12 @@
   "name": "Ingram Micro",
   "rank": 86,
   "why": "Couldn't read: HTTPError: 521 Server Error: <none> for url: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs"
+ },
+ "ingredion.com": {
+  "date": "2026-12-01",
+  "name": "Ingredion",
+  "rank": 488,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.ingredion.com/na/en-us/"
  },
  "inmodemd.com": {
   "date": "2026-10-23",
@@ -5597,6 +5645,12 @@
   "rank": 3170,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://iqstel.com/"
  },
+ "iqvia.com": {
+  "date": "2026-12-01",
+  "name": "IQVIA",
+  "rank": 255,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.iqvia.com/"
+ },
  "ir.katapultholdings.com": {
   "date": "2026-10-23",
   "name": "Katapult",
@@ -5674,6 +5728,12 @@
   "name": "Jack in the Box",
   "rank": 2391,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.jackinthebox.com/"
+ },
+ "jackson.com": {
+  "date": "2026-12-01",
+  "name": "Jackson Financial",
+  "rank": 519,
+  "why": "Job system not recognized: no careers page reachable (https://careers.jackson.com: ConnectionError; https://jobs.jackson.com: ConnectionError; https://www.jackson.com/careers: ReadTimeout)"
  },
  "jacobs.com": {
   "date": "2026-10-23",
@@ -6917,6 +6977,12 @@
   "rank": 2724,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.millerind.com/careers"
  },
+ "millerknoll.com": {
+  "date": "2026-12-01",
+  "name": "MillerKnoll",
+  "rank": 787,
+  "why": "Job system not recognized: no careers page reachable (https://careers.millerknoll.com: ConnectionError; https://jobs.millerknoll.com: ConnectionError; https://www.millerknoll.com/careers: HTTPError)"
+ },
  "millroseproperties.com": {
   "date": "2026-10-23",
   "name": "Millrose Properties",
@@ -7871,6 +7937,12 @@
   "rank": 7031,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
+ "paylocity:48a21a51-10e1-4864-8de0-fb5e43c36968": {
+  "date": "2026-12-01",
+  "name": "Jasper Engineering &amp; Equipment",
+  "rank": 20373,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
  "paylocity:5684005f-2da0-483d-9ead-7e753fe763ff": {
   "date": "2026-11-03",
   "name": "Teaching Tree Early Childhood Learning Center",
@@ -7881,12 +7953,6 @@
   "date": "2026-11-15",
   "name": "Snappy Salads",
   "rank": 9848,
-  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
- },
- "paylocity:88a966ce-28b3-4768-a9b7-5e4f9c298c57": {
-  "date": "2026-12-01",
-  "name": "RMH Group",
-  "rank": 23221,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
  "paylocity:930d5a0f-5d91-44ee-83bf-f6fae0c7899a": {
@@ -8476,6 +8542,12 @@
   "name": "Red Rock Resorts",
   "rank": 2199,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://redrockresorts.com/"
+ },
+ "regalrexnord.com": {
+  "date": "2026-12-01",
+  "name": "Regal Rexnord",
+  "rank": 567,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://careers.regalrexnord.com/en/"
  },
  "regencycenters.com": {
   "date": "2026-10-23",
@@ -16996,6 +17068,12 @@
   "name": "Timberlab Laminators",
   "rank": 8385,
   "why": "Couldn't read: HTTPError: 521 Server Error: <none> for url: https://swinerton.wd1.myworkdayjobs.com/wday/cxs/swinerton/timberlab/jobs"
+ },
+ "workday:symrise": {
+  "date": "2026-12-01",
+  "name": "International Dehydrated Foods",
+  "rank": 21995,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://symrise.wd103.myworkdayjobs.com/wday/cxs/symrise/external_idf/jobs"
  },
  "workday:synchronyfinancial": {
   "date": "2026-11-14",

@@ -8909,15 +8909,10 @@
  },
  "2433|Indivior Pharmaceuticals": {
   "careers_url": "https://www.indivior.com/careers",
-  "config": {
-   "host": "https://indivior.wd3.myworkdayjobs.com",
-   "site": "indivior",
-   "tenant": "indivior",
-   "type": "workday"
-  },
+  "config": null,
   "date": "2026-12-01",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2434|The Buckle": {
@@ -10229,15 +10224,10 @@
  },
  "2550|Cognex": {
   "careers_url": "",
-  "config": {
-   "host": "https://cognex.wd1.myworkdayjobs.com",
-   "site": "External_Career_Site",
-   "tenant": "cognex",
-   "type": "workday"
-  },
+  "config": null,
   "date": "2026-12-01",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "no careers page reachable (https://careers.cognex.com: ConnectionError; https://jobs.cognex.com: RateLimited; https://www.cognex.com/careers: RateLimited)",
   "v": 7
  },
  "2551|Balchem": {
@@ -10325,15 +10315,10 @@
  },
  "255|IQVIA": {
   "careers_url": "https://www.iqvia.com/",
-  "config": {
-   "host": "https://iqvia.wd1.myworkdayjobs.com",
-   "site": "iqvia",
-   "tenant": "iqvia",
-   "type": "workday"
-  },
+  "config": null,
   "date": "2026-12-01",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2560|Renasant": {
@@ -11320,7 +11305,12 @@
  },
  "264|Raymond James Financial": {
   "careers_url": "",
-  "config": null,
+  "config": {
+   "host": "https://raymondjames.wd1.myworkdayjobs.com",
+   "site": "raymondjamescareers",
+   "tenant": "raymondjames",
+   "type": "workday"
+  },
   "date": "2026-12-01",
   "failed": false,
   "reason": "no careers page reachable (https://careers.raymondjames.com: ConnectionError; https://jobs.raymondjames.com: SSLError; https://www.raymondjames.com/careers: ReadTimeout)",
@@ -12592,15 +12582,10 @@
  },
  "2766|Heartland Express": {
   "careers_url": "https://www.heartlandexpress.com/",
-  "config": {
-   "host": "https://heartland.wd3.myworkdayjobs.com",
-   "site": "External",
-   "tenant": "heartland",
-   "type": "workday"
-  },
+  "config": null,
   "date": "2026-12-01",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2767|Summit Hotel Properties": {
@@ -16483,7 +16468,7 @@
   "v": 7
  },
  "3163|AngioDynamics": {
-  "careers_url": "",
+  "careers_url": "https://www.angiodynamics.com/careers",
   "config": {
    "company": "angiodynamics",
    "type": "smartrecruiters"
@@ -16522,7 +16507,12 @@
  },
  "3168|Domo": {
   "careers_url": "https://huckleberry.ai/",
-  "config": null,
+  "config": {
+   "host": "https://domo.wd12.myworkdayjobs.com",
+   "site": "domocareers",
+   "tenant": "domo",
+   "type": "workday"
+  },
   "date": "2026-12-01",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
@@ -18618,7 +18608,12 @@
  },
  "3386|Cryoport": {
   "careers_url": "https://careers.cryoportinc.com/",
-  "config": null,
+  "config": {
+   "host": "https://cryoport.wd12.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "cryoport",
+   "type": "workday"
+  },
   "date": "2026-12-01",
   "failed": false,
   "reason": "careers page found, but its job system wasn't recognized",
@@ -18796,7 +18791,7 @@
   "v": 7
  },
  "3402|Maze Therapeutics": {
-  "careers_url": "",
+  "careers_url": "https://www.mazetx.com/careers",
   "config": {
    "token": "mazetherapeutics",
    "type": "greenhouse"
@@ -20925,7 +20920,7 @@
   "v": 7
  },
  "418|Arista Networks": {
-  "careers_url": "",
+  "careers_url": "https://www.arista.com/en/",
   "config": {
    "company": "aristanetworks",
    "type": "smartrecruiters"
@@ -21744,15 +21739,10 @@
  },
  "488|Ingredion": {
   "careers_url": "https://www.ingredion.com/na/en-us/",
-  "config": {
-   "host": "https://ingredion.wd1.myworkdayjobs.com",
-   "site": "ingredioncareers",
-   "tenant": "ingredion",
-   "type": "workday"
-  },
+  "config": null,
   "date": "2026-12-01",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "489|Autodesk": {
@@ -22082,15 +22072,10 @@
  },
  "516|Ares Management": {
   "careers_url": "",
-  "config": {
-   "host": "https://aresmgmt.wd1.myworkdayjobs.com",
-   "site": "External",
-   "tenant": "aresmgmt",
-   "type": "workday"
-  },
+  "config": null,
   "date": "2026-12-01",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "no careers page reachable (https://careers.aresmgmt.com: ConnectTimeout; https://jobs.aresmgmt.com: ConnectTimeout; https://www.aresmgmt.com/careers: HTTPError)",
   "v": 7
  },
  "517|Amkor Technology": {
@@ -22116,15 +22101,10 @@
  },
  "519|Jackson Financial": {
   "careers_url": "",
-  "config": {
-   "host": "https://jackson.wd1.myworkdayjobs.com",
-   "site": "Jackson_Careers",
-   "tenant": "jackson",
-   "type": "workday"
-  },
+  "config": null,
   "date": "2026-12-01",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "no careers page reachable (https://careers.jackson.com: ConnectionError; https://jobs.jackson.com: ConnectionError; https://www.jackson.com/careers: ReadTimeout)",
   "v": 7
  },
  "51|Lowe's": {
@@ -22697,15 +22677,10 @@
  },
  "567|Regal Rexnord": {
   "careers_url": "https://careers.regalrexnord.com/en/",
-  "config": {
-   "host": "https://regalrexnord.wd1.myworkdayjobs.com",
-   "site": "Careers",
-   "tenant": "regalrexnord",
-   "type": "workday"
-  },
+  "config": null,
   "date": "2026-12-01",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "568|Agilon Health": {
@@ -22987,8 +22962,11 @@
   "v": 7
  },
  "58|MetLife": {
-  "careers_url": "",
-  "config": null,
+  "careers_url": "https://www.metlifecareers.com/en_US/ml",
+  "config": {
+   "base": "https://www.metlifecareers.com/en_US/ml",
+   "type": "avature"
+  },
   "date": "2026-12-01",
   "failed": false,
   "reason": "no careers page reachable (https://careers.metlife.com: ConnectionError; https://jobs.metlife.com: ConnectTimeout; https://www.metlife.com/careers: HTTPError)",
@@ -23521,15 +23499,10 @@
  },
  "634|Ensign Group": {
   "careers_url": "https://ensigngroup.net/careers/",
-  "config": {
-   "host": "https://ensign.wd1.myworkdayjobs.com",
-   "site": "ensign",
-   "tenant": "ensign",
-   "type": "workday"
-  },
+  "config": null,
   "date": "2026-12-01",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "635|Hilton Grand Vacations": {
@@ -23810,7 +23783,12 @@
  },
  "658|Carlyle Group": {
   "careers_url": "",
-  "config": null,
+  "config": {
+   "host": "https://carlyle.wd1.myworkdayjobs.com",
+   "site": "carlyle",
+   "tenant": "carlyle",
+   "type": "workday"
+  },
   "date": "2026-12-01",
   "failed": false,
   "reason": "no careers page reachable (https://careers.carlyle.com: ConnectionError; https://jobs.carlyle.com: ConnectionError; https://www.carlyle.com/careers: HTTPError)",
@@ -24092,15 +24070,10 @@
  },
  "680|Copart": {
   "careers_url": "https://www.copart.com/content/us/en/careers?cid=vn_careers_copart_careers_hp",
-  "config": {
-   "host": "https://copart.wd12.myworkdayjobs.com",
-   "site": "copart",
-   "tenant": "copart",
-   "type": "workday"
-  },
+  "config": null,
   "date": "2026-12-01",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "681|AGNC Investment": {
@@ -25315,16 +25288,11 @@
   "v": 7
  },
  "785|Donaldson": {
-  "careers_url": "https://donaldson.wd115.myworkdayjobs.com/DonaldsonCareers",
-  "config": {
-   "host": "https://donaldson.wd115.myworkdayjobs.com",
-   "site": "DonaldsonCareers",
-   "tenant": "donaldson",
-   "type": "workday"
-  },
+  "careers_url": "https://www.donaldson.com/en/",
+  "config": null,
   "date": "2026-12-01",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "786|Dentsply Sirona": {
@@ -25340,15 +25308,10 @@
  },
  "787|MillerKnoll": {
   "careers_url": "",
-  "config": {
-   "host": "https://millerknoll.wd1.myworkdayjobs.com",
-   "site": "millerknoll",
-   "tenant": "millerknoll",
-   "type": "workday"
-  },
+  "config": null,
   "date": "2026-12-01",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "no careers page reachable (https://careers.millerknoll.com: ConnectionError; https://jobs.millerknoll.com: ConnectionError; https://www.millerknoll.com/careers: HTTPError)",
   "v": 7
  },
  "788|California Resources": {
@@ -26070,7 +26033,12 @@
  },
  "84|Intel": {
   "careers_url": "",
-  "config": null,
+  "config": {
+   "host": "https://intel.wd1.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "intel",
+   "type": "workday"
+  },
   "date": "2026-12-01",
   "failed": false,
   "reason": "no careers page reachable (https://careers.intel.com: ConnectionError; https://jobs.intel.com: HTTPError; https://www.intel.com/careers: HTTPError)",

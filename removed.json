@@ -4781,11 +4781,23 @@
   "rank": 21569,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/sorellalabs/jobs"
  },
+ "greenhouse:spacex": {
+  "date": "2026-12-02",
+  "name": "SpaceX",
+  "rank": 5011,
+  "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Read timed out. (read timeout=25)"
+ },
  "greenhouse:stackcommerce": {
   "date": "2026-11-20",
   "name": "StackCommerce",
   "rank": 22069,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/stackcommerce/jobs"
+ },
+ "greenhouse:theoriamedical": {
+  "date": "2026-12-02",
+  "name": "Theoria Medical",
+  "rank": 6122,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/theoriamedical/jobs"
  },
  "greenhouse:thinkmarkets": {
   "date": "2026-10-23",
@@ -6275,6 +6287,12 @@
   "rank": 14693,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/getzuma?mode=json"
  },
+ "lever:gouspack": {
+  "date": "2026-12-02",
+  "name": "Gouspack",
+  "rank": 12179,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/gouspack?mode=json"
+ },
  "lever:groupbyinc": {
   "date": "2026-11-10",
   "name": "Groupbyinc",
@@ -6394,6 +6412,12 @@
   "name": "Tonic",
   "rank": 21785,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/tonic?mode=json"
+ },
+ "lever:trendyol": {
+  "date": "2026-12-02",
+  "name": "Trendyol",
+  "rank": 9859,
+  "why": "Couldn't read: HTTPError: 502 Server Error: Bad Gateway for url: https://api.lever.co/v0/postings/trendyol?mode=json"
  },
  "lever:trio": {
   "date": "2026-11-12",
@@ -7953,6 +7977,12 @@
   "date": "2026-11-15",
   "name": "Snappy Salads",
   "rank": 9848,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
+ "paylocity:88a966ce-28b3-4768-a9b7-5e4f9c298c57": {
+  "date": "2026-12-02",
+  "name": "RMH Group",
+  "rank": 22169,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
  "paylocity:930d5a0f-5d91-44ee-83bf-f6fae0c7899a": {
@@ -9910,6 +9940,12 @@
   "name": "Ultra Clean Holdings",
   "rank": 2162,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.uct.com/careers/"
+ },
+ "udemy.com": {
+  "date": "2026-12-02",
+  "name": "Udemy",
+  "rank": 1055,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/udemy/jobs"
  },
  "udr.com": {
   "date": "2026-10-23",

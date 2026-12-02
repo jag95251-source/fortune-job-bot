@@ -648,7 +648,7 @@
    "type": "greenhouse"
   },
   "date": "2026-12-01",
-  "failed": false,
+  "failed": true,
   "reason": "found by trying likely job-system addresses",
   "v": 7
  },
@@ -2084,7 +2084,7 @@
    "tenant": "usertesting",
    "type": "workday"
   },
-  "date": "2026-11-18",
+  "date": "2026-12-02",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -23802,7 +23802,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-11-18",
+  "date": "2026-12-02",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -24944,11 +24944,11 @@
   "careers_url": "https://www.mks.com/careers",
   "config": {
    "host": "https://mksinst.wd1.myworkdayjobs.com",
-   "site": "MKSCareersAmericas",
+   "site": "MKSCareersEMEA",
    "tenant": "mksinst",
    "type": "workday"
   },
-  "date": "2026-11-18",
+  "date": "2026-12-02",
   "failed": false,
   "reason": "found on careers page",
   "v": 7

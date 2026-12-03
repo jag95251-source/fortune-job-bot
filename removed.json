@@ -863,6 +863,12 @@
   "rank": 12127,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/coreoftheheart?includeCompensation=true"
  },
+ "ashby:crispgrowth": {
+  "date": "2026-12-03",
+  "name": "Crispgrowth",
+  "rank": 15503,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/crispgrowth?includeCompensation=true"
+ },
  "ashby:cursor": {
   "date": "2026-12-01",
   "name": "Cursor",
@@ -1060,6 +1066,12 @@
   "name": "Stargate Foundation",
   "rank": 20438,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/stargate-foundation?includeCompensation=true"
+ },
+ "ashby:synquery": {
+  "date": "2026-12-03",
+  "name": "Synquery",
+  "rank": 13620,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/synquery?includeCompensation=true"
  },
  "ashby:tailwind": {
   "date": "2026-10-23",
@@ -1480,6 +1492,12 @@
   "name": "Stengelhill",
   "rank": 17277,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://stengelhill.bamboohr.com/login.php"
+ },
+ "bamboohr:walkertapeco": {
+  "date": "2026-12-03",
+  "name": "Walkertapeco",
+  "rank": 19947,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://walkertapeco.bamboohr.com/login.php"
  },
  "bamboohr:wilsonmclain": {
   "date": "2026-11-14",
@@ -4685,6 +4703,12 @@
   "rank": 21467,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/overstory/jobs"
  },
+ "greenhouse:ozow": {
+  "date": "2026-12-03",
+  "name": "Ozow",
+  "rank": 11113,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/ozow/jobs"
+ },
  "greenhouse:parloa": {
   "date": "2026-11-07",
   "name": "Parloa",
@@ -4756,6 +4780,12 @@
   "name": "Scout AI",
   "rank": 8375,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/scoutai/jobs"
+ },
+ "greenhouse:shein": {
+  "date": "2026-12-03",
+  "name": "SHEIN",
+  "rank": 9192,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/shein/jobs"
  },
  "greenhouse:skinlaundry": {
   "date": "2026-10-23",
@@ -6371,6 +6401,12 @@
   "rank": 5155,
   "why": "Couldn't read: ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)"
  },
+ "lever:raptv": {
+  "date": "2026-12-03",
+  "name": "Raptv",
+  "rank": 15687,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/raptv?mode=json"
+ },
  "lever:resilientco": {
   "date": "2026-12-01",
   "name": "Resilientco",
@@ -7955,6 +7991,12 @@
   "rank": 10554,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
+ "paylocity:1b2df166-071b-4783-89d9-80e603694e1e": {
+  "date": "2026-12-03",
+  "name": "Meridian Knowledge Solutions",
+  "rank": 20164,
+  "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://recruiting.paylocity.com/recruiting/jobs/All/1b2df166-071b-4783-89d9-80e603694e1e/"
+ },
  "paylocity:24111577-a973-4b76-af1a-fa7504835d5c": {
   "date": "2026-12-01",
   "name": "Leman Academy of Excellence",
@@ -7985,6 +8027,12 @@
   "rank": 22169,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
+ "paylocity:92f88465-b5a6-44b0-9a04-862fcc62d624": {
+  "date": "2026-12-03",
+  "name": "Black Cap Coffee &amp; Bakery of Vermont",
+  "rank": 20008,
+  "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://recruiting.paylocity.com/recruiting/jobs/All/92f88465-b5a6-44b0-9a04-862fcc62d624/"
+ },
  "paylocity:930d5a0f-5d91-44ee-83bf-f6fae0c7899a": {
   "date": "2026-12-01",
   "name": "Charter Foods",
@@ -8014,6 +8062,24 @@
   "name": "Burford",
   "rank": 21135,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
+ "paylocity:bc78a40f-3c9a-45b6-b188-1e5265d21538": {
+  "date": "2026-12-03",
+  "name": "Derby Academy Trustees",
+  "rank": 19974,
+  "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://recruiting.paylocity.com/recruiting/jobs/All/bc78a40f-3c9a-45b6-b188-1e5265d21538/"
+ },
+ "paylocity:c275782b-d260-4caa-91fc-b1310ead9de5": {
+  "date": "2026-12-03",
+  "name": "Feldman Collision",
+  "rank": 20128,
+  "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://recruiting.paylocity.com/recruiting/jobs/All/c275782b-d260-4caa-91fc-b1310ead9de5/"
+ },
+ "paylocity:c9de729c-c493-4812-b4ae-9e7c7bc60379": {
+  "date": "2026-12-03",
+  "name": "Ridgecrest Summer Staff",
+  "rank": 19551,
+  "why": "Couldn't read: HTTPError: 500 Server Error: Internal Server Error for url: https://recruiting.paylocity.com/recruiting/jobs/All/c9de729c-c493-4812-b4ae-9e7c7bc60379/"
  },
  "paylocity:cc3bb74b-7803-4a9c-b880-2efbbcf4f06e": {
   "date": "2026-10-29",

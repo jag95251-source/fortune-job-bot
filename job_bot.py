@@ -66,6 +66,8 @@ SEARCH_TERMS = [
     "marketing director",
     "marketing automation",
     "marketing programs",
+    "sales development",
+    "lead development",
 ]
 
 # A job title must match one of these to be kept.
@@ -80,6 +82,10 @@ ROLE_PATTERNS = {
     "Growth": r"growth market|growth manager|acquisition market|user acquisition|digital market",
     "Email": r"e-?mail|sms|messaging|marketing automation",
     "Demand Gen": r"demand gen|demand generation|lead gen|pipeline market|\babm\b|account[- ]based",
+    "Lead Development": (r"lead development|lead qualification|(?:sales|marketing) development (?:manager|director|lead\b|leader|team)|"
+                         r"(?:director|head|manager|vp|vice president)\b,?\s*(?:-\s*)?(?:of |for )?(?:global |inbound |outbound )?"
+                         r"(?:sales|lead|marketing) development|\b(?:sdr|bdr|ldr)s? (?:manager|director|lead\b|leader)|"
+                         r"(?:manager|director|head)\b.{0,15}\b(?:sdr|bdr|ldr)s?\b"),
     "Marketing Ops": (r"marketing op|mktg op|marketing automation|marketing technolog|marketing tech\b|\bmartech\b|\bmops\b|"
                       r"marketing systems|marketing platform|campaign op|marketing program|marketing campaign|"
                       r"campaign manager|integrated marketing|marketing project|marketing enablement|marketing strateg"),
@@ -102,7 +108,7 @@ EXCLUDE_TITLES = (
     r"technical market|medical|clinical|pharmac|nurse|counsel|attorney|legal|paralegal|"
     r"leadless|cardiac|rhythm|market insight|administrator|(?<!automation )architect|"
     r"visual merchandis|experiential design|accountant|auditor|journeyman|crm sales|district service|service manager|clincial|"
-    r"\bsales (?:director|executive|manager|rep)|account executive"
+    r"\bsales (?:director|executive|manager|rep)|account executive|development representative|development rep\b"
 )
 
 # Remote wording. Short fields (location, "remote type", title) can just say "Remote".

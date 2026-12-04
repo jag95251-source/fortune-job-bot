@@ -11,6 +11,11 @@ on:
     # (it does nothing when today's search already finished).
     - cron: "3 21 * * *"
   workflow_dispatch: # lets you run it any time from the Actions tab
+    inputs:
+      only_unsearched:
+        description: "Only search companies not already searched today"
+        type: boolean
+        default: false
 
 # never let two runs overlap (the second waits for the first to finish)
 concurrency:
@@ -68,6 +73,7 @@ jobs:
           EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           SEND_IF_NOTHING_NEW: "true"
+          ONLY_UNSEARCHED_TODAY: ${{ inputs.only_unsearched }}
         run: python job_bot.py
 
       - name: Save what the bot learned (jobs already sent, job systems, companies removed)

@@ -1646,6 +1646,10 @@ def run(companies=None, send=True):
         last = {}
     # companies searched longest ago go first, so anything cut off by the time limit is first in line next run
     companies = sorted(companies, key=lambda c: last.get(company_key(c), ""))
+    if os.environ.get("ONLY_UNSEARCHED_TODAY", "").lower() == "true":   # catch-up run: skip companies already searched today
+        before = len(companies)
+        companies = [c for c in companies if last.get(company_key(c), "") != today]
+        print(f"Catch-up run: searching {len(companies)} companies not yet searched today (skipping {before - len(companies)})")
     removed = load_removed()
     newly_removed = []
     pool = ThreadPoolExecutor(max_workers=PARALLEL_COMPANIES)

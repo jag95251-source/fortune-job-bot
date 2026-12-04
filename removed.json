@@ -1355,6 +1355,12 @@
   "rank": 15961,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://alphalandscapes.bamboohr.com/login.php"
  },
+ "bamboohr:anewwell": {
+  "date": "2026-12-04",
+  "name": "Anewwell",
+  "rank": 15967,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://anewwell.bamboohr.com/settings/account/suspended"
+ },
  "bamboohr:aoasis": {
   "date": "2026-11-10",
   "name": "Aoasis",
@@ -1468,6 +1474,12 @@
   "name": "Oomphinc",
   "rank": 19493,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://oomphinc.bamboohr.com/login.php"
+ },
+ "bamboohr:rawhide": {
+  "date": "2026-12-04",
+  "name": "Rawhide",
+  "rank": 19617,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "bamboohr:robertsoncontractors": {
   "date": "2026-11-01",
@@ -4775,6 +4787,12 @@
   "rank": 10080,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/route06/jobs"
  },
+ "greenhouse:safetyworxs": {
+  "date": "2026-12-04",
+  "name": "Safety Worxs",
+  "rank": 12935,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/safetyworxs/jobs"
+ },
  "greenhouse:scoutai": {
   "date": "2026-10-23",
   "name": "Scout AI",
@@ -6269,6 +6287,12 @@
   "rank": 19529,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/autonomous?mode=json"
  },
+ "lever:balbix": {
+  "date": "2026-12-04",
+  "name": "Balbix",
+  "rank": 10987,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/balbix?mode=json"
+ },
  "lever:bostonimaging": {
   "date": "2026-11-17",
   "name": "Bostonimaging",
@@ -6304,6 +6328,12 @@
   "name": "Crossing Minds",
   "rank": 19566,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/crossing-minds?mode=json"
+ },
+ "lever:datalabusa": {
+  "date": "2026-12-04",
+  "name": "Datalabusa",
+  "rank": 9123,
+  "why": "Recruiter or job site: 2 of 3 matching jobs are posted for clients"
  },
  "lever:docsumo": {
   "date": "2026-11-03",
@@ -8374,6 +8404,12 @@
   "name": "Primerica",
   "rank": 822,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.primerica.com/careers"
+ },
+ "principal.com": {
+  "date": "2026-12-04",
+  "name": "Principal Financial",
+  "rank": 268,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-principal.icims.com/jobs/)"
  },
  "prioritycommerce.com": {
   "date": "2026-10-23",

@@ -11750,7 +11750,7 @@
    "type": "icims"
   },
   "date": "2026-12-01",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },
@@ -11760,7 +11760,7 @@
    "company": "atec-spine",
    "type": "workable"
   },
-  "date": "2026-11-20",
+  "date": "2026-12-04",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15546,7 +15546,7 @@
    "company": "527e3b88-3b65-4508-8ead-fd6fcc071b38",
    "type": "paylocity"
   },
-  "date": "2026-11-20",
+  "date": "2026-12-04",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18304,7 +18304,7 @@
    "company": "lifemdcareers",
    "type": "workable"
   },
-  "date": "2026-11-20",
+  "date": "2026-12-04",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18593,7 +18593,7 @@
    "company": "tat-technologies-ltd",
    "type": "workable"
   },
-  "date": "2026-11-20",
+  "date": "2026-12-04",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18647,7 +18647,7 @@
    "company": "phathompharma",
    "type": "workable"
   },
-  "date": "2026-11-20",
+  "date": "2026-12-04",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -20027,7 +20027,7 @@
    "company": "owlet-baby-care-1",
    "type": "workable"
   },
-  "date": "2026-11-20",
+  "date": "2026-12-04",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -20244,7 +20244,7 @@
    "company": "burlington",
    "type": "bamboohr"
   },
-  "date": "2026-11-20",
+  "date": "2026-12-04",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7

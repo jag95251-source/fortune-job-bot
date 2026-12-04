@@ -215,12 +215,15 @@ RETRY_UNKNOWN_DAYS = 3    # how often to retry companies whose job system wasn't
 INCLUDE_FORTUNE_1000 = True   # also search Fortune ranks 501-1000 (set False for just the Fortune 500)
 INCLUDE_NEXT_1000 = True      # also search the next ~1,000 largest US public companies by revenue
 USE_BROWSER = False       # open hard careers pages in a real browser to find their job system
-SCAN_MINUTES = 80         # hard stop for the company search, so the email always goes out
-DISCOVERY_MINUTES = 45    # after this long, companies not yet discovered wait for the next run
+SCAN_MINUTES = 170        # hard stop for the company search, so the email always goes out
+DISCOVERY_MINUTES = 120   # after this long, companies not yet discovered wait for the next run
 BROWSER_MINUTES = 20      # time limit for the browser step each run (the rest wait for the next run)
-RUN_MINUTES = 95          # the search + browser step must finish by this point (the job is killed at 120)
+RUN_MINUTES = 185         # the search + browser step must finish by this point (the job is killed at 240)
 INCLUDE_BOARDS = True     # also search the private companies in ats_boards.json (made by build_boards.py)
 REMOVE_NO_ACCESS = True   # drop a company for good the first time the bot can't get into its job listings
+# a site that is down or overloaded (e.g. Workday's outage on Nov 14, 2026) is tried again tomorrow, never dropped
+TRANSIENT_ERROR = re.compile(r"\b(?:5\d\d|429) (?:Server|Client) Error|timed? ?out|Timeout|Connection(?:Error| aborted| reset)|"
+                             r"RemoteDisconnected|Max retries exceeded|Temporary failure", re.I)
 DISCOVERY_VERSION = 7     # bump when discovery improves, so unknown companies are retried at once
 
 HERE = Path(__file__).resolve().parent
@@ -1647,7 +1650,7 @@ def run(companies=None, send=True):
     newly_removed = []
     pool = ThreadPoolExecutor(max_workers=PARALLEL_COMPANIES)
     futures = {pool.submit(process, c, cache, today): c for c in companies}
-    # Hard stop: a company whose site hangs must never hold up the whole run (the job is killed at 120 min)
+    # Hard stop: a company whose site hangs must never hold up the whole run (the job is killed at 240 min)
     wait_left = SCAN_MINUTES * 60 + 300 - (time.time() - started)
     done_futs = set()
     try:
@@ -1662,7 +1665,7 @@ def run(companies=None, send=True):
                 last[company_key(c)] = today
             if row[2] == "OK" and company_key(c) in removed:   # a dropped company that can be read again
                 removed.pop(company_key(c), None)
-            if REMOVE_NO_ACCESS and (bad or row[2] == "Skipped"):
+            if REMOVE_NO_ACCESS and (bad or row[2] == "Skipped") and not TRANSIENT_ERROR.search(f"{row[5]} {row[6]}"):
                 removed[company_key(c)] = {"name": c["name"], "rank": c["rank"], "date": today,
                                            "why": f"{row[2]}: {row[6] or row[5]}"[:200]}
                 newly_removed.append(c["name"])

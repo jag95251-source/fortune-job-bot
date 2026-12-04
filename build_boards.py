@@ -23,7 +23,7 @@ import job_bot as jb
 
 TARGET_TOTAL = 30000          # companies on all lists together (every board with US jobs fits under this)
 WORKERS = 96
-BUDGET_MINUTES = 70      # stop sizing after this long and keep what was sized (the job is killed at 90)
+BUDGET_MINUTES = 160     # stop sizing after this long and keep what was sized (the job is killed at 180)
 SRC = "https://raw.githubusercontent.com/Feashliaa/job-board-aggregator/main/data/{}.json"
 OUT = jb.HERE / "ats_boards.json"
 

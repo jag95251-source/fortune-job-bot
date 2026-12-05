@@ -767,6 +767,12 @@
   "rank": 12667,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/intrinsic-safety?includeCompensation=true"
  },
+ "ashby:jack-jill-external-ats": {
+  "date": "2026-12-05",
+  "name": "Jack Jill External Ats",
+  "rank": 18744,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/jack-jill-external-ats?includeCompensation=true"
+ },
  "ashby:legend-xyz": {
   "date": "2026-11-02",
   "name": "Legend Xyz",
@@ -3413,6 +3419,12 @@
   "rank": 19993,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/143studiosinc/jobs"
  },
+ "greenhouse:abnormalsecurity": {
+  "date": "2026-12-05",
+  "name": "Abnormal",
+  "rank": 6467,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs"
+ },
  "greenhouse:accrue": {
   "date": "2026-11-19",
   "name": "Accrue",
@@ -3466,6 +3478,12 @@
   "name": "ARIVE",
   "rank": 15276,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/arive/jobs"
+ },
+ "greenhouse:auctane": {
+  "date": "2026-12-05",
+  "name": "Auctane",
+  "rank": 8442,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/auctane/jobs"
  },
  "greenhouse:automatticcareers": {
   "date": "2026-12-01",
@@ -3742,6 +3760,12 @@
   "name": "Old Mission",
   "rank": 7679,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/oldmissioncapital/jobs"
+ },
+ "greenhouse:onenergy": {
+  "date": "2026-12-05",
+  "name": "ON.energy",
+  "rank": 7664,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/onenergy/jobs"
  },
  "greenhouse:onnitlabs": {
   "date": "2026-11-01",

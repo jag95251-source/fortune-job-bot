@@ -6293,6 +6293,12 @@
   "rank": 10554,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
+ "paylocity:1da70b4a-9f1e-49eb-b38b-ecd7481018c4": {
+  "date": "2026-12-05",
+  "name": "CLASSIC AIR CARE",
+  "rank": 18299,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
  "paylocity:24111577-a973-4b76-af1a-fa7504835d5c": {
   "date": "2026-12-01",
   "name": "Leman Academy of Excellence",

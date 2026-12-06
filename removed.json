@@ -659,6 +659,12 @@
   "rank": 12651,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/browserbase?includeCompensation=true"
  },
+ "ashby:choco": {
+  "date": "2026-12-06",
+  "name": "Choco",
+  "rank": 21025,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/choco?includeCompensation=true"
+ },
  "ashby:cleric": {
   "date": "2026-11-12",
   "name": "Cleric",
@@ -1276,6 +1282,12 @@
   "name": "Stengelhill",
   "rank": 17277,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://stengelhill.bamboohr.com/login.php"
+ },
+ "bamboohr:taacgroup": {
+  "date": "2026-12-06",
+  "name": "Taacgroup",
+  "rank": 20094,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://taacgroup.bamboohr.com/settings/account/suspended"
  },
  "bamboohr:walkertapeco": {
   "date": "2026-12-03",
@@ -6351,6 +6363,12 @@
   "date": "2026-11-20",
   "name": "Burford",
   "rank": 21135,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
+ "paylocity:c7057bb0-a9e6-4db7-a8fd-b524f5b6f466": {
+  "date": "2026-12-06",
+  "name": "My Place Hotel",
+  "rank": 21992,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
  "paylocity:fb5bb75b-4aa4-4c09-923a-81ccd59a56c5": {

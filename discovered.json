@@ -748,7 +748,7 @@
    "host": "https://www.yelp.careers",
    "type": "jibe"
   },
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -806,8 +806,8 @@
    "site_path": "BNY-Careers",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -3537,8 +3537,8 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -4406,8 +4406,8 @@
    "site_path": "CX_1001",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -5680,8 +5680,8 @@
    "site_path": "CX_2",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -5845,8 +5845,8 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -5986,8 +5986,8 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -6717,7 +6717,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -7351,8 +7351,8 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -7638,8 +7638,8 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -12267,8 +12267,8 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -12849,8 +12849,8 @@
    "site_path": "CX_2001",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -13171,8 +13171,8 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-04",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -17466,8 +17466,8 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-03",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -18778,8 +18778,8 @@
    "site_path": "CX_2002",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -19184,8 +19184,8 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -20250,8 +20250,8 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -20455,8 +20455,8 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -20924,8 +20924,8 @@
    "site_path": "CX_2001",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -22463,8 +22463,8 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -22823,8 +22823,8 @@
    "site_path": "AEO-Careers",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found 1 click in",
   "v": 7
  },
@@ -23210,8 +23210,8 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -25967,8 +25967,8 @@
    "site_path": "CX_2002",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -27147,8 +27147,8 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-01",
-  "failed": true,
+  "date": "2026-12-06",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },

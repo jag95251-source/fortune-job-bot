@@ -1109,6 +1109,12 @@
   "rank": 2066,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.ballys.com/"
  },
+ "bamboohr:agnesirwinschool": {
+  "date": "2026-12-07",
+  "name": "Agnesirwinschool",
+  "rank": 15015,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://agnesirwinschool.bamboohr.com/login.php"
+ },
  "bamboohr:agpro": {
   "date": "2026-12-01",
   "name": "Agpro",
@@ -5836,6 +5842,12 @@
   "name": "Neighborhood Intelligence",
   "rank": 2520,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.neighborhoodintelligence.com/"
+ },
+ "neptuneflood.com": {
+  "date": "2026-12-07",
+  "name": "Neptune Insurance",
+  "rank": 3421,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://neptuneflood.com/careers"
  },
  "nerdy.com": {
   "date": "2026-10-23",

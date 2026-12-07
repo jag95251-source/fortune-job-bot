@@ -3131,12 +3131,7 @@
  },
  "129|PayPal": {
   "careers_url": "",
-  "config": {
-   "host": "https://paypal.wd1.myworkdayjobs.com",
-   "site": "jobs",
-   "tenant": "paypal",
-   "type": "workday"
-  },
+  "config": null,
   "date": "2026-12-07",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
@@ -8123,10 +8118,15 @@
  },
  "2369|Guidewire Software": {
   "careers_url": "",
-  "config": null,
+  "config": {
+   "host": "https://guidewire.wd5.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "guidewire",
+   "type": "workday"
+  },
   "date": "2026-12-07",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.guidewire.com: RateLimited; https://jobs.guidewire.com: ConnectionError; https://www.guidewire.com/careers: RateLimited)",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "236|MGM Resorts International": {
@@ -8339,12 +8339,7 @@
  },
  "2388|Tempus AI": {
   "careers_url": "",
-  "config": {
-   "host": "https://tempus.wd5.myworkdayjobs.com",
-   "site": "Tempus_Careers",
-   "tenant": "tempus",
-   "type": "workday"
-  },
+  "config": null,
   "date": "2026-12-07",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
@@ -21272,11 +21267,16 @@
   "v": 7
  },
  "457|Dover": {
-  "careers_url": "",
-  "config": null,
+  "careers_url": "https://dover.wd103.myworkdayjobs.com/Dover",
+  "config": {
+   "host": "https://dover.wd103.myworkdayjobs.com",
+   "site": "Dover",
+   "tenant": "dover",
+   "type": "workday"
+  },
   "date": "2026-12-07",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.dovercorporation.com: RateLimited; https://jobs.dovercorporation.com: ConnectionError; https://www.dovercorporation.com/careers: HTTPError)",
+  "reason": "found on careers page",
   "v": 7
  },
  "458|Vulcan Materials": {

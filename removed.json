@@ -1163,6 +1163,12 @@
   "rank": 16776,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://austinbenefits.bamboohr.com/login.php"
  },
+ "bamboohr:calwood": {
+  "date": "2026-12-08",
+  "name": "Calwood",
+  "rank": 19284,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "bamboohr:charadance": {
   "date": "2026-11-12",
   "name": "Charadance",

@@ -3575,6 +3575,12 @@
   "rank": 17704,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/crescendohealth/jobs"
  },
+ "greenhouse:cribl": {
+  "date": "2026-12-08",
+  "name": "Cribl",
+  "rank": 6329,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cribl/jobs"
+ },
  "greenhouse:cycles": {
   "date": "2026-10-28",
   "name": "Cycles",
@@ -3604,6 +3610,12 @@
   "name": "Builders at Gigs",
   "rank": 13930,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/engineeringatgigs/jobs"
+ },
+ "greenhouse:ernestpackagingsolutions": {
+  "date": "2026-12-08",
+  "name": "Ernest",
+  "rank": 7050,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/ernestpackagingsolutions/jobs"
  },
  "greenhouse:everstreamanalytics": {
   "date": "2026-11-01",
@@ -3700,6 +3712,12 @@
   "name": "Immunefi",
   "rank": 20543,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/immunefi/jobs"
+ },
+ "greenhouse:innovecs": {
+  "date": "2026-12-08",
+  "name": "Innovecs",
+  "rank": 20566,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/innovecs/jobs"
  },
  "greenhouse:insightassurance": {
   "date": "2026-11-01",
@@ -3839,6 +3857,12 @@
   "rank": 15146,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/primerai/jobs"
  },
+ "greenhouse:pumpcareers": {
+  "date": "2026-12-08",
+  "name": "Pump.co",
+  "rank": 8841,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/pumpcareers/jobs"
+ },
  "greenhouse:qualifieddigital": {
   "date": "2026-11-19",
   "name": "Qualified Digital",
@@ -3874,6 +3898,12 @@
   "name": "ROUTE06",
   "rank": 10080,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/route06/jobs"
+ },
+ "greenhouse:safariai": {
+  "date": "2026-12-08",
+  "name": "Safari AI",
+  "rank": 12385,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/safariai/jobs"
  },
  "greenhouse:safetyworxs": {
   "date": "2026-12-04",
@@ -5777,6 +5807,12 @@
   "rank": 3376,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://napcosecurity.com/careers"
  },
+ "nasdaq.com": {
+  "date": "2026-12-08",
+  "name": "Nasdaq",
+  "rank": 443,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs"
+ },
  "nat.bm": {
   "date": "2026-10-23",
   "name": "Nordic American Tankers",
@@ -6383,6 +6419,12 @@
   "rank": 21992,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
+ "paylocity:d6214ad3-89e3-4ad3-a7d3-b511f975539f": {
+  "date": "2026-12-08",
+  "name": "Outer Banks One Hour Heating &amp; Air Conditioning",
+  "rank": 19697,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
  "paylocity:fb5bb75b-4aa4-4c09-923a-81ccd59a56c5": {
   "date": "2026-11-03",
   "name": "UBH Burger Shop 2",
@@ -6400,6 +6442,12 @@
   "name": "Payoneer Global",
   "rank": 2552,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.payoneer.com/"
+ },
+ "paypal.com": {
+  "date": "2026-12-08",
+  "name": "PayPal",
+  "rank": 129,
+  "why": "Job system not recognized: found by trying likely job-system addresses (will retry)"
  },
  "peapackprivate.com": {
   "date": "2026-10-23",
@@ -7535,6 +7583,12 @@
   "rank": 553,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.teledyne.com/careers"
  },
+ "tempus.com": {
+  "date": "2026-12-08",
+  "name": "Tempus AI",
+  "rank": 2388,
+  "why": "Job system not recognized: found by trying likely job-system addresses (will retry)"
+ },
  "teradata.com": {
   "date": "2026-10-23",
   "name": "Teradata",
@@ -7582,6 +7636,12 @@
   "name": "Thor Industries",
   "rank": 403,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.thorindustries.com/careers"
+ },
+ "thredup.com": {
+  "date": "2026-12-08",
+  "name": "ThredUp",
+  "rank": 1133,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://careers.thredup.com/widgets"
  },
  "ticsolutions.com": {
   "date": "2026-10-23",

@@ -748,7 +748,7 @@
    "host": "https://www.yelp.careers",
    "type": "jibe"
   },
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -1557,7 +1557,7 @@
    "type": "phenom"
   },
   "date": "2026-12-01",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },
@@ -6717,7 +6717,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -21109,7 +21109,7 @@
    "type": "workday"
   },
   "date": "2026-12-01",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },

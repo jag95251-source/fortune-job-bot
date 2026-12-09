@@ -3629,6 +3629,18 @@
   "rank": 19312,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/everstreamanalytics/jobs"
  },
+ "greenhouse:exadelinc": {
+  "date": "2026-12-09",
+  "name": "Exadel Inc (Website)",
+  "rank": 11186,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/exadelinc/jobs"
+ },
+ "greenhouse:externaljobboards": {
+  "date": "2026-12-09",
+  "name": "Exadel",
+  "rank": 9218,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/externaljobboards/jobs"
+ },
  "greenhouse:focusfinancialpartners": {
   "date": "2026-11-09",
   "name": "Focus Financial Partners",
@@ -4726,6 +4738,12 @@
   "name": "Jotform",
   "rank": 1172,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.jotform.com/"
+ },
+ "jpmorganchase.com": {
+  "date": "2026-12-09",
+  "name": "JPMorgan Chase",
+  "rank": 12,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "jrvrgroup.com": {
   "date": "2026-10-23",
@@ -6369,6 +6387,12 @@
   "date": "2026-12-01",
   "name": "Leman Academy of Excellence",
   "rank": 7031,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
+ "paylocity:2f74c3f1-c66f-4477-9d04-2bda0be60326": {
+  "date": "2026-12-09",
+  "name": "Beach Cities Toyota",
+  "rank": 12735,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
  "paylocity:48a21a51-10e1-4864-8de0-fb5e43c36968": {

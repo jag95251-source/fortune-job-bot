@@ -785,6 +785,12 @@
   "rank": 19161,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/legend-xyz?includeCompensation=true"
  },
+ "ashby:lendable": {
+  "date": "2026-12-10",
+  "name": "Lendable",
+  "rank": 17155,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lendable?includeCompensation=true"
+ },
  "ashby:maple": {
   "date": "2026-11-12",
   "name": "Maple",
@@ -796,6 +802,12 @@
   "name": "Medscout",
   "rank": 21370,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/medscout?includeCompensation=true"
+ },
+ "ashby:messa": {
+  "date": "2026-12-10",
+  "name": "Messa",
+  "rank": 18756,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/messa?includeCompensation=true"
  },
  "ashby:mintmcp": {
   "date": "2026-10-28",
@@ -838,6 +850,12 @@
   "name": "Oso",
   "rank": 13923,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/oso?includeCompensation=true"
+ },
+ "ashby:parabola-io": {
+  "date": "2026-12-10",
+  "name": "Parabola Io",
+  "rank": 12243,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/parabola-io?includeCompensation=true"
  },
  "ashby:payabli": {
   "date": "2026-11-09",
@@ -3719,6 +3737,18 @@
   "rank": 16840,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headoutlinkedin/jobs"
  },
+ "greenhouse:headspaceproviders": {
+  "date": "2026-12-10",
+  "name": "Headspace Providers",
+  "rank": 17296,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headspaceproviders/jobs"
+ },
+ "greenhouse:headspacesourcing": {
+  "date": "2026-12-10",
+  "name": "Headspace Sourcing",
+  "rank": 20984,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/headspacesourcing/jobs"
+ },
  "greenhouse:hederahashgraph77": {
   "date": "2026-12-01",
   "name": "Hedera Council",
@@ -3778,6 +3808,12 @@
   "name": "Kuros Biosciences",
   "rank": 17311,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/kurosbiosciencesinc/jobs"
+ },
+ "greenhouse:liberate": {
+  "date": "2026-12-10",
+  "name": "Liberate",
+  "rank": 9756,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/liberate/jobs"
  },
  "greenhouse:magrathea": {
   "date": "2026-12-01",
@@ -3880,6 +3916,12 @@
   "name": "Pump.co",
   "rank": 8841,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/pumpcareers/jobs"
+ },
+ "greenhouse:qgenda": {
+  "date": "2026-12-10",
+  "name": "QGenda",
+  "rank": 13071,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/qgenda/jobs"
  },
  "greenhouse:qualifieddigital": {
   "date": "2026-11-19",
@@ -4162,6 +4204,12 @@
   "name": "Healthcare Services Group",
   "rank": 2245,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://hcsgcareers.com/home"
+ },
+ "headspace.com": {
+  "date": "2026-12-10",
+  "name": "Headspace",
+  "rank": 1116,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/hs/jobs"
  },
  "healthpeak.com": {
   "date": "2026-10-23",
@@ -5038,6 +5086,12 @@
   "name": "Lennox International",
   "rank": 623,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://globalcareers-lennox.icims.com/jo)"
+ },
+ "lever:2brains": {
+  "date": "2026-12-10",
+  "name": "2brains",
+  "rank": 11617,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/2brains?mode=json"
  },
  "lever:abt": {
   "date": "2026-12-01",
@@ -6899,6 +6953,12 @@
   "rank": 1084,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://remote.com/careers"
  },
+ "renasant.com": {
+  "date": "2026-12-10",
+  "name": "Renasant",
+  "rank": 2560,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-renasant.icims.com/jobs/s)"
+ },
  "republicbank.com": {
   "date": "2026-10-23",
   "name": "Republic Bancorp",
@@ -7438,6 +7498,12 @@
   "name": "Star Group",
   "rank": 2232,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.stargrouplp.com/careers/"
+ },
+ "starholdingsco.com": {
+  "date": "2026-12-10",
+  "name": "Star",
+  "rank": 3511,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://starholdingsco.com/careers"
  },
  "starwoodpropertytrust.com": {
   "date": "2026-10-23",

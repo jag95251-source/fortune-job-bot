@@ -749,6 +749,12 @@
   "rank": 20969,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/gorilla?includeCompensation=true"
  },
+ "ashby:hamster": {
+  "date": "2026-12-11",
+  "name": "Hamster",
+  "rank": 15840,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/hamster?includeCompensation=true"
+ },
  "ashby:hilberts": {
   "date": "2026-11-14",
   "name": "Hilberts",
@@ -1162,6 +1168,12 @@
   "name": "Anewwell",
   "rank": 15967,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://anewwell.bamboohr.com/settings/account/suspended"
+ },
+ "bamboohr:anthem": {
+  "date": "2026-12-11",
+  "name": "Anthem",
+  "rank": 21416,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://anthem.bamboohr.com/login.php"
  },
  "bamboohr:aoasis": {
   "date": "2026-11-10",
@@ -3581,6 +3593,12 @@
   "rank": 12033,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/classpass/jobs"
  },
+ "greenhouse:cloudchamberen": {
+  "date": "2026-12-11",
+  "name": "Cloud Chamber",
+  "rank": 12915,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cloudchamberen/jobs"
+ },
  "greenhouse:corporatecareers": {
   "date": "2026-12-01",
   "name": "Grandstand",
@@ -3622,6 +3640,12 @@
   "name": "Doctolib",
   "rank": 8625,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/doctolib/jobs"
+ },
+ "greenhouse:drivewealth": {
+  "date": "2026-12-11",
+  "name": "DriveWealth",
+  "rank": 8808,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/drivewealth/jobs"
  },
  "greenhouse:element451jobs": {
   "date": "2026-11-12",
@@ -3712,6 +3736,12 @@
   "name": "Good Job Games",
   "rank": 21298,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/goodjobgames/jobs"
+ },
+ "greenhouse:goodwin": {
+  "date": "2026-12-11",
+  "name": "Goodwin",
+  "rank": 14804,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/goodwin/jobs"
  },
  "greenhouse:greenirony": {
   "date": "2026-11-10",
@@ -4450,6 +4480,12 @@
   "name": "IDT",
   "rank": 2449,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.idt.net/careers/"
+ },
+ "ies-co.com": {
+  "date": "2026-12-11",
+  "name": "IES Holdings",
+  "rank": 818,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-ies-corporate.icims.com/j)"
  },
  "ilptreit.com": {
   "date": "2026-10-23",

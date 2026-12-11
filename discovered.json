@@ -748,7 +748,7 @@
    "host": "https://www.yelp.careers",
    "type": "jibe"
   },
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -6717,7 +6717,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -25577,7 +25577,7 @@
    "type": "icims"
   },
   "date": "2026-12-01",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },

@@ -899,6 +899,12 @@
   "rank": 16490,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/revic?includeCompensation=true"
  },
+ "ashby:rollstack": {
+  "date": "2026-12-12",
+  "name": "Rollstack",
+  "rank": 20911,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/rollstack?includeCompensation=true"
+ },
  "ashby:servedwithhonor": {
   "date": "2026-11-01",
   "name": "Servedwithhonor",
@@ -3029,6 +3035,12 @@
   "rank": 790,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://firstcash.com/"
  },
+ "firstcitizens.com": {
+  "date": "2026-12-12",
+  "name": "First Citizens BancShares",
+  "rank": 288,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://firstcitizens.icims.com/jobs/sear)"
+ },
  "firstenergycorp.com": {
   "date": "2026-10-23",
   "name": "FirstEnergy",
@@ -3424,6 +3436,12 @@
   "name": "The Gorman-Rupp",
   "rank": 2792,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.gormanrupp.com/en/careers"
+ },
+ "gov2x.com": {
+  "date": "2026-12-12",
+  "name": "V2X",
+  "rank": 692,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-gov2x.icims.com/jobs/sear)"
  },
  "graftech.com": {
   "date": "2026-10-23",
@@ -3856,6 +3874,12 @@
   "name": "Mindbody",
   "rank": 10685,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/mindbody/jobs"
+ },
+ "greenhouse:minimal": {
+  "date": "2026-12-12",
+  "name": "Minimal",
+  "rank": 21156,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/minimal/jobs"
  },
  "greenhouse:nansen": {
   "date": "2026-11-03",
@@ -4391,6 +4415,12 @@
   "rank": 2127,
   "why": "Couldn't read: TypeError: sequence item 0: expected str instance, dict found"
  },
+ "hrblock.com": {
+  "date": "2026-12-12",
+  "name": "H&R Block",
+  "rank": 771,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-hrblock.icims.com/jobs/se)"
+ },
  "hubspot.com": {
   "date": "2026-10-23",
   "name": "HubSpot",
@@ -4504,6 +4534,12 @@
   "name": "Immunocore",
   "rank": 3079,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.immunocore.com/careers"
+ },
+ "incyte.com": {
+  "date": "2026-12-12",
+  "name": "Incyte",
+  "rank": 628,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-incyte.icims.com/jobs/sea)"
  },
  "indie.inc": {
   "date": "2026-10-23",
@@ -5615,6 +5651,12 @@
   "rank": 502,
   "why": "Couldn't read: RuntimeError: Jobvite page not found (the company may have moved)"
  },
+ "mastec.com": {
+  "date": "2026-12-12",
+  "name": "MasTec",
+  "rank": 298,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-mastec.icims.com/jobs/sea)"
+ },
  "mastercraft.com": {
   "date": "2026-10-23",
   "name": "Mastercraft Boat",
@@ -5686,6 +5728,12 @@
   "name": "Mercury General",
   "rank": 563,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-mercuryinsurance.icims.co)"
+ },
+ "meritagehomes.com": {
+  "date": "2026-12-12",
+  "name": "Meritage Homes",
+  "rank": 573,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-meritagehomes.icims.com/j)"
  },
  "mesalabs.com": {
   "date": "2026-10-23",
@@ -5896,6 +5944,12 @@
   "name": "Mynd.ai",
   "rank": 3401,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.mynd.ai/"
+ },
+ "myrgroup.com": {
+  "date": "2026-12-12",
+  "name": "MYR Group",
+  "rank": 791,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-myrgroup.icims.com/jobs/s)"
  },
  "myvillagesupermarket.com": {
   "date": "2026-10-23",
@@ -6377,6 +6431,12 @@
   "rank": 3398,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://ouster.com/company/careers?cacheBuster=1792707201480"
  },
+ "ozk.com": {
+  "date": "2026-12-12",
+  "name": "Bank OZK",
+  "rank": 927,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-ozk.icims.com/jobs/search)"
+ },
  "p3hp.org": {
   "date": "2026-10-23",
   "name": "P3 Health Partners",
@@ -6545,6 +6605,12 @@
   "rank": 19697,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
+ "paylocity:dd7c30a7-e4b9-4ef0-b9cb-02a37120b0bb": {
+  "date": "2026-12-12",
+  "name": "Custom Welding",
+  "rank": 22944,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
  "paylocity:fb5bb75b-4aa4-4c09-923a-81ccd59a56c5": {
   "date": "2026-11-03",
   "name": "UBH Burger Shop 2",
@@ -6598,6 +6664,12 @@
   "name": "Pennant Group",
   "rank": 2543,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry)"
+ },
+ "pennymac.com": {
+  "date": "2026-12-12",
+  "name": "PennyMac Financial Services",
+  "rank": 712,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-pennymac.icims.com/jobs/s)"
  },
  "perdoceoed.com": {
   "date": "2026-10-23",
@@ -6743,6 +6815,12 @@
   "rank": 1209,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.postman.com/company/careers/"
  },
+ "pplweb.com": {
+  "date": "2026-12-12",
+  "name": "PPL",
+  "rank": 416,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-pplweb.icims.com/jobs/sea)"
+ },
  "prairieopco.com": {
   "date": "2026-10-23",
   "name": "Prairie Operating",
@@ -6820,6 +6898,12 @@
   "name": "Inogen",
   "rank": 3129,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://provider.inogen.com/en"
+ },
+ "prudential.com": {
+  "date": "2026-12-12",
+  "name": "Prudential Financial",
+  "rank": 74,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "psiengines.com": {
   "date": "2026-10-23",
@@ -7073,6 +7157,12 @@
   "rank": 656,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.rithmcap.com/"
  },
+ "rivian.com": {
+  "date": "2026-12-12",
+  "name": "Rivian Automotive",
+  "rank": 601,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://us-careers-rivian.icims.com/jobs/)"
+ },
  "rjet.com": {
   "date": "2026-10-23",
   "name": "Republic Airways Holdings",
@@ -7102,6 +7192,12 @@
   "name": "Rocky Brands",
   "rank": 2970,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.rockybrands.com/careers/"
+ },
+ "rollins.com": {
+  "date": "2026-12-12",
+  "name": "Rollins",
+  "rank": 770,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://bughouse-rollins.icims.com/jobs/s)"
  },
  "royalcaribbeangroup.com": {
   "date": "2026-10-23",
@@ -7355,11 +7451,23 @@
   "rank": 2122,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.simpsonmfg.com/careers"
  },
+ "siteone.com": {
+  "date": "2026-12-12",
+  "name": "SiteOne Landscape Supply",
+  "rank": 669,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-siteone.icims.com/jobs/se)"
+ },
  "sixflags.com": {
   "date": "2026-10-23",
   "name": "Six Flags Entertainment",
   "rank": 866,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-cedarfair.icims.com/jobs/)"
+ },
+ "skywest.com": {
+  "date": "2026-12-12",
+  "name": "SkyWest",
+  "rank": 735,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-skywest.icims.com/jobs/se)"
  },
  "slb.com": {
   "date": "2026-10-23",
@@ -7967,6 +8075,12 @@
   "rank": 2856,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://ufpt.com/careers/"
  },
+ "ulta.com": {
+  "date": "2026-12-12",
+  "name": "Ulta Beauty",
+  "rank": 332,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://ulta.icims.com/jobs/search?ss=1&s)"
+ },
  "ultralifecorporation.com": {
   "date": "2026-10-23",
   "name": "Ultralife",
@@ -8164,6 +8278,12 @@
   "name": "Vestis",
   "rank": 941,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.vestis.com/careers"
+ },
+ "viasat.com": {
+  "date": "2026-12-12",
+  "name": "Viasat",
+  "rank": 688,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-viasat.icims.com/jobs/sea)"
  },
  "viciproperties.com": {
   "date": "2026-10-23",
@@ -8513,6 +8633,12 @@
   "rank": 10012,
   "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://hargreaveslansdown.wd3.myworkdayjobs.com/wday/cxs/hargreaveslansdown/hargreaveslansdown/jobs"
  },
+ "workday:heartland": {
+  "date": "2026-12-12",
+  "name": "C300 Heartland Bank Australia Limited",
+  "rank": 12342,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:hedgeserv": {
   "date": "2026-10-24",
   "name": "HedgeServ (Bulgaria) EOOD",
@@ -8555,6 +8681,18 @@
   "rank": 7423,
   "why": "Recruiter or job site: 2 of 3 matching jobs are posted for clients"
  },
+ "workday:johnsonelectric": {
+  "date": "2026-12-12",
+  "name": "101202 Johnson Electric North America",
+  "rank": 5249,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:keppel": {
+  "date": "2026-12-12",
+  "name": "Keppel",
+  "rank": 5310,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:lbg": {
   "date": "2026-11-12",
   "name": "LLOYDS BANK",
@@ -8579,10 +8717,22 @@
   "rank": 8548,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "workday:nationalarchives": {
+  "date": "2026-12-12",
+  "name": "National Archives",
+  "rank": 18992,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:nngroup": {
   "date": "2026-11-14",
   "name": "NN Personeel B.V.",
   "rank": 5734,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:noerr": {
+  "date": "2026-12-12",
+  "name": "Noerr Partnerschaftsgesellschaft mbB",
+  "rank": 6083,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:nshe": {
@@ -8596,6 +8746,24 @@
   "name": "AT61 NXP Semiconductors Austria GmbH & Co KG",
   "rank": 5163,
   "why": "Couldn't read: HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs"
+ },
+ "workday:optrust": {
+  "date": "2026-12-12",
+  "name": "Canuck Capital",
+  "rank": 14891,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:paper": {
+  "date": "2026-12-12",
+  "name": "Paper Education America",
+  "rank": 21155,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:planet": {
+  "date": "2026-12-12",
+  "name": "Planet Payment Norway A/S",
+  "rank": 6085,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:point32health": {
   "date": "2026-11-13",
@@ -8633,10 +8801,28 @@
   "rank": 13497,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://revature.wd1.myworkdayjobs.com/wday/cxs/revature/revaturecareers/jobs"
  },
+ "workday:rhe": {
+  "date": "2026-12-12",
+  "name": "Rhenus Logistics, S.A.U",
+  "rank": 5066,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:rochester": {
   "date": "2026-12-04",
   "name": "University of Rochester",
   "rank": 5038,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:seatrium": {
+  "date": "2026-12-12",
+  "name": "Estaleiro Jurong Aracruz LTDA",
+  "rank": 5411,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:simedarby": {
+  "date": "2026-12-12",
+  "name": "LMM Holdings Pty",
+  "rank": 7012,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:simons": {
@@ -8651,6 +8837,12 @@
   "rank": 6938,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "workday:slc": {
+  "date": "2026-12-12",
+  "name": "Student Loans Company Limited",
+  "rank": 21201,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "workday:slcgov": {
   "date": "2026-11-01",
   "name": "Salt Lake City",
@@ -8661,6 +8853,12 @@
   "date": "2026-11-13",
   "name": "Shirley Ryan AbilityLab",
   "rank": 5908,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:stageentertainment": {
+  "date": "2026-12-12",
+  "name": "Stage Entertainment Operations B.V.",
+  "rank": 10811,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:sundayriley": {
@@ -8674,6 +8872,24 @@
   "name": "International Dehydrated Foods",
   "rank": 21995,
   "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://symrise.wd103.myworkdayjobs.com/wday/cxs/symrise/external_idf/jobs"
+ },
+ "workday:talentmanagementsolution": {
+  "date": "2026-12-12",
+  "name": "Talentmanagementsolution",
+  "rank": 21218,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:tbinstitute": {
+  "date": "2026-12-12",
+  "name": "C0001 Tony Blair Institute",
+  "rank": 11240,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:thegymgroup": {
+  "date": "2026-12-12",
+  "name": "Gym Limited",
+  "rank": 5272,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:thisisglobal": {
   "date": "2026-10-24",

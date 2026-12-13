@@ -3647,6 +3647,12 @@
   "rank": 15934,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cycles/jobs"
  },
+ "greenhouse:dnascript": {
+  "date": "2026-12-13",
+  "name": "DNA Script",
+  "rank": 20612,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/dnascript/jobs"
+ },
  "greenhouse:dnsfilter": {
   "date": "2026-11-01",
   "name": "DNSFilter",
@@ -3712,6 +3718,12 @@
   "name": "Focus Partners Wealth",
   "rank": 17794,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/focuspartnerswealth/jobs"
+ },
+ "greenhouse:forcetherapeutics": {
+  "date": "2026-12-13",
+  "name": "Force Therapeutics",
+  "rank": 21079,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/forcetherapeutics/jobs"
  },
  "greenhouse:forumone": {
   "date": "2026-11-12",
@@ -4151,6 +4163,12 @@
   "rank": 16212,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/welcomelend/jobs"
  },
+ "greenhouse:wongdoody": {
+  "date": "2026-12-13",
+  "name": "wongdoody",
+  "rank": 13997,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/wongdoody/jobs"
+ },
  "greenhouse:xai": {
   "date": "2026-12-01",
   "name": "SpaceXSI",
@@ -4462,6 +4480,12 @@
   "name": "Hurco Companies",
   "rank": 3382,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.hurco.com/company/careers"
+ },
+ "hydrofarm.com": {
+  "date": "2026-12-13",
+  "name": "Hydrofarm Holdings Group",
+  "rank": 3463,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://hydrofarm.easyapply.co/"
  },
  "hyperscaledata.com": {
   "date": "2026-10-23",
@@ -5764,6 +5788,12 @@
   "name": "McGrath RentCorp",
   "rank": 2623,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.mgrc.com/careers"
+ },
+ "mheducation.com": {
+  "date": "2026-12-13",
+  "name": "McGraw Hill",
+  "rank": 2175,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-mheducation.icims.com/job)"
  },
  "miaxglobal.com": {
   "date": "2026-10-23",
@@ -7108,6 +7138,12 @@
   "name": "Reynolds Consumer Products",
   "rank": 2044,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-reynoldsconsumerproducts.)"
+ },
+ "rh.com": {
+  "date": "2026-12-13",
+  "name": "RH",
+  "rank": 811,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://careers.rh.com/"
  },
  "rhythmtx.com": {
   "date": "2026-10-23",

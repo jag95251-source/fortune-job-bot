@@ -659,6 +659,12 @@
   "rank": 12651,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/browserbase?includeCompensation=true"
  },
+ "ashby:carnot-ai": {
+  "date": "2026-12-14",
+  "name": "Carnot Ai",
+  "rank": 13746,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/carnot-ai?includeCompensation=true"
+ },
  "ashby:choco": {
   "date": "2026-12-06",
   "name": "Choco",
@@ -1157,6 +1163,12 @@
   "rank": 7531,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://ahcmo.bamboohr.com/settings/account/suspended"
  },
+ "bamboohr:aisera": {
+  "date": "2026-12-14",
+  "name": "Aisera",
+  "rank": 21396,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://aisera.bamboohr.com/login.php"
+ },
  "bamboohr:alaskaspca": {
   "date": "2026-11-03",
   "name": "Alaskaspca",
@@ -1271,11 +1283,23 @@
   "rank": 15833,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://hopefarm.bamboohr.com/login.php"
  },
+ "bamboohr:kgcpa": {
+  "date": "2026-12-14",
+  "name": "Kgcpa",
+  "rank": 11872,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://kgcpa.bamboohr.com/settings/account/suspended"
+ },
  "bamboohr:kidtownlearningacademy": {
   "date": "2026-11-19",
   "name": "Kidtownlearningacademy",
   "rank": 18685,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://kidtownlearningacademy.bamboohr.com/login.php"
+ },
+ "bamboohr:manateeladiescleaning": {
+  "date": "2026-12-14",
+  "name": "Manateeladiescleaning",
+  "rank": 19625,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://manateeladiescleaning.bamboohr.com/login.php"
  },
  "bamboohr:mboone": {
   "date": "2026-11-10",
@@ -4169,6 +4193,12 @@
   "rank": 13997,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/wongdoody/jobs"
  },
+ "greenhouse:workstream": {
+  "date": "2026-12-14",
+  "name": "Workstream",
+  "rank": 13122,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/workstream/jobs"
+ },
  "greenhouse:xai": {
   "date": "2026-12-01",
   "name": "SpaceXSI",
@@ -5411,6 +5441,12 @@
   "rank": 13362,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/xage-security?mode=json"
  },
+ "lever:zushealth": {
+  "date": "2026-12-14",
+  "name": "Zushealth",
+  "rank": 13897,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/zushealth?mode=json"
+ },
  "lgihomes.com": {
   "date": "2026-12-01",
   "name": "LGI Homes",
@@ -6567,6 +6603,12 @@
   "date": "2026-12-01",
   "name": "Leman Academy of Excellence",
   "rank": 7031,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
+ "paylocity:2a22aed9-66c9-4eb5-a1c3-a2678961a7ec": {
+  "date": "2026-12-14",
+  "name": "Default GeBBS Healthcare Solutions",
+  "rank": 16949,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
  "paylocity:2f74c3f1-c66f-4477-9d04-2bda0be60326": {

@@ -1319,6 +1319,12 @@
   "rank": 11208,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://montclairhospitality.bamboohr.com/settings/account/suspended"
  },
+ "bamboohr:nylontechnology": {
+  "date": "2026-12-15",
+  "name": "Nylontechnology",
+  "rank": 22107,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://nylontechnology.bamboohr.com/login.php"
+ },
  "bamboohr:oomphinc": {
   "date": "2026-10-29",
   "name": "Oomphinc",
@@ -1450,6 +1456,12 @@
   "name": "Beacon Financial",
   "rank": 2738,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.beaconfinancialcorporation.com/overview/default.aspx"
+ },
+ "beazer.com": {
+  "date": "2026-12-15",
+  "name": "Beazer Homes USA",
+  "rank": 2182,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://careers.dreamfindershomes.com/"
  },
  "belfuse.com": {
   "date": "2026-10-23",
@@ -2182,6 +2194,12 @@
   "name": "Comfort Systems USA",
   "rank": 414,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry)"
+ },
+ "commvault.com": {
+  "date": "2026-12-15",
+  "name": "Commvault Systems",
+  "rank": 2484,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.commvault.com/careers"
  },
  "compass.com": {
   "date": "2026-10-23",
@@ -3935,6 +3953,12 @@
   "rank": 17363,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/nothing/jobs"
  },
+ "greenhouse:ocrolusinc": {
+  "date": "2026-12-15",
+  "name": "Ocrolus",
+  "rank": 14914,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/ocrolusinc/jobs"
+ },
  "greenhouse:oldmissioncapital": {
   "date": "2026-10-23",
   "name": "Old Mission",
@@ -4192,6 +4216,12 @@
   "name": "wongdoody",
   "rank": 13997,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/wongdoody/jobs"
+ },
+ "greenhouse:workboard": {
+  "date": "2026-12-15",
+  "name": "WorkBoard",
+  "rank": 17517,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/workboard/jobs"
  },
  "greenhouse:workstream": {
   "date": "2026-12-14",
@@ -5356,6 +5386,12 @@
   "name": "Momenti",
   "rank": 10733,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/momenti-inc?mode=json"
+ },
+ "lever:orbitalsidekick": {
+  "date": "2026-12-15",
+  "name": "Orbitalsidekick",
+  "rank": 18818,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/orbitalsidekick?mode=json"
  },
  "lever:payactiv": {
   "date": "2026-12-01",
@@ -7673,6 +7709,12 @@
   "rank": 2481,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.sportsmans.com/career/"
  },
+ "spotify.com": {
+  "date": "2026-12-15",
+  "name": "Spotify",
+  "rank": 1061,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.spotify.com/us/careers/"
+ },
  "springhealth.com": {
   "date": "2026-10-23",
   "name": "Spring Health",
@@ -7931,6 +7973,12 @@
   "rank": 2636,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.texaspacific.com/"
  },
+ "texasroadhouse.com": {
+  "date": "2026-12-15",
+  "name": "Texas Roadhouse",
+  "rank": 572,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.texasroadhouse.com/"
+ },
  "textron.com": {
   "date": "2026-10-23",
   "name": "Textron",
@@ -8068,6 +8116,12 @@
   "name": "TTM Technologies",
   "rank": 906,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.ttm.com/"
+ },
+ "tucows.com": {
+  "date": "2026-12-15",
+  "name": "Tucows",
+  "rank": 3091,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.tucows.com/careers/overview"
  },
  "turningpointbrands.com": {
   "date": "2026-10-23",
@@ -8591,6 +8645,12 @@
   "rank": 2762,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.willdan.com/error404.html?aspxerrorpath=/careers.aspx"
  },
+ "williams-sonomainc.com": {
+  "date": "2026-12-15",
+  "name": "Williams-Sonoma",
+  "rank": 463,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.williams-sonomainc.com/"
+ },
  "wingstop.com": {
   "date": "2026-10-23",
   "name": "Wingstop",
@@ -8980,6 +9040,12 @@
   "name": "City of Tucson",
   "rank": 8988,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:umd": {
+  "date": "2026-12-15",
+  "name": "UM04 University of Maryland Eastern Shore (UMES)",
+  "rank": 5874,
+  "why": "Couldn't read: HTTPError: 422 Client Error: Unprocessable Entity for url: https://umd.wd1.myworkdayjobs.com/wday/cxs/umd/umes/jobs"
  },
  "workday:web": {
   "date": "2026-11-13",

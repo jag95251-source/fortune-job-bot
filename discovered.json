@@ -5081,16 +5081,11 @@
   "v": 7
  },
  "2100|Park Hotels & Resorts": {
-  "careers_url": "https://parkhotelsandresorts.wd503.myworkdayjobs.com/Careers",
-  "config": {
-   "host": "https://parkhotelsandresorts.wd503.myworkdayjobs.com",
-   "site": "Careers",
-   "tenant": "parkhotelsandresorts",
-   "type": "workday"
-  },
+  "careers_url": "https://www.pkhotelsandresorts.com/en-us/careers",
+  "config": null,
   "date": "2026-12-15",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "2101|Jack Henry & Associates": {
@@ -23100,7 +23095,12 @@
  },
  "612|Cadence Design Systems": {
   "careers_url": "",
-  "config": null,
+  "config": {
+   "host": "https://cadence.wd1.myworkdayjobs.com",
+   "site": "External_Careers",
+   "tenant": "cadence",
+   "type": "workday"
+  },
   "date": "2026-12-15",
   "failed": false,
   "reason": "no careers page reachable (https://careers.cadence.com: ConnectionError; https://jobs.cadence.com: ConnectTimeout; https://www.cadence.com/careers: HTTPError)",
@@ -26829,7 +26829,7 @@
   },
   "date": "2026-12-15",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "found 1 click in",
   "v": 7
  },
  "930|Monolithic Power Systems": {

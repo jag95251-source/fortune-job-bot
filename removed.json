@@ -6851,6 +6851,12 @@
   "rank": 2176,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.pipersandler.com/careers"
  },
+ "pkhotelsandresorts.com": {
+  "date": "2026-12-15",
+  "name": "Park Hotels & Resorts",
+  "rank": 2100,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.pkhotelsandresorts.com/en-us/careers"
+ },
  "pkoh.com": {
   "date": "2026-10-23",
   "name": "Park-Ohio Holdings",

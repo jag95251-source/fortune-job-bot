@@ -1131,7 +1131,7 @@
    "rank": 174,
    "status": "OK",
    "kept": 1,
-   "role_matches": 3,
+   "role_matches": 2,
    "job_system": "rmk - auto (found on careers page)",
    "details": "https://careers.pge.com/"
   },
@@ -3921,7 +3921,7 @@
    "rank": 615,
    "status": "OK",
    "kept": 0,
-   "role_matches": 7,
+   "role_matches": 6,
    "job_system": "workday - auto (found on careers page)",
    "details": "https://pacs.com/jobs/"
   },
@@ -5521,11 +5521,11 @@
   {
    "company": "Carter's",
    "rank": 908,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday",
-   "details": "carters.wd1.myworkdayjobs.com asked the bot to slow down (429) - will be checked on the next run"
+   "role_matches": 3,
+   "job_system": "workday - auto (found on careers page)",
+   "details": "https://careers.carters.com/"
   },
   {
    "company": "Trade Desk",
@@ -5719,11 +5719,11 @@
   {
    "company": "Envista Holdings",
    "rank": 949,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday",
-   "details": "envista.wd1.myworkdayjobs.com asked the bot to slow down (429) - will be checked on the next run"
+   "role_matches": 4,
+   "job_system": "workday - auto (cached)",
+   "details": "https://careers.envistaco.com/"
   },
   {
    "company": "Global Business Travel Group (Amex GBT)",
@@ -7969,11 +7969,11 @@
   {
    "company": "Park Hotels & Resorts",
    "rank": 2100,
-   "status": "Not searched today",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday",
-   "details": "parkhotelsandresorts.wd503.myworkdayjobs.com asked the bot to slow down (429) - will be checked on the next run"
+   "status": "Removed (no access)",
+   "kept": "",
+   "role_matches": "",
+   "job_system": "",
+   "details": "careers page found, but its job system wasn't recognized https://www.pkhotelsandresorts.com/en-us/careers"
   },
   {
    "company": "NCR Voyix",
@@ -8763,7 +8763,7 @@
    "rank": 2277,
    "status": "OK",
    "kept": 0,
-   "role_matches": 2,
+   "role_matches": 3,
    "job_system": "lever - auto (found by trying likely job-system addresses)",
    "details": "https://www.elfbeauty.com/work-with-us"
   },
@@ -14386,11 +14386,11 @@
   {
    "company": "University of Mississippi Medical Center",
    "rank": 5121,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "workday",
-   "details": "ummc.wd5.myworkdayjobs.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "workday - job board list (528 US jobs)",
+   "details": ""
   },
   {
    "company": "Cogir Management, USA",
@@ -19147,11 +19147,11 @@
   {
    "company": "298160 Revantage Global Services India Private Limited",
    "rank": 5662,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "workday",
-   "details": "revantage.wd1.myworkdayjobs.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "workday - job board list (111 US jobs)",
+   "details": ""
   },
   {
    "company": "Schweiger Dermatology PLLC",
@@ -22162,11 +22162,11 @@
   {
    "company": "SoftWare Co-Work",
    "rank": 6003,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
-   "role_matches": 0,
-   "job_system": "workday",
-   "details": "draftkings.wd1.myworkdayjobs.com asked the bot to slow down (429) - will be checked on the next run"
+   "role_matches": 1,
+   "job_system": "workday - job board list (73 US jobs)",
+   "details": ""
   },
   {
    "company": "Maple Leaf Sports & Entertainment Partnership",
@@ -23910,7 +23910,7 @@
    "rank": 6202,
    "status": "OK",
    "kept": 0,
-   "role_matches": 3,
+   "role_matches": 2,
    "job_system": "paylocity - job board list (63 US jobs)",
    "details": ""
   },
@@ -34168,11 +34168,11 @@
   {
    "company": "Vancouver Clinic, Inc. P.S.",
    "rank": 7357,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "workday",
-   "details": "tvc.wd1.myworkdayjobs.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "workday - job board list (31 US jobs)",
+   "details": ""
   },
   {
    "company": "Rightway",
@@ -34601,8 +34601,8 @@
    "company": "Onebrief",
    "rank": 7405,
    "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "ashby - job board list (30 US jobs)",
    "details": ""
   },
@@ -35024,8 +35024,8 @@
    "company": "Kaseya Careers",
    "rank": 7454,
    "status": "OK",
-   "kept": 2,
-   "role_matches": 2,
+   "kept": 1,
+   "role_matches": 1,
    "job_system": "greenhouse - job board list (29 US jobs)",
    "details": ""
   },
@@ -39623,8 +39623,8 @@
    "company": "Tines",
    "rank": 7976,
    "status": "OK",
-   "kept": 2,
-   "role_matches": 2,
+   "kept": 3,
+   "role_matches": 3,
    "job_system": "greenhouse - job board list (24 US jobs)",
    "details": ""
   },
@@ -41748,7 +41748,7 @@
    "rank": 8214,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "greenhouse - job board list (22 US jobs)",
    "details": ""
   },
@@ -44716,11 +44716,11 @@
   {
    "company": "Variel at Woodland Hills",
    "rank": 8548,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (20 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Tradewind",
@@ -44770,11 +44770,11 @@
   {
    "company": "YMCA of Columbia Willamette",
    "rank": 8554,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (20 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Westlibertyuniversity",
@@ -44788,20 +44788,20 @@
   {
    "company": "5G Dogtopia",
    "rank": 8556,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (20 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Centennial Mental Health Center",
    "rank": 8557,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (20 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Connextcare",
@@ -44815,38 +44815,38 @@
   {
    "company": "Custom Health",
    "rank": 8559,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (20 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "England",
    "rank": 8560,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (20 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Galloway Ridge",
    "rank": 8561,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (20 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Human First",
    "rank": 8562,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (20 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Jewish Family and Children&#39;s Services",
@@ -44896,20 +44896,20 @@
   {
    "company": "Affinity Management Services",
    "rank": 8568,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (20 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "All About Caring Home Care",
    "rank": 8569,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (20 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Do Not Use",
@@ -44923,11 +44923,11 @@
   {
    "company": "Don Johnson Auto Group",
    "rank": 8571,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (20 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Girl Scouts In The Heart Of PA",
@@ -45240,7 +45240,7 @@
    "rank": 8607,
    "status": "OK",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "greenhouse - job board list (19 US jobs)",
    "details": ""
   },
@@ -46327,11 +46327,11 @@
   {
    "company": "Ayers Oil",
    "rank": 8730,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (19 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Berkshire Hathaway Direct Insurance",
@@ -46354,11 +46354,11 @@
   {
    "company": "Francis Parker School",
    "rank": 8733,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (19 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Geneva10",
@@ -46372,11 +46372,11 @@
   {
    "company": "Georgia Urology PA",
    "rank": 8735,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (19 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Grey Street Consulting",
@@ -52051,11 +52051,11 @@
   {
    "company": "Fairfax Family Practice Centers PC",
    "rank": 9374,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (16 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Five Star Cooperative",
@@ -52123,11 +52123,11 @@
   {
    "company": "New Albany Industries",
    "rank": 9382,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (16 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Atronic Alarms",
@@ -52195,11 +52195,11 @@
   {
    "company": "Kondex",
    "rank": 9390,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (16 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "OVERTOWN YOUTH CENTER",
@@ -56317,11 +56317,11 @@
   {
    "company": "Rangen",
    "rank": 9856,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (14 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Recovering Hope Treatment Center",
@@ -56353,11 +56353,11 @@
   {
    "company": "RJ Logistics",
    "rank": 9860,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (14 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "RV DIRECT",
@@ -59656,20 +59656,20 @@
   {
    "company": "Illegal Petes",
    "rank": 10229,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (13 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Planned Parenthood of Central &amp; Western New York",
    "rank": 10230,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (13 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Plymouth Place",
@@ -59683,29 +59683,29 @@
   {
    "company": "AEM",
    "rank": 10232,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (13 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Beach Front Property Management",
    "rank": 10233,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (13 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Broussard Brothers",
    "rank": 10234,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (13 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Brownsville Community Development",
@@ -59755,7 +59755,7 @@
   {
    "company": "Eastland Memorial Hospital District",
    "rank": 10240,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
    "job_system": "paylocity - job board list (13 US jobs)",
@@ -59827,11 +59827,11 @@
   {
    "company": "Louisiana Organ Procurement Agency",
    "rank": 10248,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (13 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Manufacturing Maintenance Solutions",
@@ -63184,11 +63184,11 @@
   {
    "company": "FTI Buyer",
    "rank": 10621,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (12 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Grande Aire",
@@ -63202,20 +63202,20 @@
   {
    "company": "Intigral",
    "rank": 10623,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (12 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Invariant",
    "rank": 10624,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (12 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Iowa 80 Truckstop",
@@ -63238,11 +63238,11 @@
   {
    "company": "Katahdin Friends",
    "rank": 10627,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (12 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Kelli&#39;s",
@@ -66622,11 +66622,11 @@
   {
    "company": "Crystal Creamery",
    "rank": 11006,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (11 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Culligan Southwest",
@@ -66676,47 +66676,47 @@
   {
    "company": "Pelican Grand Beach Resort",
    "rank": 11012,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (11 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Philadelphia Corporation for Aging",
    "rank": 11013,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (11 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Polinger",
    "rank": 11014,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (11 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Abilities Network",
    "rank": 11015,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (11 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Bidadoo",
    "rank": 11016,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (11 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Celtic Property Management",
@@ -66829,11 +66829,11 @@
   {
    "company": "Las Olas",
    "rank": 11029,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (11 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "MI Metals",
@@ -68674,11 +68674,11 @@
   {
    "company": "University of Western States",
    "rank": 11241,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "workday",
-   "details": "tcsedsystem.wd1.myworkdayjobs.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "workday - job board list (10 US jobs)",
+   "details": ""
   },
   {
    "company": "Prove",
@@ -69601,11 +69601,11 @@
   {
    "company": "Monument Real Estate Services",
    "rank": 11344,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Matosbuilders",
@@ -69700,11 +69700,11 @@
   {
    "company": "Onsite Partners",
    "rank": 11356,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Orbion Space Technology",
@@ -69808,11 +69808,11 @@
   {
    "company": "Providence Health Care",
    "rank": 11368,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Puklich Chevrolet",
@@ -70024,11 +70024,11 @@
   {
    "company": "Saphire Event Group",
    "rank": 11392,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
-   "role_matches": 1,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "role_matches": 0,
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Primecs",
@@ -70159,11 +70159,11 @@
   {
    "company": "St Marys Home for Disabled Children",
    "rank": 11407,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "STARC Systems",
@@ -70177,38 +70177,38 @@
   {
    "company": "Stargate Charter School",
    "rank": 11409,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Steinman Communications",
    "rank": 11410,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Sterling Ridge Orthopaedics and Sports Medicine",
    "rank": 11411,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Sugaright",
    "rank": 11412,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Sunset Senior Communities",
@@ -70222,11 +70222,11 @@
   {
    "company": "SWE Solutions",
    "rank": 11414,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Synapse",
@@ -70258,20 +70258,20 @@
   {
    "company": "Terra",
    "rank": 11418,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "TESSERE",
    "rank": 11419,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Academy",
@@ -70285,11 +70285,11 @@
   {
    "company": "ARC Los Angeles and Orange Counties",
    "rank": 11421,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "DIXBORO PROJECT",
@@ -70312,11 +70312,11 @@
   {
    "company": "Orthopedic Partners",
    "rank": 11424,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Siteworx",
@@ -70357,7 +70357,7 @@
   {
    "company": "Three Rivers Therapy",
    "rank": 11429,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
    "job_system": "paylocity - job board list (10 US jobs)",
@@ -70366,11 +70366,11 @@
   {
    "company": "TOMMY&#39;S EXPRESS HOLDINGS",
    "rank": 11430,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Troser Management",
@@ -70393,7 +70393,7 @@
   {
    "company": "Uniloy",
    "rank": 11433,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
    "job_system": "paylocity - job board list (10 US jobs)",
@@ -70429,7 +70429,7 @@
   {
    "company": "University Bank",
    "rank": 11437,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
    "job_system": "paylocity - job board list (10 US jobs)",
@@ -70438,29 +70438,29 @@
   {
    "company": "US Signal",
    "rank": 11438,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Valley of the Sun Jewish Community Center",
    "rank": 11439,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Vancouver Humane Society",
    "rank": 11440,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (10 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Tellurideacademy",
@@ -71412,7 +71412,7 @@
    "rank": 11546,
    "status": "OK",
    "kept": 0,
-   "role_matches": 0,
+   "role_matches": 1,
    "job_system": "ashby - job board list (9 US jobs)",
    "details": ""
   },
@@ -74308,20 +74308,20 @@
   {
    "company": "Madison County Wood Products",
    "rank": 11874,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (9 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "MATRIX BASEMENT FINISHING",
    "rank": 11875,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
-   "role_matches": 1,
-   "job_system": "paylocity - job board list (9 US jobs)",
-   "details": ""
+   "role_matches": 0,
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Medication Management Partners",
@@ -74335,11 +74335,11 @@
   {
    "company": "Mile Two",
    "rank": 11877,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (9 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Macc",
@@ -74362,11 +74362,11 @@
   {
    "company": "MSNW Group",
    "rank": 11880,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (9 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Nampa of Cascadia",
@@ -74416,20 +74416,20 @@
   {
    "company": "Niles Park District",
    "rank": 11886,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (9 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "NIXON MEDICAL",
    "rank": 11887,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (9 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Mountainhomemt",
@@ -74452,11 +74452,11 @@
   {
    "company": "ONTARIO CHRISTIAN SCHOOL",
    "rank": 11890,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (9 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Mtlebanon",
@@ -74506,11 +74506,11 @@
   {
    "company": "Over Easy",
    "rank": 11896,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (9 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Ncfcyouth",
@@ -74605,11 +74605,11 @@
   {
    "company": "Piesanos UCF",
    "rank": 11907,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity",
-   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "paylocity - job board list (9 US jobs)",
+   "details": ""
   },
   {
    "company": "PM Mold",
@@ -74677,11 +74677,11 @@
   {
    "company": "Quality Liquid Feeds",
    "rank": 11915,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (9 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "QuaverEd",
@@ -74911,11 +74911,11 @@
   {
    "company": "Sol",
    "rank": 11941,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (9 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Specialty Appliances",
@@ -75100,11 +75100,11 @@
   {
    "company": "Norfolk Companies",
    "rank": 11962,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (9 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Ohio Art",
@@ -75415,11 +75415,11 @@
   {
    "company": "Westminster Christian Academy",
    "rank": 11997,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (9 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Whitebirch",
@@ -79798,11 +79798,11 @@
   {
    "company": "Indiana Internal Medicine Consultants",
    "rank": 12496,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (8 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Industrial Tent Systems",
@@ -79861,11 +79861,11 @@
   {
    "company": "International Foundation of Employee Benefit Plans",
    "rank": 12503,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (8 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Improvinglife",
@@ -80167,11 +80167,11 @@
   {
    "company": "Muir Wood Teen Treatment",
    "rank": 12537,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (8 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Multi",
@@ -80185,11 +80185,11 @@
   {
    "company": "Myers Park Country Club",
    "rank": 12539,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (8 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "National Ability Center",
@@ -80284,11 +80284,11 @@
   {
    "company": "Our Open Opportunities D37",
    "rank": 12550,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (8 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Myspi",
@@ -80356,11 +80356,11 @@
   {
    "company": "Pauma Band of Mission Indians",
    "rank": 12558,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (8 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Newfrontierlaw",
@@ -81670,11 +81670,11 @@
   {
    "company": "AXIS International Academy",
    "rank": 12704,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (8 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Berkeley Repertory Theatre",
@@ -81706,9 +81706,9 @@
   {
    "company": "Buffalo Run Casino &amp; Resort",
    "rank": 12708,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
-   "role_matches": 1,
+   "role_matches": 0,
    "job_system": "paylocity - job board list (8 US jobs)",
    "details": ""
   },
@@ -81760,11 +81760,11 @@
   {
    "company": "City Limits Subaru Keating",
    "rank": 12714,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (8 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Community Link",
@@ -81787,11 +81787,11 @@
   {
    "company": "DIOJI",
    "rank": 12717,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (8 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Everybodyfights",
@@ -81841,29 +81841,29 @@
   {
    "company": "Mackey&#39;s",
    "rank": 12723,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (8 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "MASON MCCOY PSYCHOLOGY",
    "rank": 12724,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (8 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Mass Museum of Contemporary Art",
    "rank": 12725,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (8 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Master Boat Builders",
@@ -87331,20 +87331,20 @@
   {
    "company": "Rieck Services",
    "rank": 13341,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Rise Health Services",
    "rank": 13342,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "River Stone Chophouse Ops",
@@ -87358,11 +87358,11 @@
   {
    "company": "Riverence Provisions",
    "rank": 13344,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Roger Baldwin Foundation of ACLU",
@@ -87421,11 +87421,11 @@
   {
    "company": "Sam Rust Seafood",
    "rank": 13351,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Praxisti",
@@ -87448,11 +87448,11 @@
   {
    "company": "San Jose Clinic",
    "rank": 13354,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Sause Bros.",
@@ -87727,11 +87727,11 @@
   {
    "company": "SONANCE",
    "rank": 13385,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Sonoran Sun Pediatric Therapy Careers",
@@ -87745,7 +87745,7 @@
   {
    "company": "South Dade Kia",
    "rank": 13387,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
    "job_system": "paylocity - job board list (7 US jobs)",
@@ -87799,11 +87799,11 @@
   {
    "company": "SPRINGFIELD PLASTICS",
    "rank": 13393,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Rhapsody",
@@ -88105,11 +88105,11 @@
   {
    "company": "Golden Hog",
    "rank": 13427,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Hlavinka Equipment",
@@ -88132,7 +88132,7 @@
   {
    "company": "Partners Group",
    "rank": 13430,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
    "job_system": "paylocity - job board list (7 US jobs)",
@@ -88168,7 +88168,7 @@
   {
    "company": "Tigris Aquatic Services",
    "rank": 13434,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
    "job_system": "paylocity - job board list (7 US jobs)",
@@ -88177,11 +88177,11 @@
   {
    "company": "Toi Toi USA",
    "rank": 13435,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Tokusen Hytech",
@@ -88339,11 +88339,11 @@
   {
    "company": "University of Virginia Community Credit Union",
    "rank": 13453,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "US Auto Trust",
@@ -88375,11 +88375,11 @@
   {
    "company": "Valley Healthcare System",
    "rank": 13457,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Superiormarineinc",
@@ -88636,11 +88636,11 @@
   {
    "company": "XC Container",
    "rank": 13486,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity",
-   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "paylocity - job board list (7 US jobs)",
+   "details": ""
   },
   {
    "company": "XLI Manufacturing",
@@ -88870,11 +88870,11 @@
   {
    "company": "First New York Federal Credit Union",
    "rank": 13512,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity",
-   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "paylocity - job board list (7 US jobs)",
+   "details": ""
   },
   {
    "company": "Hayfield Window and Door",
@@ -88915,11 +88915,11 @@
   {
    "company": "Avadian Credit Union",
    "rank": 13517,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity",
-   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "paylocity - job board list (7 US jobs)",
+   "details": ""
   },
   {
    "company": "Bedford Stuyvesant New Beginnings Charter Schools",
@@ -89446,47 +89446,47 @@
   {
    "company": "GLP Attorneys P.S.",
    "rank": 13576,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Hollenbeck Palms",
    "rank": 13577,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Hotel Baxter",
    "rank": 13578,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Houston",
    "rank": 13579,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "HUDSON VALLEY HOSPICE",
    "rank": 13580,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (7 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Huntsville Botanical Garden",
@@ -94315,11 +94315,11 @@
   {
    "company": "Lexington Country Club",
    "rank": 14124,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity",
-   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "paylocity - job board list (6 US jobs)",
+   "details": ""
   },
   {
    "company": "Justhoopinc",
@@ -94351,11 +94351,11 @@
   {
    "company": "Lockstep Technology Group",
    "rank": 14128,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity",
-   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "paylocity - job board list (6 US jobs)",
+   "details": ""
   },
   {
    "company": "Kidscorp",
@@ -94423,11 +94423,11 @@
   {
    "company": "MATADOR GAS &amp; POWER",
    "rank": 14136,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity",
-   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "paylocity - job board list (6 US jobs)",
+   "details": ""
   },
   {
    "company": "Lcghd",
@@ -94630,11 +94630,11 @@
   {
    "company": "National Trade Supply",
    "rank": 14159,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity",
-   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "paylocity - job board list (6 US jobs)",
+   "details": ""
   },
   {
    "company": "New York Islanders Hockey Club",
@@ -96322,11 +96322,11 @@
   {
    "company": "Univertical",
    "rank": 14347,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (6 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "US Infra Rehab Services",
@@ -96349,20 +96349,20 @@
   {
    "company": "Vantage Mobility",
    "rank": 14350,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (6 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "VE Solutions",
    "rank": 14351,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (6 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Swiftnav",
@@ -96376,11 +96376,11 @@
   {
    "company": "Vektor Logistics",
    "rank": 14353,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (6 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Velox Valuations",
@@ -96628,11 +96628,11 @@
   {
    "company": "XCLUSIVE SERVICES",
    "rank": 14381,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (6 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "YINLUN TDI",
@@ -96673,11 +96673,11 @@
   {
    "company": "YWCA Delaware",
    "rank": 14386,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (6 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "YWCA NORTHEAST INDIANA",
@@ -96691,11 +96691,11 @@
   {
    "company": "Z66 Auto Auction",
    "rank": 14388,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (6 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Zamzows",
@@ -96907,11 +96907,11 @@
   {
    "company": "Aptima Inc. (All Jobs)",
    "rank": 14412,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (6 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Aradius Group",
@@ -96952,11 +96952,11 @@
   {
    "company": "HEALTH ADVOCATES",
    "rank": 14417,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (6 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Ledge Lounger",
@@ -96970,11 +96970,11 @@
   {
    "company": "Legacy Technologies",
    "rank": 14419,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (6 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Paradise Creek Health and Rehab of Cascadia",
@@ -97429,11 +97429,11 @@
   {
    "company": "New World Medical",
    "rank": 14470,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (6 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Primary Care Associates of Appleton",
@@ -103153,11 +103153,11 @@
   {
    "company": "German Marshall Fund Of The US",
    "rank": 15119,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Fotf",
@@ -103369,11 +103369,11 @@
   {
    "company": "Howard Building Maintenance",
    "rank": 15143,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Heartlandalliance",
@@ -103441,11 +103441,11 @@
   {
    "company": "iNet",
    "rank": 15151,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Holtcc",
@@ -103486,20 +103486,20 @@
   {
    "company": "Islamic Foundation School",
    "rank": 15156,
-   "status": "OK",
-   "kept": 0,
-   "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
-  },
-  {
-   "company": "Izea Worldwide",
-   "rank": 15157,
    "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
    "job_system": "paylocity",
    "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+  },
+  {
+   "company": "Izea Worldwide",
+   "rank": 15157,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "paylocity - job board list (5 US jobs)",
+   "details": ""
   },
   {
    "company": "J",
@@ -103513,7 +103513,7 @@
   {
    "company": "JBI Helicopter Services",
    "rank": 15159,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
    "job_system": "paylocity - job board list (5 US jobs)",
@@ -103531,11 +103531,11 @@
   {
    "company": "Johnson Motors of St Croix Falls",
    "rank": 15161,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Imsco",
@@ -103630,7 +103630,7 @@
   {
    "company": "Lamain Industries",
    "rank": 15172,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
    "job_system": "paylocity - job board list (5 US jobs)",
@@ -103666,11 +103666,11 @@
   {
    "company": "Legal Aid of Southeast &amp; Central Ohio",
    "rank": 15176,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Jrslandscapeservices",
@@ -103747,9 +103747,9 @@
   {
    "company": "Lucas Oil Products",
    "rank": 15185,
-   "status": "OK",
-   "kept": 1,
-   "role_matches": 1,
+   "status": "Not searched today",
+   "kept": 0,
+   "role_matches": 0,
    "job_system": "paylocity - job board list (5 US jobs)",
    "details": ""
   },
@@ -103783,11 +103783,11 @@
   {
    "company": "MacDonald Training Center",
    "rank": 15189,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Krscpas",
@@ -103882,11 +103882,11 @@
   {
    "company": "Mike Calvert Toyota",
    "rank": 15200,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity",
-   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "paylocity - job board list (5 US jobs)",
+   "details": ""
   },
   {
    "company": "Luna",
@@ -104323,11 +104323,11 @@
   {
    "company": "Peninsula Family Service",
    "rank": 15249,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Nexusmanagement",
@@ -104404,11 +104404,11 @@
   {
    "company": "Piggly Wiggly Alabama Distributing",
    "rank": 15258,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Pindel Global Precision",
@@ -104440,11 +104440,11 @@
   {
    "company": "Power Your Career Here",
    "rank": 15262,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Oesglobal",
@@ -104557,11 +104557,11 @@
   {
    "company": "Rand Technology",
    "rank": 15275,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Parsectechnologies",
@@ -104602,11 +104602,11 @@
   {
    "company": "Red Oak Behavioral Health",
    "rank": 15280,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
-   "role_matches": 1,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "role_matches": 0,
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Redtown Technical Services",
@@ -104692,11 +104692,11 @@
   {
    "company": "Restoration 1 of Morris County",
    "rank": 15290,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Pestassassins",
@@ -106042,11 +106042,11 @@
   {
    "company": "VEZA Manufacturing",
    "rank": 15440,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Victory Junction Gang Camp",
@@ -106366,11 +106366,11 @@
   {
    "company": "ZBETA Consulting",
    "rank": 15476,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Traxtech",
@@ -106852,11 +106852,11 @@
   {
    "company": "Beep",
    "rank": 15530,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "BRANCHES",
@@ -107653,11 +107653,11 @@
   {
    "company": "AccentCare",
    "rank": 15619,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Acorn Distributors",
@@ -108211,11 +108211,11 @@
   {
    "company": "Finished Basement",
    "rank": 15681,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "First Citizens National Bank of Upper Sandusky",
@@ -108247,11 +108247,11 @@
   {
    "company": "GoodBuy Gear",
    "rank": 15685,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (5 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Hermann Hill Vineyards",
@@ -108265,7 +108265,7 @@
   {
    "company": "Hess Services",
    "rank": 15687,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
    "job_system": "paylocity - job board list (5 US jobs)",
@@ -114124,11 +114124,11 @@
   {
    "company": "LEAP Life Enrichment Advancing People",
    "rank": 16347,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Jimmysroofing",
@@ -114223,11 +114223,11 @@
   {
    "company": "Low and Slow Smokehouse",
    "rank": 16358,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Kinship",
@@ -114241,11 +114241,11 @@
   {
    "company": "LPK Chrysler Dodge Jeep RAM of Defiance",
    "rank": 16360,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Lucy&#39;s Retired Surfers Bar &amp; Restaurant",
@@ -114466,11 +114466,11 @@
   {
    "company": "McKinney Specialty Labs",
    "rank": 16385,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Liaisonhomes",
@@ -114574,11 +114574,11 @@
   {
    "company": "MORIN PROCESS EQUIPMENT",
    "rank": 16397,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Moscow of Cascadia",
@@ -114673,11 +114673,11 @@
   {
    "company": "Nationwide Theatres",
    "rank": 16408,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Medallionbank",
@@ -114790,11 +114790,11 @@
   {
    "company": "Nordic Ice",
    "rank": 16422,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Northwest Dodge",
@@ -114871,11 +114871,11 @@
   {
    "company": "Odysseys Unlimited",
    "rank": 16431,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Oil and Gas Equipment",
@@ -114907,11 +114907,11 @@
   {
    "company": "Olu&#39;s",
    "rank": 16435,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Omaha Performing Arts Society",
@@ -114979,11 +114979,11 @@
   {
    "company": "Ortho Louisville",
    "rank": 16443,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Myhealthypenguin",
@@ -115024,11 +115024,11 @@
   {
    "company": "Paideia Academies",
    "rank": 16448,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Navinurses",
@@ -115060,20 +115060,20 @@
   {
    "company": "Parker Boats",
    "rank": 16452,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Parker Fabrication",
    "rank": 16453,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "PARKVIEW SERVICES",
@@ -115555,11 +115555,11 @@
   {
    "company": "ReVida Recovery Centers",
    "rank": 16507,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "REVIVEHEALTH",
@@ -115681,11 +115681,11 @@
   {
    "company": "RuffleButts",
    "rank": 16521,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Rugged Design",
@@ -115726,11 +115726,11 @@
   {
    "company": "Saco &amp; Biddeford Savings Institution",
    "rank": 16526,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Sacoma Specialty Products",
@@ -115780,11 +115780,11 @@
   {
    "company": "Saraya USA",
    "rank": 16532,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Savers Cooperative Bank",
@@ -118030,29 +118030,29 @@
   {
    "company": "BMW of Fort Walton Beach",
    "rank": 16782,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Brain Injury Services",
    "rank": 16783,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "BREAKAWAY RETAIL ENTERPRISES",
    "rank": 16784,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Cambridge Engineering",
@@ -118309,11 +118309,11 @@
   {
    "company": "Harvey &amp;",
    "rank": 16813,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Helicon Foundation Repair Systems",
@@ -118381,29 +118381,29 @@
   {
    "company": "Jorgensen Associates",
    "rank": 16821,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "L A GAUGE",
    "rank": 16822,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Lamb &amp; Associates Packaging",
    "rank": 16823,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Lancaster Plumbing &amp; Heating",
@@ -118624,11 +118624,11 @@
   {
    "company": "Binford Supply",
    "rank": 16848,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Bodewell Group",
@@ -118642,20 +118642,20 @@
   {
    "company": "Calvin B Taylor Banking",
    "rank": 16850,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Canopy Mortgage",
    "rank": 16851,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Cedar Management Group",
@@ -119407,11 +119407,11 @@
   {
    "company": "NEW LIFE CHRISTIAN FELLOWSHIP",
    "rank": 16935,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "New Standard Equities",
@@ -119542,11 +119542,11 @@
   {
    "company": "Eastside Catholic School",
    "rank": 16951,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (4 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Empower Manufacturing",
@@ -126553,11 +126553,11 @@
   {
    "company": "Jewish Federation Bay Area",
    "rank": 17742,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Illumynt",
@@ -126670,11 +126670,11 @@
   {
    "company": "KENPAT CENTRAL FLORIDA",
    "rank": 17755,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "KIAWAH ISLAND COMMUNITY ASSOCIATION",
@@ -126967,11 +126967,11 @@
   {
    "company": "Mackin Book",
    "rank": 17788,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Mainely Tubs",
@@ -127138,7 +127138,7 @@
   {
    "company": "Moose Engineers",
    "rank": 17807,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
    "job_system": "paylocity - job board list (3 US jobs)",
@@ -127174,20 +127174,20 @@
   {
    "company": "MTM Ventures",
    "rank": 17811,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Muckleroy Falls Construction",
    "rank": 17812,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Masoninteractive",
@@ -127201,29 +127201,29 @@
   {
    "company": "Munising Memorial Hospital Association",
    "rank": 17814,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Murphy Tower Service",
    "rank": 17815,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Museum of Contemporary Art Los Angeles",
    "rank": 17816,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "My Pest Pros",
@@ -127246,11 +127246,11 @@
   {
    "company": "National Benefit Services",
    "rank": 17819,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "National Board of Chiropractic Examiners",
@@ -127696,11 +127696,11 @@
   {
    "company": "Peak Support",
    "rank": 17869,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Pensacola Habitat for Humanity",
@@ -127930,11 +127930,11 @@
   {
    "company": "Preservation Society of Newport County",
    "rank": 17895,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Prime Buchholz",
@@ -128164,11 +128164,11 @@
   {
    "company": "Raphael Hotel",
    "rank": 17921,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Pasadosafehaven",
@@ -128290,11 +128290,11 @@
   {
    "company": "Richard Manufacturing",
    "rank": 17935,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Pharvaris",
@@ -128344,11 +128344,11 @@
   {
    "company": "Rivanna Medical",
    "rank": 17941,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "River Run Country Club",
@@ -128371,11 +128371,11 @@
   {
    "company": "RLM Underground",
    "rank": 17944,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "RLP Mechanical",
@@ -128398,11 +128398,11 @@
   {
    "company": "Rollstone Bank &amp; Trust",
    "rank": 17947,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Rook Room",
@@ -128677,11 +128677,11 @@
   {
    "company": "Sentinel Peak Resources Management",
    "rank": 17978,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Service Employees International",
@@ -128695,11 +128695,11 @@
   {
    "company": "Sethmar",
    "rank": 17980,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Pxinc",
@@ -128740,11 +128740,11 @@
   {
    "company": "Sheriff&#39;s Office",
    "rank": 17985,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Shining Rock Golf Club",
@@ -128803,11 +128803,11 @@
   {
    "company": "Skagit Valley Food",
    "rank": 17992,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Sky Lift",
@@ -129190,11 +129190,11 @@
   {
    "company": "Sun Title Agency",
    "rank": 18035,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Sun World International",
@@ -129532,11 +129532,11 @@
   {
    "company": "Juniata Valley Bank (JVB)",
    "rank": 18073,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Laramar Group",
@@ -131377,11 +131377,11 @@
   {
    "company": "American Innovations",
    "rank": 18278,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "AmeriTrust Auto",
@@ -131440,11 +131440,11 @@
   {
    "company": "Brook",
    "rank": 18285,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "BUMBLE BEE FOODS",
@@ -132358,11 +132358,11 @@
   {
    "company": "CV3 Financial Services",
    "rank": 18388,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Dean Graulich A Veterinary",
@@ -132394,20 +132394,20 @@
   {
    "company": "Downtown Dog Lounge",
    "rank": 18392,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "El Programa Hispano Catolico",
    "rank": 18393,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
-   "role_matches": 1,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "role_matches": 0,
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Elephante",
@@ -132430,7 +132430,7 @@
   {
    "company": "Entera Group",
    "rank": 18396,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
    "job_system": "paylocity - job board list (3 US jobs)",
@@ -132457,20 +132457,20 @@
   {
    "company": "Fort Jesse Imaging Center",
    "rank": 18399,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Frontida",
    "rank": 18400,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "FRS Transportation",
@@ -132484,20 +132484,20 @@
   {
    "company": "G&amp;H Diversified Manufacturing",
    "rank": 18402,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Girl Scouts of Texas Oklahoma Plains",
    "rank": 18403,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Grand Villa of Sarasota",
@@ -132736,11 +132736,11 @@
   {
    "company": "NexRep",
    "rank": 18430,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (3 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "ORS Physical Therapist Opportunities",
@@ -139972,11 +139972,11 @@
   {
    "company": "Big Brother &amp; Big Sister of Independence Region",
    "rank": 19255,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
-   "role_matches": 1,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "role_matches": 0,
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Bison",
@@ -141439,11 +141439,11 @@
   {
    "company": "Flint &amp; Genesee Group",
    "rank": 19419,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
-   "role_matches": 1,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "role_matches": 0,
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Fairmontschool",
@@ -141565,11 +141565,11 @@
   {
    "company": "Futaba North America Engineering &amp; Marketing",
    "rank": 19433,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Firmo",
@@ -141808,11 +141808,11 @@
   {
    "company": "Groom Construction",
    "rank": 19460,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Genwealthfinancialadvisors",
@@ -143401,11 +143401,11 @@
   {
    "company": "Museum of African American History",
    "rank": 19639,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Music and Event Management",
@@ -143446,11 +143446,11 @@
   {
    "company": "N Y C District Council Carpenters Welfare Fund",
    "rank": 19644,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "NACHAWATI LAW GROUP, PLLC",
@@ -143464,11 +143464,11 @@
   {
    "company": "Nadeau",
    "rank": 19646,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Mayerauto",
@@ -143545,11 +143545,11 @@
   {
    "company": "National Fire Sprinkler Association",
    "rank": 19655,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Medelite",
@@ -143680,11 +143680,11 @@
   {
    "company": "Northeastern Music Programs",
    "rank": 19670,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Mn2s",
@@ -143761,11 +143761,11 @@
   {
    "company": "Oak Tree Support Services",
    "rank": 19679,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Oakleaf Group",
@@ -143779,11 +143779,11 @@
   {
    "company": "Oakmont Livonia",
    "rank": 19681,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Oakmont Manor",
@@ -143860,11 +143860,11 @@
   {
    "company": "Omnitech",
    "rank": 19690,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Msvotes",
@@ -143887,11 +143887,11 @@
   {
    "company": "Orbitform Group",
    "rank": 19693,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Mustad",
@@ -144130,11 +144130,11 @@
   {
    "company": "Pearce Bevill Leesburg &amp; Moore PC",
    "rank": 19721,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Nexamobility",
@@ -144157,11 +144157,11 @@
   {
    "company": "People Driven Credit Union",
    "rank": 19724,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Ngadvantage",
@@ -144184,11 +144184,11 @@
   {
    "company": "Peoples Food Cooperative",
    "rank": 19727,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Nimbusconsulting",
@@ -144283,11 +144283,11 @@
   {
    "company": "Plasma",
    "rank": 19738,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Nwcpud",
@@ -144688,20 +144688,20 @@
   {
    "company": "Radiology Associates of Tallahassee",
    "rank": 19783,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Rapids &amp; Affiliates",
    "rank": 19784,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Rattlers Bar",
@@ -144742,11 +144742,11 @@
   {
    "company": "Red Five Security",
    "rank": 19789,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Patspastured",
@@ -144787,11 +144787,11 @@
   {
    "company": "Regional Emergency Dispatch Authority",
    "rank": 19794,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Peabodyschool",
@@ -144985,11 +144985,20 @@
   {
    "company": "RUBINO AND COMPANY CHARTERED",
    "rank": 19816,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity",
-   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "paylocity - job board list (2 US jobs)",
+   "details": ""
+  },
+  {
+   "company": "Rumford",
+   "rank": 19817,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "paylocity - job board list (2 US jobs)",
+   "details": ""
   },
   {
    "company": "Rumford",
@@ -145048,11 +145057,11 @@
   {
    "company": "Safe Harbors of the Finger Lakes",
    "rank": 19823,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Powerlighttechnologies",
@@ -145183,11 +145192,11 @@
   {
    "company": "Scribner",
    "rank": 19838,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Projectbread",
@@ -145804,20 +145813,20 @@
   {
    "company": "Spring",
    "rank": 19908,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "SRU Electric",
    "rank": 19909,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "SSI Foods",
@@ -147505,11 +147514,11 @@
   {
    "company": "Village of Mount Prospect",
    "rank": 20099,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Tanhealthcareaccount",
@@ -150448,11 +150457,11 @@
   {
    "company": "Prism Ventures TX06",
    "rank": 20427,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "WMCU",
@@ -150484,11 +150493,11 @@
   {
    "company": "Alakai Technologies",
    "rank": 20431,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Amica Center for Immigrant Rights Internships",
@@ -150619,11 +150628,11 @@
   {
    "company": "Carter Manufacturing",
    "rank": 20446,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (2 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "CAT Scale",
@@ -163147,6 +163156,15 @@
   {
    "company": "Laura Lynns Home Care",
    "rank": 21875,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "paylocity - job board list (1 US jobs)",
+   "details": ""
+  },
+  {
+   "company": "Laura Lynns Home Care",
+   "rank": 21875,
    "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
@@ -163174,11 +163192,11 @@
   {
    "company": "League of Women Voters of the United States",
    "rank": 21878,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Jiko",
@@ -163489,11 +163507,11 @@
   {
    "company": "Loop Paper Recycling Services",
    "rank": 21913,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Louisiana State University School of Medicine",
@@ -163633,11 +163651,11 @@
   {
    "company": "M &amp; K Corporation of Wisconsin",
    "rank": 21929,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "M2 Ingredients",
@@ -163651,11 +163669,11 @@
   {
    "company": "M2G Ventures",
    "rank": 21931,
-   "status": "Not searched today",
+   "status": "OK",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity",
-   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "paylocity - job board list (1 US jobs)",
+   "details": ""
   },
   {
    "company": "MacARTHUR Place",
@@ -163984,11 +164002,11 @@
   {
    "company": "MiddleGround Capital",
    "rank": 21968,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Lrdynamics",
@@ -164065,11 +164083,11 @@
   {
    "company": "Montana Hospital Association",
    "rank": 21977,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Mand",
@@ -164191,11 +164209,11 @@
   {
    "company": "Mustang Drug",
    "rank": 21991,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Mattjensenmarketing",
@@ -165919,11 +165937,11 @@
   {
    "company": "Reserve Advisors",
    "rank": 22185,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Pen",
@@ -166063,11 +166081,11 @@
   {
    "company": "Rise Academy",
    "rank": 22201,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Piano",
@@ -166081,11 +166099,11 @@
   {
    "company": "Riverence Brood",
    "rank": 22204,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Riverence Farms",
@@ -166225,11 +166243,11 @@
   {
    "company": "Roolee",
    "rank": 22220,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Root + Beta",
@@ -166279,11 +166297,11 @@
   {
    "company": "RS Medical",
    "rank": 22226,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "RTI Upstream",
@@ -169087,11 +169105,11 @@
   {
    "company": "United Way of Salt Lake",
    "rank": 22540,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "United Way of the Bluegrass",
@@ -169141,11 +169159,11 @@
   {
    "company": "Unytite",
    "rank": 22546,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Successbrand",
@@ -169159,11 +169177,11 @@
   {
    "company": "US TransForce",
    "rank": 22548,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "US Tsubaki Industrial",
@@ -171319,20 +171337,20 @@
   {
    "company": "A &amp; J Market",
    "rank": 22788,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "A &amp; N Mortgage Services",
    "rank": 22789,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Abraham Technical Services",
@@ -171355,11 +171373,11 @@
   {
    "company": "Adams Air &amp; Hydraulics",
    "rank": 22792,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Adamy Valuation Advisors",
@@ -171409,11 +171427,11 @@
   {
    "company": "Americas Auto Auction Chicago",
    "rank": 22798,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Ames Golf &amp; Country Club",
@@ -171427,20 +171445,20 @@
   {
    "company": "Arcamed",
    "rank": 22800,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Archdiocese Of Denver",
    "rank": 22801,
-   "status": "OK",
+   "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity - job board list (1 US jobs)",
-   "details": ""
+   "job_system": "paylocity",
+   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
   },
   {
    "company": "Archdiocese of Kansas City",
@@ -171493,8 +171511,8 @@
    "status": "Not searched today",
    "kept": 0,
    "role_matches": 0,
-   "job_system": "paylocity",
-   "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+   "job_system": "paylocity - job board list (1 US jobs)",
+   "details": ""
   },
   {
    "company": "BGS US",
@@ -171549,6 +171567,15 @@
    "role_matches": 0,
    "job_system": "paylocity",
    "details": "recruiting.paylocity.com asked the bot to slow down (429) - will be checked on the next run"
+  },
+  {
+   "company": "BN, an Augeo",
+   "rank": 22814,
+   "status": "OK",
+   "kept": 0,
+   "role_matches": 0,
+   "job_system": "paylocity - job board list (1 US jobs)",
+   "details": ""
   },
   {
    "company": "BN, an Augeo",

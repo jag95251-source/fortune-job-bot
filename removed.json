@@ -215,6 +215,12 @@
   "rank": 335,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.aes.com/about-us/careers"
  },
+ "afginc.com": {
+  "date": "2026-12-16",
+  "name": "American Financial Group",
+  "rank": 451,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.afginc.com/"
+ },
  "agenusbio.com": {
   "date": "2026-10-23",
   "name": "Agenus",
@@ -334,6 +340,12 @@
   "name": "Alto Ingredients",
   "rank": 2618,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry)"
+ },
+ "alx-inc.com": {
+  "date": "2026-12-16",
+  "name": "Alexanders",
+  "rank": 3325,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.alx-inc.com/"
  },
  "amarincorp.com": {
   "date": "2026-10-23",
@@ -923,6 +935,12 @@
   "rank": 17758,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/shuttlelabs?includeCompensation=true"
  },
+ "ashby:signalfire": {
+  "date": "2026-12-16",
+  "name": "Signalfire",
+  "rank": 5398,
+  "why": "Recruiter or job site: 3 of 3 matching jobs are posted for clients"
+ },
  "ashby:stargate-foundation": {
   "date": "2026-10-23",
   "name": "Stargate Foundation",
@@ -994,6 +1012,12 @@
   "name": "Astrana Health",
   "rank": 854,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.astranahealth.com/"
+ },
+ "aswater.com": {
+  "date": "2026-12-16",
+  "name": "American States Water",
+  "rank": 2796,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.aswater.com/careers"
  },
  "atarabio.com": {
   "date": "2026-10-23",
@@ -1114,6 +1138,12 @@
   "name": "Avis Budget Group",
   "rank": 357,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.avisbudgetgroup.com/home"
+ },
+ "avistacorp.com": {
+  "date": "2026-12-16",
+  "name": "Avista",
+  "rank": 2231,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://investor.avistacorp.com"
  },
  "axalta.com": {
   "date": "2026-10-23",
@@ -1241,6 +1271,12 @@
   "rank": 12224,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "bamboohr:ecesubstitutes": {
+  "date": "2026-12-16",
+  "name": "Ecesubstitutes",
+  "rank": 15519,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://ecesubstitutes.bamboohr.com/settings/account/suspended"
+ },
  "bamboohr:ems": {
   "date": "2026-11-05",
   "name": "Ems",
@@ -1354,6 +1390,12 @@
   "name": "Somamedicalcenter",
   "rank": 16739,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://somamedicalcenter.bamboohr.com/login.php"
+ },
+ "bamboohr:southerngoodman": {
+  "date": "2026-12-16",
+  "name": "Southerngoodman",
+  "rank": 15974,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "bamboohr:stengelhill": {
   "date": "2026-11-08",
@@ -1516,6 +1558,12 @@
   "name": "Biglari",
   "rank": 3083,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.biglariholdings.com/"
+ },
+ "binahcap.com": {
+  "date": "2026-12-16",
+  "name": "Binah Capital Group",
+  "rank": 3367,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.binahcap.com/"
  },
  "bio-rad.com": {
   "date": "2026-10-23",
@@ -1799,6 +1847,12 @@
   "rank": 2932,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.cangoonline.com/"
  },
+ "cannaeholdings.com": {
+  "date": "2026-12-16",
+  "name": "Cannae",
+  "rank": 3058,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.cannaeholdings.com/"
+ },
  "capitalone.com": {
   "date": "2026-10-23",
   "name": "Capital One",
@@ -2002,6 +2056,12 @@
   "name": "Chegg",
   "rank": 1056,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.chegg.com/app/auth/sign-in"
+ },
+ "chemed.com": {
+  "date": "2026-12-16",
+  "name": "Chemed",
+  "rank": 2094,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.chemed.com/"
  },
  "chemours.com": {
   "date": "2026-12-01",
@@ -2291,6 +2351,12 @@
   "rank": 3005,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://cormedix.com/careers/"
  },
+ "corp.kaltura.com": {
+  "date": "2026-12-16",
+  "name": "Kaltura",
+  "rank": 3377,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://corp.kaltura.com/company/careers/"
+ },
  "corvel.com": {
   "date": "2026-10-23",
   "name": "CorVel",
@@ -2344,6 +2410,12 @@
   "name": "Crane NXT",
   "rank": 2265,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.cranenxt.com/"
+ },
+ "crc.com": {
+  "date": "2026-12-16",
+  "name": "California Resources",
+  "rank": 788,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.crc.com/careers"
  },
  "crocs.com": {
   "date": "2026-11-01",
@@ -2536,6 +2608,12 @@
   "name": "DMC Global",
   "rank": 2889,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://dmcglobal.com/"
+ },
+ "dmlp.net": {
+  "date": "2026-12-16",
+  "name": "Dorchester Minerals",
+  "rank": 3433,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.dmlp.net/"
  },
  "dominariholdings.com": {
   "date": "2026-10-23",
@@ -3407,6 +3485,12 @@
   "rank": 892,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.giii.com/"
  },
+ "glacierbancorp.com": {
+  "date": "2026-12-16",
+  "name": "Glacier Bancorp",
+  "rank": 2528,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.glacierbancorp.com/"
+ },
  "gladstonecommercial.com": {
   "date": "2026-10-23",
   "name": "Gladstone Commercial",
@@ -4085,6 +4169,12 @@
   "rank": 12935,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/safetyworxs/jobs"
  },
+ "greenhouse:saltbox": {
+  "date": "2026-12-16",
+  "name": "Saltbox",
+  "rank": 14102,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/saltbox/jobs"
+ },
  "greenhouse:scoutai": {
   "date": "2026-10-23",
   "name": "Scout AI",
@@ -4276,6 +4366,12 @@
   "name": "Gyre Therapeutics",
   "rank": 3496,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.gyretx.com/"
+ },
+ "h2o-america.com": {
+  "date": "2026-12-16",
+  "name": "H2O America",
+  "rank": 2683,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.h2o-america.com:443/"
  },
  "hain.com": {
   "date": "2026-10-23",
@@ -4595,6 +4691,12 @@
   "rank": 2449,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.idt.net/careers/"
  },
+ "ielp.com": {
+  "date": "2026-12-16",
+  "name": "Icahn Enterprises",
+  "rank": 401,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.ielp.com/"
+ },
  "ies-co.com": {
   "date": "2026-12-11",
   "name": "IES Holdings",
@@ -4739,6 +4841,12 @@
   "rank": 2359,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.interparfumsinc.com/careers"
  },
+ "intest.com": {
+  "date": "2026-12-16",
+  "name": "InTest",
+  "rank": 3502,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.intest.com/"
+ },
  "intlseas.com": {
   "date": "2026-10-23",
   "name": "International Seaways",
@@ -4870,6 +4978,12 @@
   "name": "Jacobs Solutions",
   "rank": 346,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.jacobs.com/"
+ },
+ "jakks.com": {
+  "date": "2026-12-16",
+  "name": "JAKKS Pacific",
+  "rank": 2898,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.jakks.com/corporate/careers/"
  },
  "janusintl.com": {
   "date": "2026-10-23",
@@ -5032,6 +5146,12 @@
   "name": "Kinetik Holdings",
   "rank": 2237,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.kinetik.com/"
+ },
+ "kingstonecompanies.com": {
+  "date": "2026-12-16",
+  "name": "Kingstone Companies",
+  "rank": 3323,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.kingstoneinsurance.com"
  },
  "kingsway-financial.com": {
   "date": "2026-10-23",
@@ -5561,6 +5681,18 @@
   "rank": 2917,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.lincolntech.edu/about/careers-at-lincoln-tech"
  },
+ "liquidia.com": {
+  "date": "2026-12-16",
+  "name": "Liquidia",
+  "rank": 3021,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.liquidia.com/careers"
+ },
+ "lithia.com": {
+  "date": "2026-12-16",
+  "name": "Lithia Motors",
+  "rank": 114,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.lithia.com/"
+ },
  "liveramp.com": {
   "date": "2026-10-23",
   "name": "LiveRamp Holdings",
@@ -5758,6 +5890,12 @@
   "name": "Mastercraft Boat",
   "rank": 3209,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.mastercraft.com/"
+ },
+ "matadorresources.com": {
+  "date": "2026-12-16",
+  "name": "Matador Resources",
+  "rank": 784,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.matadorresources.com/careers"
  },
  "matrixservicecompany.com": {
   "date": "2026-10-23",
@@ -6238,6 +6376,12 @@
   "name": "NIQ Global Intelligence",
   "rank": 2039,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://nielseniq.com/global/en/careers/"
+ },
+ "niholdingsinc.com": {
+  "date": "2026-12-16",
+  "name": "Ni",
+  "rank": 3208,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.niholdingsinc.com/"
  },
  "nineenergyservice.com": {
   "date": "2026-10-23",
@@ -6977,6 +7121,12 @@
   "rank": 1100,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.procore.com/"
  },
+ "progholdings.com": {
+  "date": "2026-12-16",
+  "name": "PROG Holdings",
+  "rank": 2090,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.progholdings.com/"
+ },
  "progress.com": {
   "date": "2026-10-23",
   "name": "Progress Software",
@@ -7126,6 +7276,12 @@
   "name": "Redwire",
   "rank": 3146,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.rdw.com/"
+ },
+ "readingrdi.com": {
+  "date": "2026-12-16",
+  "name": "Reading International",
+  "rank": 3341,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://readingrdi.com/"
  },
  "redfin.com": {
   "date": "2026-10-23",
@@ -7318,6 +7474,12 @@
   "name": "Rollins",
   "rank": 770,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://bughouse-rollins.icims.com/jobs/s)"
+ },
+ "ropertech.com": {
+  "date": "2026-12-16",
+  "name": "Roper Technologies",
+  "rank": 460,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.ropertech.com/"
  },
  "royalcaribbeangroup.com": {
   "date": "2026-10-23",
@@ -7583,6 +7745,12 @@
   "rank": 866,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-cedarfair.icims.com/jobs/)"
  },
+ "skinhealthsystems.com": {
+  "date": "2026-12-16",
+  "name": "The Beauty Health Company",
+  "rank": 3188,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.skinhealthsystems.com"
+ },
  "skywest.com": {
   "date": "2026-12-12",
   "name": "SkyWest",
@@ -7763,6 +7931,12 @@
   "rank": 2641,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://standex.com/careers/"
  },
+ "starequity.com": {
+  "date": "2026-12-16",
+  "name": "Star Equity",
+  "rank": 3393,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.starequity.com/"
+ },
  "stargrouplp.com": {
   "date": "2026-10-23",
   "name": "Star Group",
@@ -7865,6 +8039,12 @@
   "rank": 3522,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbb94cb3-cbb5-4d4b-822"
  },
+ "swgasholdings.com": {
+  "date": "2026-12-16",
+  "name": "Southwest Gas Holdings",
+  "rank": 2284,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.swgasholdings.com/"
+ },
  "sylvamo.com": {
   "date": "2026-10-23",
   "name": "Sylvamo",
@@ -7912,6 +8092,12 @@
   "name": "Talos Energy",
   "rank": 2204,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.talosenergy.com/careers/overview/default.aspx"
+ },
+ "targaresources.com": {
+  "date": "2026-12-16",
+  "name": "Targa Resources",
+  "rank": 245,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.targaresources.com/"
  },
  "tdsinc.com": {
   "date": "2026-10-23",
@@ -8003,6 +8189,12 @@
   "rank": 3264,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://thebeachbodycompany.com/overview/default.aspx"
  },
+ "thesimplygoodfoodscompany.com": {
+  "date": "2026-12-16",
+  "name": "Simply Good Foods",
+  "rank": 2403,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.thesimplygoodfoodscompany.com/careers"
+ },
  "thorindustries.com": {
   "date": "2026-10-23",
   "name": "Thor Industries",
@@ -8074,6 +8266,12 @@
   "name": "Tradeweb Markets",
   "rank": 2159,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.tradeweb.com/who-we-are/careers"
+ },
+ "transcat.com": {
+  "date": "2026-12-16",
+  "name": "Transcat",
+  "rank": 3150,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-transcat.icims.com/jobs/s)"
  },
  "transdigm.com": {
   "date": "2026-10-23",
@@ -8363,6 +8561,12 @@
   "rank": 39,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.valero.com/careers"
  },
+ "valhi.net": {
+  "date": "2026-12-16",
+  "name": "Valhi",
+  "rank": 2166,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.valhi.net/"
+ },
  "valley.com": {
   "date": "2026-10-23",
   "name": "Valley National Bancorp",
@@ -8464,6 +8668,12 @@
   "name": "Vince Holding",
   "rank": 3189,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://workforcenow.adp.com/mascsr/default/mdf/recruitment/intermediateRedirect.html?cid=1c20055c-01a7"
+ },
+ "viperenergy.com": {
+  "date": "2026-12-16",
+  "name": "Viper Energy",
+  "rank": 2225,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.viperenergy.com/"
  },
  "virco.com": {
   "date": "2026-10-23",

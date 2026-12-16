@@ -3355,10 +3355,15 @@
  },
  "148|Medline": {
   "careers_url": "",
-  "config": null,
+  "config": {
+   "host": "https://medline.wd5.myworkdayjobs.com",
+   "site": "medline",
+   "tenant": "medline",
+   "type": "workday"
+  },
   "date": "2026-12-16",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.medline.com: ConnectionError; https://jobs.medline.com: ConnectionError; https://www.medline.com/careers: HTTPError)",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "149|Applied Materials": {
@@ -4781,7 +4786,7 @@
    "type": "icims"
   },
   "date": "2026-12-15",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },
@@ -5038,13 +5043,8 @@
   "v": 7
  },
  "2097|Essential Utilities": {
-  "careers_url": "https://www.essential.co/careers",
-  "config": {
-   "host": "https://aquaamerica.wd5.myworkdayjobs.com",
-   "site": "Essential_Careers",
-   "tenant": "aquaamerica",
-   "type": "workday"
-  },
+  "careers_url": "",
+  "config": null,
   "date": "2026-12-16",
   "failed": false,
   "reason": "found on careers page",
@@ -8313,13 +8313,8 @@
   "v": 7
  },
  "2386|Apogee Enterprises": {
-  "careers_url": "https://www.apog.com/careers",
-  "config": {
-   "host": "https://apog.wd1.myworkdayjobs.com",
-   "site": "Apogee",
-   "tenant": "apog",
-   "type": "workday"
-  },
+  "careers_url": "",
+  "config": null,
   "date": "2026-12-16",
   "failed": false,
   "reason": "found on careers page",
@@ -13071,13 +13066,8 @@
   "v": 7
  },
  "281|Diamondback Energy": {
-  "careers_url": "https://www.diamondbackenergy.com/careers",
-  "config": {
-   "host": "https://diamondbackenergy.wd12.myworkdayjobs.com",
-   "site": "DBE",
-   "tenant": "diamondbackenergy",
-   "type": "workday"
-  },
+  "careers_url": "",
+  "config": null,
   "date": "2026-12-16",
   "failed": false,
   "reason": "found on careers page",
@@ -13552,13 +13542,8 @@
   "v": 7
  },
  "2866|Azenta": {
-  "careers_url": "https://www.azenta.com/company/careers",
-  "config": {
-   "host": "https://azenta.wd1.myworkdayjobs.com",
-   "site": "AzentaJobs",
-   "tenant": "azenta",
-   "type": "workday"
-  },
+  "careers_url": "",
+  "config": null,
   "date": "2026-12-16",
   "failed": false,
   "reason": "found on careers page",
@@ -16278,14 +16263,11 @@
   "v": 7
  },
  "3150|Transcat": {
-  "careers_url": "https://www.transcat.com/about-us/employment",
-  "config": {
-   "host": "https://careers-transcat.icims.com",
-   "type": "icims"
-  },
+  "careers_url": "",
+  "config": null,
   "date": "2026-12-16",
-  "failed": true,
-  "reason": "found on careers page",
+  "failed": false,
+  "reason": "no careers page reachable (https://careers.transcat.com: ConnectionError; https://jobs.transcat.com: ConnectionError; https://www.transcat.com/careers: HTTPError)",
   "v": 7
  },
  "3151|Brightspire Capital": {
@@ -16764,13 +16746,8 @@
   "v": 7
  },
  "3201|Xeris Biopharma": {
-  "careers_url": "https://www.xerispharma.com/careers",
-  "config": {
-   "host": "https://xerispharma.wd503.myworkdayjobs.com",
-   "site": "xerispharmaceuticalscareers",
-   "tenant": "xerispharma",
-   "type": "workday"
-  },
+  "careers_url": "",
+  "config": null,
   "date": "2026-12-16",
   "failed": false,
   "reason": "found on careers page",
@@ -17105,11 +17082,8 @@
   "v": 7
  },
  "3237|Harrow": {
-  "careers_url": "https://www.harrow.com/careers",
-  "config": {
-   "token": "harrowhealth",
-   "type": "greenhouse"
-  },
+  "careers_url": "",
+  "config": null,
   "date": "2026-12-16",
   "failed": false,
   "reason": "found 1 click in",
@@ -19309,13 +19283,8 @@
   "v": 7
  },
  "345|Air Products & Chemicals": {
-  "careers_url": "https://www.airproducts.com/careers",
-  "config": {
-   "host": "https://airproducts.wd5.myworkdayjobs.com",
-   "site": "AP0001",
-   "tenant": "airproducts",
-   "type": "workday"
-  },
+  "careers_url": "",
+  "config": null,
   "date": "2026-12-16",
   "failed": false,
   "reason": "found on careers page",
@@ -20208,11 +20177,16 @@
   "v": 7
  },
  "363|KeyCorp": {
-  "careers_url": "",
-  "config": null,
+  "careers_url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site",
+  "config": {
+   "host": "https://keybank.wd5.myworkdayjobs.com",
+   "site": "External_Career_Site",
+   "tenant": "keybank",
+   "type": "workday"
+  },
   "date": "2026-12-16",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.key.com: RateLimited; https://jobs.key.com: ConnectionError; https://www.key.com/careers: ReadTimeout)",
+  "reason": "found on careers page",
   "v": 7
  },
  "364|Westlake": {
@@ -22612,13 +22586,8 @@
   "v": 7
  },
  "56|Albertsons": {
-  "careers_url": "https://eofd.fa.us6.oraclecloud.com:443/hcmUI/CandidateExperience/en/sites/CX_1001",
-  "config": {
-   "host": "https://eofd.fa.us6.oraclecloud.com",
-   "site_number": "CX_1001",
-   "site_path": "CX_1001",
-   "type": "oracle"
-  },
+  "careers_url": "",
+  "config": null,
   "date": "2026-12-16",
   "failed": false,
   "reason": "found on careers page",
@@ -24795,7 +24764,7 @@
    "type": "workday"
   },
   "date": "2026-12-15",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },
@@ -24841,7 +24810,7 @@
   "careers_url": "https://www.mks.com/?src=mks.com",
   "config": {
    "host": "https://mksinst.wd1.myworkdayjobs.com",
-   "site": "MKSCareersAmericas",
+   "site": "MKSCareersAsia",
    "tenant": "mksinst",
    "type": "workday"
   },
@@ -25611,7 +25580,7 @@
    "type": "workday"
   },
   "date": "2026-12-15",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },

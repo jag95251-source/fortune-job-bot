@@ -3443,6 +3443,12 @@
   "rank": 177,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://jobs.genpt.com/"
  },
+ "geogroup.com": {
+  "date": "2026-12-16",
+  "name": "GEO Group",
+  "rank": 2072,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-geogroup.icims.com/jobs/s)"
+ },
  "geospace.com": {
   "date": "2026-10-23",
   "name": "Geospace Technologies",

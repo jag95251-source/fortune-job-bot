@@ -329,7 +329,7 @@
    "company": "iterable",
    "type": "ashby"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -745,7 +745,7 @@
    "host": "https://www.yelp.careers",
    "type": "jibe"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -957,7 +957,7 @@
    "company": "rippling",
    "type": "rippling"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -1742,7 +1742,7 @@
    "company": "Snyk",
    "type": "ashby"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -3552,7 +3552,7 @@
    "tenant": "jll",
    "type": "workday"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -3720,7 +3720,7 @@
    "company": "blackrock",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -5813,7 +5813,7 @@
    "host": "https://app.eightfold.ai",
    "type": "pcsx"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6009,7 +6009,7 @@
    "tenant": "scripps",
    "type": "workday"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6043,7 +6043,7 @@
    "tenant": "openlane",
    "type": "workday"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6711,7 +6711,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -6913,7 +6913,7 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8063,7 +8063,7 @@
    "tenant": "nelnet",
    "type": "workday"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -8105,7 +8105,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9069,7 +9069,7 @@
    "tenant": "madrigalpharma",
    "type": "workday"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -9189,7 +9189,7 @@
    "company": "loandepot",
    "type": "jobvite"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10118,7 +10118,7 @@
    "company": "plmrcareers",
    "type": "rippling"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -10148,7 +10148,7 @@
    "company": "balchem",
    "type": "recruitee"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -10354,7 +10354,7 @@
    "company": "DiversifiedRadiology",
    "type": "lever"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -10647,7 +10647,7 @@
    "token": "rexfordindustrial",
    "type": "greenhouse"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -10942,7 +10942,7 @@
    "company": "funko",
    "type": "jobvite"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -11107,7 +11107,7 @@
    "company": "caseys",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -11120,7 +11120,7 @@
    "site_path": "CLH-US",
    "type": "oracle"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11536,7 +11536,7 @@
    "ref_num": "CUWCUPUS",
    "type": "phenom"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -11884,7 +11884,7 @@
    "company": "legalzoom",
    "type": "jobvite"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12102,7 +12102,7 @@
    "company": "neogenomics",
    "type": "jobvite"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12188,7 +12188,7 @@
    "company": "3fdb55eb-fe01-41b7-bd4e-fe90387c40fa",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -12480,7 +12480,7 @@
    "company": "eprproperties",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13106,7 +13106,7 @@
    "company": "riot-platforms-careers",
    "type": "rippling"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13319,7 +13319,7 @@
    "company": "firstbank",
    "type": "jobvite"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14164,7 +14164,7 @@
    "company": "4fb60d14-7acf-4136-969e-21722e20111d",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14310,7 +14310,7 @@
    "company": "7005f470-37bb-4adb-aa28-e2ca06060e6f",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -14994,7 +14994,7 @@
    "token": "sitimecorporation",
    "type": "greenhouse"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15211,7 +15211,7 @@
    "company": "ardelyx",
    "type": "jobvite"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -15230,7 +15230,7 @@
    "company": "powerfleet",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -15313,7 +15313,7 @@
    "company": "a2c643af-a96f-4130-80e6-00242d7db314",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -15575,7 +15575,7 @@
    "company": "griddynamics",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -15616,7 +15616,7 @@
    "type": "phenom"
   },
   "date": "2026-12-15",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },
@@ -16099,7 +16099,7 @@
    "company": "9a4020ea-da6d-42ca-b6cc-969357f7c2f6",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -16214,7 +16214,7 @@
    "company": "94bdb6c4-108e-4dea-92b2-2325a76d5818",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -16484,7 +16484,7 @@
    "company": "ardmoreshipping",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -16682,14 +16682,11 @@
   "v": 7
  },
  "3196|Evolus": {
-  "careers_url": "https://www.evolus.com/careers",
-  "config": {
-   "company": "evolus",
-   "type": "jobvite"
-  },
-  "date": "2026-12-03",
+  "careers_url": "https://evolus.csod.com/ux/ats/careersite/1/home?c=evolus",
+  "config": null,
+  "date": "2026-12-17",
   "failed": false,
-  "reason": "found via link (2 click)",
+  "reason": "careers page found, but its job system wasn't recognized",
   "v": 7
  },
  "3197|Ironwood Pharmaceuticals": {
@@ -17153,7 +17150,7 @@
    "company": "ligand",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -17629,7 +17626,7 @@
    "company": "orthopediatrics",
    "type": "rippling"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17772,7 +17769,7 @@
    "company": "088d9d68-372f-4ea2-a589-fdbb09d6627c",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -17991,7 +17988,7 @@
    "company": "establishmentlabs",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18026,7 +18023,7 @@
    "company": "c730a98b-6afd-416a-b0fc-97867fdc36ef",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18225,7 +18222,7 @@
    "company": "cronosgroup",
    "type": "jobvite"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18244,7 +18241,7 @@
    "company": "biote",
    "type": "jobvite"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18362,7 +18359,7 @@
    "company": "trailrunner",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18422,7 +18419,7 @@
    "company": "05e0b60f-cb49-4a8f-8c19-fdc9c270fff8",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18619,7 +18616,7 @@
    "company": "mamascreations",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -18728,7 +18725,7 @@
    "company": "inseego",
    "type": "rippling"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18766,7 +18763,7 @@
    "company": "telos",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -18817,7 +18814,7 @@
    "company": "b58a43a2-0e2d-4a4f-b31d-469554e13625",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18847,7 +18844,7 @@
    "company": "gevo-careers",
    "type": "rippling"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18873,7 +18870,7 @@
    "tenant": "fireflyspace",
    "type": "workday"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18978,7 +18975,7 @@
    "company": "stem-inc",
    "type": "rippling"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19234,7 +19231,7 @@
    "company": "spok",
    "type": "jobvite"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19266,7 +19263,7 @@
    "company": "nrchealth",
    "type": "jobvite"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19277,7 +19274,7 @@
    "company": "9b14a297-fc0e-4566-9584-c53304de1bab",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19450,7 +19447,7 @@
    "company": "silvercrest-asset-management-group",
    "type": "rippling"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -19480,7 +19477,7 @@
    "company": "4c52ecb5-155c-4aed-9149-2682d91b72d8",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19534,7 +19531,7 @@
    "company": "exodus",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -19593,7 +19590,7 @@
    "company": "07314255-f13e-4c20-b80c-2b4022218dc8",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19862,7 +19859,7 @@
    "company": "91d9b1a5-1251-4dd8-8730-bf3a4034013d",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -19924,7 +19921,7 @@
    "company": "zevra",
    "type": "rippling"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -19954,7 +19951,7 @@
    "company": "zymeworks-careers",
    "type": "rippling"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -20005,7 +20002,7 @@
    "company": "sutrobio",
    "type": "jobvite"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -20299,7 +20296,7 @@
    "company": "gold",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -22784,7 +22781,7 @@
    "company": "schneider",
    "type": "bamboohr"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -22909,7 +22906,7 @@
    "company": "tetratech",
    "type": "recruitee"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -24204,7 +24201,7 @@
    "company": "opendoor",
    "type": "rippling"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found 2 click in",
   "v": 7
@@ -24763,8 +24760,8 @@
    "tenant": "alignmenthealthcare",
    "type": "workday"
   },
-  "date": "2026-12-15",
-  "failed": true,
+  "date": "2026-12-17",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -25275,7 +25272,7 @@
    "tenant": "trimble",
    "type": "workday"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -25579,8 +25576,8 @@
    "tenant": "firstnational",
    "type": "workday"
   },
-  "date": "2026-12-15",
-  "failed": true,
+  "date": "2026-12-17",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -25750,7 +25747,7 @@
    "company": "4bcae427-e9e7-4d6d-9772-73ef70c3a278",
    "type": "paylocity"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -26678,7 +26675,7 @@
    "tenant": "blueowl",
    "type": "workday"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "failed": false,
   "reason": "found on careers page",
   "v": 7

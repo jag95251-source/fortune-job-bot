@@ -257,6 +257,12 @@
   "rank": 882,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://sumisho.aero"
  },
+ "airproducts.com": {
+  "date": "2026-12-17",
+  "name": "Air Products & Chemicals",
+  "rank": 345,
+  "why": "Job system not recognized: found on careers page (will retry)"
+ },
  "airt.com": {
   "date": "2026-10-23",
   "name": "Air T",
@@ -274,6 +280,12 @@
   "name": "Alamo Group",
   "rank": 2308,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.alamo-group.com/careers/"
+ },
+ "albertsonscompanies.com": {
+  "date": "2026-12-17",
+  "name": "Albertsons",
+  "rank": 56,
+  "why": "Job system not recognized: found on careers page (will retry)"
  },
  "albint.com": {
   "date": "2026-10-23",
@@ -496,6 +508,12 @@
   "name": "American Public Education",
   "rank": 2830,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.apei.com/overview/default.aspx"
+ },
+ "apog.com": {
+  "date": "2026-12-17",
+  "name": "Apogee Enterprises",
+  "rank": 2386,
+  "why": "Job system not recognized: found on careers page (will retry)"
  },
  "apollocref.com": {
   "date": "2026-10-23",
@@ -941,6 +959,12 @@
   "rank": 5398,
   "why": "Recruiter or job site: 3 of 3 matching jobs are posted for clients"
  },
+ "ashby:skelar": {
+  "date": "2026-12-17",
+  "name": "Skelar",
+  "rank": 10073,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/skelar?includeCompensation=true"
+ },
  "ashby:stargate-foundation": {
   "date": "2026-10-23",
   "name": "Stargate Foundation",
@@ -1157,6 +1181,12 @@
   "rank": 2409,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://investors.axosfinancial.com/corporate-profile/default.aspx"
  },
+ "azenta.com": {
+  "date": "2026-12-17",
+  "name": "Azenta",
+  "rank": 2866,
+  "why": "Job system not recognized: found on careers page (will retry)"
+ },
  "babcock.com": {
   "date": "2026-10-23",
   "name": "Babcock & Wilcox Enterprises",
@@ -1282,6 +1312,12 @@
   "name": "Ems",
   "rank": 6455,
   "why": "Recruiter or job site: 2 of 3 matching jobs are posted for clients"
+ },
+ "bamboohr:findec": {
+  "date": "2026-12-17",
+  "name": "Findec",
+  "rank": 17121,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://findec.bamboohr.com/login.php"
  },
  "bamboohr:firststepsports": {
   "date": "2026-11-09",
@@ -2561,6 +2597,12 @@
   "rank": 2361,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.dhcreit.com/"
  },
+ "diamondbackenergy.com": {
+  "date": "2026-12-17",
+  "name": "Diamondback Energy",
+  "rank": 281,
+  "why": "Job system not recognized: found on careers page (will retry)"
+ },
  "digi.com": {
   "date": "2026-10-23",
   "name": "Digi International",
@@ -2957,6 +2999,12 @@
   "rank": 2452,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.escotechnologies.com/careers/"
  },
+ "essential.co": {
+  "date": "2026-12-17",
+  "name": "Essential Utilities",
+  "rank": 2097,
+  "why": "Job system not recognized: found on careers page (will retry)"
+ },
  "essentialproperties.com": {
   "date": "2026-10-23",
   "name": "Essential Properties Realty Trust",
@@ -3010,6 +3058,12 @@
   "name": "EVI Industries",
   "rank": 3029,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.evi-ind.com/careers"
+ },
+ "evolus.com": {
+  "date": "2026-12-17",
+  "name": "Evolus",
+  "rank": 3196,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://evolus.csod.com/ux/ats/careersite/1/home?c=evolus"
  },
  "expensify.com": {
   "date": "2026-10-23",
@@ -4415,6 +4469,12 @@
   "rank": 2610,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.harmonybiosciences.com/careers/"
  },
+ "harrow.com": {
+  "date": "2026-12-17",
+  "name": "Harrow",
+  "rank": 3237,
+  "why": "Job system not recognized: found 1 click in (will retry)"
+ },
  "hartehanks.com": {
   "date": "2026-10-23",
   "name": "Harte Hanks",
@@ -4714,6 +4774,12 @@
   "name": "Industrial Logistics Properties Trust",
   "rank": 3013,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.ilptreit.com/careers/"
+ },
+ "imax.com": {
+  "date": "2026-12-17",
+  "name": "Imax",
+  "rank": 3073,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://www.imax.com/careerswidgets"
  },
  "immersion.com": {
   "date": "2026-10-23",
@@ -9310,6 +9376,12 @@
   "name": "Xenia Hotels & Resorts",
   "rank": 2548,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://xeniareit.com/"
+ },
+ "xerispharma.com": {
+  "date": "2026-12-17",
+  "name": "Xeris Biopharma",
+  "rank": 3201,
+  "why": "Job system not recognized: found on careers page (will retry)"
  },
  "xperi.com": {
   "date": "2026-10-23",

@@ -269,6 +269,12 @@
   "rank": 3157,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://airt.com/company/careers/"
  },
+ "ajg.com": {
+  "date": "2026-12-18",
+  "name": "Arthur J. Gallagher",
+  "rank": 305,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://usjobs-ajg.icims.com/jobs/search?)"
+ },
  "aka-brands.com": {
   "date": "2026-11-17",
   "name": "a.k.a. Brands Holding",
@@ -377,6 +383,12 @@
   "rank": 650,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.amctheatres.com/"
  },
+ "amd.com": {
+  "date": "2026-12-18",
+  "name": "AMD",
+  "rank": 121,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-amd.icims.com/jobs/search)"
+ },
  "american-vanguard.com": {
   "date": "2026-10-23",
   "name": "American Vanguard",
@@ -448,6 +460,12 @@
   "name": "Anaptysbio",
   "rank": 3300,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.anaptysbio.com/"
+ },
+ "andersen.com": {
+  "date": "2026-12-18",
+  "name": "Andersen Group",
+  "rank": 2628,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://andersentax.icims.com/jobs/search)"
  },
  "angel.com": {
   "date": "2026-10-23",
@@ -551,6 +569,12 @@
   "rank": 766,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://jobs.aptar.com/search/?q=lifecycle%20marketing&sortColumn=referencedate&sortDirection=desc"
  },
+ "arbor.com": {
+  "date": "2026-12-18",
+  "name": "Arbor Realty Trust",
+  "rank": 2978,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/arbor/jobs?page=0&pageSize=100"
+ },
  "arcb.com": {
   "date": "2026-10-23",
   "name": "ArcBest",
@@ -574,6 +598,12 @@
   "name": "Arcutis Biotherapeutics",
   "rank": 3003,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.arcutis.com/careers/"
+ },
+ "ardenthealth.com": {
+  "date": "2026-12-18",
+  "name": "Ardent Health",
+  "rank": 540,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://ardenthealth.com/"
  },
  "are.com": {
   "date": "2026-10-23",
@@ -658,6 +688,12 @@
   "name": "Ameba",
   "rank": 18984,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/ameba?includeCompensation=true"
+ },
+ "ashby:anagram": {
+  "date": "2026-12-18",
+  "name": "Anagram",
+  "rank": 18366,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/anagram?includeCompensation=true"
  },
  "ashby:anything": {
   "date": "2026-11-03",
@@ -1589,6 +1625,12 @@
   "rank": 2805,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.bhrreit.com/"
  },
+ "bigbear.ai": {
+  "date": "2026-12-18",
+  "name": "BigBear.ai",
+  "rank": 3474,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-bigbearai.icims.com/jobs/)"
+ },
  "biglariholdings.com": {
   "date": "2026-10-23",
   "name": "Biglari",
@@ -1624,6 +1666,12 @@
   "name": "Bit Digital",
   "rank": 3503,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://bit-digital.com/"
+ },
+ "bjsrestaurants.com": {
+  "date": "2026-12-18",
+  "name": "BJ's Restaurants",
+  "rank": 2387,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://bjsrestaurants.icims.com/jobs/sea)"
  },
  "bkv.com": {
   "date": "2026-10-23",
@@ -1702,6 +1750,12 @@
   "name": "Bowhead Specialty Holdings",
   "rank": 2865,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://bowheadspecialty.com/careers/"
+ },
+ "bowman.com": {
+  "date": "2026-12-18",
+  "name": "Bowman Consulting Group",
+  "rank": 2945,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-bowman.icims.com/jobs/sea)"
  },
  "box.com": {
   "date": "2026-10-23",
@@ -2333,6 +2387,12 @@
   "rank": 3087,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.concretepumpingholdings.com/careers"
  },
+ "conductor.com": {
+  "date": "2026-12-18",
+  "name": "Conductor",
+  "rank": 1201,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/conductor/jobs?page=0&pageSize=100"
+ },
  "conedison.com": {
   "date": "2026-10-23",
   "name": "Consolidated Edison",
@@ -2345,11 +2405,23 @@
   "rank": 1152,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.confluent.io/"
  },
+ "constellationenergy.com": {
+  "date": "2026-12-18",
+  "name": "Constellation Energy",
+  "rank": 167,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-constellationenergy.icims)"
+ },
  "constructionpartners.net": {
   "date": "2026-10-23",
   "name": "Construction Partners",
   "rank": 925,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://constructionpartners.net/careers"
+ },
+ "cooperstandard.com": {
+  "date": "2026-12-18",
+  "name": "Cooper-Standard Holdings",
+  "rank": 939,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://careers.cooperstandard.com/"
  },
  "copart.com": {
   "date": "2026-12-01",
@@ -2657,6 +2729,12 @@
   "rank": 3433,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.dmlp.net/"
  },
+ "docusign.com": {
+  "date": "2026-12-18",
+  "name": "DocuSign",
+  "rank": 842,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://docusign.icims.com/jobs/search?ss)"
+ },
  "dominariholdings.com": {
   "date": "2026-10-23",
   "name": "Dominari",
@@ -2849,6 +2927,12 @@
   "rank": 216,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.edisoncareers.com"
  },
+ "edwards.com": {
+  "date": "2026-12-18",
+  "name": "Edwards Lifesciences",
+  "rank": 551,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.edwards.com/careers"
+ },
  "elliman.com": {
   "date": "2026-10-23",
   "name": "Douglas Elliman",
@@ -2885,6 +2969,12 @@
   "rank": 566,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.encompasshealth.com/"
  },
+ "energizerholdings.com": {
+  "date": "2026-12-18",
+  "name": "Energizer Holdings",
+  "rank": 895,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://energizerholdings.icims.com/jobs/)"
+ },
  "energyservicesofamerica.com": {
   "date": "2026-10-23",
   "name": "Energy Services of America",
@@ -2896,6 +2986,12 @@
   "name": "Energy Transfer",
   "rank": 52,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.energytransfer.com/careers"
+ },
+ "enerpactoolgroup.com": {
+  "date": "2026-12-18",
+  "name": "Enerpac Tool Group",
+  "rank": 2854,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-enerpac.icims.com/jobs/se)"
  },
  "enersys.com": {
   "date": "2026-11-14",
@@ -2926,6 +3022,12 @@
   "name": "Ensign Group",
   "rank": 634,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://ensigngroup.net/careers/"
+ },
+ "entegris.com": {
+  "date": "2026-12-18",
+  "name": "Entegris",
+  "rank": 848,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.entegris.com/careers"
  },
  "enterprisebank.com": {
   "date": "2026-10-23",
@@ -3064,6 +3166,12 @@
   "name": "Evolus",
   "rank": 3196,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://evolus.csod.com/ux/ats/careersite/1/home?c=evolus"
+ },
+ "exeloncorp.com": {
+  "date": "2026-12-18",
+  "name": "Exelon",
+  "rank": 178,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-exeloncorp.icims.com/jobs)"
  },
  "expensify.com": {
   "date": "2026-10-23",
@@ -3401,6 +3509,12 @@
   "rank": 1180,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/g2crowd/jobs"
  },
+ "gainsight.com": {
+  "date": "2026-12-18",
+  "name": "Gainsight",
+  "rank": 1043,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://gainsight.icims.com/jobs/search?s)"
+ },
  "gamestop.com": {
   "date": "2026-10-23",
   "name": "GameStop",
@@ -3467,6 +3581,12 @@
   "rank": 3034,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.gencoshipping.com/careers/"
  },
+ "generac.com": {
+  "date": "2026-12-18",
+  "name": "Generac Holdings",
+  "rank": 719,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://careers.generac.com/en/"
+ },
  "genesco.com": {
   "date": "2026-10-23",
   "name": "Genesco",
@@ -3520,6 +3640,12 @@
   "name": "Getty Realty",
   "rank": 3315,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://gettyrealty.com/"
+ },
+ "gevo.com": {
+  "date": "2026-12-18",
+  "name": "Gevo",
+  "rank": 3415,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/gevo-careers/jobs?page=0&pageSize=100"
  },
  "gf.com": {
   "date": "2026-10-23",
@@ -4271,11 +4397,23 @@
   "rank": 21569,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/sorellalabs/jobs"
  },
+ "greenhouse:speechmatics": {
+  "date": "2026-12-18",
+  "name": "Speechmatics",
+  "rank": 18824,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/speechmatics/jobs"
+ },
  "greenhouse:stackcommerce": {
   "date": "2026-11-20",
   "name": "StackCommerce",
   "rank": 22069,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/stackcommerce/jobs"
+ },
+ "greenhouse:submittable": {
+  "date": "2026-12-18",
+  "name": "Submittable",
+  "rank": 10741,
+  "why": "Recruiter or job site: 2 of 2 matching jobs are posted for clients"
  },
  "greenhouse:theoriamedical": {
   "date": "2026-12-02",
@@ -4727,6 +4865,12 @@
   "rank": 3326,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.i3verticals.com/careers/"
  },
+ "ibex.co": {
+  "date": "2026-12-18",
+  "name": "IBEX",
+  "rank": 2846,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://ibex.icims.com/jobs/search?ss=1&s)"
+ },
  "ibm.com": {
   "date": "2026-10-23",
   "name": "IBM",
@@ -4841,6 +4985,12 @@
   "rank": 2249,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://innospec.com/"
  },
+ "innovage.com": {
+  "date": "2026-12-18",
+  "name": "InnovAge Holding",
+  "rank": 2600,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-innovage.icims.com/jobs/s)"
+ },
  "innovatecorp.com": {
   "date": "2026-10-23",
   "name": "INNOVATE",
@@ -4858,6 +5008,12 @@
   "name": "Innovex International",
   "rank": 2595,
   "why": "Job system not recognized: no careers page reachable (https://careers.innovex-inc.com: HTTPError; https://jobs.innovex-inc.com: HTTPError; https://www.innovex-inc.com/careers: HTTPError) (will retry)"
+ },
+ "inseego.com": {
+  "date": "2026-12-18",
+  "name": "Inseego",
+  "rank": 3404,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/inseego/jobs?page=0&pageSize=100"
  },
  "inseinc.com": {
   "date": "2026-10-23",
@@ -5123,6 +5279,12 @@
   "rank": 2835,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.johnsonoutdoors.com/us/careers"
  },
+ "joinroot.com": {
+  "date": "2026-12-18",
+  "name": "Root Insurance",
+  "rank": 1255,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/joinroot/jobs?page=0&pageSize=100"
+ },
  "jotform.com": {
   "date": "2026-10-23",
   "name": "Jotform",
@@ -5189,6 +5351,12 @@
   "rank": 3216,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://kewaunee.com"
  },
+ "keysight.com": {
+  "date": "2026-12-18",
+  "name": "Keysight Technologies",
+  "rank": 604,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-keysight.icims.com/jobs/s)"
+ },
  "keytronic.com": {
   "date": "2026-10-23",
   "name": "Key Tronic",
@@ -5212,6 +5380,12 @@
   "name": "Kimbell Royalty Partners",
   "rank": 3149,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://kimbellrp.com/careers"
+ },
+ "kindermorgan.com": {
+  "date": "2026-12-18",
+  "name": "Kinder Morgan",
+  "rank": 249,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-kindermorgan.icims.com/jo)"
  },
  "kinetik.com": {
   "date": "2026-10-23",
@@ -5338,6 +5512,12 @@
   "name": "KVH Industries",
   "rank": 3509,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-kvh.icims.com/jobs/search)"
+ },
+ "kyndryl.com": {
+  "date": "2026-12-18",
+  "name": "Kyndryl",
+  "rank": 280,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.kyndryl.com/us/en/careers"
  },
  "l3harris.com": {
   "date": "2026-10-23",
@@ -5807,6 +5987,12 @@
   "rank": 2344,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://lucidmotors.com:443/careers"
  },
+ "luckystrikeent.com": {
+  "date": "2026-12-18",
+  "name": "Lucky Strike Entertainment",
+  "rank": 2473,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://sales-bowlerocorp.icims.com/jobs/)"
+ },
  "luxfer.com": {
   "date": "2026-10-23",
   "name": "Luxfer",
@@ -5951,6 +6137,12 @@
   "rank": 502,
   "why": "Couldn't read: RuntimeError: Jobvite page not found (the company may have moved)"
  },
+ "marzetticompany.com": {
+  "date": "2026-12-18",
+  "name": "The Marzetti",
+  "rank": 2229,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-marzetti.icims.com/jobs/s)"
+ },
  "mastec.com": {
   "date": "2026-12-12",
   "name": "MasTec",
@@ -6023,11 +6215,23 @@
   "rank": 2894,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.mecinc.com/"
  },
+ "medallia.com": {
+  "date": "2026-12-18",
+  "name": "Medallia",
+  "rank": 1036,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://medallia.icims.com/jobs/search?ss)"
+ },
  "medicalpropertiestrust.com": {
   "date": "2026-10-23",
   "name": "Medical Properties Trust",
   "rank": 2541,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.medicalpropertiestrust.com/careers"
+ },
+ "medpace.com": {
+  "date": "2026-12-18",
+  "name": "Medpace Holdings",
+  "rank": 2076,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://coloradocareers-medpace.icims.com)"
  },
  "mercuryinsurance.com": {
   "date": "2026-10-23",
@@ -6215,6 +6419,12 @@
   "rank": 3313,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.mpmaterials.com/careers"
  },
+ "msasafety.com": {
+  "date": "2026-12-18",
+  "name": "MSA Safety",
+  "rank": 2219,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-msasafety.icims.com/jobs/)"
+ },
  "msci.com": {
   "date": "2026-10-23",
   "name": "MSCI",
@@ -6268,6 +6478,12 @@
   "name": "Village Super Market",
   "rank": 2123,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://myvillagesupermarket.com/careers/"
+ },
+ "n-able.com": {
+  "date": "2026-12-18",
+  "name": "N-able",
+  "rank": 2941,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-n-able.icims.com/jobs/sea)"
  },
  "nai-online.com": {
   "date": "2026-10-23",
@@ -6677,6 +6893,12 @@
   "rank": 3127,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://opalfuels.com/careers/"
  },
+ "opendoor.com": {
+  "date": "2026-12-18",
+  "name": "Opendoor Technologies",
+  "rank": 704,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/opendoor/jobs?page=0&pageSize=100"
+ },
  "opireit.com": {
   "date": "2026-10-23",
   "name": "Office Properties Income Trust",
@@ -6731,6 +6953,12 @@
   "rank": 2495,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://careers.ormat.com/search/?q=lifecycle%20marketing&sortColumn=referencedate&sortDirection=desc"
  },
+ "orthopediatrics.com": {
+  "date": "2026-12-18",
+  "name": "Orthopediatrics",
+  "rank": 3295,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/orthopediatrics/jobs?page=0&pageSize=100"
+ },
  "osi-systems.com": {
   "date": "2026-10-23",
   "name": "OSI Systems",
@@ -6766,6 +6994,12 @@
   "name": "Paccar",
   "rank": 147,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://jobs.paccar.com/search/?q=lifecycle%20marketing&sortColumn=referencedate&sortDirection=desc"
+ },
+ "pacira.com": {
+  "date": "2026-12-18",
+  "name": "Pacira BioSciences",
+  "rank": 2754,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-pacira.icims.com/jobs/sea)"
  },
  "packagingcorp.com": {
   "date": "2026-10-23",
@@ -6959,6 +7193,12 @@
   "rank": 129,
   "why": "Job system not recognized: found by trying likely job-system addresses (will retry)"
  },
+ "pdf.com": {
+  "date": "2026-12-18",
+  "name": "Pdf Solutions",
+  "rank": 3316,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-pdf.icims.com/jobs/search)"
+ },
  "peapackprivate.com": {
   "date": "2026-10-23",
   "name": "Peapack-gladstone Financial",
@@ -6994,6 +7234,12 @@
   "name": "PennyMac Financial Services",
   "rank": 712,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-pennymac.icims.com/jobs/s)"
+ },
+ "pepsico.com": {
+  "date": "2026-12-18",
+  "name": "PepsiCo",
+  "rank": 45,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://pepsico.icims.com/jobs/search?ss=)"
  },
  "perdoceoed.com": {
   "date": "2026-10-23",
@@ -7097,6 +7343,12 @@
   "rank": 937,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.playtika.com/careers/"
  },
+ "plmr.com": {
+  "date": "2026-12-18",
+  "name": "Palomar Holdings",
+  "rank": 2549,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/plmrcareers/jobs?page=0&pageSize=100"
+ },
  "plp.com": {
   "date": "2026-10-23",
   "name": "Preformed Line Products",
@@ -7139,6 +7391,12 @@
   "rank": 798,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://portlandgeneral.com/careers"
  },
+ "postholdings.com": {
+  "date": "2026-12-18",
+  "name": "Post Holdings",
+  "rank": 452,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://postholdings.icims.com/jobs/searc)"
+ },
  "postman.com": {
   "date": "2026-10-23",
   "name": "Postman",
@@ -7174,6 +7432,12 @@
   "name": "Primerica",
   "rank": 822,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.primerica.com/careers"
+ },
+ "primobrands.com": {
+  "date": "2026-12-18",
+  "name": "Primo Brands",
+  "rank": 520,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://primowater.icims.com/jobs/search?)"
  },
  "principal.com": {
   "date": "2026-12-04",
@@ -7276,6 +7540,12 @@
   "name": "Radiant Logistics",
   "rank": 2622,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://radiantdelivers.com/careers"
+ },
+ "radnet.com": {
+  "date": "2026-12-18",
+  "name": "RadNet",
+  "rank": 2146,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-radnet.icims.com/jobs/sea)"
  },
  "radware.com": {
   "date": "2026-10-23",
@@ -7499,6 +7769,18 @@
   "rank": 3181,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.ringenergy.com/careers"
  },
+ "riotplatforms.com": {
+  "date": "2026-12-18",
+  "name": "Riot Platforms",
+  "rank": 2823,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/riot-platforms-careers/jobs?page=0&pageSize=100"
+ },
+ "rippling.com": {
+  "date": "2026-12-18",
+  "name": "Rippling",
+  "rank": 1082,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/rippling/jobs?page=0&pageSize=100"
+ },
  "rithmcap.com": {
   "date": "2026-10-23",
   "name": "Rithm Capital",
@@ -7576,6 +7858,12 @@
   "name": "RTX",
   "rank": 48,
   "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://careers.rtx.com/widgets"
+ },
+ "ryder.com": {
+  "date": "2026-12-18",
+  "name": "Ryder System",
+  "rank": 323,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://jobs.ryder.com/jobs/"
  },
  "rymanhp.com": {
   "date": "2026-10-23",
@@ -7703,6 +7991,12 @@
   "rank": 154,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.schwab.com/"
  },
+ "seaboardcorp.com": {
+  "date": "2026-12-18",
+  "name": "Seaboard",
+  "rank": 400,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.seaboardcorp.com/"
+ },
  "seacoastbanking.com": {
   "date": "2026-10-23",
   "name": "Seacoast Banking Corporation of Florida",
@@ -7720,6 +8014,18 @@
   "name": "Seismic",
   "rank": 1045,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 404 Client Error:  for url: https://api.icims.com/jobs/search?ss=1&searchKeyword)"
+ },
+ "selective.com": {
+  "date": "2026-12-18",
+  "name": "Selective Insurance Group",
+  "rank": 610,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://jobs-selective.icims.com/jobs/sea)"
+ },
+ "selectquote.com": {
+  "date": "2026-12-18",
+  "name": "SelectQuote",
+  "rank": 2318,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-selectquoteinc.icims.com/)"
  },
  "selectwater.com": {
   "date": "2026-10-23",
@@ -7798,6 +8104,12 @@
   "name": "Silgan Holdings",
   "rank": 531,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.silganholdings.com/home/default.aspx"
+ },
+ "silvercrestgroup.com": {
+  "date": "2026-12-18",
+  "name": "Silvercrest Asset Management Group",
+  "rank": 3476,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/silvercrest-asset-management-group/jobs?page=0&pageSize=100"
  },
  "simpsonmfg.com": {
   "date": "2026-10-23",
@@ -8033,6 +8345,12 @@
   "rank": 228,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-vulcan.icims.com/jobs/sea)"
  },
+ "stem.com": {
+  "date": "2026-12-18",
+  "name": "Stem",
+  "rank": 3429,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/stem-inc/jobs?page=0&pageSize=100"
+ },
  "stevemadden.com": {
   "date": "2026-10-23",
   "name": "Steven Madden",
@@ -8171,6 +8489,12 @@
   "rank": 245,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.targaresources.com/"
  },
+ "targethospitality.com": {
+  "date": "2026-12-18",
+  "name": "Target Hospitality",
+  "rank": 3162,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.targethospitality.com/about-us/careers/"
+ },
  "tdsinc.com": {
   "date": "2026-10-23",
   "name": "Telephone & Data Systems",
@@ -8273,6 +8597,12 @@
   "rank": 403,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.thorindustries.com/careers"
  },
+ "thoughtspot.com": {
+  "date": "2026-12-18",
+  "name": "ThoughtSpot",
+  "rank": 1230,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/thoughtspot/jobs?page=0&pageSize=100"
+ },
  "thredup.com": {
   "date": "2026-12-08",
   "name": "ThredUp",
@@ -8314,6 +8644,12 @@
   "name": "Toll Brothers",
   "rank": 374,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.tollbrothers.com/"
+ },
+ "tompkinsfinancial.com": {
+  "date": "2026-12-18",
+  "name": "Tompkins Financial",
+  "rank": 3028,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-tompkinsfinancial.icims.c)"
  },
  "tootsie.com": {
   "date": "2026-10-23",
@@ -8482,6 +8818,12 @@
   "name": "UFP Technologies",
   "rank": 2856,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://ufpt.com/careers/"
+ },
+ "uhs.com": {
+  "date": "2026-12-18",
+  "name": "Universal Health Services",
+  "rank": 238,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-uhsinc.icims.com/jobs/sea)"
  },
  "ulta.com": {
   "date": "2026-12-12",
@@ -8699,6 +9041,12 @@
   "rank": 688,
   "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-viasat.icims.com/jobs/sea)"
  },
+ "viavisolutions.com": {
+  "date": "2026-12-18",
+  "name": "Viavi Solutions",
+  "rank": 2351,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.viavisolutions.com/en-us/corporate/careers"
+ },
  "viciproperties.com": {
   "date": "2026-10-23",
   "name": "VICI Properties",
@@ -8908,6 +9256,12 @@
   "name": "Weyerhaeuser",
   "rank": 507,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.weyerhaeuser.com/careers"
+ },
+ "wheelsup.com": {
+  "date": "2026-12-18",
+  "name": "Wheels Up Experience",
+  "rank": 2780,
+  "why": "Couldn't read: RuntimeError: iCIMS refused the automated search (HTTPError: 405 Client Error: Not Allowed for url: https://careers-arh.icims.com/jobs/search)"
  },
  "whirlpoolcorp.com": {
   "date": "2026-10-23",
@@ -9443,6 +9797,12 @@
   "rank": 3257,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.zepp.com/careers"
  },
+ "zevra.com": {
+  "date": "2026-12-18",
+  "name": "Zevra Therapeutics",
+  "rank": 3523,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/zevra/jobs?page=0&pageSize=100"
+ },
  "ziffdavis.com": {
   "date": "2026-10-23",
   "name": "Ziff Davis",
@@ -9472,5 +9832,11 @@
   "name": "Zumiez",
   "rank": 2624,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.zumiez.com/jobs"
+ },
+ "zymeworks.com": {
+  "date": "2026-12-18",
+  "name": "Zymeworks",
+  "rank": 3526,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/zymeworks-careers/jobs?page=0&pageSize=100"
  }
 }

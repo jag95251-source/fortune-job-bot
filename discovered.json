@@ -745,7 +745,7 @@
    "host": "https://www.yelp.careers",
    "type": "jibe"
   },
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -796,16 +796,11 @@
   "v": 5
  },
  "106|BNY": {
-  "careers_url": "https://www.bny.com/corporate/global/en/about-us/careers/work-with-us.html",
-  "config": {
-   "host": "https://eofe.fa.us2.oraclecloud.com",
-   "site_number": "CX_3001",
-   "site_path": "BNY-Careers",
-   "type": "oracle"
-  },
-  "date": "2026-12-06",
+  "careers_url": "",
+  "config": null,
+  "date": "2026-12-20",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "no careers page reachable (https://careers.bny.com: ConnectionError; https://jobs.bny.com: ConnectionError; https://www.bny.com/careers: HTTPError)",
   "v": 7
  },
  "1070|Lyft": {
@@ -3536,7 +3531,7 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -3967,7 +3962,7 @@
    "type": "rmk"
   },
   "date": "2026-12-18",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },
@@ -4405,7 +4400,7 @@
    "site_path": "CX_1001",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5674,7 +5669,7 @@
    "site_path": "CX_2",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5839,7 +5834,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -5980,7 +5975,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -6705,7 +6700,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -7339,7 +7334,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -7631,7 +7626,7 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12262,7 +12257,7 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -12839,7 +12834,7 @@
    "site_path": "CX_2001",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -13149,15 +13144,13 @@
   "v": 7
  },
  "282|EchoStar": {
-  "careers_url": "https://jobs.echostar.com/jobs",
+  "careers_url": "https://echostar.directapply.one/jobs/",
   "config": {
-   "host": "https://efgz-dev2.fa.us6.oraclecloud.com",
-   "site_number": "CX_1",
-   "site_path": "CX_1",
-   "type": "oracle"
+   "host": "https://attract-careers1-dish.icims.com",
+   "type": "icims"
   },
-  "date": "2026-12-06",
-  "failed": false,
+  "date": "2026-12-20",
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },
@@ -17425,7 +17418,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -18737,7 +18730,7 @@
    "site_path": "CX_2002",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -19140,7 +19133,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -20211,7 +20204,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -20421,7 +20414,7 @@
    "site_path": "CX",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -20887,7 +20880,7 @@
    "site_path": "CX_2001",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -22400,7 +22393,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -22752,7 +22745,7 @@
    "site_path": "AEO-Careers",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -23139,7 +23132,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -24263,7 +24256,7 @@
    "site_path": "CX_16",
    "type": "oracle"
   },
-  "date": "2026-12-15",
+  "date": "2026-12-20",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7
@@ -25875,7 +25868,7 @@
    "site_path": "CX_2002",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -27053,7 +27046,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-06",
+  "date": "2026-12-20",
   "failed": false,
   "reason": "found on careers page",
   "v": 7

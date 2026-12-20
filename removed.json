@@ -761,6 +761,12 @@
   "rank": 12127,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/coreoftheheart?includeCompensation=true"
  },
+ "ashby:corvus-robotics": {
+  "date": "2026-12-20",
+  "name": "Corvus Robotics",
+  "rank": 10642,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/corvus-robotics?includeCompensation=true"
+ },
  "ashby:crispgrowth": {
   "date": "2026-12-03",
   "name": "Crispgrowth",
@@ -778,6 +784,12 @@
   "name": "Cybret",
   "rank": 20109,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cybret?includeCompensation=true"
+ },
+ "ashby:dittoai": {
+  "date": "2026-12-20",
+  "name": "Dittoai",
+  "rank": 12900,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/dittoai?includeCompensation=true"
  },
  "ashby:epistemix": {
   "date": "2026-12-01",
@@ -1444,6 +1456,12 @@
   "name": "Montclairhospitality",
   "rank": 11208,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://montclairhospitality.bamboohr.com/settings/account/suspended"
+ },
+ "bamboohr:mrsw": {
+  "date": "2026-12-20",
+  "name": "Mrsw",
+  "rank": 19559,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://mrsw.bamboohr.com/login.php"
  },
  "bamboohr:nylontechnology": {
   "date": "2026-12-15",
@@ -4018,6 +4036,12 @@
   "name": "Cycles",
   "rank": 15934,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cycles/jobs"
+ },
+ "greenhouse:defenseunicorns": {
+  "date": "2026-12-20",
+  "name": "Defense Unicorns",
+  "rank": 6187,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/defenseunicorns/jobs"
  },
  "greenhouse:dnascript": {
   "date": "2026-12-13",

@@ -745,7 +745,7 @@
    "host": "https://www.yelp.careers",
    "type": "jibe"
   },
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -3961,8 +3961,8 @@
    "host": "https://jobs.bunge.com",
    "type": "rmk"
   },
-  "date": "2026-12-18",
-  "failed": true,
+  "date": "2026-12-21",
+  "failed": false,
   "reason": "found on careers page",
   "v": 7
  },
@@ -6700,7 +6700,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -6963,7 +6963,7 @@
  "2267|RPC": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "failed": false,
   "reason": "no careers page reachable (https://careers.rpc.net: ConnectionError; https://jobs.rpc.net: ConnectionError; https://www.rpc.net/careers: HTTPError)",
   "v": 7
@@ -7606,16 +7606,16 @@
   "v": 7
  },
  "2325|EZCORP": {
-  "careers_url": "",
+  "careers_url": "https://www.ezcorp.com/careers",
   "config": {
    "host": "https://ezcorp.wd12.myworkdayjobs.com",
    "site": "ezcorp",
    "tenant": "ezcorp",
    "type": "workday"
   },
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "found on careers page",
   "v": 7
  },
  "2326|Camden Property Trust": {
@@ -8096,15 +8096,10 @@
  },
  "2369|Guidewire Software": {
   "careers_url": "",
-  "config": {
-   "host": "https://guidewire.wd5.myworkdayjobs.com",
-   "site": "External",
-   "tenant": "guidewire",
-   "type": "workday"
-  },
-  "date": "2026-12-07",
+  "config": null,
+  "date": "2026-12-21",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "no careers page reachable (https://careers.guidewire.com: RateLimited; https://jobs.guidewire.com: ConnectionError; https://www.guidewire.com/careers: RateLimited)",
   "v": 7
  },
  "236|MGM Resorts International": {
@@ -11199,7 +11194,7 @@
  "264|Raymond James Financial": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "failed": false,
   "reason": "no careers page reachable (https://careers.raymondjames.com: ConnectionError; https://jobs.raymondjames.com: SSLError; https://www.raymondjames.com/careers: ReadTimeout)",
   "v": 7
@@ -12291,7 +12286,7 @@
  "274|S&P Global": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "failed": false,
   "reason": "no careers page reachable (https://careers.spglobal.com: ConnectTimeout; https://jobs.spglobal.com: ConnectionError; https://www.spglobal.com/careers: HTTPError)",
   "v": 7
@@ -13149,7 +13144,7 @@
    "host": "https://attract-careers1-dish.icims.com",
    "type": "icims"
   },
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -19093,7 +19088,7 @@
  "3445|Evolv Technologies": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "failed": false,
   "reason": "no careers page reachable (https://careers.evolv.com: ConnectionError; https://jobs.evolv.com: ConnectionError; https://www.evolv.com/careers: HTTPError)",
   "v": 7
@@ -20991,7 +20986,7 @@
  "439|Ameren": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "failed": false,
   "reason": "no careers page reachable (https://careers.ameren.com: SSLError; https://jobs.ameren.com: ConnectionError; https://www.ameren.com/careers: HTTPError)",
   "v": 7
@@ -21205,16 +21200,11 @@
   "v": 7
  },
  "457|Dover": {
-  "careers_url": "https://dover.wd103.myworkdayjobs.com/Dover",
-  "config": {
-   "host": "https://dover.wd103.myworkdayjobs.com",
-   "site": "Dover",
-   "tenant": "dover",
-   "type": "workday"
-  },
-  "date": "2026-12-07",
+  "careers_url": "",
+  "config": null,
+  "date": "2026-12-21",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "no careers page reachable (https://careers.dovercorporation.com: RateLimited; https://jobs.dovercorporation.com: ConnectionError; https://www.dovercorporation.com/careers: HTTPError)",
   "v": 7
  },
  "458|Vulcan Materials": {
@@ -21671,7 +21661,7 @@
  "498|Rocket Companies": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "failed": false,
   "reason": "no careers page reachable (https://careers.rocketcompanies.com: ConnectionError; https://jobs.rocketcompanies.com: ConnectionError; https://www.rocketcompanies.com/careers: HTTPError)",
   "v": 7
@@ -21919,7 +21909,7 @@
  "519|Jackson Financial": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "failed": false,
   "reason": "no careers page reachable (https://careers.jackson.com: ConnectionError; https://jobs.jackson.com: ConnectionError; https://www.jackson.com/careers: ReadTimeout)",
   "v": 7
@@ -24256,7 +24246,7 @@
    "site_path": "CX_16",
    "type": "oracle"
   },
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7
@@ -25082,7 +25072,7 @@
  "787|MillerKnoll": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "failed": false,
   "reason": "no careers page reachable (https://careers.millerknoll.com: ConnectionError; https://jobs.millerknoll.com: ConnectionError; https://www.millerknoll.com/careers: HTTPError)",
   "v": 7
@@ -25797,7 +25787,7 @@
  "84|Intel": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "failed": false,
   "reason": "no careers page reachable (https://careers.intel.com: ConnectionError; https://jobs.intel.com: HTTPError; https://www.intel.com/careers: HTTPError)",
   "v": 7
@@ -26224,7 +26214,7 @@
    "host": "https://jobs.nextcenturi.com",
    "type": "rmk"
   },
-  "date": "2026-12-07",
+  "date": "2026-12-21",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7

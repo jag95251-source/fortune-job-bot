@@ -1421,6 +1421,18 @@
   "rank": 15833,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://hopefarm.bamboohr.com/login.php"
  },
+ "bamboohr:hwfdirectllc": {
+  "date": "2026-12-22",
+  "name": "Hwfdirectllc",
+  "rank": 19321,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://hwfdirectllc.bamboohr.com/login.php"
+ },
+ "bamboohr:iasb": {
+  "date": "2026-12-22",
+  "name": "Iasb",
+  "rank": 19322,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://iasb.bamboohr.com/login.php"
+ },
  "bamboohr:kgcpa": {
   "date": "2026-12-14",
   "name": "Kgcpa",
@@ -1486,6 +1498,12 @@
   "name": "Robertsoncontractors",
   "rank": 16039,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://robertsoncontractors.bamboohr.com/login.php"
+ },
+ "bamboohr:rpmautocenter": {
+  "date": "2026-12-22",
+  "name": "Rpmautocenter",
+  "rank": 13420,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://rpmautocenter.bamboohr.com/login.php"
  },
  "bamboohr:sasso": {
   "date": "2026-11-12",
@@ -5393,6 +5411,12 @@
   "rank": 2841,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://jrvrgroup.com/careers"
  },
+ "kadant.com": {
+  "date": "2026-12-22",
+  "name": "Kadant",
+  "rank": 2513,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.kadant.com/careers"
+ },
  "karatpackaging.com": {
   "date": "2026-10-23",
   "name": "Karat Packaging",
@@ -5723,6 +5747,12 @@
   "rank": 17957,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/abt?mode=json"
  },
+ "lever:acselhealth": {
+  "date": "2026-12-22",
+  "name": "Acselhealth",
+  "rank": 16623,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/acselhealth?mode=json"
+ },
  "lever:autonomous": {
   "date": "2026-12-01",
   "name": "Autonomous",
@@ -5842,6 +5872,12 @@
   "name": "Mednow",
   "rank": 18072,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mednow?mode=json"
+ },
+ "lever:metopera": {
+  "date": "2026-12-22",
+  "name": "Metopera",
+  "rank": 10126,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/metopera?mode=json"
  },
  "lever:mirai-foods": {
   "date": "2026-12-01",

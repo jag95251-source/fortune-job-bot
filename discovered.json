@@ -745,7 +745,7 @@
    "host": "https://www.yelp.careers",
    "type": "jibe"
   },
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -798,7 +798,7 @@
  "106|BNY": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-20",
+  "date": "2026-12-23",
   "failed": false,
   "reason": "no careers page reachable (https://careers.bny.com: ConnectionError; https://jobs.bny.com: ConnectionError; https://www.bny.com/careers: HTTPError)",
   "v": 7
@@ -6700,7 +6700,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -13139,12 +13139,12 @@
   "v": 7
  },
  "282|EchoStar": {
-  "careers_url": "https://www.echostar.com/careers",
+  "careers_url": "https://echostar.directapply.one/jobs/",
   "config": {
    "host": "https://attract-careers1-dish.icims.com",
    "type": "icims"
   },
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -24246,7 +24246,7 @@
    "site_path": "CX_16",
    "type": "oracle"
   },
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7

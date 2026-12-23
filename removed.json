@@ -1337,6 +1337,12 @@
   "rank": 16776,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://austinbenefits.bamboohr.com/login.php"
  },
+ "bamboohr:bluecanyontech": {
+  "date": "2026-12-23",
+  "name": "Bluecanyontech",
+  "rank": 8080,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "bamboohr:calwood": {
   "date": "2026-12-08",
   "name": "Calwood",
@@ -3911,6 +3917,12 @@
   "rank": 17891,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/accrue/jobs"
  },
+ "greenhouse:airia": {
+  "date": "2026-12-23",
+  "name": "Airia",
+  "rank": 15089,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/airia/jobs"
+ },
  "greenhouse:aiven36": {
   "date": "2026-11-01",
   "name": "Aiven",
@@ -4558,6 +4570,12 @@
   "name": "Undead Labs",
   "rank": 20838,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/undeadlabsllc/jobs"
+ },
+ "greenhouse:unlimitedtechnology": {
+  "date": "2026-12-23",
+  "name": "Unlimited Technology",
+  "rank": 7068,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/unlimitedtechnology/jobs"
  },
  "greenhouse:urbansportsclub": {
   "date": "2026-11-05",
@@ -5770,6 +5788,12 @@
   "name": "Bostonimaging",
   "rank": 13904,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/bostonimaging?mode=json"
+ },
+ "lever:celaralabs": {
+  "date": "2026-12-23",
+  "name": "Celaralabs",
+  "rank": 16642,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/celaralabs?mode=json"
  },
  "lever:channelape": {
   "date": "2026-12-01",

@@ -1037,6 +1037,12 @@
   "rank": 20438,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/stargate-foundation?includeCompensation=true"
  },
+ "ashby:susteon": {
+  "date": "2026-12-24",
+  "name": "Susteon",
+  "rank": 18637,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/susteon?includeCompensation=true"
+ },
  "ashby:synquery": {
   "date": "2026-12-03",
   "name": "Synquery",
@@ -1552,6 +1558,12 @@
   "name": "Wilsonmclain",
   "rank": 17378,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://wilsonmclain.bamboohr.com/login.php"
+ },
+ "bamboohr:wscal": {
+  "date": "2026-12-24",
+  "name": "Wscal",
+  "rank": 16136,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://wscal.bamboohr.com/login.php"
  },
  "bancfirst.bank": {
   "date": "2026-10-23",
@@ -2554,6 +2566,12 @@
   "name": "Coty",
   "rank": 571,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://careers.coty.com/search/?q=lifecycle%20marketing&sortColumn=referencedate&sortDirection=desc"
+ },
+ "coursera.org": {
+  "date": "2026-12-24",
+  "name": "Coursera",
+  "rank": 1054,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/coursera/jobs"
  },
  "cousins.com": {
   "date": "2026-10-23",
@@ -4511,6 +4529,12 @@
   "rank": 21569,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/sorellalabs/jobs"
  },
+ "greenhouse:sourcingcour": {
+  "date": "2026-12-24",
+  "name": "Coursera Sourcing",
+  "rank": 15353,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/sourcingcour/jobs"
+ },
  "greenhouse:speechmatics": {
   "date": "2026-12-18",
   "name": "Speechmatics",
@@ -5789,6 +5813,12 @@
   "rank": 13904,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/bostonimaging?mode=json"
  },
+ "lever:cabonorte": {
+  "date": "2026-12-24",
+  "name": "Cabonorte",
+  "rank": 8994,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/cabonorte?mode=json"
+ },
  "lever:celaralabs": {
   "date": "2026-12-23",
   "name": "Celaralabs",
@@ -5879,6 +5909,18 @@
   "rank": 19621,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/jupe?mode=json"
  },
+ "lever:kogniz": {
+  "date": "2026-12-24",
+  "name": "Kogniz",
+  "rank": 18600,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/kogniz?mode=json"
+ },
+ "lever:lacunatechnologies": {
+  "date": "2026-12-24",
+  "name": "Lacunatechnologies",
+  "rank": 18602,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/lacunatechnologies?mode=json"
+ },
  "lever:latch": {
   "date": "2026-12-01",
   "name": "Latch",
@@ -5945,6 +5987,12 @@
   "rank": 21761,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/rupa?mode=json"
  },
+ "lever:rylo": {
+  "date": "2026-12-24",
+  "name": "Rylo",
+  "rank": 10660,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/rylo?mode=json"
+ },
  "lever:secureframe": {
   "date": "2026-12-01",
   "name": "Secureframe",
@@ -5956,6 +6004,12 @@
   "name": "Shiru",
   "rank": 21766,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/shiru?mode=json"
+ },
+ "lever:skipscooters": {
+  "date": "2026-12-24",
+  "name": "Skipscooters",
+  "rank": 12043,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/skipscooters?mode=json"
  },
  "lever:spine-media": {
   "date": "2026-12-01",

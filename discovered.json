@@ -637,7 +637,7 @@
    "type": "greenhouse"
   },
   "date": "2026-12-15",
-  "failed": false,
+  "failed": true,
   "reason": "found by trying likely job-system addresses",
   "v": 7
  },
@@ -745,7 +745,7 @@
    "host": "https://www.yelp.careers",
    "type": "jibe"
   },
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -6700,7 +6700,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -6963,7 +6963,7 @@
  "2267|RPC": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-21",
+  "date": "2026-12-24",
   "failed": false,
   "reason": "no careers page reachable (https://careers.rpc.net: ConnectionError; https://jobs.rpc.net: ConnectionError; https://www.rpc.net/careers: HTTPError)",
   "v": 7
@@ -8097,7 +8097,7 @@
  "2369|Guidewire Software": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-21",
+  "date": "2026-12-24",
   "failed": false,
   "reason": "no careers page reachable (https://careers.guidewire.com: RateLimited; https://jobs.guidewire.com: ConnectionError; https://www.guidewire.com/careers: RateLimited)",
   "v": 7
@@ -8946,15 +8946,10 @@
  },
  "2447|Planet Fitness": {
   "careers_url": "",
-  "config": {
-   "host": "https://planet.wd3.myworkdayjobs.com",
-   "site": "planet",
-   "tenant": "planet",
-   "type": "workday"
-  },
-  "date": "2026-12-10",
+  "config": null,
+  "date": "2026-12-24",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "no careers page reachable (https://careers.planetfitness.com: ConnectionError; https://jobs.planetfitness.com: ConnectionError; https://www.planetfitness.com/careers: HTTPError)",
   "v": 7
  },
  "2448|Mach Natural Resources": {
@@ -9367,15 +9362,10 @@
  },
  "2485|Bio-Techne": {
   "careers_url": "",
-  "config": {
-   "host": "https://biotechne.wd5.myworkdayjobs.com",
-   "site": "biotechne",
-   "tenant": "biotechne",
-   "type": "workday"
-  },
-  "date": "2026-12-10",
+  "config": null,
+  "date": "2026-12-24",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "no careers page reachable (https://careers.bio-techne.com: ConnectionError; https://jobs.bio-techne.com: ConnectionError; https://www.bio-techne.com/careers: ReadTimeout)",
   "v": 7
  },
  "2486|Trex Company": {
@@ -11193,10 +11183,15 @@
  },
  "264|Raymond James Financial": {
   "careers_url": "",
-  "config": null,
-  "date": "2026-12-21",
+  "config": {
+   "host": "https://raymondjames.wd1.myworkdayjobs.com",
+   "site": "raymondjamescareers",
+   "tenant": "raymondjames",
+   "type": "workday"
+  },
+  "date": "2026-12-24",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.raymondjames.com: ConnectionError; https://jobs.raymondjames.com: SSLError; https://www.raymondjames.com/careers: ReadTimeout)",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "2650|Ionis Pharmaceuticals": {
@@ -12286,7 +12281,7 @@
  "274|S&P Global": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-21",
+  "date": "2026-12-24",
   "failed": false,
   "reason": "no careers page reachable (https://careers.spglobal.com: ConnectTimeout; https://jobs.spglobal.com: ConnectionError; https://www.spglobal.com/careers: HTTPError)",
   "v": 7
@@ -13141,12 +13136,14 @@
  "282|EchoStar": {
   "careers_url": "https://echostar.directapply.one/jobs/",
   "config": {
-   "host": "https://attract-careers1-dish.icims.com",
-   "type": "icims"
+   "host": "https://echostar.wd501.myworkdayjobs.com",
+   "site": "echostar",
+   "tenant": "echostar",
+   "type": "workday"
   },
-  "date": "2026-12-23",
-  "failed": true,
-  "reason": "found on careers page",
+  "date": "2026-12-24",
+  "failed": false,
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "2830|American Public Education": {
@@ -19088,7 +19085,7 @@
  "3445|Evolv Technologies": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-21",
+  "date": "2026-12-24",
   "failed": false,
   "reason": "no careers page reachable (https://careers.evolv.com: ConnectionError; https://jobs.evolv.com: ConnectionError; https://www.evolv.com/careers: HTTPError)",
   "v": 7
@@ -20249,15 +20246,10 @@
  },
  "375|International Flavors & Fragrances": {
   "careers_url": "",
-  "config": {
-   "host": "https://iff.wd5.myworkdayjobs.com",
-   "site": "Iff_Careers",
-   "tenant": "iff",
-   "type": "workday"
-  },
-  "date": "2026-12-10",
+  "config": null,
+  "date": "2026-12-24",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "no careers page reachable (https://careers.iff.com: ConnectionError; https://jobs.iff.com: ConnectionError; https://www.iff.com/careers: HTTPError)",
   "v": 7
  },
  "376|Welltower": {
@@ -20985,10 +20977,15 @@
  },
  "439|Ameren": {
   "careers_url": "",
-  "config": null,
-  "date": "2026-12-21",
+  "config": {
+   "host": "https://ameren.wd1.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "ameren",
+   "type": "workday"
+  },
+  "date": "2026-12-24",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.ameren.com: SSLError; https://jobs.ameren.com: ConnectionError; https://www.ameren.com/careers: HTTPError)",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "43|Walt Disney": {
@@ -21202,7 +21199,7 @@
  "457|Dover": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-21",
+  "date": "2026-12-24",
   "failed": false,
   "reason": "no careers page reachable (https://careers.dovercorporation.com: RateLimited; https://jobs.dovercorporation.com: ConnectionError; https://www.dovercorporation.com/careers: HTTPError)",
   "v": 7
@@ -21660,10 +21657,15 @@
  },
  "498|Rocket Companies": {
   "careers_url": "",
-  "config": null,
-  "date": "2026-12-21",
+  "config": {
+   "host": "https://rocket.wd5.myworkdayjobs.com",
+   "site": "Rocket_Careers",
+   "tenant": "rocket",
+   "type": "workday"
+  },
+  "date": "2026-12-24",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.rocketcompanies.com: ConnectionError; https://jobs.rocketcompanies.com: ConnectionError; https://www.rocketcompanies.com/careers: HTTPError)",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "499|Synopsys": {
@@ -21909,7 +21911,7 @@
  "519|Jackson Financial": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-21",
+  "date": "2026-12-24",
   "failed": false,
   "reason": "no careers page reachable (https://careers.jackson.com: ConnectionError; https://jobs.jackson.com: ConnectionError; https://www.jackson.com/careers: ReadTimeout)",
   "v": 7
@@ -23605,7 +23607,7 @@
    "tenant": "ciena",
    "type": "workday"
   },
-  "date": "2026-12-10",
+  "date": "2026-12-24",
   "failed": false,
   "reason": "found by trying likely job-system addresses",
   "v": 7
@@ -24246,7 +24248,7 @@
    "site_path": "CX_16",
    "type": "oracle"
   },
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7
@@ -25072,7 +25074,7 @@
  "787|MillerKnoll": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-21",
+  "date": "2026-12-24",
   "failed": false,
   "reason": "no careers page reachable (https://careers.millerknoll.com: ConnectionError; https://jobs.millerknoll.com: ConnectionError; https://www.millerknoll.com/careers: HTTPError)",
   "v": 7
@@ -25787,7 +25789,7 @@
  "84|Intel": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-21",
+  "date": "2026-12-24",
   "failed": false,
   "reason": "no careers page reachable (https://careers.intel.com: ConnectionError; https://jobs.intel.com: HTTPError; https://www.intel.com/careers: HTTPError)",
   "v": 7

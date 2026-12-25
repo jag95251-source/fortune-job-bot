@@ -767,6 +767,12 @@
   "rank": 10642,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/corvus-robotics?includeCompensation=true"
  },
+ "ashby:creditgenie": {
+  "date": "2026-12-25",
+  "name": "Creditgenie",
+  "rank": 11997,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/creditgenie?includeCompensation=true"
+ },
  "ashby:crispgrowth": {
   "date": "2026-12-03",
   "name": "Crispgrowth",
@@ -869,6 +875,12 @@
   "rank": 20220,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/hyperspell?includeCompensation=true"
  },
+ "ashby:icon": {
+  "date": "2026-12-25",
+  "name": "Icon",
+  "rank": 12104,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/icon?includeCompensation=true"
+ },
  "ashby:intrinsic-safety": {
   "date": "2026-12-01",
   "name": "Intrinsic Safety",
@@ -922,6 +934,12 @@
   "name": "Molecule",
   "rank": 18045,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/molecule?includeCompensation=true"
+ },
+ "ashby:montu-uk": {
+  "date": "2026-12-25",
+  "name": "Montu Uk",
+  "rank": 13896,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/montu-uk?includeCompensation=true"
  },
  "ashby:nava-benefits": {
   "date": "2026-10-23",
@@ -1444,6 +1462,12 @@
   "name": "Iasb",
   "rank": 19322,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://iasb.bamboohr.com/login.php"
+ },
+ "bamboohr:issueonereform": {
+  "date": "2026-12-25",
+  "name": "Issueonereform",
+  "rank": 19373,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://issueonereform.bamboohr.com/login.php"
  },
  "bamboohr:kgcpa": {
   "date": "2026-12-14",
@@ -5795,6 +5819,12 @@
   "rank": 16623,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/acselhealth?mode=json"
  },
+ "lever:apolloagriculture": {
+  "date": "2026-12-25",
+  "name": "Apolloagriculture",
+  "rank": 15128,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/apolloagriculture?mode=json"
+ },
  "lever:autonomous": {
   "date": "2026-12-01",
   "name": "Autonomous",
@@ -7337,6 +7367,12 @@
   "rank": 9848,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
+ "paylocity:7585ec46-c39c-4d5f-899e-5360448919cb": {
+  "date": "2026-12-25",
+  "name": "Wilson County Hospital",
+  "rank": 20151,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
  "paylocity:88a966ce-28b3-4768-a9b7-5e4f9c298c57": {
   "date": "2026-12-02",
   "name": "RMH Group",
@@ -8836,6 +8872,12 @@
   "name": "The Beachbody Company",
   "rank": 3264,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://thebeachbodycompany.com/overview/default.aspx"
+ },
+ "thecheesecakefactory.com": {
+  "date": "2026-12-25",
+  "name": "Cheesecake Factory",
+  "rank": 773,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "thesimplygoodfoodscompany.com": {
   "date": "2026-12-16",

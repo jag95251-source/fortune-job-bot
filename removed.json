@@ -791,6 +791,12 @@
   "rank": 20109,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cybret?includeCompensation=true"
  },
+ "ashby:delphi": {
+  "date": "2026-12-26",
+  "name": "Delphi",
+  "rank": 16537,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/delphi?includeCompensation=true"
+ },
  "ashby:dittoai": {
   "date": "2026-12-20",
   "name": "Dittoai",
@@ -3550,6 +3556,12 @@
   "name": "Forgent Power Solutions",
   "rank": 2394,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://www.forgentpower.com/careers"
+ },
+ "fortive.com": {
+  "date": "2026-12-26",
+  "name": "Fortive",
+  "rank": 724,
+  "why": "Couldn't read: HTTPError: 405 Client Error: Not Allowed for url: https://fortive.eightfold.ai/api/pcsx/search?domain=fortive.com&query=events&location=United%20States&start=0"
  },
  "fossilgroup.com": {
   "date": "2026-10-23",

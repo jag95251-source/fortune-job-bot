@@ -1571,6 +1571,12 @@
   "rank": 17277,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://stengelhill.bamboohr.com/login.php"
  },
+ "bamboohr:synterex": {
+  "date": "2026-12-27",
+  "name": "Synterex",
+  "rank": 17781,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://synterex.bamboohr.com/login.php"
+ },
  "bamboohr:taacgroup": {
   "date": "2026-12-06",
   "name": "Taacgroup",
@@ -9706,6 +9712,12 @@
   "name": "ERIKS BV",
   "rank": 14497,
   "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://eriks.wd3.myworkdayjobs.com/wday/cxs/eriks/careers/jobs"
+ },
+ "workday:fermilab": {
+  "date": "2026-12-27",
+  "name": "Fermi National Accelerator Laboratory",
+  "rank": 5530,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
  "workday:finning": {
   "date": "2026-11-12",

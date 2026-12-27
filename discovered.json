@@ -745,7 +745,7 @@
    "host": "https://www.yelp.careers",
    "type": "jibe"
   },
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -6705,7 +6705,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -6968,7 +6968,7 @@
  "2267|RPC": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-24",
+  "date": "2026-12-27",
   "failed": false,
   "reason": "no careers page reachable (https://careers.rpc.net: ConnectionError; https://jobs.rpc.net: ConnectionError; https://www.rpc.net/careers: HTTPError)",
   "v": 7
@@ -8102,7 +8102,7 @@
  "2369|Guidewire Software": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-24",
+  "date": "2026-12-27",
   "failed": false,
   "reason": "no careers page reachable (https://careers.guidewire.com: RateLimited; https://jobs.guidewire.com: ConnectionError; https://www.guidewire.com/careers: RateLimited)",
   "v": 7
@@ -8952,7 +8952,7 @@
  "2447|Planet Fitness": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-24",
+  "date": "2026-12-27",
   "failed": false,
   "reason": "no careers page reachable (https://careers.planetfitness.com: ConnectionError; https://jobs.planetfitness.com: ConnectionError; https://www.planetfitness.com/careers: HTTPError)",
   "v": 7
@@ -9368,7 +9368,7 @@
  "2485|Bio-Techne": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-24",
+  "date": "2026-12-27",
   "failed": false,
   "reason": "no careers page reachable (https://careers.bio-techne.com: ConnectionError; https://jobs.bio-techne.com: ConnectionError; https://www.bio-techne.com/careers: ReadTimeout)",
   "v": 7
@@ -12286,7 +12286,7 @@
  "274|S&P Global": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-24",
+  "date": "2026-12-27",
   "failed": false,
   "reason": "no careers page reachable (https://careers.spglobal.com: ConnectTimeout; https://jobs.spglobal.com: ConnectionError; https://www.spglobal.com/careers: HTTPError)",
   "v": 7
@@ -15244,16 +15244,16 @@
   "v": 7
  },
  "302|CSX": {
-  "careers_url": "https://www.csx.com/",
+  "careers_url": "https://csx.com/working-at-csx",
   "config": {
    "host": "https://fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com",
    "site_number": "CX_4001",
    "site_path": "CSXCareers",
    "type": "oracle"
   },
-  "date": "2026-12-13",
+  "date": "2026-12-27",
   "failed": false,
-  "reason": "found 1 click in",
+  "reason": "found on careers page",
   "v": 7
  },
  "3030|Harmonic": {
@@ -19090,7 +19090,7 @@
  "3445|Evolv Technologies": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-24",
+  "date": "2026-12-27",
   "failed": false,
   "reason": "no careers page reachable (https://careers.evolv.com: ConnectionError; https://jobs.evolv.com: ConnectionError; https://www.evolv.com/careers: HTTPError)",
   "v": 7
@@ -20251,10 +20251,15 @@
  },
  "375|International Flavors & Fragrances": {
   "careers_url": "",
-  "config": null,
-  "date": "2026-12-24",
+  "config": {
+   "host": "https://iff.wd5.myworkdayjobs.com",
+   "site": "Iff_Careers",
+   "tenant": "iff",
+   "type": "workday"
+  },
+  "date": "2026-12-27",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.iff.com: ConnectionError; https://jobs.iff.com: ConnectionError; https://www.iff.com/careers: HTTPError)",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "376|Welltower": {
@@ -21204,7 +21209,7 @@
  "457|Dover": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-24",
+  "date": "2026-12-27",
   "failed": false,
   "reason": "no careers page reachable (https://careers.dovercorporation.com: RateLimited; https://jobs.dovercorporation.com: ConnectionError; https://www.dovercorporation.com/careers: HTTPError)",
   "v": 7
@@ -21915,10 +21920,15 @@
  },
  "519|Jackson Financial": {
   "careers_url": "",
-  "config": null,
-  "date": "2026-12-24",
+  "config": {
+   "host": "https://jackson.wd1.myworkdayjobs.com",
+   "site": "Jackson_Careers",
+   "tenant": "jackson",
+   "type": "workday"
+  },
+  "date": "2026-12-27",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.jackson.com: ConnectionError; https://jobs.jackson.com: ConnectionError; https://www.jackson.com/careers: ReadTimeout)",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "51|Lowe's": {
@@ -24253,7 +24263,7 @@
    "site_path": "CX_16",
    "type": "oracle"
   },
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "failed": true,
   "reason": "found 1 click in",
   "v": 7
@@ -25078,10 +25088,15 @@
  },
  "787|MillerKnoll": {
   "careers_url": "",
-  "config": null,
-  "date": "2026-12-24",
+  "config": {
+   "host": "https://millerknoll.wd1.myworkdayjobs.com",
+   "site": "millerknoll",
+   "tenant": "millerknoll",
+   "type": "workday"
+  },
+  "date": "2026-12-27",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.millerknoll.com: ConnectionError; https://jobs.millerknoll.com: ConnectionError; https://www.millerknoll.com/careers: HTTPError)",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "788|California Resources": {
@@ -25793,10 +25808,15 @@
  },
  "84|Intel": {
   "careers_url": "",
-  "config": null,
-  "date": "2026-12-24",
+  "config": {
+   "host": "https://intel.wd1.myworkdayjobs.com",
+   "site": "External",
+   "tenant": "intel",
+   "type": "workday"
+  },
+  "date": "2026-12-27",
   "failed": false,
-  "reason": "no careers page reachable (https://careers.intel.com: ConnectionError; https://jobs.intel.com: HTTPError; https://www.intel.com/careers: HTTPError)",
+  "reason": "found by trying likely job-system addresses",
   "v": 7
  },
  "850|Brookdale Senior Living": {

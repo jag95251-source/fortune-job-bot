@@ -1373,6 +1373,12 @@
   "rank": 8080,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
  },
+ "bamboohr:boltontechnology": {
+  "date": "2026-12-28",
+  "name": "Boltontechnology",
+  "rank": 16952,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://boltontechnology.bamboohr.com/settings/account/suspended"
+ },
  "bamboohr:calwood": {
   "date": "2026-12-08",
   "name": "Calwood",
@@ -1552,6 +1558,12 @@
   "name": "Sasso",
   "rank": 12364,
   "why": "Recruiter or job site: 2 of 2 matching jobs are posted for clients"
+ },
+ "bamboohr:sciremc": {
+  "date": "2026-12-28",
+  "name": "Sciremc",
+  "rank": 17660,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://sciremc.bamboohr.com/login.php"
  },
  "bamboohr:somamedicalcenter": {
   "date": "2026-10-28",
@@ -5915,6 +5927,12 @@
   "rank": 16373,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/docsumo?mode=json"
  },
+ "lever:gate": {
+  "date": "2026-12-28",
+  "name": "Gate",
+  "rank": 16505,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/gate?mode=json"
+ },
  "lever:getzuma": {
   "date": "2026-12-01",
   "name": "Getzuma",
@@ -6022,6 +6040,12 @@
   "name": "Raptv",
   "rank": 15687,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/raptv?mode=json"
+ },
+ "lever:researchgate": {
+  "date": "2026-12-28",
+  "name": "Researchgate",
+  "rank": 18662,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/researchgate?mode=json"
  },
  "lever:resilientco": {
   "date": "2026-12-01",

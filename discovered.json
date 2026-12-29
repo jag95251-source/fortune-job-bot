@@ -22783,8 +22783,11 @@
   "v": 7
  },
  "58|MetLife": {
-  "careers_url": "",
-  "config": null,
+  "careers_url": "https://www.metlifecareers.com/en_US/ml",
+  "config": {
+   "base": "https://www.metlifecareers.com/en_US/ml",
+   "type": "avature"
+  },
   "date": "2026-12-29",
   "failed": false,
   "reason": "no careers page reachable (https://careers.metlife.com: ConnectionError; https://jobs.metlife.com: ConnectTimeout; https://www.metlife.com/careers: HTTPError)",
@@ -24526,7 +24529,7 @@
    "type": "workday"
   },
   "date": "2026-12-18",
-  "failed": false,
+  "failed": true,
   "reason": "found on careers page",
   "v": 7
  },

@@ -1379,6 +1379,12 @@
   "rank": 16952,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://boltontechnology.bamboohr.com/settings/account/suspended"
  },
+ "bamboohr:calpionplutus": {
+  "date": "2026-12-29",
+  "name": "Calpionplutus",
+  "rank": 6902,
+  "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "bamboohr:calwood": {
   "date": "2026-12-08",
   "name": "Calwood",
@@ -1552,6 +1558,12 @@
   "name": "Rpmautocenter",
   "rank": 13420,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://rpmautocenter.bamboohr.com/login.php"
+ },
+ "bamboohr:safebound": {
+  "date": "2026-12-29",
+  "name": "Safebound",
+  "rank": 12448,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://safebound.bamboohr.com/settings/account/suspended"
  },
  "bamboohr:sasso": {
   "date": "2026-11-12",
@@ -4726,6 +4738,12 @@
   "name": "ZAM",
   "rank": 19633,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/zam/jobs"
+ },
+ "greenhouse:zetachain": {
+  "date": "2026-12-29",
+  "name": "ZetaChain",
+  "rank": 18876,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/zetachain/jobs"
  },
  "griffon.com": {
   "date": "2026-10-23",
@@ -7924,6 +7942,12 @@
   "name": "Reading International",
   "rank": 3341,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://readingrdi.com/"
+ },
+ "rechargepayments.com": {
+  "date": "2026-12-29",
+  "name": "Recharge",
+  "rank": 1241,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://getrecharge.com/careers/"
  },
  "redfin.com": {
   "date": "2026-10-23",

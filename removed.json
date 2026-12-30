@@ -911,6 +911,12 @@
   "rank": 17155,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/lendable?includeCompensation=true"
  },
+ "ashby:magicpatterns": {
+  "date": "2026-12-30",
+  "name": "Magicpatterns",
+  "rank": 11259,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/magicpatterns?includeCompensation=true"
+ },
  "ashby:maple": {
   "date": "2026-11-12",
   "name": "Maple",
@@ -1427,6 +1433,12 @@
   "rank": 6455,
   "why": "Recruiter or job site: 2 of 3 matching jobs are posted for clients"
  },
+ "bamboohr:enscharterschool": {
+  "date": "2026-12-30",
+  "name": "Enscharterschool",
+  "rank": 15534,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://enscharterschool.bamboohr.com/login.php"
+ },
  "bamboohr:findec": {
   "date": "2026-12-17",
   "name": "Findec",
@@ -1486,6 +1498,12 @@
   "name": "Issueonereform",
   "rank": 19373,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://issueonereform.bamboohr.com/login.php"
+ },
+ "bamboohr:jimmysroofing": {
+  "date": "2026-12-30",
+  "name": "Jimmysroofing",
+  "rank": 14315,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://jimmysroofing.bamboohr.com/login.php"
  },
  "bamboohr:kgcpa": {
   "date": "2026-12-14",
@@ -4463,6 +4481,12 @@
   "rank": 11113,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/ozow/jobs"
  },
+ "greenhouse:pandadoc": {
+  "date": "2026-12-30",
+  "name": "PandaDoc",
+  "rank": 13024,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/pandadoc/jobs"
+ },
  "greenhouse:parloa": {
   "date": "2026-11-07",
   "name": "Parloa",
@@ -5885,6 +5909,12 @@
   "rank": 10987,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/balbix?mode=json"
  },
+ "lever:biodigital": {
+  "date": "2026-12-30",
+  "name": "Biodigital",
+  "rank": 15131,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/biodigital?mode=json"
+ },
  "lever:bostonimaging": {
   "date": "2026-11-17",
   "name": "Bostonimaging",
@@ -5927,11 +5957,23 @@
   "rank": 12129,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/confluera?mode=json"
  },
+ "lever:connext-network": {
+  "date": "2026-12-30",
+  "name": "Connext Network",
+  "rank": 18548,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/connext-network?mode=json"
+ },
  "lever:crossing-minds": {
   "date": "2026-12-01",
   "name": "Crossing Minds",
   "rank": 19566,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/crossing-minds?mode=json"
+ },
+ "lever:cybourn": {
+  "date": "2026-12-30",
+  "name": "Cybourn",
+  "rank": 15145,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/cybourn?mode=json"
  },
  "lever:datalabusa": {
   "date": "2026-12-04",
@@ -6089,6 +6131,12 @@
   "rank": 10470,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/secureframe?mode=json"
  },
+ "lever:seedify-fund": {
+  "date": "2026-12-30",
+  "name": "Seedify Fund",
+  "rank": 18491,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/seedify-fund?mode=json"
+ },
  "lever:shiru": {
   "date": "2026-12-01",
   "name": "Shiru",
@@ -6101,6 +6149,12 @@
   "rank": 12043,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/skipscooters?mode=json"
  },
+ "lever:slangai": {
+  "date": "2026-12-30",
+  "name": "Slangai",
+  "rank": 13992,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/slangai?mode=json"
+ },
  "lever:spine-media": {
   "date": "2026-12-01",
   "name": "Spine Media",
@@ -6112,6 +6166,12 @@
   "name": "Technexus",
   "rank": 20557,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/technexus?mode=json"
+ },
+ "lever:teller": {
+  "date": "2026-12-30",
+  "name": "Teller",
+  "rank": 18670,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/teller?mode=json"
  },
  "lever:tonic": {
   "date": "2026-12-01",

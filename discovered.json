@@ -745,7 +745,7 @@
    "host": "https://www.yelp.careers",
    "type": "jibe"
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -2069,7 +2069,7 @@
    "tenant": "usertesting",
    "type": "workday"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-30",
   "failed": false,
   "reason": "found on careers page",
   "v": 7
@@ -3349,15 +3349,10 @@
  },
  "148|Medline": {
   "careers_url": "",
-  "config": {
-   "host": "https://medline.wd5.myworkdayjobs.com",
-   "site": "medline",
-   "tenant": "medline",
-   "type": "workday"
-  },
-  "date": "2026-12-16",
+  "config": null,
+  "date": "2026-12-30",
   "failed": false,
-  "reason": "found by trying likely job-system addresses",
+  "reason": "no careers page reachable (https://careers.medline.com: ConnectionError; https://jobs.medline.com: ConnectionError; https://www.medline.com/careers: HTTPError)",
   "v": 7
  },
  "149|Applied Materials": {
@@ -6716,7 +6711,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "failed": true,
   "reason": "found on careers page",
   "v": 7
@@ -6979,7 +6974,7 @@
  "2267|RPC": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-27",
+  "date": "2026-12-30",
   "failed": false,
   "reason": "no careers page reachable (https://careers.rpc.net: ConnectionError; https://jobs.rpc.net: ConnectionError; https://www.rpc.net/careers: HTTPError)",
   "v": 7
@@ -8118,7 +8113,7 @@
  "2369|Guidewire Software": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-27",
+  "date": "2026-12-30",
   "failed": false,
   "reason": "no careers page reachable (https://careers.guidewire.com: RateLimited; https://jobs.guidewire.com: ConnectionError; https://www.guidewire.com/careers: RateLimited)",
   "v": 7
@@ -8970,7 +8965,7 @@
  "2447|Planet Fitness": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-27",
+  "date": "2026-12-30",
   "failed": false,
   "reason": "no careers page reachable (https://careers.planetfitness.com: ConnectionError; https://jobs.planetfitness.com: ConnectionError; https://www.planetfitness.com/careers: HTTPError)",
   "v": 7
@@ -9386,7 +9381,7 @@
  "2485|Bio-Techne": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-27",
+  "date": "2026-12-30",
   "failed": false,
   "reason": "no careers page reachable (https://careers.bio-techne.com: ConnectionError; https://jobs.bio-techne.com: ConnectionError; https://www.bio-techne.com/careers: ReadTimeout)",
   "v": 7
@@ -12309,7 +12304,7 @@
  "274|S&P Global": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-27",
+  "date": "2026-12-30",
   "failed": false,
   "reason": "no careers page reachable (https://careers.spglobal.com: ConnectTimeout; https://jobs.spglobal.com: ConnectionError; https://www.spglobal.com/careers: HTTPError)",
   "v": 7
@@ -19113,7 +19108,7 @@
  "3445|Evolv Technologies": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-27",
+  "date": "2026-12-30",
   "failed": false,
   "reason": "no careers page reachable (https://careers.evolv.com: ConnectionError; https://jobs.evolv.com: ConnectionError; https://www.evolv.com/careers: HTTPError)",
   "v": 7
@@ -20137,16 +20132,11 @@
   "v": 7
  },
  "363|KeyCorp": {
-  "careers_url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site",
-  "config": {
-   "host": "https://keybank.wd5.myworkdayjobs.com",
-   "site": "External_Career_Site",
-   "tenant": "keybank",
-   "type": "workday"
-  },
-  "date": "2026-12-16",
+  "careers_url": "",
+  "config": null,
+  "date": "2026-12-30",
   "failed": false,
-  "reason": "found on careers page",
+  "reason": "no careers page reachable (https://careers.key.com: SSLError; https://jobs.key.com: ConnectionError; https://www.key.com/careers: ReadTimeout)",
   "v": 7
  },
  "364|Westlake": {
@@ -21232,7 +21222,7 @@
  "457|Dover": {
   "careers_url": "",
   "config": null,
-  "date": "2026-12-27",
+  "date": "2026-12-30",
   "failed": false,
   "reason": "no careers page reachable (https://careers.dovercorporation.com: RateLimited; https://jobs.dovercorporation.com: ConnectionError; https://www.dovercorporation.com/careers: HTTPError)",
   "v": 7
@@ -23613,7 +23603,7 @@
    "site_path": "CX_1",
    "type": "oracle"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-30",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7
@@ -24739,11 +24729,11 @@
   "careers_url": "https://www.mks.com/?src=mks.com",
   "config": {
    "host": "https://mksinst.wd1.myworkdayjobs.com",
-   "site": "MKSCareersAsia",
+   "site": "MKSCareersAmericas",
    "tenant": "mksinst",
    "type": "workday"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-30",
   "failed": false,
   "reason": "found 1 click in",
   "v": 7

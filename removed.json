@@ -713,6 +713,12 @@
   "rank": 17492,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/appliedlabs?includeCompensation=true"
  },
+ "ashby:asteriai": {
+  "date": "2026-12-31",
+  "name": "Asteriai",
+  "rank": 15126,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/asteriai?includeCompensation=true"
+ },
  "ashby:bio": {
   "date": "2026-12-01",
   "name": "Bio",
@@ -754,6 +760,12 @@
   "name": "Complement",
   "rank": 21523,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/complement?includeCompensation=true"
+ },
+ "ashby:composite": {
+  "date": "2026-12-31",
+  "name": "Composite",
+  "rank": 18537,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/composite?includeCompensation=true"
  },
  "ashby:coreoftheheart": {
   "date": "2026-12-01",
@@ -1468,6 +1480,12 @@
   "name": "Hatchconcrete",
   "rank": 20341,
   "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://hatchconcrete.bamboohr.com/login.php"
+ },
+ "bamboohr:haverfordtownship": {
+  "date": "2026-12-31",
+  "name": "Haverfordtownship",
+  "rank": 12263,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://haverfordtownship.bamboohr.com/login.php"
  },
  "bamboohr:hixardt": {
   "date": "2026-10-24",
@@ -4547,6 +4565,12 @@
   "rank": 20739,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/realpha/jobs"
  },
+ "greenhouse:relationalai": {
+  "date": "2026-12-31",
+  "name": "RelationalAI",
+  "rank": 18792,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/relationalai/jobs"
+ },
  "greenhouse:residenthome": {
   "date": "2026-10-23",
   "name": "Ashley Digital",
@@ -7481,6 +7505,12 @@
   "rank": 22681,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
+ "paylocity:5bdfdaa5-a86d-405f-a084-e3ac9656b1be": {
+  "date": "2026-12-31",
+  "name": "Acxiom",
+  "rank": 20599,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
  "paylocity:5de4e51a-a35e-4d49-909f-6b49890b60da": {
   "date": "2026-11-15",
   "name": "Snappy Salads",
@@ -9874,6 +9904,12 @@
   "name": "HNTB",
   "rank": 5236,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:huntelec": {
+  "date": "2026-12-31",
+  "name": "SureTree Logistics",
+  "rank": 5793,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://huntelec.wd501.myworkdayjobs.com/wday/cxs/huntelec/huntelectric_careers/jobs"
  },
  "workday:hytt": {
   "date": "2026-11-12",

@@ -911,6 +911,12 @@
   "rank": 18744,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/jack-jill-external-ats?includeCompensation=true"
  },
+ "ashby:kirin": {
+  "date": "2027-01-01",
+  "name": "Kirin",
+  "rank": 13963,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/kirin?includeCompensation=true"
+ },
  "ashby:legend-xyz": {
   "date": "2026-11-02",
   "name": "Legend Xyz",
@@ -1084,6 +1090,12 @@
   "name": "Susteon",
   "rank": 18637,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/susteon?includeCompensation=true"
+ },
+ "ashby:syndica": {
+  "date": "2027-01-01",
+  "name": "Syndica",
+  "rank": 13984,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/syndica?includeCompensation=true"
  },
  "ashby:synquery": {
   "date": "2026-12-03",
@@ -2236,6 +2248,12 @@
   "name": "CBRE Group",
   "rank": 109,
   "why": "Job system not recognized: careers page found, but its job system wasn't recognized (will retry) https://careers.cbre.com/"
+ },
+ "cdw.com": {
+  "date": "2027-01-01",
+  "name": "CDW",
+  "rank": 194,
+  "why": "Job system not recognized: careers page found, but its job system wasn't recognized https://www.cdw.com/"
  },
  "celsiusholdingsinc.com": {
   "date": "2026-10-23",
@@ -4037,6 +4055,12 @@
   "rank": 17891,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/accrue/jobs"
  },
+ "greenhouse:affirmedrxpbc": {
+  "date": "2027-01-01",
+  "name": "AffirmedRx, PBC",
+  "rank": 12096,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/affirmedrxpbc/jobs"
+ },
  "greenhouse:airia": {
   "date": "2026-12-23",
   "name": "Airia",
@@ -4666,6 +4690,12 @@
   "name": "Submittable",
   "rank": 10741,
   "why": "Recruiter or job site: 2 of 2 matching jobs are posted for clients"
+ },
+ "greenhouse:swingeducation": {
+  "date": "2027-01-01",
+  "name": "Swingeducation",
+  "rank": 18836,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/swingeducation/jobs"
  },
  "greenhouse:theoriamedical": {
   "date": "2026-12-02",
@@ -7487,16 +7517,40 @@
   "rank": 16949,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
+ "paylocity:2c6fef25-f505-44f5-aaad-e3c823544d43": {
+  "date": "2027-01-01",
+  "name": "Hyacinth AIDS Foundation",
+  "rank": 8905,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
  "paylocity:2f74c3f1-c66f-4477-9d04-2bda0be60326": {
   "date": "2026-12-09",
   "name": "Beach Cities Toyota",
   "rank": 12735,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
+ "paylocity:31e31306-d299-4654-b1e7-39291edced51": {
+  "date": "2027-01-01",
+  "name": "Angels In Your Home LHCSA",
+  "rank": 7736,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
+ "paylocity:3e31773a-8443-425b-8abe-2309fca6e355": {
+  "date": "2027-01-01",
+  "name": "Pure Blades",
+  "rank": 17461,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
  "paylocity:48a21a51-10e1-4864-8de0-fb5e43c36968": {
   "date": "2026-12-01",
   "name": "Jasper Engineering &amp; Equipment",
   "rank": 20373,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
+ "paylocity:54c48c7c-56c5-457f-939b-b7168f72fb48": {
+  "date": "2027-01-01",
+  "name": "Schumacher Auto Group",
+  "rank": 6097,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
  "paylocity:5684005f-2da0-483d-9ead-7e753fe763ff": {
@@ -7517,10 +7571,22 @@
   "rank": 9848,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
+ "paylocity:6b46b564-f1e3-407a-96d6-e5405cc03a47": {
+  "date": "2027-01-01",
+  "name": "Audi Queens",
+  "rank": 16410,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
  "paylocity:7585ec46-c39c-4d5f-899e-5360448919cb": {
   "date": "2026-12-25",
   "name": "Wilson County Hospital",
   "rank": 20151,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
+ "paylocity:8684390b-a730-4126-8f30-3151c6987a6a": {
+  "date": "2027-01-01",
+  "name": "Trusted Lending Center",
+  "rank": 20038,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
  "paylocity:88a966ce-28b3-4768-a9b7-5e4f9c298c57": {
@@ -7557,6 +7623,12 @@
   "date": "2026-12-06",
   "name": "My Place Hotel",
   "rank": 21992,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
+ "paylocity:c89b7c2b-eca9-43c3-8277-8a97857805f0": {
+  "date": "2027-01-01",
+  "name": "TENICA and Associates",
+  "rank": 6028,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
  "paylocity:d6214ad3-89e3-4ad3-a7d3-b511f975539f": {
@@ -9832,6 +9904,12 @@
   "name": "CMH Manufacturing",
   "rank": 5319,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "workday:crinetics": {
+  "date": "2027-01-01",
+  "name": "Crinetics Pharmaceuticals",
+  "rank": 15105,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://crinetics.wd12.myworkdayjobs.com/wday/cxs/crinetics/crineticscareers/jobs"
  },
  "workday:crowncommercialservice": {
   "date": "2026-11-02",

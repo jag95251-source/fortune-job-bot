@@ -1019,6 +1019,12 @@
   "rank": 15951,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/polaranalytics?includeCompensation=true"
  },
+ "ashby:protegrity": {
+  "date": "2027-01-02",
+  "name": "Protegrity",
+  "rank": 13793,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/protegrity?includeCompensation=true"
+ },
  "ashby:pryzm": {
   "date": "2026-10-23",
   "name": "Pryzm",
@@ -1636,6 +1642,12 @@
   "name": "Southerngoodman",
   "rank": 15974,
   "why": "Couldn't read: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "bamboohr:spaceinternational": {
+  "date": "2027-01-02",
+  "name": "Spaceinternational",
+  "rank": 13296,
+  "why": "Couldn't read: HTTPError: 401 Client Error: Unauthorized for url: https://spaceinternational.bamboohr.com/login.php"
  },
  "bamboohr:stengelhill": {
   "date": "2026-11-08",
@@ -4217,6 +4229,12 @@
   "rank": 6187,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/defenseunicorns/jobs"
  },
+ "greenhouse:delcortechnologysolutions": {
+  "date": "2027-01-02",
+  "name": "DelCor Technology Solutions",
+  "rank": 19698,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/delcortechnologysolutions/jobs"
+ },
  "greenhouse:dnascript": {
   "date": "2026-12-13",
   "name": "DNA Script",
@@ -4631,6 +4649,12 @@
   "rank": 14102,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/saltbox/jobs"
  },
+ "greenhouse:samainc": {
+  "date": "2027-01-02",
+  "name": "Sama",
+  "rank": 22272,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/samainc/jobs"
+ },
  "greenhouse:scoutai": {
   "date": "2026-10-23",
   "name": "Scout AI",
@@ -4762,6 +4786,12 @@
   "name": "Valtech",
   "rank": 7574,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/valtech/jobs"
+ },
+ "greenhouse:velocityelectronics": {
+  "date": "2027-01-02",
+  "name": "Velocity Electronics",
+  "rank": 17961,
+  "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/velocityelectronics/jobs"
  },
  "greenhouse:viseai": {
   "date": "2026-11-08",
@@ -7583,6 +7613,12 @@
   "rank": 20151,
   "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
  },
+ "paylocity:8002d064-4031-4187-be13-7750bab9c447": {
+  "date": "2027-01-02",
+  "name": "MOUNTAIN LAND REHABILITATION",
+  "rank": 5596,
+  "why": "Couldn't read: RuntimeError: Paylocity page had no job data"
+ },
  "paylocity:8684390b-a730-4126-8f30-3151c6987a6a": {
   "date": "2027-01-01",
   "name": "Trusted Lending Center",
@@ -10036,6 +10072,12 @@
   "name": "Logan Health Medical Center",
   "rank": 5314,
   "why": "Couldn't read: HTTPError: 404 Client Error: Not Found for url: https://loganhealth.wd1.myworkdayjobs.com/wday/cxs/loganhealth/logan_careers/jobs"
+ },
+ "workday:mangroupplc": {
+  "date": "2027-01-02",
+  "name": "Mangroupplc",
+  "rank": 22135,
+  "why": "Couldn't read: HTTPError: 403 Client Error: Forbidden for url: https://mangroupplc.wd3.myworkdayjobs.com/wday/cxs/mangroupplc/man_group_careers/jobs"
  },
  "workday:manulife": {
   "date": "2026-11-12",
